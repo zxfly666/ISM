@@ -1,0 +1,18 @@
+{
+  "EXPORT_MANIFEST.json": {
+    "bytes": 599268,
+    "sha256": "42d600867a2166898759f56e759b220111c55329fdfdebd6baa2319911d1043e"
+  },
+  "final_checkpoint.pt": {
+    "bytes": 19398897,
+    "sha256": "2c77fda2358c0e7558da97e584107adb09557f98e52a8efeb7c65d106240de2a"
+  },
+  "review_files.tar.gz": {
+    "bytes": 5561668,
+    "sha256": "8590eae0839d45926065939f46b244c08d77677c0736f4e7e99e2cb5ac687afc"
+  },
+  "run_evidence.tar.gz": {
+    "bytes": 97854106,
+    "sha256": "34102dec72b606fd56fb8ccfe878ba5d98a1b794d8e97d1726d8a20875c5f971"
+  }
+}

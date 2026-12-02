@@ -1,0 +1,181 @@
+{
+  "audit_finished_unix": 1796210993.6869473,
+  "audit_script_sha256": "8331d40f278e0e082eed1820468e226be3dd6a78342842d3ce88b476aa0954f9",
+  "audit_started_unix": 1796210987.9578142,
+  "checks": [
+    {
+      "details": {
+        "budget_lock_sha256": "511a23f49f3d0dacd5fb63e80d2de4632e8bd970bfcc5aaa55ecabe61dd78f6b",
+        "chains": {
+          "test": 4,
+          "train": 8,
+          "val": 4
+        },
+        "conservative_train_ess": 1042.16404687733,
+        "identity": {
+          "config_sha256": "a42b69f0cdabfa512f03ae39927a5ea69a7d9629af64a7fad522041bd7aed750",
+          "data_manifest_sha256": "bfdb9da62ccc4d2f11a512cbaa58ed335de132b5bb3314e2485c6cfdd5ea4162",
+          "seed_manifest_sha256": "2ba49e111697d63e82d652e0c815632592297cc70edbb4a8423783e393a61591",
+          "source_sha256": "432b4128826814b459ae60cc536da540618091df3662efcbbb7b27ad0f358221"
+        },
+        "train_frames": 4096
+      },
+      "name": "frozen_source_config_seed_budget_and_data",
+      "passed": true
+    },
+    {
+      "details": {
+        "audit_wall_time_not_subject_to_training_deadline": true,
+        "completed_unix": 1796210917.205091,
+        "completion_elapsed_seconds": 2917.6383328437805,
+        "deadline_unix": 1796243999.5667584,
+        "original_clock_preserved": true,
+        "started_unix": 1796207999.5667584
+      },
+      "name": "completion_and_original_ten_hour_clock",
+      "passed": true
+    },
+    {
+      "details": {
+        "active_seconds": 1597.5608187243342,
+        "aligned_8_2_blocks": 3000,
+        "all_mask_t_counts": {
+          "0.999698818": 33,
+          "0.99993521": 1,
+          "1": 461
+        },
+        "clipped_updates": 6238,
+        "complete_early_cycles": 461,
+        "early_counts": [
+          461,
+          461,
+          461,
+          461,
+          462,
+          462,
+          462,
+          461,
+          462,
+          462,
+          462,
+          462,
+          461
+        ],
+        "k_zero_count": 495,
+        "microsteps": 30000,
+        "task_counts": {
+          "early": 6000,
+          "ordinary": 24000
+        },
+        "updates": 15000
+      },
+      "name": "complete_training_log_and_task_schedule",
+      "passed": true
+    },
+    {
+      "details": {
+        "checkpoint_sha256": "2c77fda2358c0e7558da97e584107adb09557f98e52a8efeb7c65d106240de2a",
+        "gpu_rng_restore_not_rerun": true,
+        "model_dtype": "float32",
+        "model_sha256": "33e947742c8adcca6d4f98c5e5e2394eed19b3367fd1399720f1cfdbc5389bba",
+        "optimizer_dtype": "float32",
+        "parameter_tensors": 104,
+        "parameters": 1603840,
+        "rng_payloads_present": true
+      },
+      "name": "final_full_checkpoint_and_fp32_state",
+      "passed": true
+    },
+    {
+      "details": {
+        "bootstrap_repeats": 1000,
+        "bootstrap_undefined_scalars": 0,
+        "model_sha256": "86054b72b134b41cc4bbabfc66b71ca75fa7988e8f74717451d17cb028ef83c7",
+        "samples": 32,
+        "split": "val",
+        "step": 5000,
+        "trajectory_rows_per_sample": 64
+      },
+      "name": "generation_005000",
+      "passed": true
+    },
+    {
+      "details": {
+        "bootstrap_repeats": 1000,
+        "bootstrap_undefined_scalars": 0,
+        "model_sha256": "585a56e03803612193ecaa8c079ca6117204542e05285bb360813749ad45c6b2",
+        "samples": 32,
+        "split": "val",
+        "step": 10000,
+        "trajectory_rows_per_sample": 64
+      },
+      "name": "generation_010000",
+      "passed": true
+    },
+    {
+      "details": {
+        "bootstrap_repeats": 2000,
+        "bootstrap_undefined_scalars": 0,
+        "model_sha256": "33e947742c8adcca6d4f98c5e5e2394eed19b3367fd1399720f1cfdbc5389bba",
+        "samples": 128,
+        "split": "test",
+        "step": 15000,
+        "trajectory_rows_per_sample": 64
+      },
+      "name": "generation_final_015000",
+      "passed": true
+    },
+    {
+      "details": {
+        "conditional_pairs": 320,
+        "double_probe_files": 8,
+        "early_tasks": 13,
+        "objective_tasks": 65,
+        "ordinary_tasks": 52,
+        "probe_bootstrap_repeats": 2000,
+        "single_probe_files": 4,
+        "test_crops": 32,
+        "undefined_double_reference_ratios": 0
+      },
+      "name": "final_objective_and_test_conditional_diagnostics",
+      "passed": true
+    },
+    {
+      "details": {
+        "deterministic_algorithms": true,
+        "gpu_restore": {
+          "all_training_rng_states_identical": true,
+          "atol": 1e-06,
+          "bitwise_equal": true,
+          "cuda": "12.8",
+          "model_max_absolute_difference": 0.0,
+          "optimizer_max_absolute_difference": 0.0,
+          "rtol": 1e-05,
+          "same_tasks_and_lr": true,
+          "torch": "2.7.0a0+7c8ec84dab.nv25.03",
+          "update": 232,
+          "within_tolerance": true
+        },
+        "sampler_trace": {
+          "extra_model_forwards": 0,
+          "extra_random_draws": 0,
+          "identical": true,
+          "seed": 1409703843744943457
+        }
+      },
+      "name": "gpu_restore_and_sampler_trace_evidence",
+      "passed": true
+    }
+  ],
+  "limits": [
+    "Protocol/artifact consistency is not proof of scientific success or independent model replication.",
+    "No training, generation, model forward, bootstrap or physical-statistics recomputation was performed.",
+    "GPU RNG payloads are structurally checked; actual GPU restore evidence is the frozen preflight.",
+    "NaN is permitted only for documented undefined statistical ratios or the excluded single-probe center.",
+    "Completion deadline is checked against persisted completion time, not the later audit execution time."
+  ],
+  "original_run": "/root/q0_medium_20261202/q0_w96_l1_medium_early20/runs/20261202_seed271829",
+  "passed": true,
+  "run": "/root/q0_medium_20261202/q0_w96_l1_medium_early20/runs/20261202_seed271829_deterministic",
+  "schema": "q0-independent-completed-artifact-audit-v1"
+}

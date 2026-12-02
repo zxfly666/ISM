@@ -1,0 +1,95 @@
+{
+  "configs": {
+    "test": {
+      "adaptation_sweeps": 5.0,
+      "base_seed": 2026080103,
+      "betas": [
+        {
+          "label": "critical",
+          "value": 0.44068679350977147
+        }
+      ],
+      "burnin_sweeps": 50.0,
+      "eta_fit_r_max_fraction": 0.25,
+      "eta_fit_r_min": 4,
+      "fft_batch_size": 16,
+      "n_chains": 4,
+      "n_samples_per_chain": 512,
+      "output_dir": "outputs/stage0_l512_test_expanded",
+      "pilot_cluster_steps": 256,
+      "pilot_rounds": 5,
+      "run_name": "stage0_l512_test_expanded",
+      "save_samples": true,
+      "sizes": [
+        512
+      ],
+      "sweeps_between_samples": 2.0
+    },
+    "train": {
+      "adaptation_sweeps": 5.0,
+      "base_seed": 2026080101,
+      "betas": [
+        {
+          "label": "critical",
+          "value": 0.44068679350977147
+        }
+      ],
+      "burnin_sweeps": 50.0,
+      "eta_fit_r_max_fraction": 0.25,
+      "eta_fit_r_min": 4,
+      "fft_batch_size": 16,
+      "n_chains": 8,
+      "n_samples_per_chain": 512,
+      "output_dir": "outputs/stage0_l512_train_expanded",
+      "pilot_cluster_steps": 256,
+      "pilot_rounds": 5,
+      "run_name": "stage0_l512_train_expanded",
+      "save_samples": true,
+      "sizes": [
+        512
+      ],
+      "sweeps_between_samples": 2.0
+    },
+    "val": {
+      "adaptation_sweeps": 5.0,
+      "base_seed": 2026080102,
+      "betas": [
+        {
+          "label": "critical",
+          "value": 0.44068679350977147
+        }
+      ],
+      "burnin_sweeps": 50.0,
+      "eta_fit_r_max_fraction": 0.25,
+      "eta_fit_r_min": 4,
+      "fft_batch_size": 16,
+      "n_chains": 4,
+      "n_samples_per_chain": 512,
+      "output_dir": "outputs/stage0_l512_val_expanded",
+      "pilot_cluster_steps": 256,
+      "pilot_rounds": 5,
+      "run_name": "stage0_l512_val_expanded",
+      "save_samples": true,
+      "sizes": [
+        512
+      ],
+      "sweeps_between_samples": 2.0
+    }
+  },
+  "identity_sha256": "fc7ade925730c279a816738d4462a77c43a0956fa681f0b4cd423f4c444ee96c",
+  "minimum_train_slow_ess": 1000,
+  "source_files": {
+    "configs/stage0_l512_test_expanded.json": "3cdb3bacb81c9a2f1f02d71a58450c56f6642a5b911a3121c899bd057777ae10",
+    "configs/stage0_l512_train_expanded.json": "5621809540599bb629dbcf05a38d4a69eb30a0ea075e231e50965fcf73cf96f1",
+    "configs/stage0_l512_val_expanded.json": "6f86331c80c5cdeaf448e624a01dcfab527309b9ff2ad959155594067ce2ece1",
+    "q0_w96_l1_medium_early20/src/q0/data.py": "9eaaa9471ae797829abd3d2de375ff44cde37d2e8d3f1df1a5f84e7503b28675",
+    "src/critical_ising/diagnostics.py": "33bbe3bd4d095d3b753606cfeea6077df6a02d4f195b12178ade1ffab1cfa9cd",
+    "src/critical_ising/masked_generation.py": "794569357e92b73061be12fff59ce2ce45a6c81c914f6c2001f29d310d973ce6",
+    "src/critical_ising/observables.py": "4d71af15109a16dffce6fd9f0bf9e7c327844d1891d1aa5c671da709a9fc3770",
+    "src/critical_ising/pipeline.py": "c3a0740c869e72fcd3445e54174add116b00f87812870155b4ac7405259720f2",
+    "src/critical_ising/stage1_data.py": "bd0207397c75530da431b22d81acc123f638af1c96c01091953db64a88817bfc",
+    "src/critical_ising/wolff.py": "8224344c087f9b10ef35396756efc70d52d26bd5b41c7ded7147b785d38a7340"
+  },
+  "validation_seed": 524347982,
+  "width": 96
+}

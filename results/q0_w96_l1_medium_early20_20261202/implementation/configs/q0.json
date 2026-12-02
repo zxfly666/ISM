@@ -1,0 +1,37 @@
+{
+  "experiment_name": "q0_w96_l1_medium_early20",
+  "base_commit": "75294f8e5c29f882c718e4f6d2bb69db34c305cf",
+  "seed": 271829,
+  "expected_parameters": 1603840,
+  "model": {"n_layer": 8, "n_embd": 128, "n_head": 8, "mlp_ratio": 4, "bias": true, "dropout": 0.05, "rope_base": 32.0, "rope_coordinate_scale": 1.0},
+  "data": {
+    "train_widths": [96], "batch_size_by_width": {"96": 1}, "length": 512,
+    "beta": 0.44068679350977147, "workers": 8, "minimum_train_slow_ess": 1000,
+    "augment_d4": true, "global_spin_flip": true,
+    "stage0_configs": {"train": "configs/stage0_l512_train_expanded.json", "val": "configs/stage0_l512_val_expanded.json", "test": "configs/stage0_l512_test_expanded.json"}
+  },
+  "training": {
+    "width": 96, "microbatch_size": 1, "gradient_accumulation_steps": 2,
+    "learning_rate": 0.0001, "min_learning_rate": 0.00001, "warmup_updates": 1000,
+    "max_updates": 15000, "betas": [0.9, 0.95], "eps": 1e-8,
+    "weight_decay": 0.01, "gradient_clip_norm": 1.0, "precision": "bf16",
+    "rope_scale": 1.0, "ordinary_time_min": 0.2, "ordinary_time_max": 1.0,
+    "ordinary_per_block": 8, "early_per_block": 2, "early_indices": [0,1,2,3,4,5,6,7,8,9,10,11,12],
+    "force_all_mask_probability": 0.0, "ensure_at_least_one": false,
+    "mask_conditioning": "sampled_t", "gradient_checkpointing": false,
+    "log_interval": 100, "checkpoint_interval": 500, "diagnostic_interval": 2500,
+    "intermediate_updates": [5000,10000], "ema": false
+  },
+  "diagnostics": {
+    "width": 96, "objective_ordinary": 52, "objective_early": 13,
+    "validation_crops": 16, "test_crops": 32,
+    "t_grid": [0.025,0.05,0.1,0.2,0.5,0.9,0.95,0.99,0.995,0.999],
+    "single_visible_position": [48,48],
+    "double_visible_geometries": [[[48,40],[48,56]],[[40,48],[48,56]]],
+    "gibbs_max_t": 0.2
+  },
+  "sampling": {"steps": 64, "schedule": "cosine", "temperature": 1.0, "width": 96, "rope_scale": 1.0, "batch_size": 1, "intermediate_count": 32, "final_count": 128},
+  "statistics": {"bootstrap_final": 2000, "bootstrap_intermediate": 1000, "minimum_block_length": 4, "block_rule": "max(4,ceil(2*g_max))", "minimum_effective_blocks": 20, "r_main": [2,24], "r_far": [25,48]},
+  "budget": {"total_seconds": 36000, "prepare_seconds": 3600, "preflight_seconds": 1800, "training_nominal_seconds": 21600, "evaluation_nominal_seconds": 5400, "safety_seconds": 3600, "minimum_updates": 5000, "round_updates": 500, "preflight_warmup_updates": 30, "preflight_measured_updates": 200, "preflight_generation_samples": 3, "timing_safety_factor": 1.15},
+  "engineering_targets": {"allmask_positive_bias": 0.005, "highmask_flip_abs": 0.01, "single_response_relative_error": 0.10, "gibbs_mae": 0.02, "G_main_relative_error": 0.05, "G_far_relative_error": 0.10}
+}

@@ -1,0 +1,286 @@
+#!/usr/bin/env python3
+"""Read-only Q0 checkpoint continuation diagnostic; never edits the frozen package.
+
+Each mode restores the same preflight update-230 checkpoint twice, and each
+restoration executes ONLY optimizer updates 231 and 232. Outputs live outside
+the run. The deterministic mode starts in a separate process with the required
+CUBLAS environment set before importing Torch. Original tolerances are reported,
+never widened. No formal-training checkpoint or run-state file is written.
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+import time
+import traceback
+
+
+def write_json(path, value):
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(value, ensure_ascii=False, indent=2, allow_nan=False) + "\n", encoding="utf-8")
+
+
+def sha256(path):
+    h = hashlib.sha256()
+    with Path(path).open("rb") as stream:
+        for block in iter(lambda: stream.read(8 * 1024 * 1024), b""):
+            h.update(block)
+    return h.hexdigest()
+
+
+def _exact(a, b):
+    import numpy as np
+    import torch
+    if isinstance(a, torch.Tensor):
+        return isinstance(b, torch.Tensor) and a.dtype == b.dtype and a.shape == b.shape and torch.equal(a.cpu(), b.cpu())
+    if isinstance(a, np.ndarray):
+        return isinstance(b, np.ndarray) and np.array_equal(a, b)
+    if isinstance(a, dict):
+        return isinstance(b, dict) and a.keys() == b.keys() and all(_exact(a[k], b[k]) for k in a)
+    if isinstance(a, (list, tuple)):
+        return isinstance(b, (list, tuple)) and len(a) == len(b) and all(_exact(x, y) for x, y in zip(a, b))
+    return a == b
+
+
+def _cpu(value):
+    import torch
+    if isinstance(value, torch.Tensor):
+        return value.detach().cpu().clone()
+    if isinstance(value, dict):
+        return {key: _cpu(item) for key, item in value.items()}
+    if isinstance(value, list):
+        return [_cpu(item) for item in value]
+    if isinstance(value, tuple):
+        return tuple(_cpu(item) for item in value)
+    from copy import deepcopy
+    return deepcopy(value)
+
+
+def _rng(engine):
+    return _cpu(dict(task_schedule=engine.schedule.state_dict(), parent=engine.pool.rng.bit_generator.state,
+                     corruption=engine.corruption_rng.get_state(), model_cpu=engine.model_cpu_rng,
+                     model_cuda=engine.model_cuda_rng))
+
+
+def _task_identity(rows):
+    # Prediction values are intentionally excluded; parent/MASK provenance is not.
+    return [dict(update=row["update"], global_microstep=row["global_microstep"],
+                 learning_rate=row["learning_rate"],
+                 microsteps=[{k: v for k, v in micro.items() if k not in {"loss", "accuracy"}}
+                             for micro in row["microsteps"]]) for row in rows]
+
+
+def _tensor_differences(a, b, label, parameter_name=None):
+    import torch
+    if a.shape != b.shape or a.dtype != b.dtype:
+        raise ValueError(f"Tensor identity differs: {label}")
+    entry = dict(tensor=label, parameter_name=parameter_name, shape=list(a.shape), dtype=str(a.dtype),
+                 numel=a.numel(), bitwise_equal=torch.equal(a, b))
+    if not a.is_floating_point():
+        entry.update(max_absolute_difference=0 if entry["bitwise_equal"] else None,
+                     exact_required=True, original_tolerance_passed=entry["bitwise_equal"])
+        return entry
+    x, y = a.double().reshape(-1), b.double().reshape(-1)
+    if not bool(torch.isfinite(x).all() and torch.isfinite(y).all()):
+        entry.update(finite=False, original_tolerance_passed=False)
+        return entry
+    if not x.numel():
+        entry.update(finite=True, max_absolute_difference=0.0, max_symmetric_relative_difference=0.0,
+                     relative_l2_difference=0.0, original_tolerance_passed=True, outside_original_tolerance=0)
+        return entry
+    difference = (x - y).abs()
+    relative = difference / torch.maximum(x.abs(), y.abs()).clamp_min(1e-12)
+    index = int(difference.argmax())
+    relative_index = int(relative.argmax())
+    tolerance = 1e-6 + 1e-5 * y.abs()
+    # Reproduce the original FP32 torch.allclose check as well as FP64 diagnostics.
+    entry.update(finite=True, max_absolute_difference=float(difference[index]),
+                 mean_absolute_difference=float(difference.mean()),
+                 max_symmetric_relative_difference=float(relative[relative_index]),
+                 relative_denominator_floor=1e-12,
+                 relative_l2_difference=float(torch.linalg.vector_norm(x-y) /
+                     torch.maximum(torch.linalg.vector_norm(x), torch.linalg.vector_norm(y)).clamp_min(1e-30)),
+                 maximum_magnitude=float(torch.maximum(x.abs(), y.abs()).max()),
+                 original_tolerance_passed=bool(torch.allclose(a, b, rtol=1e-5, atol=1e-6)),
+                 outside_original_tolerance=int((difference > tolerance).sum()),
+                 max_absolute_location_flat=index,
+                 values_at_max_absolute=[float(x[index]), float(y[index])],
+                 max_relative_location_flat=relative_index,
+                 values_at_max_relative=[float(x[relative_index]), float(y[relative_index])])
+    return entry
+
+
+def compare_snapshots(first, second):
+    import torch
+    rows = []
+    if first["model_state"].keys() != second["model_state"].keys():
+        raise ValueError("Model state names differ")
+    for name, value in first["model_state"].items():
+        rows.append(_tensor_differences(value, second["model_state"][name], "model."+name, name))
+    left, right = first["optimizer_state"], second["optimizer_state"]
+    if left["state"].keys() != right["state"].keys():
+        raise ValueError("Optimizer parameter IDs differ")
+    names = first["optimizer_parameter_names"]
+    for pid, state in left["state"].items():
+        if state.keys() != right["state"][pid].keys():
+            raise ValueError(f"Optimizer state fields differ for {pid}")
+        for field, value in state.items():
+            other = right["state"][pid][field]
+            label = f"optimizer.state.{pid}.{field}"
+            if isinstance(value, torch.Tensor):
+                rows.append(_tensor_differences(value, other, label, names[str(pid)]))
+            elif value != other:
+                raise ValueError(f"Non-tensor optimizer state differs: {label}")
+    rng_fields = {key: _exact(first["rng"][key], second["rng"][key]) for key in first["rng"]}
+    model = [x for x in rows if x["tensor"].startswith("model.")]
+    optimizer = [x for x in rows if x["tensor"].startswith("optimizer.")]
+    summary = dict(tasks_and_learning_rates_identical=_exact(first["task_identity"], second["task_identity"]),
+                   rng_fields_identical=rng_fields, all_rng_identical=all(rng_fields.values()),
+                   optimizer_parameter_groups_identical=_exact(left["param_groups"], right["param_groups"]),
+                   original_tolerance=dict(atol=1e-6, rtol=1e-5),
+                   model_max_absolute_difference=max(x.get("max_absolute_difference", 0) or 0 for x in model),
+                   optimizer_max_absolute_difference=max(x.get("max_absolute_difference", 0) or 0 for x in optimizer),
+                   model_tensors_outside_tolerance=sum(not x["original_tolerance_passed"] for x in model),
+                   optimizer_tensors_outside_tolerance=sum(not x["original_tolerance_passed"] for x in optimizer),
+                   all_tensors_bitwise_equal=all(x["bitwise_equal"] for x in rows),
+                   original_tolerance_passed=all(x["original_tolerance_passed"] for x in rows))
+    return dict(summary=summary, tensor_differences=rows,
+                interpretation="This compares two restored two-update continuations, not a new formal run. Numerical agreement alone does not prove scientific validity. Original tolerance is unchanged.")
+
+
+def run_mode(args):
+    # This child has received the CUBLAS environment before any Torch import.
+    output = Path(args.output).resolve()
+    output.mkdir(parents=True, exist_ok=True)
+    try:
+        import torch
+        repo = Path(args.repo).resolve()
+        sys.path.insert(0, str(repo / "src"))
+        sys.path.insert(0, str(repo / "q0_w96_l1_medium_early20/src"))
+        from q0 import common as C
+        from q0.data import load_sources
+        from q0.training import TrainingEngine
+        torch.set_num_threads(4)
+        torch.backends.cuda.matmul.allow_tf32 = False
+        torch.backends.cudnn.allow_tf32 = False
+        torch.use_deterministic_algorithms(args.mode == "deterministic", warn_only=False)
+        run = Path(args.run).resolve()
+        checkpoint = run / "preflight/attempt_001/resume_boundary.pt"
+        runtime = C.read_json(run / "manifests/runtime_budget.json")
+        if time.time() >= runtime["deadline_unix"]:
+            raise TimeoutError("Original 10-hour runtime deadline has expired; no diagnostic updates executed")
+        cfg = C.read_json(run / "configs/effective_config.json")
+        identity = C.identity(run, cfg)
+        state = torch.load(checkpoint, map_location="cpu", weights_only=False)
+        if (state["update"], state["global_microstep"], state["preflight"]) != (230, 460, True):
+            raise ValueError("Only the preflight update-230 boundary is permitted")
+        seeds = C.read_json(run / "preflight/attempt_001/seeds.json")
+        if seeds != state["seed_manifest"] or not seeds["preflight"]:
+            raise ValueError("Preflight random-stream identity mismatch")
+        metadata = dict(mode=args.mode, checkpoint=str(checkpoint), checkpoint_sha256=sha256(checkpoint),
+                        update_range=[231, 232], trials=2, formal_training_updates=0,
+                        torch=str(torch.__version__), cuda=torch.version.cuda,
+                        gpu=torch.cuda.get_device_name(),
+                        CUBLAS_WORKSPACE_CONFIG=os.environ.get("CUBLAS_WORKSPACE_CONFIG"),
+                        deterministic_algorithms=torch.are_deterministic_algorithms_enabled(),
+                        flash_sdp_enabled=torch.backends.cuda.flash_sdp_enabled(),
+                        mem_efficient_sdp_enabled=torch.backends.cuda.mem_efficient_sdp_enabled(),
+                        math_sdp_enabled=torch.backends.cuda.math_sdp_enabled(),
+                        tf32_matmul=torch.backends.cuda.matmul.allow_tf32,
+                        tf32_cudnn=torch.backends.cudnn.allow_tf32,
+                        immutable_run_identity=identity, script_sha256=sha256(__file__))
+        write_json(output / "environment.json", metadata)
+        sources = load_sources(run)
+        engines, snapshots = [], []
+        for trial in (1, 2):
+            if time.time() >= runtime["deadline_unix"]:
+                raise TimeoutError("Original runtime deadline reached before the next diagnostic trial")
+            started = time.perf_counter()
+            engine = TrainingEngine(cfg, sources, "cuda", seeds, identity,
+                                    locked_updates=state["locked_updates"], preflight=True)
+            engine.restore(checkpoint, budget_lock=state["budget_lock"])
+            engines.append(engine)  # Match the original check's simultaneous engines.
+            before_rng = _rng(engine)
+            records = [engine.step(), engine.step()]
+            torch.cuda.synchronize()
+            if [row["update"] for row in records] != [231, 232] or engine.global_microstep != 464:
+                raise AssertionError("Diagnostic exceeded its fixed two-update scope")
+            opt = _cpu(engine.optimizer.state_dict())
+            ids = [pid for group in opt["param_groups"] for pid in group["params"]]
+            names = [name for name, _ in engine.model.named_parameters()]
+            snapshot = dict(model_state=_cpu(engine.model.state_dict()), optimizer_state=opt,
+                            optimizer_parameter_names={str(pid): name for pid, name in zip(ids, names, strict=True)},
+                            rng=_rng(engine), initial_rng=before_rng, task_identity=_task_identity(records))
+            snapshots.append(snapshot)
+            torch.save(snapshot, output / f"trial_{trial}_state.pt")
+            write_json(output / f"trial_{trial}_steps.json", records)
+            write_json(output / f"trial_{trial}_timing.json", dict(elapsed_seconds=time.perf_counter()-started,
+                       final_update=engine.update, memory=engine._memory()))
+        comparison = compare_snapshots(snapshots[0], snapshots[1])
+        comparison["summary"]["initial_rng_identical"] = _exact(snapshots[0]["initial_rng"], snapshots[1]["initial_rng"])
+        write_json(output / "comparison.json", comparison)
+        write_json(output / "status.json", dict(status="completed", mode=args.mode,
+                   deterministic_supported=True if args.mode == "deterministic" else None,
+                   summary=comparison["summary"]))
+        print(json.dumps(dict(mode=args.mode, status="completed", **comparison["summary"]), ensure_ascii=False), flush=True)
+        return 0
+    except Exception as exc:
+        message = str(exc)
+        unsupported = args.mode == "deterministic" and any(term in message.lower()
+                         for term in ("deterministic", "determinism", "cublas_workspace_config"))
+        record = dict(status="determinism_unavailable" if unsupported else "error", mode=args.mode,
+                      error_type=type(exc).__name__, error=message, traceback=traceback.format_exc(),
+                      formal_training_updates=0, attempted_scope="Only preflight updates 231/232")
+        write_json(output / "status.json", record)
+        print(json.dumps(record, ensure_ascii=False), flush=True)
+        return 2
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--repo", default="/root/q0_medium_20261202")
+    parser.add_argument("--run", help="Defaults to the frozen Q0 run under --repo")
+    parser.add_argument("--output", help="New diagnostic directory outside the frozen package")
+    parser.add_argument("--mode", choices=["default", "deterministic"], help=argparse.SUPPRESS)
+    args = parser.parse_args()
+    repo = Path(args.repo).resolve()
+    args.run = args.run or str(repo / "q0_w96_l1_medium_early20/runs/20261202_seed271829")
+    if args.mode:
+        return run_mode(args)
+    output = Path(args.output).resolve() if args.output else repo / ".q0_transfer" / f"gpu_restore_diagnostic_{time.time_ns()}"
+    if output.exists():
+        raise FileExistsError("Refusing to overwrite an existing diagnostic directory")
+    output.mkdir(parents=True)
+    statuses = {}
+    # Separate processes are mandatory for setting CUBLAS before CUDA initializes.
+    for mode in ("default", "deterministic"):
+        env = os.environ.copy()
+        if mode == "deterministic":
+            env["CUBLAS_WORKSPACE_CONFIG"] = ":4096:8"
+        directory = output / mode
+        command = [sys.executable, str(Path(__file__).resolve()), "--mode", mode,
+                   "--repo", str(repo), "--run", str(Path(args.run).resolve()), "--output", str(directory)]
+        result = subprocess.run(command, env=env, capture_output=True, text=True)
+        directory.mkdir(exist_ok=True)
+        (directory / "stdout.log").write_text(result.stdout, encoding="utf-8")
+        (directory / "stderr.log").write_text(result.stderr, encoding="utf-8")
+        status = directory / "status.json"
+        statuses[mode] = json.loads(status.read_text(encoding="utf-8")) if status.exists() else dict(
+            status="process_failed", returncode=result.returncode, stderr=result.stderr)
+        print(json.dumps({"mode": mode, "returncode": result.returncode,
+                          "status": statuses[mode].get("status"), "summary": statuses[mode].get("summary")}, ensure_ascii=False), flush=True)
+    write_json(output / "summary.json", dict(script_sha256=sha256(__file__), outputs=str(output),
+               formal_training_updates=0, original_tolerances_unchanged=True, modes=statuses,
+               limitation="Four two-update continuations from a saved preflight checkpoint. This is a targeted reproducibility diagnostic, not evidence that the complete training is scientifically correct."))
+    print("DIAGNOSTIC_OUTPUT=" + str(output), flush=True)
+    return 0 if all(x.get("status") == "completed" for x in statuses.values()) else 2
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -1,0 +1,56 @@
+"""Export a completed fixed run without altering any experiment evidence."""
+from pathlib import Path
+import hashlib
+import json
+import shutil
+import tarfile
+
+repo=Path('/root/q0_medium_20261202')
+run=repo/'q0_w96_l1_medium_early20/runs/20261202_seed271829_deterministic'
+status=json.loads((run/'status.json').read_text())
+assert status['state']=='complete' and status['update']==status['locked_updates']==15000
+assert json.loads((run/'evaluation/final_status.json').read_text())['complete']
+out=repo/'exports'/run.name
+out.mkdir(parents=True,exist_ok=False)
+
+def digest(path):
+    h=hashlib.sha256()
+    with path.open('rb') as f:
+        for chunk in iter(lambda:f.read(8*1024*1024),b''):h.update(chunk)
+    return h.hexdigest()
+
+evidence=[];omitted=[];review=[]
+for p in sorted(run.rglob('*')):
+    if not p.is_file():continue
+    rel=p.relative_to(run);parts=rel.parts
+    if '.tmp' in p.name or p.suffix=='.pt':
+        omitted.append({'path':rel.as_posix(),'reason':'Temporary file or full optimizer checkpoint; final checkpoint is exported separately.'})
+        continue
+    if parts[0]=='outputs' and p.suffix not in ('.json','.csv') and p.name!='series.npz':
+        omitted.append({'path':rel.as_posix(),'reason':'Bulk L512 parent fields or recomputable FFT grids remain on server; hashes and exact seeds are retained.'})
+        continue
+    if 'evaluation_cache' in parts or 'matched_mc' in parts:
+        omitted.append({'path':rel.as_posix(),'reason':'Recomputable cache; frozen banks and final statistics are retained.'})
+        continue
+    evidence.append(p)
+    if (parts[0] in ('configs','manifests') or p.name in ('status.json','REPORT_ZH.md','final_status.json')
+        or rel.as_posix() in ('logs/allmask.csv','logs/training_summary.jsonl','checkpoints/final.json')
+        or (parts[0] in ('diagnostics','evaluation') and p.name in ('summary.json','identity.json','per_configuration_statistics.npz','reference_statistics.npz','probe_predictions.npz'))
+        or ('figures' in parts and p.suffix in ('.png','.pdf'))):
+        review.append(p)
+
+manifest={'run':str(run),'source_sha256':json.loads((run/'manifests/source.json').read_text())['aggregate_sha256'],
+          'status':status,'files':{p.relative_to(run).as_posix():{'bytes':p.stat().st_size,'sha256':digest(p)} for p in evidence},
+          'omitted':omitted,'final_checkpoint':{'path':'final_checkpoint.pt','sha256':digest(run/'checkpoints/final.pt'),
+                                               'bytes':(run/'checkpoints/final.pt').stat().st_size}}
+(out/'EXPORT_MANIFEST.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2))
+with tarfile.open(out/'run_evidence.tar.gz','w:gz',compresslevel=6) as tar:
+    for p in evidence:tar.add(p,arcname=p.relative_to(run).as_posix())
+    tar.add(out/'EXPORT_MANIFEST.json',arcname='EXPORT_MANIFEST.json')
+with tarfile.open(out/'review_files.tar.gz','w:gz',compresslevel=6) as tar:
+    for p in review:tar.add(p,arcname=p.relative_to(run).as_posix())
+    tar.add(out/'EXPORT_MANIFEST.json',arcname='EXPORT_MANIFEST.json')
+shutil.copyfile(run/'checkpoints/final.pt',out/'final_checkpoint.pt')
+result={p.name:{'bytes':p.stat().st_size,'sha256':digest(p)} for p in sorted(out.iterdir()) if p.is_file()}
+(out/'TRANSFER_MANIFEST.json').write_text(json.dumps(result,indent=2))
+print(json.dumps({'export':str(out),'artifacts':result,'evidence_files':len(evidence),'review_files':len(review)}))

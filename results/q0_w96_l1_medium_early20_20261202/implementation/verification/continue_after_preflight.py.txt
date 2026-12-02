@@ -1,0 +1,54 @@
+"""One-time explicit continuation before any formal training; retain original clock."""
+from pathlib import Path
+import hashlib
+import json
+import shutil
+import sys
+import time
+
+ROOT = Path('/root/q0_medium_20261202')
+sys.path[:0] = [str(ROOT/'src'),str(ROOT/'q0_w96_l1_medium_early20/src')]
+from q0 import common as C
+from q0.data import prepare, load_sources
+
+old = ROOT/'q0_w96_l1_medium_early20/runs/20261202_seed271829'
+new = old.with_name(old.name+'_deterministic')
+assert C.read_json(old.parent/(old.name+'.exit.json'))['exit_code'] == 2
+assert not (old/'configs/budget_lock.json').exists()
+assert not list((old/'checkpoints').glob('*.pt'))
+assert C.read_json(old/'failure.json')['error_type'] == 'AssertionError'
+clock = C.read_json(old/'manifests/runtime_budget.json')
+assert time.time() < clock['deadline_unix'] and clock['total_seconds'] == 36000
+cfg = C.read_json(old/'configs/effective_config.json'); C.validate_config(cfg)
+source = C.source_manifest(ROOT)
+assert source['aggregate_sha256'] == '432b4128826814b459ae60cc536da540618091df3662efcbbb7b27ad0f358221'
+assert C.sha256(ROOT/'implementation_checks/source_before_determinism.tar') == 'fe6d9599b233a379c255f603119a051c19f0a6c9b84bd220d82c2e7775bb9898'
+data = C.read_json(old/'manifests/data_manifest.json')
+assert data['quality_passed'] and data['full_training_parent_count'] == 4096
+for rel,digest in data['files'].items():
+    assert C.sha256(old/rel) == digest, rel
+new.mkdir(exist_ok=False)
+for name in ('configs','manifests','logs','diagnostics','checkpoints','evaluation','figures','banks'):
+    (new/name).mkdir(exist_ok=True)
+for rel in ('configs/effective_config.json','manifests/seed_manifest.json','manifests/runtime_budget.json','manifests/data_manifest.json',*data['files'].keys()):
+    dest = new/rel
+    dest.parent.mkdir(parents=True,exist_ok=True)
+    assert not dest.exists(), rel
+    shutil.copyfile(old/rel,dest)
+    assert C.sha256(dest) == C.sha256(old/rel), rel
+C.atomic_json(new/'manifests/source.json',source,exclusive=True)
+C.atomic_json(new/'manifests/restart_provenance.json',{
+    'reason':'Default GPU kernels yielded nondeterministic AdamW moments in preflight; deterministic algorithms passed unchanged strict tolerance with bitwise equality.',
+    'original_run':str(old),'continued_run':str(new),'formal_updates_before_continuation':0,
+    'original_source_sha256':C.read_json(old/'manifests/source.json')['aggregate_sha256'],
+    'continued_source_sha256':source['aggregate_sha256'],
+    'old_source_archive':str(ROOT/'implementation_checks/source_before_determinism.tar'),
+    'original_clock_sha256':C.sha256(old/'manifests/runtime_budget.json'),
+    'data_manifest_sha256':C.sha256(old/'manifests/data_manifest.json'),
+    'same_configuration_seeds_data_and_deadline':True,
+    'diagnostic_evidence':str(ROOT/'implementation_checks/gpu_restore_diagnostic/summary.json'),
+    'created_unix':time.time(),'bootstrap_script_sha256':C.sha256(__file__)},exclusive=True)
+load_sources(new)
+prepare(new,cfg,ROOT,C.read_json(new/'manifests/seed_manifest.json'),deadline=clock['deadline_unix'])
+assert C.sha256(new/'manifests/runtime_budget.json') == C.sha256(old/'manifests/runtime_budget.json')
+print(json.dumps({'continued_run':str(new),'source_sha256':source['aggregate_sha256'],'original_clock':clock,'all_data_hashes_verified':True}))

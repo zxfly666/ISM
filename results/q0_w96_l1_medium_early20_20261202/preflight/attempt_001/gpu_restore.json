@@ -1,0 +1,13 @@
+{
+  "all_training_rng_states_identical": true,
+  "atol": 1e-06,
+  "bitwise_equal": true,
+  "cuda": "12.8",
+  "model_max_absolute_difference": 0.0,
+  "optimizer_max_absolute_difference": 0.0,
+  "rtol": 1e-05,
+  "same_tasks_and_lr": true,
+  "torch": "2.7.0a0+7c8ec84dab.nv25.03",
+  "update": 232,
+  "within_tolerance": true
+}

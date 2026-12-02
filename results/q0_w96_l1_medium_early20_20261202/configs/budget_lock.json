@@ -1,0 +1,69 @@
+{
+  "adjustment_reason": "15k fits the measured total wall-time budget",
+  "available_seconds_at_lock": 35233.401240587234,
+  "candidate_costs": [
+    {
+      "predicted_remaining_seconds": 11664.64135367237,
+      "updates": 15000
+    }
+  ],
+  "cosine_endpoint": 15000,
+  "created_unix": 1796208766.1660483,
+  "elapsed_seconds_at_lock": 766.5987594127655,
+  "final_evaluation_reserve_seconds": 5400.0,
+  "identity": {
+    "config_sha256": "a42b69f0cdabfa512f03ae39927a5ea69a7d9629af64a7fad522041bd7aed750",
+    "data_manifest_sha256": "bfdb9da62ccc4d2f11a512cbaa58ed335de132b5bb3314e2485c6cfdd5ea4162",
+    "seed_manifest_sha256": "2ba49e111697d63e82d652e0c815632592297cc70edbb4a8423783e393a61591",
+    "source_sha256": "432b4128826814b459ae60cc536da540618091df3662efcbbb7b27ad0f358221"
+  },
+  "immutable": true,
+  "initial_allocations_are_planning_not_hyperparameter_changes": true,
+  "learning_rate": 0.0001,
+  "locked_updates": 15000,
+  "measurements": {
+    "allmask_seconds": 0.021820440888404846,
+    "checkpoint_seconds": 0.1820242814719677,
+    "diagnostic_seconds": 15.018852178007364,
+    "generation_seconds_per_sample": 1.1255337670445442,
+    "generation_timings": [
+      1.2477699033915997,
+      1.0624623261392117,
+      1.0663690716028214
+    ],
+    "measured_updates": 200,
+    "preflight_updates_not_formal": true,
+    "restore_seconds": 0.40473586320877075,
+    "torch_cuda_synchronized": true,
+    "training_peak_memory": {
+      "allocated_bytes": 86359040,
+      "free_bytes": 23913627648,
+      "peak_allocated_bytes": 671351808,
+      "peak_reserved_bytes": 780140544,
+      "reserved_bytes": 780140544,
+      "total_bytes": 25250627584
+    },
+    "update_median_seconds": 0.10506821237504482,
+    "update_p95_seconds": 0.11048227846622467,
+    "update_seconds": 0.10743118140846492,
+    "validation_seconds": 2.3516892418265343,
+    "warmup_updates": 30
+  },
+  "min_learning_rate": 1e-05,
+  "predicted_costs_seconds": {
+    "allmask_and_checkpoints": 7.501485782861709,
+    "conditional_and_validation": 119.85673579685388,
+    "final_evaluation_reserve": 5400.0,
+    "intermediate_analysis": 600.0,
+    "intermediate_generation": 82.83928525447845,
+    "retained_checkpoints": 1.255967542156577,
+    "safety": 3600.0,
+    "training": 1853.1878792960197
+  },
+  "predicted_remaining_seconds": 11664.64135367237,
+  "preflight_directory": "preflight/attempt_001",
+  "runtime_checkpoint_margin_seconds": 120.0,
+  "runtime_deadline_unix": 1796243999.5667584,
+  "timing_safety_factor": 1.15,
+  "warmup_updates": 1000
+}

@@ -1,0 +1,168 @@
+{
+  "audited_file_sha256": {
+    "configs/stage0_l512_test_expanded.json": "3cdb3bacb81c9a2f1f02d71a58450c56f6642a5b911a3121c899bd057777ae10",
+    "configs/stage0_l512_train_expanded.json": "5621809540599bb629dbcf05a38d4a69eb30a0ea075e231e50965fcf73cf96f1",
+    "configs/stage0_l512_val_expanded.json": "6f86331c80c5cdeaf448e624a01dcfab527309b9ff2ad959155594067ce2ece1",
+    "pyproject.toml": "5c58d68398e62586cab0b5469424500c19190153df5f55625bfbf00eddaeeff2",
+    "q0_w96_l1_medium_early20/configs/q0.json": "a707acf3e4da61a4203ff48c8473e2d9cee2bb28bd551851dafdca734c0017d3",
+    "q0_w96_l1_medium_early20/scripts/supervise.py": "ad47fc2dae82127569e340f1df136b7e4750486c89bcf67d4d1cfcd4a49b5ee0",
+    "q0_w96_l1_medium_early20/src/q0/common.py": "efc2e5405889d4b99411e4713bf2038a19ad3fd1ae0d80981e445351cf5d95f2",
+    "q0_w96_l1_medium_early20/src/q0/data.py": "9eaaa9471ae797829abd3d2de375ff44cde37d2e8d3f1df1a5f84e7503b28675",
+    "q0_w96_l1_medium_early20/src/q0/runner.py": "f7e9954504e19eb1c430e46be3c20e0d7631eaec5eed9bf01370c4d927696789",
+    "q0_w96_l1_medium_early20/src/q0/training.py": "0fe736124d267c839d26987a8c5d743f71de8df7cb6c9b55549db8116126d93a",
+    "q0_w96_l1_medium_early20/tests/test_data.py": "72adbb39077e411349a8a6e961c2baf73e626b9ef5bc14fff2b6221e2020817e",
+    "requirements-stage0.txt": "6b77202bdc4ec3e98a41a8515396d82c4eceb6b7c975a7a2adf7f133aa58530f"
+  },
+  "base_commit": "75294f8e5c29f882c718e4f6d2bb69db34c305cf",
+  "concurrent_review_notice": "Other agents may update orchestration and training after this review; recorded hashes identify the reviewed versions.",
+  "created_utc": "2026-12-02T10:30:37.458661+00:00",
+  "environment": {
+    "executable": "D:\\anaconda\\python.exe",
+    "limitations": [
+      "Torch unavailable; frozen-bank integration test skipped",
+      "Local NumPy and Numba versions below upstream declared minima"
+    ],
+    "packages": {
+      "numba": "0.57.1",
+      "numpy": "1.24.3",
+      "pytest": "7.4.0",
+      "scipy": "1.11.1",
+      "torch": null
+    },
+    "python": "3.11.5 | packaged by Anaconda, Inc. | (main, Sep 11 2023, 13:26:23) [MSC v.1916 64 bit (AMD64)]",
+    "requirements_fully_satisfied": false
+  },
+  "fixed_specification": {
+    "bank_seeds": {
+      "conditional_test_crops": 3152341945,
+      "conditional_test_masks": 3678381949,
+      "conditional_val_crops": 3328118458,
+      "conditional_val_masks": 3331108931,
+      "objective_masks": 4121240471,
+      "objective_parents": 2247494139,
+      "objective_times": 832903102,
+      "reference_test": 89135415,
+      "reference_val": 2760046122
+    },
+    "beta": 0.44068679350977147,
+    "chain_seed_derivation": "NumPy SeedSequence([base_seed,0,512,chain]).generate_state(1,dtype=uint32)[0]",
+    "length": 512,
+    "master_seed": 271829,
+    "minimum_train_slow_ess": 1000,
+    "ordinary_objective_times_float32_strictly_less_than_one": true,
+    "ordinary_objective_times_max": 0.9998646619824243,
+    "ordinary_objective_times_min": 0.21723137707469872,
+    "splits": {
+      "test": {
+        "base_seed": 2026080103,
+        "chain_seeds": [
+          3092884908,
+          2241103308,
+          3172832918,
+          1233941090
+        ],
+        "chains": 4,
+        "n_samples_per_chain": 512,
+        "run_name": "stage0_l512_test_expanded"
+      },
+      "train": {
+        "base_seed": 2026080101,
+        "chain_seeds": [
+          4288713801,
+          2949879325,
+          2582635493,
+          1258447296,
+          2254776275,
+          1051093273,
+          1317352101,
+          1782937030
+        ],
+        "chains": 8,
+        "n_samples_per_chain": 512,
+        "run_name": "stage0_l512_train_expanded"
+      },
+      "val": {
+        "base_seed": 2026080102,
+        "chain_seeds": [
+          2213118228,
+          2754532598,
+          1504345159,
+          1654153269
+        ],
+        "chains": 4,
+        "n_samples_per_chain": 512,
+        "run_name": "stage0_l512_val_expanded"
+      }
+    },
+    "training_parents_used": 4096,
+    "validation_seed": 524347982,
+    "workers": 8
+  },
+  "formal_data_generation_started_by_this_audit": false,
+  "formal_training_started_by_this_audit": false,
+  "interface_checks": [
+    {
+      "name": "runner_prepare_signature_and_unix_deadline",
+      "status": "passed_static_review"
+    },
+    {
+      "name": "load_sources_to_TrainingEngine_fixed_8x512_L512",
+      "status": "passed_static_review"
+    },
+    {
+      "name": "full_parent_pool_no_subset_and_source_hash_restore",
+      "status": "passed_static_review"
+    },
+    {
+      "name": "common_validation_seed_schema",
+      "status": "passed_static_review"
+    },
+    {
+      "name": "config_and_manifest_identity_on_resume",
+      "status": "passed_static_review"
+    },
+    {
+      "name": "all_original_hard_and_warning_checks_block",
+      "status": "passed_test_and_static_review"
+    },
+    {
+      "name": "degenerate_series_rejected_before_upstream_IAT",
+      "status": "passed_test"
+    },
+    {
+      "name": "worker_deadline_terminates_and_preserves_evidence",
+      "status": "passed_test"
+    },
+    {
+      "name": "NPZ_dtype_schema_values_immutable",
+      "status": "passed_test"
+    }
+  ],
+  "local_pytest": {
+    "command": "python -m pytest q0_w96_l1_medium_early20/tests/test_data.py -q --basetemp=D:/ISM/tmp/q0_data_tests_20261202_audit --junitxml=q0_w96_l1_medium_early20/verification/data_local_pytest.xml",
+    "errors": 0,
+    "failures": 0,
+    "junit": {
+      "path": "data_local_pytest.xml",
+      "sha256": "56dc514a783194a5f007073ba39dbafa14857a43e74e2546c669c7c2d4c96907"
+    },
+    "passed": 11,
+    "skipped": 1,
+    "skipped_case": "test_frozen_banks_balance_counts_full_masks_provenance_and_private_rngs",
+    "test_summary_duration_seconds": 2.03,
+    "tests": 12
+  },
+  "pending_server_checks": [
+    "Full pytest with Torch",
+    "Actual environment versions and CUDA BF16 capability",
+    "Formal L512 quality and ESS checks",
+    "GPU restoration and 10h budget feasibility"
+  ],
+  "resumption_limits": [
+    "Completed chains are immutable and reused after verification",
+    "Incomplete Wolff chain restarts from the same seed; internal Numba RNG is not checkpointed",
+    "Deadline checks surround fixed-crop generation; Linux supervisor bounds the full process group"
+  ],
+  "schema": "q0.data.implementation_audit.v1",
+  "scope": "Local data implementation and interface verification; not formal experiment data"
+}

@@ -1,0 +1,177 @@
+{
+  "base_commit": "75294f8e5c29f882c718e4f6d2bb69db34c305cf",
+  "budget": {
+    "evaluation_nominal_seconds": 5400,
+    "minimum_updates": 5000,
+    "preflight_generation_samples": 3,
+    "preflight_measured_updates": 200,
+    "preflight_seconds": 1800,
+    "preflight_warmup_updates": 30,
+    "prepare_seconds": 3600,
+    "round_updates": 500,
+    "safety_seconds": 3600,
+    "timing_safety_factor": 1.15,
+    "total_seconds": 36000,
+    "training_nominal_seconds": 21600
+  },
+  "data": {
+    "augment_d4": true,
+    "batch_size_by_width": {
+      "96": 1
+    },
+    "beta": 0.44068679350977147,
+    "global_spin_flip": true,
+    "length": 512,
+    "minimum_train_slow_ess": 1000,
+    "stage0_configs": {
+      "test": "configs/stage0_l512_test_expanded.json",
+      "train": "configs/stage0_l512_train_expanded.json",
+      "val": "configs/stage0_l512_val_expanded.json"
+    },
+    "train_widths": [
+      96
+    ],
+    "workers": 8
+  },
+  "diagnostics": {
+    "double_visible_geometries": [
+      [
+        [
+          48,
+          40
+        ],
+        [
+          48,
+          56
+        ]
+      ],
+      [
+        [
+          40,
+          48
+        ],
+        [
+          48,
+          56
+        ]
+      ]
+    ],
+    "gibbs_max_t": 0.2,
+    "objective_early": 13,
+    "objective_ordinary": 52,
+    "single_visible_position": [
+      48,
+      48
+    ],
+    "t_grid": [
+      0.025,
+      0.05,
+      0.1,
+      0.2,
+      0.5,
+      0.9,
+      0.95,
+      0.99,
+      0.995,
+      0.999
+    ],
+    "test_crops": 32,
+    "validation_crops": 16,
+    "width": 96
+  },
+  "engineering_targets": {
+    "G_far_relative_error": 0.1,
+    "G_main_relative_error": 0.05,
+    "allmask_positive_bias": 0.005,
+    "gibbs_mae": 0.02,
+    "highmask_flip_abs": 0.01,
+    "single_response_relative_error": 0.1
+  },
+  "expected_parameters": 1603840,
+  "experiment_name": "q0_w96_l1_medium_early20",
+  "model": {
+    "bias": true,
+    "dropout": 0.05,
+    "mlp_ratio": 4,
+    "n_embd": 128,
+    "n_head": 8,
+    "n_layer": 8,
+    "rope_base": 32.0,
+    "rope_coordinate_scale": 1.0
+  },
+  "sampling": {
+    "batch_size": 1,
+    "final_count": 128,
+    "intermediate_count": 32,
+    "rope_scale": 1.0,
+    "schedule": "cosine",
+    "steps": 64,
+    "temperature": 1.0,
+    "width": 96
+  },
+  "seed": 271829,
+  "statistics": {
+    "block_rule": "max(4,ceil(2*g_max))",
+    "bootstrap_final": 2000,
+    "bootstrap_intermediate": 1000,
+    "minimum_block_length": 4,
+    "minimum_effective_blocks": 20,
+    "r_far": [
+      25,
+      48
+    ],
+    "r_main": [
+      2,
+      24
+    ]
+  },
+  "training": {
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "checkpoint_interval": 500,
+    "diagnostic_interval": 2500,
+    "early_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "early_per_block": 2,
+    "ema": false,
+    "ensure_at_least_one": false,
+    "eps": 1e-08,
+    "force_all_mask_probability": 0.0,
+    "gradient_accumulation_steps": 2,
+    "gradient_checkpointing": false,
+    "gradient_clip_norm": 1.0,
+    "intermediate_updates": [
+      5000,
+      10000
+    ],
+    "learning_rate": 0.0001,
+    "log_interval": 100,
+    "mask_conditioning": "sampled_t",
+    "max_updates": 15000,
+    "microbatch_size": 1,
+    "min_learning_rate": 1e-05,
+    "ordinary_per_block": 8,
+    "ordinary_time_max": 1.0,
+    "ordinary_time_min": 0.2,
+    "precision": "bf16",
+    "rope_scale": 1.0,
+    "warmup_updates": 1000,
+    "weight_decay": 0.01,
+    "width": 96
+  }
+}

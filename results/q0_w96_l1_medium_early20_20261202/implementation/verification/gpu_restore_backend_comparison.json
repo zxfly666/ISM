@@ -1,0 +1,65 @@
+{
+  "script_sha256": "b58f2171af7ae8bfda884d6116a667971504fd82020c3cf938bfc3622fd44641",
+  "outputs": "/root/q0_medium_20261202/implementation_checks/gpu_restore_diagnostic",
+  "formal_training_updates": 0,
+  "original_tolerances_unchanged": true,
+  "modes": {
+    "default": {
+      "status": "completed",
+      "mode": "default",
+      "deterministic_supported": null,
+      "summary": {
+        "tasks_and_learning_rates_identical": true,
+        "rng_fields_identical": {
+          "task_schedule": true,
+          "parent": true,
+          "corruption": true,
+          "model_cpu": true,
+          "model_cuda": true
+        },
+        "all_rng_identical": true,
+        "optimizer_parameter_groups_identical": true,
+        "original_tolerance": {
+          "atol": 1e-06,
+          "rtol": 1e-05
+        },
+        "model_max_absolute_difference": 5.550682544708252e-07,
+        "optimizer_max_absolute_difference": 2.441415563225746e-05,
+        "model_tensors_outside_tolerance": 0,
+        "optimizer_tensors_outside_tolerance": 47,
+        "all_tensors_bitwise_equal": false,
+        "original_tolerance_passed": false,
+        "initial_rng_identical": true
+      }
+    },
+    "deterministic": {
+      "status": "completed",
+      "mode": "deterministic",
+      "deterministic_supported": true,
+      "summary": {
+        "tasks_and_learning_rates_identical": true,
+        "rng_fields_identical": {
+          "task_schedule": true,
+          "parent": true,
+          "corruption": true,
+          "model_cpu": true,
+          "model_cuda": true
+        },
+        "all_rng_identical": true,
+        "optimizer_parameter_groups_identical": true,
+        "original_tolerance": {
+          "atol": 1e-06,
+          "rtol": 1e-05
+        },
+        "model_max_absolute_difference": 0,
+        "optimizer_max_absolute_difference": 0,
+        "model_tensors_outside_tolerance": 0,
+        "optimizer_tensors_outside_tolerance": 0,
+        "all_tensors_bitwise_equal": true,
+        "original_tolerance_passed": true,
+        "initial_rng_identical": true
+      }
+    }
+  },
+  "limitation": "Four two-update continuations from a saved preflight checkpoint. This is a targeted reproducibility diagnostic, not evidence that the complete training is scientifically correct."
+}

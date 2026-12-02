@@ -1,0 +1,65 @@
+{
+  "block_rule": {
+    "approximate_effective_blocks": 186.1818181818182,
+    "block_length": 11,
+    "chain_counts": [
+      512,
+      512,
+      512,
+      512
+    ],
+    "g_max": 5.246469526657578,
+    "interval_reliable": true,
+    "rule": "max(4,ceil(2*g_max)); no downward clipping",
+    "warning": null
+  },
+  "complete": true,
+  "curve_geometry": "Equal weight per target pixel around fixed visible point, with identical exact-displacement MC weights; visible point excluded.",
+  "double": null,
+  "interval_note": "Intervals describe generation variability of this fixed trained model and MC reference uncertainty; they do not include variation from retraining.",
+  "reference_bank_sha256": "d25ad68534967c37e4f816e6760e50841ef942f57c7d4621840c406a0c145fe7",
+  "single_center": [
+    48,
+    48
+  ],
+  "single_relative_errors": [
+    {
+      "far": 0.5412829433213678,
+      "far_reference_uncertainty": {
+        "finite_replicates": 1000,
+        "lower": 0.5264737993059251,
+        "total_replicates": 1000,
+        "upper": 0.5560054370401999
+      },
+      "main": 0.3486833094239601,
+      "main_reference_uncertainty": {
+        "finite_replicates": 1000,
+        "lower": 0.3396636197758509,
+        "total_replicates": 1000,
+        "upper": 0.3574553518012762
+      },
+      "sampled_t": 0.9998914930555556
+    },
+    {
+      "far": 0.5412829433213678,
+      "far_reference_uncertainty": {
+        "finite_replicates": 1000,
+        "lower": 0.5264737993059251,
+        "total_replicates": 1000,
+        "upper": 0.5560054370401999
+      },
+      "main": 0.3486833094239601,
+      "main_reference_uncertainty": {
+        "finite_replicates": 1000,
+        "lower": 0.3396636197758509,
+        "total_replicates": 1000,
+        "upper": 0.3574553518012762
+      },
+      "sampled_t": 0.9996988186962042
+    }
+  ],
+  "single_times": [
+    0.9998914930555556,
+    0.9996988186962042
+  ]
+}

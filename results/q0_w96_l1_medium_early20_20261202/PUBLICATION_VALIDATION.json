@@ -1,0 +1,11 @@
+{
+  "schema": "q0-publication-validation-v1",
+  "original_export_files_verified": 109,
+  "implementation_archive_files_verified": 41,
+  "checkpoint_sha256_verified": true,
+  "relative_links_verified": 93,
+  "final_audit_categories_passed": 9,
+  "potential_credentials_detected": false,
+  "evidence_reconstruction_sha256": "34102dec72b606fd56fb8ccfe878ba5d98a1b794d8e97d1726d8a20875c5f971",
+  "scope": "Publication checks only; no new model execution or statistical recomputation."
+}

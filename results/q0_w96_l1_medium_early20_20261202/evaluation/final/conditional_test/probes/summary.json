@@ -1,0 +1,209 @@
+{
+  "block_rule": {
+    "approximate_effective_blocks": 204.8,
+    "block_length": 10,
+    "chain_counts": [
+      512,
+      512,
+      512,
+      512
+    ],
+    "g_max": 4.874150780298871,
+    "interval_reliable": true,
+    "rule": "max(4,ceil(2*g_max)); no downward clipping",
+    "warning": null
+  },
+  "complete": true,
+  "curve_geometry": "Equal weight per target pixel around fixed visible point, with identical exact-displacement MC weights; visible point excluded.",
+  "double": {
+    "geometries": [
+      [
+        [
+          48,
+          40
+        ],
+        [
+          48,
+          56
+        ]
+      ],
+      [
+        [
+          40,
+          48
+        ],
+        [
+          48,
+          56
+        ]
+      ]
+    ],
+    "matched_MC_reference": [
+      [
+        -0.6215824073628411,
+        0.0,
+        0.0,
+        0.6215824073628411
+      ],
+      [
+        -0.608399266700873,
+        0.0011545343428487806,
+        -0.0011545343428487806,
+        0.608399266700873
+      ]
+    ],
+    "nonpositive_reference_denominator": false,
+    "out_of_range_reference": false,
+    "predicted_spin_mean": [
+      [
+        -0.6409388780593872,
+        0.4038604497909546,
+        0.4220595359802246,
+        0.6511794328689575
+      ],
+      [
+        -0.63631272315979,
+        0.23156249523162842,
+        0.4200258255004883,
+        0.6472245454788208
+      ]
+    ],
+    "reference_denominators": [
+      [
+        1.3593470255533848,
+        0.6406529744466152,
+        0.6406529744466152,
+        1.3593470255533848
+      ],
+      [
+        1.387640078205708,
+        0.6123599217942922,
+        0.6123599217942922,
+        1.387640078205708
+      ]
+    ],
+    "reference_intervals": [
+      [
+        {
+          "finite_replicates": 2000,
+          "lower": -0.6249526889082758,
+          "total_replicates": 2000,
+          "upper": -0.6183532153015129
+        },
+        {
+          "finite_replicates": 2000,
+          "lower": -8.638590664239334e-17,
+          "total_replicates": 2000,
+          "upper": 0.0
+        },
+        {
+          "finite_replicates": 2000,
+          "lower": 0.0,
+          "total_replicates": 2000,
+          "upper": 8.638590664239332e-17
+        },
+        {
+          "finite_replicates": 2000,
+          "lower": 0.6183532153015129,
+          "total_replicates": 2000,
+          "upper": 0.6249526889082758
+        }
+      ],
+      [
+        {
+          "finite_replicates": 2000,
+          "lower": -0.612178150728918,
+          "total_replicates": 2000,
+          "upper": -0.6047733399954235
+        },
+        {
+          "finite_replicates": 2000,
+          "lower": -0.0011410347669729823,
+          "total_replicates": 2000,
+          "upper": 0.0033310402503080095
+        },
+        {
+          "finite_replicates": 2000,
+          "lower": -0.0033310402503080104,
+          "total_replicates": 2000,
+          "upper": 0.0011410347669729753
+        },
+        {
+          "finite_replicates": 2000,
+          "lower": 0.6047733399954235,
+          "total_replicates": 2000,
+          "upper": 0.612178150728918
+        }
+      ]
+    ],
+    "reference_note": "All three exact-displacement MC correlations are jointly resampled; anomalous ratios are retained, never clipped.",
+    "sign_order": [
+      [
+        -1,
+        -1
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "target": [
+      48,
+      48
+    ]
+  },
+  "interval_note": "Intervals describe generation variability of this fixed trained model and MC reference uncertainty; they do not include variation from retraining.",
+  "reference_bank_sha256": "d8bbd7233f2e8ca1b773e39735c9879c24268dc0bbd3003fdb55879d15653756",
+  "single_center": [
+    48,
+    48
+  ],
+  "single_relative_errors": [
+    {
+      "far": 0.6302894461778099,
+      "far_reference_uncertainty": {
+        "finite_replicates": 2000,
+        "lower": 0.5781013774309985,
+        "total_replicates": 2000,
+        "upper": 0.6843845002740584
+      },
+      "main": 0.4536967061251782,
+      "main_reference_uncertainty": {
+        "finite_replicates": 2000,
+        "lower": 0.43413085720818656,
+        "total_replicates": 2000,
+        "upper": 0.4728978930082625
+      },
+      "sampled_t": 0.9998914930555556
+    },
+    {
+      "far": 0.6302894461778099,
+      "far_reference_uncertainty": {
+        "finite_replicates": 2000,
+        "lower": 0.5781013774309985,
+        "total_replicates": 2000,
+        "upper": 0.6843845002740584
+      },
+      "main": 0.4536967061251782,
+      "main_reference_uncertainty": {
+        "finite_replicates": 2000,
+        "lower": 0.43413085720818656,
+        "total_replicates": 2000,
+        "upper": 0.4728978930082625
+      },
+      "sampled_t": 0.9996988186962042
+    }
+  ],
+  "single_times": [
+    0.9998914930555556,
+    0.9996988186962042
+  ]
+}

@@ -1,0 +1,10 @@
+{"check": "frozen_source_config_seed_budget_and_data", "passed": true}
+{"check": "completion_and_original_ten_hour_clock", "passed": true}
+{"check": "complete_training_log_and_task_schedule", "passed": true}
+{"check": "final_full_checkpoint_and_fp32_state", "passed": true}
+{"check": "generation_005000", "passed": true}
+{"check": "generation_010000", "passed": true}
+{"check": "generation_final_015000", "passed": true}
+{"check": "final_objective_and_test_conditional_diagnostics", "passed": true}
+{"check": "gpu_restore_and_sampler_trace_evidence", "passed": true}
+{"passed": true, "checks": 9, "failed": 0, "report": "/root/q0_medium_20261202/implementation_checks/final_audit.json"}
