@@ -1,0 +1,25 @@
+{
+  "arm": "C",
+  "checkpoint_selection": "minimum original legacy validation loss (lambda=0.3)",
+  "checkpoint_sha256": "f7ac068b23aff048a12ebdd7812381f5de8400143d42db08ab73d78c10b1f482",
+  "final_legacy_validation_loss": 0.3667673314300676,
+  "final_update": 50000,
+  "legacy_validation_loss": 0.36464283829554917,
+  "legacy_validation_rope_scale": 0.3,
+  "model_config": {
+    "bias": true,
+    "dropout": 0.05,
+    "mask_token": 2,
+    "mlp_ratio": 4,
+    "n_embd": 64,
+    "n_head": 4,
+    "n_layer": 4,
+    "rope_base": 10000.0,
+    "rope_coordinate_scale": 0.3,
+    "vocab_size": 3
+  },
+  "model_sha256": "b5f387e8b8b7c8944738f95ca2f0b04da39a5533bdbd03ec7e9b16fef2d27ea7",
+  "origin_code_sha256": "6b3b660c579fdb532d5b8e00e6898cc9f6395df7fbfb3fd5458d76719efc7a1b",
+  "paired_final_checkpoint_sha256": "99840e07eba7a7b868cb0fe86523263ce5cf9f62600779be1eed44c0c9584309",
+  "update": 45500
+}

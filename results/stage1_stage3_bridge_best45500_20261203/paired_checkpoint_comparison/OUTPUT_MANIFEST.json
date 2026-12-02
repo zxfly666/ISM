@@ -1,0 +1,55 @@
+{
+  "complete": true,
+  "files": {
+    "REPORT_ZH.md": {
+      "bytes": 4550,
+      "sha256": "0f6262663fc400c9cad70d67b444bcd8b504afe240e349065fe670b9838a13e1"
+    },
+    "figures/paired_correlations_W128.pdf": {
+      "bytes": 34802,
+      "sha256": "8228198f74d72a50a9bde58590dc6aa05b7f58f3b69aec7eb2a82c4767462072"
+    },
+    "figures/paired_correlations_W128.png": {
+      "bytes": 292351,
+      "sha256": "a9469357b22b3b530f1ca62725ffc566b9e59bd98e2c096496b7696cef48e5a6"
+    },
+    "figures/paired_correlations_W64.pdf": {
+      "bytes": 31382,
+      "sha256": "1a3b9cd4dfa577563a1da532575e87a186aad69a7f672065af1f92d54c0a25fb"
+    },
+    "figures/paired_correlations_W64.png": {
+      "bytes": 286632,
+      "sha256": "eaa7acf62201bc44991214e989d519b23a6ef42909be90e4c53eca49e76e013b"
+    },
+    "figures/paired_correlations_W96.pdf": {
+      "bytes": 33211,
+      "sha256": "0f7d4b24fa645db286f1104018718b0a46f3ea009cb91028eb0cd95e78e0f329"
+    },
+    "figures/paired_correlations_W96.png": {
+      "bytes": 293253,
+      "sha256": "518e1166e69f64f81af09c97ff8981bd61f9357a0898a601e5d9c1d1e479af9b"
+    },
+    "paired_bootstrap_W128.npz": {
+      "bytes": 7191837,
+      "sha256": "4d3d87374bc0b8e725612a2a8def3f05dccf816d1d4dbe9d3fecfccc353f914b"
+    },
+    "paired_bootstrap_W64.npz": {
+      "bytes": 4284180,
+      "sha256": "1d9eac7b23b1baa7c1b67534e61dafe7072dbed033a9454026b00bf9524941fc"
+    },
+    "paired_bootstrap_W96.npz": {
+      "bytes": 5906443,
+      "sha256": "4b1f72a16901057f6a87d668ab48056281c33e9d6217862b83b5853b1aca84ed"
+    },
+    "paired_checkpoint_comparison.json": {
+      "bytes": 473709,
+      "sha256": "f0ba6bf3ddf14e9fbbf40b48ef3553164a00630d7539fe551f63d9e1460e846d"
+    }
+  },
+  "report_before_editorial_revision": {
+    "bytes": 4599,
+    "sha256": "f8c6bbc806ffbebae530fe8ecbf3a0d59c9ce15160215d57f7aed1d240456501"
+  },
+  "schema": "bridge-best-final-paired-comparison-v1",
+  "supplementary_exploratory": true
+}
