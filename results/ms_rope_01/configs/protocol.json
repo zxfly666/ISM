@@ -1,0 +1,148 @@
+{
+  "bootstrap": {
+    "confidence_level": 0.95,
+    "generation_unit": "paired whole native batches within each sampling repeat",
+    "mc_block_rule": "max(4, ceil(2*max(g_max_chains)))",
+    "minimum_block_length": 4,
+    "minimum_effective_blocks": 20,
+    "repeats": 2000,
+    "seed": 418271
+  },
+  "criteria": {
+    "absolute_far_improvement_minimum": 0.02,
+    "accurate_far_error_maximum": 0.1,
+    "delta_far_ci95_upper_strictly_below": 0.0,
+    "maximum_magnetization_w1": 0.1,
+    "maximum_main_error_increase": 0.02,
+    "primary_far": [
+      25,
+      48
+    ],
+    "primary_width": 96,
+    "relative_far_improvement_minimum": 0.2
+  },
+  "lock_before_fixed_outputs": true,
+  "reference": {
+    "count_each": 1024,
+    "crop_seed_offsets": [
+      20000,
+      25000
+    ],
+    "independent_chains": [
+      2,
+      3
+    ],
+    "patch_shuffle_repeats": 8,
+    "primary_chains": [
+      0,
+      1
+    ]
+  },
+  "runtime_budget_seconds": 10800,
+  "sampling": {
+    "batch_size_by_width": {
+      "128": 1,
+      "32": 8,
+      "48": 4,
+      "64": 2,
+      "96": 1
+    },
+    "best_count_by_width": {
+      "128": 512,
+      "32": 1024,
+      "48": 1024,
+      "64": 1024,
+      "96": 512
+    },
+    "final_count": 256,
+    "final_prefixes": {
+      "128": {
+        "repeat_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "samples_each": 64
+      },
+      "64": {
+        "repeat_indices": [
+          0
+        ],
+        "samples_each": 256
+      },
+      "96": {
+        "repeat_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "samples_each": 64
+      }
+    },
+    "final_widths": [
+      64,
+      96,
+      128
+    ],
+    "max_new_generation": 6400,
+    "scale": 1.0,
+    "schedule": "cosine",
+    "seed_repeats": 4,
+    "seed_stride": 1000003,
+    "steps": 64,
+    "temperature": 1.0,
+    "widths": [
+      32,
+      48,
+      64,
+      96,
+      128
+    ]
+  },
+  "schema": "ms-rope-01-v1",
+  "scope": "Single matched training seed with shared previously used test parents. Only M is freshly trained.",
+  "training": {
+    "scales": [
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0,
+      1.1,
+      1.2,
+      1.3,
+      1.4,
+      1.5,
+      1.6,
+      1.7,
+      1.8,
+      1.9,
+      2.0,
+      2.1,
+      2.2,
+      2.3,
+      2.4,
+      2.5,
+      2.6,
+      2.7,
+      2.8,
+      2.9,
+      3.0
+    ],
+    "schedule_config_git_sha256": "53ade471acec38c16ee2a99f2bab530fb708749b9c6b4e9c3fed2c6e64e17e17",
+    "schedule_seed": 332829,
+    "seed": 271829,
+    "train_widths": [
+      32,
+      48,
+      64
+    ],
+    "updates": 50000,
+    "validation_scale": 1.0
+  }
+}

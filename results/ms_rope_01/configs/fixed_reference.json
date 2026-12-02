@@ -1,0 +1,2219 @@
+{
+  "expected_best_update": 46500,
+  "files": {
+    "audit/numerical_audit.json": {
+      "bytes": 6322,
+      "sha256": "b919f68e226dedf84a8625408e90d62890642ad553c78559a896c0b7222067bb"
+    },
+    "configs/effective_config.json": {
+      "bytes": 2999,
+      "sha256": "c6273bfe8f6983ac4f1e64ca54ad29585984ce6dfe2b2a0939971516f525bf10"
+    },
+    "evaluation/best_generation_identity.json": {
+      "bytes": 1087,
+      "sha256": "8a0dddc145b0d53878a1d292226c457ee62053ffb928c8fc5af6fa76b124613d"
+    },
+    "evaluation/native_evaluation.json": {
+      "bytes": 743171,
+      "sha256": "2972883cb64c547909c4e470a51756d82c17006b9a7313a3d85172b9fe78513f"
+    },
+    "evaluation/report_data.json": {
+      "bytes": 774568,
+      "sha256": "9ab50a01a1cb0dc984d2d2902d072984e8195ea3ba9d45e045e4d2b913a88af7"
+    },
+    "manifests/source.json": {
+      "bytes": 9660,
+      "sha256": "fddf4cab0a16c1ea57cc863acddb832b2dacda4f3767c6b733719b29b71292b1"
+    },
+    "manifests/training_code.json": {
+      "bytes": 281,
+      "sha256": "e5ea5ae17102a9786030a84a1105f60927ff623e64683097d91a6a4d72d2aa0e"
+    },
+    "manifests/upstream.json": {
+      "bytes": 6197,
+      "sha256": "ca24c0e9e66845c995ae2193436d101eb7893769ce96a1996fd4598d2c91d00d"
+    },
+    "raw_samples/best/generated_W32.npz": {
+      "bytes": 113763,
+      "sha256": "a9165e771e8f9c6cc4a01a2a910a4b4cb282a15ce3f6feca90e2aa3ea59cd7ed"
+    },
+    "raw_samples/best/generated_W48.npz": {
+      "bytes": 252847,
+      "sha256": "c0109ad1e3624fa981d603af9d5e3065188da406360d653eda02232dbed173bf"
+    },
+    "raw_samples/best/generated_W64.npz": {
+      "bytes": 446946,
+      "sha256": "f94cc36364d10abf9514f7a1afc88d72b3087ae212e760e716d374bae285a5ee"
+    },
+    "raw_samples/best/independent_mc_control_W32.npz": {
+      "bytes": 109926,
+      "sha256": "289d88d06c171d450b810ea16fb3cae391c8b8dfafea7c61ec34d81d415d04e4"
+    },
+    "raw_samples/best/independent_mc_control_W48.npz": {
+      "bytes": 244069,
+      "sha256": "dfe0f1d19a02119987a1b360f324ee1bf9a0fd70648d01a3b272a961532ffc45"
+    },
+    "raw_samples/best/independent_mc_control_W64.npz": {
+      "bytes": 432922,
+      "sha256": "0d41c3176a261b6525656f42267922ee79414143e26d27daed017ecc9d096b58"
+    },
+    "raw_samples/best/reference_crops_W32.npz": {
+      "bytes": 110175,
+      "sha256": "c5a3b70605429f59ac54d6d4d1b2c655603990968ff01c0be71785b84427d512"
+    },
+    "raw_samples/best/reference_crops_W48.npz": {
+      "bytes": 245458,
+      "sha256": "64698a70d876e725cfeaa21eac10ba86f8b7096c443b99e7156f39cf0f9476d3"
+    },
+    "raw_samples/best/reference_crops_W64.npz": {
+      "bytes": 435033,
+      "sha256": "828e35cf0f5f4a99837e573ec7520c632ebdb89c55666dcf359da36447e5bf02"
+    },
+    "raw_samples/checkpoint_50000/generated_W64.npz": {
+      "bytes": 110437,
+      "sha256": "0cde545c45fde390ffcd70d7484386c19f26437ef670f5a1570db65f1ff76a84"
+    },
+    "status.json": {
+      "bytes": 288,
+      "sha256": "8e50a88a630a72d8a014a2af9dcfe026fb9046c2708c56c81b79ffc34417d741"
+    },
+    "training/checkpoint_46500.pt": {
+      "bytes": 2528964,
+      "sha256": "5be9cf388c007440696175b69d2297dc497fa34a24de78614d3c711f11a96c18"
+    },
+    "training/checkpoint_best.pt": {
+      "bytes": 840219,
+      "sha256": "6a5aca69c9fb7d949949edc474b376db8ddf7481e31a852f86bc6a495fa6c4e3"
+    },
+    "training/checkpoint_final.pt": {
+      "bytes": 2528900,
+      "sha256": "5ab4b1e0d5d8c7c0992da876ad0603aeaf7c2a6c81062019fae0cfeac6324cb4"
+    },
+    "training/checkpoint_identities.json": {
+      "bytes": 2740,
+      "sha256": "31ef01a0d5b561168db761cc8c4aff43455fe84a931046398eebbae3ef81ca1f"
+    },
+    "training/diagnostics/step_000001/validation.json": {
+      "bytes": 2953,
+      "sha256": "a406089e3ad23edf94df9c91a8b5f62332f69f21867b03c84845d7935de8eb96"
+    },
+    "training/diagnostics/step_000500/allmask.json": {
+      "bytes": 805,
+      "sha256": "a768f4b08be0f8135353b9bb81d2d2c88e6c9c28691a4b3c11b0e0368e4e9f47"
+    },
+    "training/diagnostics/step_000500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "91abf13addd8338d6915d1fe53e6a2356d29e8158b8f58f0891ae2a3b3711ef1"
+    },
+    "training/diagnostics/step_000500/allmask_W48.npz": {
+      "bytes": 511,
+      "sha256": "8e6d3195676a16a9c2b1d915ddc56237986fc8aed8678b9378c6a7005affa9a3"
+    },
+    "training/diagnostics/step_000500/allmask_W64.npz": {
+      "bytes": 520,
+      "sha256": "538a00660620f39eb29f5a6a716ecc58320822608c9ea5063c816ccc20b79d0d"
+    },
+    "training/diagnostics/step_000500/validation.json": {
+      "bytes": 2956,
+      "sha256": "9305faeaca1ba72fa66744631d1bbd9b05cc622c6ec315fd69a46dbc0c6354ec"
+    },
+    "training/diagnostics/step_001000/allmask.json": {
+      "bytes": 794,
+      "sha256": "6a1037c6dfea514e8b74ec07c006c5d9987a667939790dcdc9acc9b7c25a997f"
+    },
+    "training/diagnostics/step_001000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "835fa3b3da64b84721ca78984fa91417d8170dc534cd10f0cc1ff62c408406c5"
+    },
+    "training/diagnostics/step_001000/allmask_W48.npz": {
+      "bytes": 508,
+      "sha256": "3b6ca279037186817ca5e1677eb446bc83d94b2ef9f7defee666667520a5c7f0"
+    },
+    "training/diagnostics/step_001000/allmask_W64.npz": {
+      "bytes": 519,
+      "sha256": "0338d22e7c98d7bda6148b4dbf8c47a260e76185b8765406940d83d97e871f8d"
+    },
+    "training/diagnostics/step_001000/validation.json": {
+      "bytes": 2960,
+      "sha256": "220961f44f6271ce63e979c18105b7003a6805f77db58618725c95fb823a42eb"
+    },
+    "training/diagnostics/step_001500/allmask.json": {
+      "bytes": 809,
+      "sha256": "0be837b5280bc9f5a4c686ff90bfd256efe0827d6b7cbf825637e494868e8c93"
+    },
+    "training/diagnostics/step_001500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "34bd328ec024fb10c2e6ac9a8a9dc37b6bce764410cbcbd4d329ccd0d1b9d530"
+    },
+    "training/diagnostics/step_001500/allmask_W48.npz": {
+      "bytes": 510,
+      "sha256": "cc1dfe860a7a2946f579ce5273ed00dfb1f931d3799ab53b544f06c1f0952684"
+    },
+    "training/diagnostics/step_001500/allmask_W64.npz": {
+      "bytes": 520,
+      "sha256": "0256ec1e3737a4469894207670e70d73d4bad246e4df3027979b0534b16ef1b0"
+    },
+    "training/diagnostics/step_001500/validation.json": {
+      "bytes": 2972,
+      "sha256": "91b3539e38a9208ce3208a5f6544aae27cdea2b209a8b0fdd1d745ff3a5f4fc7"
+    },
+    "training/diagnostics/step_002000/allmask.json": {
+      "bytes": 806,
+      "sha256": "4b4cfc84f27564d4b159ead13eea7a15b9fb259f63f161fed2f5bb09b9a72924"
+    },
+    "training/diagnostics/step_002000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "8170d4d91b9e6217ddef0810ccd47aff89329b1b208ef6c0a2e866cd0a0b3d0f"
+    },
+    "training/diagnostics/step_002000/allmask_W48.npz": {
+      "bytes": 509,
+      "sha256": "51e1b45573912c6f9ee73c2e38c33f45ca349f624780ff9dfe43489b03fa4948"
+    },
+    "training/diagnostics/step_002000/allmask_W64.npz": {
+      "bytes": 519,
+      "sha256": "f20ad17c3eddafd3192bdd192513250f7f5565788bec84c678333cba627e0629"
+    },
+    "training/diagnostics/step_002000/validation.json": {
+      "bytes": 2961,
+      "sha256": "5155a60c226800cc9accfae8a90a571c69518fb1f1f58e5643a7511cf424d9d6"
+    },
+    "training/diagnostics/step_002500/allmask.json": {
+      "bytes": 824,
+      "sha256": "bc558ea5e279fd62e0f369cb540efd012de11925dfca120cdb5f8d1ec592ac8c"
+    },
+    "training/diagnostics/step_002500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "0cab9263904a772a199770c7c1f046c6c75222eb0b4540a10f1d561d28735922"
+    },
+    "training/diagnostics/step_002500/allmask_W48.npz": {
+      "bytes": 510,
+      "sha256": "35f90e95aac8c2c25a739c6fc20d090b0164c13779b89cbc6a72ec9e2a5d75ae"
+    },
+    "training/diagnostics/step_002500/allmask_W64.npz": {
+      "bytes": 520,
+      "sha256": "b1d772383e1b2850648c96a97bcd6c42199600e8dc8426800cf2155b47a3b294"
+    },
+    "training/diagnostics/step_002500/validation.json": {
+      "bytes": 2968,
+      "sha256": "957ac3c97d3ef0f3375c522e628420b78442798091910b19c3eb6d96179fa56f"
+    },
+    "training/diagnostics/step_003000/allmask.json": {
+      "bytes": 809,
+      "sha256": "9ad502dbbce85bc5364e42a534ae18d03a2ff5330c7a88a09405fa88fa10abcd"
+    },
+    "training/diagnostics/step_003000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "2a8439003f29d380bbfd4c5aeb0c92d6fbef5c2682bc359cdf5355dae9b16be9"
+    },
+    "training/diagnostics/step_003000/allmask_W48.npz": {
+      "bytes": 508,
+      "sha256": "ea932869a81ef10d0a0a6ef0de8c7b7bb3666264de6a26ea01d49cd108ba6917"
+    },
+    "training/diagnostics/step_003000/allmask_W64.npz": {
+      "bytes": 518,
+      "sha256": "6f50e5b6784039ad666e413968de28d0dc2f3d91b9927e8020b0dfe77c10a8e1"
+    },
+    "training/diagnostics/step_003000/validation.json": {
+      "bytes": 2972,
+      "sha256": "991161468728b34a7b7efb0c26b69f23e96583829da91a37a6974633d0258540"
+    },
+    "training/diagnostics/step_003500/allmask.json": {
+      "bytes": 805,
+      "sha256": "3dcd0eec8faf491e3958c2b66c17e73fa701e5958b72de667ef12853f6a033ce"
+    },
+    "training/diagnostics/step_003500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "671cbed8919fadaec363d85769dc2cdb04a2af7d0bd3dd12fdf4d48edab1af8a"
+    },
+    "training/diagnostics/step_003500/allmask_W48.npz": {
+      "bytes": 509,
+      "sha256": "ce8f9727b700307ab16b4f6a146502c5ad93f722acf08db2c764d092957cc596"
+    },
+    "training/diagnostics/step_003500/allmask_W64.npz": {
+      "bytes": 519,
+      "sha256": "6368d93c80532782393db01ab82c69ec72754004f6d06fade65ae1f77b6f3f27"
+    },
+    "training/diagnostics/step_003500/validation.json": {
+      "bytes": 2974,
+      "sha256": "8f8244955e8bb2b9144204aa65b290b323810111978a0849828363b6fefd9d79"
+    },
+    "training/diagnostics/step_004000/allmask.json": {
+      "bytes": 806,
+      "sha256": "9813498895ed62cc62e6a65f31ff95e1883cb55922239a3feac8f4a54078aa18"
+    },
+    "training/diagnostics/step_004000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "528c3b7488989ab01c693db9479fbb272bc80ad3646f6e5bf64cdef9c1a38164"
+    },
+    "training/diagnostics/step_004000/allmask_W48.npz": {
+      "bytes": 510,
+      "sha256": "03bfbb64620f64eb4dd2a01cee867b32260beb96a0bddaa972ba0c80bfb9796a"
+    },
+    "training/diagnostics/step_004000/allmask_W64.npz": {
+      "bytes": 520,
+      "sha256": "403eeba27f0972abb24b423e0d1a8257e6000e6b570670d1232aec60fba95d30"
+    },
+    "training/diagnostics/step_004000/validation.json": {
+      "bytes": 2970,
+      "sha256": "c9430839a09117f523b760af918740c418eb414d38c33fb6785a02fc9d99ce70"
+    },
+    "training/diagnostics/step_004500/allmask.json": {
+      "bytes": 800,
+      "sha256": "6812997f1efc42b7328533437b51d76750c682fe491cf50c8b5e404afc585334"
+    },
+    "training/diagnostics/step_004500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "410322be3989b9b00b899603cf6e397431c6697cf04fa7863745ed8a51653485"
+    },
+    "training/diagnostics/step_004500/allmask_W48.npz": {
+      "bytes": 507,
+      "sha256": "a8edd3963dddcc663f5809ffb5672608fbbd91beabd20dc4c9939c8932f84fc0"
+    },
+    "training/diagnostics/step_004500/allmask_W64.npz": {
+      "bytes": 517,
+      "sha256": "1f954d61af96b0d4f06874503856128da80ea6657863ca396ca09cc848db13c1"
+    },
+    "training/diagnostics/step_004500/validation.json": {
+      "bytes": 2964,
+      "sha256": "d7df4ccda2a21ae248623299f3f2bee9464083ed4d87d74f0ee1e4dcd630c8c8"
+    },
+    "training/diagnostics/step_005000/allmask.json": {
+      "bytes": 809,
+      "sha256": "8c8547411fa4af695ae200d03de22eae6fa908d8db34740b4723806d5f1c3a89"
+    },
+    "training/diagnostics/step_005000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "6085e49107ac9b9e79826e80713f4db8bf376dad5c2c1334fa410d4a9e3a1d61"
+    },
+    "training/diagnostics/step_005000/allmask_W48.npz": {
+      "bytes": 510,
+      "sha256": "bc06a45307c3bc361d99083623c7e4a7519d147a57c6e41b68b776b7df4b83d7"
+    },
+    "training/diagnostics/step_005000/allmask_W64.npz": {
+      "bytes": 520,
+      "sha256": "486f7aa8da189c1e441fea8fdfd8c6a46d7f074814122337510f0e4bdbdd8e97"
+    },
+    "training/diagnostics/step_005000/validation.json": {
+      "bytes": 2972,
+      "sha256": "27c1a95c4ae35cedb6f4355d385c2dddf7481857b63c170aa102537faa31c24e"
+    },
+    "training/diagnostics/step_005500/allmask.json": {
+      "bytes": 800,
+      "sha256": "eb1b68b71403525344cfa04138fd9d96824e0233dbbaf8ed0a9310ac0f403f45"
+    },
+    "training/diagnostics/step_005500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "f82b40f9dfd1f5dfac2c9698efd84cf9fed9b07d07aa5be3df6b2f3a559b2353"
+    },
+    "training/diagnostics/step_005500/allmask_W48.npz": {
+      "bytes": 509,
+      "sha256": "7569c8c59fa5304249cafe6249206a19187c1f74b536c3d9bd3c108b77a2c901"
+    },
+    "training/diagnostics/step_005500/allmask_W64.npz": {
+      "bytes": 519,
+      "sha256": "16f7ac3271fc7134d59ac14d7ff33d21380c2686817dfbcd233f1b6483a30843"
+    },
+    "training/diagnostics/step_005500/validation.json": {
+      "bytes": 2967,
+      "sha256": "19584b4b68d317b2353056da3650f9448d22f70d1b50b47fdc4b1d9cf7a2fde8"
+    },
+    "training/diagnostics/step_006000/allmask.json": {
+      "bytes": 799,
+      "sha256": "ab93359d703f0aff1e6e3cb00d6c758b0b65fe3361a81241c9f3ba26f936f084"
+    },
+    "training/diagnostics/step_006000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "30f809a08d5b0257c6eded00946b1f3b4c62b25d2916ff027bdc5869f15a0d87"
+    },
+    "training/diagnostics/step_006000/allmask_W48.npz": {
+      "bytes": 511,
+      "sha256": "5a218492851499af6cccc602c6a41b71557d0e2cfce645e7a4dd8359a238b769"
+    },
+    "training/diagnostics/step_006000/allmask_W64.npz": {
+      "bytes": 521,
+      "sha256": "9a6dbf594d8862f5fc796fcb961a99641a30043f66802a2a37b34620fbffc56e"
+    },
+    "training/diagnostics/step_006000/validation.json": {
+      "bytes": 2969,
+      "sha256": "e20531d1d8bba26207cec0447ceb07c435300aa2c5396fa7a7a95d26a37a3658"
+    },
+    "training/diagnostics/step_006500/allmask.json": {
+      "bytes": 791,
+      "sha256": "6419c2c4d9f08602dbc1da4af096bfa172fe1de3e8c2baae837825445c03abb8"
+    },
+    "training/diagnostics/step_006500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "5d50704d5e5aef0f5e6b509a07ad70c92a553cfaa3b46eea8a7236c0b397f381"
+    },
+    "training/diagnostics/step_006500/allmask_W48.npz": {
+      "bytes": 507,
+      "sha256": "14b6501787c939a57e3a82cfe617b5a9c15173e9132ec9b27693f5fbf526692a"
+    },
+    "training/diagnostics/step_006500/allmask_W64.npz": {
+      "bytes": 518,
+      "sha256": "2a15af7446074902ec6541fda1c4453b42d46bf7c42aca628e0ac0dc37ce49e8"
+    },
+    "training/diagnostics/step_006500/validation.json": {
+      "bytes": 2973,
+      "sha256": "3403798338eba7968d5f7d1bd9000cba4e8612f42a2c225eeebbf1bb90ee626b"
+    },
+    "training/diagnostics/step_007000/allmask.json": {
+      "bytes": 794,
+      "sha256": "4bf40feb28e16aeca2e032c9b152684d0ec009929ea8487ae94cc1354dcc8464"
+    },
+    "training/diagnostics/step_007000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "12a599205964c72d0935134af7e4709d648e32a600ff377ad0be794303afab92"
+    },
+    "training/diagnostics/step_007000/allmask_W48.npz": {
+      "bytes": 510,
+      "sha256": "1739d1bbde20665e97dab8342d6cffeeb8a51e7c76f48eb7019dc511bc280ea8"
+    },
+    "training/diagnostics/step_007000/allmask_W64.npz": {
+      "bytes": 520,
+      "sha256": "8dde310733c6067c2c4026cdc67d5723a0d22d27ea46f09f001b8bcb4b35c0ad"
+    },
+    "training/diagnostics/step_007000/validation.json": {
+      "bytes": 2960,
+      "sha256": "d035ed54d53a4f0ce71ee214ac99a602cc2647941bf98fa7c11fa3ae512fb264"
+    },
+    "training/diagnostics/step_007500/allmask.json": {
+      "bytes": 806,
+      "sha256": "b415d58a8ef8c01fe685fc1d2192347e3e34a771b452a47692219fc753e27038"
+    },
+    "training/diagnostics/step_007500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "9000b6664d7b97dbcd4b5d4596aa9293435fd78ba1c5a427510dfcd6737e8c8e"
+    },
+    "training/diagnostics/step_007500/allmask_W48.npz": {
+      "bytes": 510,
+      "sha256": "72f89942041b876db81b4dd6b76ecb7d0cf5332c0423bac6621e22a0bf786e17"
+    },
+    "training/diagnostics/step_007500/allmask_W64.npz": {
+      "bytes": 520,
+      "sha256": "f715ff831257a0b58d2311c86a555502a7bd366e2fdb467db1457af0c0f8255d"
+    },
+    "training/diagnostics/step_007500/validation.json": {
+      "bytes": 2968,
+      "sha256": "35d7b7e2b39b0d716b06ad4fbc157560d0be228e116bba7e14f2ff5d1caaa6a0"
+    },
+    "training/diagnostics/step_008000/allmask.json": {
+      "bytes": 809,
+      "sha256": "ef93f4cc704ce3ff09cb9eb1bb0acf97a8ff51c3618678992e3c11b029195660"
+    },
+    "training/diagnostics/step_008000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "e5f6723bb4e8a667667f62319a9ff7b25f3c752fec0c374179be5589474c02ea"
+    },
+    "training/diagnostics/step_008000/allmask_W48.npz": {
+      "bytes": 509,
+      "sha256": "2742dcdc4afbb8b4477092a51a9f92fc25b4b956ceb056e590343e51ac785b77"
+    },
+    "training/diagnostics/step_008000/allmask_W64.npz": {
+      "bytes": 519,
+      "sha256": "4c93af4161e7f1ce2eabdfddb3348f1e16bcce155ece96fe6e88d57ff85dae4c"
+    },
+    "training/diagnostics/step_008000/validation.json": {
+      "bytes": 2970,
+      "sha256": "d755d187c74e973220627898cd8370e562184a92ad96774574c283b23314aa90"
+    },
+    "training/diagnostics/step_008500/allmask.json": {
+      "bytes": 803,
+      "sha256": "00f5775820fa2a97677ac1bd58c8b482d67c4a3b3d60a24969886f2ae0d3cda6"
+    },
+    "training/diagnostics/step_008500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "e53d36e9b6bec18d8869ead20cef67122b3c5f8112d0928717e61fd3f02f36e4"
+    },
+    "training/diagnostics/step_008500/allmask_W48.npz": {
+      "bytes": 510,
+      "sha256": "61eff33cdbb4e0dce416c7731ac514945819cc8d1b5ac655b0f3ccd961254843"
+    },
+    "training/diagnostics/step_008500/allmask_W64.npz": {
+      "bytes": 519,
+      "sha256": "557e32010b2c6ba2c269d7ef762e34a05d825f38a2eef7ed477bc1b47cdb1a44"
+    },
+    "training/diagnostics/step_008500/validation.json": {
+      "bytes": 2969,
+      "sha256": "835eb9a4bbcc7d66548fef28dc7e41f6eb4f9a01586c3bff65351b52ce58ae97"
+    },
+    "training/diagnostics/step_009000/allmask.json": {
+      "bytes": 800,
+      "sha256": "829c7d3d8b3501cc68d6e09288bc46fa9c38185150ef4d95351b1350a4dac1dc"
+    },
+    "training/diagnostics/step_009000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "542331864dbd941dd778f8cfb59c442700b0ceb2c0627aa065a26b0d441e4a05"
+    },
+    "training/diagnostics/step_009000/allmask_W48.npz": {
+      "bytes": 508,
+      "sha256": "31924d319343367bef7b64d918f3fd75730e2d8304885d8d2efafe8c11e26ea2"
+    },
+    "training/diagnostics/step_009000/allmask_W64.npz": {
+      "bytes": 518,
+      "sha256": "1709f755afbdf9cfb90d8a77318a417fb34dd9cf6485e9533e51cabdc65e135d"
+    },
+    "training/diagnostics/step_009000/validation.json": {
+      "bytes": 2967,
+      "sha256": "e027008149aa51036b6072b793c7604965a5aa186ee1ce07b0d14a6bd3e43c35"
+    },
+    "training/diagnostics/step_009500/allmask.json": {
+      "bytes": 797,
+      "sha256": "67eed20ae068ffb76dda7d480b71103bcdc2c0168521e73032efebd6a9f83b03"
+    },
+    "training/diagnostics/step_009500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "69a336a7bba6a19e94a63ededa5c688b96491bdbe144b804242e20db392e1343"
+    },
+    "training/diagnostics/step_009500/allmask_W48.npz": {
+      "bytes": 509,
+      "sha256": "d80319fc93a1a84a3f6fca2ad8361dc8ec34e84a452c757e40a95e78641b4729"
+    },
+    "training/diagnostics/step_009500/allmask_W64.npz": {
+      "bytes": 519,
+      "sha256": "784d6997138314192e9c033d4a3d2f8cf216b4c7def9e1b5953c12a800266cba"
+    },
+    "training/diagnostics/step_009500/validation.json": {
+      "bytes": 2972,
+      "sha256": "537b0a5b3243c4e69832138c66891d854eacfa815cf10a6fb5e2281b23448db4"
+    },
+    "training/diagnostics/step_010000/allmask.json": {
+      "bytes": 801,
+      "sha256": "55cf16ae8d804d9b2d279952b2ed0582a505c5cec3b012e08e837aff0d80e078"
+    },
+    "training/diagnostics/step_010000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "961022d3381fd79a1d5b88a96fff1e096055b23b0e5bb5102b92fe6449bc2857"
+    },
+    "training/diagnostics/step_010000/allmask_W48.npz": {
+      "bytes": 506,
+      "sha256": "66069c79e87adf04db4ed07eff532eb28c2012926ff5e5799e673f1d067b6510"
+    },
+    "training/diagnostics/step_010000/allmask_W64.npz": {
+      "bytes": 516,
+      "sha256": "73eb94403eae752d22c85114c4bc2cb507256522e29ce048be1878a7a761044c"
+    },
+    "training/diagnostics/step_010000/single_response.json": {
+      "bytes": 1756,
+      "sha256": "be6d958947d41e57fd040e529816ffedad2ef5e0c6c5693d392a8a90aabbf579"
+    },
+    "training/diagnostics/step_010000/single_response_W32.npz": {
+      "bytes": 7503,
+      "sha256": "afd420723ffb89ac8bfe516566d9bb3f608c14b3f8d2a5c65ac043a0e59934f4"
+    },
+    "training/diagnostics/step_010000/single_response_W48.npz": {
+      "bytes": 14876,
+      "sha256": "8bcef2edf788c0dac6a263386646008e51f0d6afa0c098d9f0339f7810c87ace"
+    },
+    "training/diagnostics/step_010000/single_response_W64.npz": {
+      "bytes": 35080,
+      "sha256": "9d8e785413bc7333f02bd774b44e607404acb3b36df6a61bdb6cc24446f02a03"
+    },
+    "training/diagnostics/step_010000/validation.json": {
+      "bytes": 2971,
+      "sha256": "b0ba3a4b22d6428811ca965a1a9faa6c5ef496fb58592ca20322527915804fa0"
+    },
+    "training/diagnostics/step_010500/allmask.json": {
+      "bytes": 798,
+      "sha256": "847dff6bd9ff65f7401832476d3834e0d06ccbd575d7f92e4b8c9820321d4434"
+    },
+    "training/diagnostics/step_010500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "20343f336d54ba1ab98262594c1a7256dec21ef42132a89932ab8e0436923f3a"
+    },
+    "training/diagnostics/step_010500/allmask_W48.npz": {
+      "bytes": 506,
+      "sha256": "2a8d14766ed7ad01214056422e1753981b55aa09df99e4263d8de8c51369ff06"
+    },
+    "training/diagnostics/step_010500/allmask_W64.npz": {
+      "bytes": 516,
+      "sha256": "b4ddf60632e389a2a0dd3fa03b836b3719d87cd9767e98336ed015dc6e92a2f5"
+    },
+    "training/diagnostics/step_010500/validation.json": {
+      "bytes": 2967,
+      "sha256": "fda119fcd227889615f1861207cdeb1a76bbbd573fe5b101281d338a0294f1b1"
+    },
+    "training/diagnostics/step_011000/allmask.json": {
+      "bytes": 807,
+      "sha256": "d9d3fefbbf0c90fbfa1c03334a2606d499a7ef2f1ce0c693ae9120b3b0ac927f"
+    },
+    "training/diagnostics/step_011000/allmask_W32.npz": {
+      "bytes": 479,
+      "sha256": "2d851d5867cfc0dc8b6e07d50c7a67114c85e4336313ddc8b7dc620d660b463b"
+    },
+    "training/diagnostics/step_011000/allmask_W48.npz": {
+      "bytes": 505,
+      "sha256": "65b80e305d9b90422895ffbc56183b9ebb8f0fa5ee6991617529898d05142901"
+    },
+    "training/diagnostics/step_011000/allmask_W64.npz": {
+      "bytes": 515,
+      "sha256": "e7913606431ab76ac46cdb0e0e0500d0e275e6c9a98c95bd0b60aaf987708a09"
+    },
+    "training/diagnostics/step_011000/validation.json": {
+      "bytes": 2965,
+      "sha256": "06a00a3ed5d119f2052fa95c52a2eb0334c9711f3461d93b40a119dc1405a491"
+    },
+    "training/diagnostics/step_011500/allmask.json": {
+      "bytes": 807,
+      "sha256": "a12a0d37564fa22cb39674a3ca8aec8887ad772e60c23f46defbe770933d95dc"
+    },
+    "training/diagnostics/step_011500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "2bf5a403d06b084de6ab74749036282572aabf27e4a3c87f44fb0a2a903de550"
+    },
+    "training/diagnostics/step_011500/allmask_W48.npz": {
+      "bytes": 509,
+      "sha256": "2ac68722607d733b7ff36f172dab1a51b1093093da184a4ceca6fa84dc2d4945"
+    },
+    "training/diagnostics/step_011500/allmask_W64.npz": {
+      "bytes": 519,
+      "sha256": "2e2d9a68aa08b875ddeb5ae9b513d3f457f2d2d4470b04946aac00c06f28ee50"
+    },
+    "training/diagnostics/step_011500/validation.json": {
+      "bytes": 2971,
+      "sha256": "b80dd0bfd3b04b2ed8532e65c76ce406aba244ac2fe1edd86eaa0296d1ad82c9"
+    },
+    "training/diagnostics/step_012000/allmask.json": {
+      "bytes": 813,
+      "sha256": "4b53d92c05f4a7300a9af89f678ccaa8ee8a7f50ffee9ce9499750e1687a0566"
+    },
+    "training/diagnostics/step_012000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "6486b3a731353087158b27ff10dd1af89ed03f6a068389c76cccdc5d71e6e83d"
+    },
+    "training/diagnostics/step_012000/allmask_W48.npz": {
+      "bytes": 510,
+      "sha256": "3dbe2fb77b6b06bfbf3aa23f69345781c2e06e7450ce0b5c4b29160454b114ad"
+    },
+    "training/diagnostics/step_012000/allmask_W64.npz": {
+      "bytes": 521,
+      "sha256": "10a191637fb1b1c7015e1701717ff343388088dbc771c9fa088334639989713d"
+    },
+    "training/diagnostics/step_012000/validation.json": {
+      "bytes": 2970,
+      "sha256": "7be7421f7d13b6c4bafe9a7d8c49c0512a1a694197ec46078f3e511463d7931f"
+    },
+    "training/diagnostics/step_012500/allmask.json": {
+      "bytes": 804,
+      "sha256": "9d3ae1545bfc1f7f4258905b7593f59976712ac0741d99ac92bbaf865fbb9578"
+    },
+    "training/diagnostics/step_012500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "bf1986c47d0ec9de857a2bf3affab9552749eb47bddd0915cf9bcb227a283714"
+    },
+    "training/diagnostics/step_012500/allmask_W48.npz": {
+      "bytes": 510,
+      "sha256": "38a0ab8a24f5bba4f875eb08312ad0a5d68372ea18a3ec1f75a107e22d791c7b"
+    },
+    "training/diagnostics/step_012500/allmask_W64.npz": {
+      "bytes": 520,
+      "sha256": "1165c883d18bd18ae551f28b495814eef0520ab412d8b95743d8405960990f5f"
+    },
+    "training/diagnostics/step_012500/validation.json": {
+      "bytes": 2971,
+      "sha256": "91b42499d30ab060083e71e209b58963debac4521abd83374efb515c07456246"
+    },
+    "training/diagnostics/step_013000/allmask.json": {
+      "bytes": 796,
+      "sha256": "d6f202bc25e2d2907504627bd3cbe3d67c60314b41a0903cde08fc778e1e1b96"
+    },
+    "training/diagnostics/step_013000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "61dca99b9a829994a164803de6321c784fb7eeb206bd0c2459d0e12c436a2b41"
+    },
+    "training/diagnostics/step_013000/allmask_W48.npz": {
+      "bytes": 509,
+      "sha256": "65702d1a3a647a5c499db10e681625b4663f3bef462ad23c228012835f75e1c0"
+    },
+    "training/diagnostics/step_013000/allmask_W64.npz": {
+      "bytes": 519,
+      "sha256": "7760cc20842cdf5466c0addaf72f17705ed6c2e04f4c74d9af86528727439d92"
+    },
+    "training/diagnostics/step_013000/validation.json": {
+      "bytes": 2976,
+      "sha256": "c2f77dd83202718c2eed8ac18c54ffb54d2fe7f34628182414e93c71326e2e17"
+    },
+    "training/diagnostics/step_013500/allmask.json": {
+      "bytes": 795,
+      "sha256": "f9553cee72af43fafe572661d6b1a48b2dc17da189a55d415eb272ac81a446c7"
+    },
+    "training/diagnostics/step_013500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "8ed3a2ff7e356af71f65f45d574435108a848a30bbc4a3a6ecc733c440b8046e"
+    },
+    "training/diagnostics/step_013500/allmask_W48.npz": {
+      "bytes": 507,
+      "sha256": "02a36b9e9db11b5ccdfae8f25c116ba884dbad73da3f3af955d427239395f008"
+    },
+    "training/diagnostics/step_013500/allmask_W64.npz": {
+      "bytes": 518,
+      "sha256": "9b101ef23408394eefd50499f03ad9bb4187d1fc536e024e157cf5bd7c68e12d"
+    },
+    "training/diagnostics/step_013500/validation.json": {
+      "bytes": 2967,
+      "sha256": "040ed6ac9e6a5d4ba9a5f65515cb417e7bf9ce490719d59c713901450150d84b"
+    },
+    "training/diagnostics/step_014000/allmask.json": {
+      "bytes": 807,
+      "sha256": "9a8b89a312d1cee7cffc6134e0e5b83596235e5ef6e946c817d431c3d7124088"
+    },
+    "training/diagnostics/step_014000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "39d29037205c9efc4664b586b8e137a499599898a44b92868735b89ee47c135c"
+    },
+    "training/diagnostics/step_014000/allmask_W48.npz": {
+      "bytes": 509,
+      "sha256": "e76f84ac8d7fdef6313476aa783dd03525b76d276b280cc1f74a0bed2b8ad51d"
+    },
+    "training/diagnostics/step_014000/allmask_W64.npz": {
+      "bytes": 519,
+      "sha256": "9fef50cd5f25b4639b5b7299d380357b88d51d7aa0e4aab37db9be5fbe3df35c"
+    },
+    "training/diagnostics/step_014000/validation.json": {
+      "bytes": 2970,
+      "sha256": "24bd870a66f5b328ff566bb8e2f7bd115120ff57ddaf95e515488b9f901786ee"
+    },
+    "training/diagnostics/step_014500/allmask.json": {
+      "bytes": 800,
+      "sha256": "efc6afa204492d71a97c194d328163d39f4c8a1a72d22345ace34553f9290032"
+    },
+    "training/diagnostics/step_014500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "b2164ea740cf9901950e11ed47c5e19b16618b3fed7a4c2392e4c219f35b14f7"
+    },
+    "training/diagnostics/step_014500/allmask_W48.npz": {
+      "bytes": 509,
+      "sha256": "993bc36e9e15c63784f9e2a23b6e740dab9fda43d03fbc292797cbb0347d9c92"
+    },
+    "training/diagnostics/step_014500/allmask_W64.npz": {
+      "bytes": 519,
+      "sha256": "36a49d89dbebd190783874e3f6bde622daddf881176a2c1996e0b865b81d93e8"
+    },
+    "training/diagnostics/step_014500/validation.json": {
+      "bytes": 2973,
+      "sha256": "6c40678fa4cf45be853a01350171ac19ee612d1ecfd65e4f05858bfd136af0f7"
+    },
+    "training/diagnostics/step_015000/allmask.json": {
+      "bytes": 795,
+      "sha256": "09e55686b93504d65edeae97ae654816fe1ff4a2ac85f8390e991a72e9d47831"
+    },
+    "training/diagnostics/step_015000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "96850a55f4acf82e9e3139b6cb9eb5ef7b7e88cefe6bc2b34b83022a34db4489"
+    },
+    "training/diagnostics/step_015000/allmask_W48.npz": {
+      "bytes": 507,
+      "sha256": "8fa3498061699333311c814b6d85523c8895b049464b75bd3d73c788aa28d9d1"
+    },
+    "training/diagnostics/step_015000/allmask_W64.npz": {
+      "bytes": 517,
+      "sha256": "2639a9518eac4c98b34932596907a83ba07ede15285d38e1b1c9f35c99545c6c"
+    },
+    "training/diagnostics/step_015000/validation.json": {
+      "bytes": 2963,
+      "sha256": "934a5a3e1a83790e192742948de47101c24d43e89385a43a7ebfc807d2a9ffad"
+    },
+    "training/diagnostics/step_015500/allmask.json": {
+      "bytes": 801,
+      "sha256": "4310a75c32023a7988b5f0c86f61e648a94865397bdf4c6bf375dcebbab6e3aa"
+    },
+    "training/diagnostics/step_015500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "367fb2ef3c8d7405299503dc0b7f6544f5d98ac8819d05feb7b5a2c55d8571c9"
+    },
+    "training/diagnostics/step_015500/allmask_W48.npz": {
+      "bytes": 507,
+      "sha256": "a547679829ee22a4bba91675ef7be8d4ce04cab25e5d53c84992270f5343d498"
+    },
+    "training/diagnostics/step_015500/allmask_W64.npz": {
+      "bytes": 517,
+      "sha256": "9f32c873b6d614493ecbf611b7dd5af332e032af4f481f3634cbf591994e3ef8"
+    },
+    "training/diagnostics/step_015500/validation.json": {
+      "bytes": 2971,
+      "sha256": "7cb5da62ce7b6db7376d8c2c1b7322acc1aa2c16f703cfa327520912ae687670"
+    },
+    "training/diagnostics/step_016000/allmask.json": {
+      "bytes": 810,
+      "sha256": "b70254259312f83b05a7e4c0b1df32842ea1ad80951c1b66611e0f8bafbe6d8d"
+    },
+    "training/diagnostics/step_016000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "73fb7fc562853de2a4894561ac64797f2d9ddfd70f43f73a39c4f4d2b3b223cc"
+    },
+    "training/diagnostics/step_016000/allmask_W48.npz": {
+      "bytes": 509,
+      "sha256": "fc7c2e2eb3a640cbf97254b12b32b4d82bf6a2a5dc3bd3b0eb2f95c55e2598e6"
+    },
+    "training/diagnostics/step_016000/allmask_W64.npz": {
+      "bytes": 519,
+      "sha256": "03fba6c73b9ff98542c6c94e14315740e293731ab088fd37c1e94f9021cd9128"
+    },
+    "training/diagnostics/step_016000/validation.json": {
+      "bytes": 2971,
+      "sha256": "8be22c7fd51e6acadc7c6f869215c438806f406ef0c6762ea1850979817f17ed"
+    },
+    "training/diagnostics/step_016500/allmask.json": {
+      "bytes": 801,
+      "sha256": "be09b5572fb1780b394ff04f64a129bf824eae763a5e48f88111173d477abd2c"
+    },
+    "training/diagnostics/step_016500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "4f54be64e492950094711f9eb1a9295cabfe20fcb7134bdd47fb033d04227cca"
+    },
+    "training/diagnostics/step_016500/allmask_W48.npz": {
+      "bytes": 506,
+      "sha256": "86f05abbbb0f21f99ab7b7c2e9274432b33c42b1e51b9ef73abd6baaaca660a1"
+    },
+    "training/diagnostics/step_016500/allmask_W64.npz": {
+      "bytes": 517,
+      "sha256": "25cd47ea32c8bf0fdba92661489a4bc23528b82c34ea80726009bc0fe89837f4"
+    },
+    "training/diagnostics/step_016500/validation.json": {
+      "bytes": 2972,
+      "sha256": "1cb2b3f9145d439102dce73190b6d3b3c93a4507cbbe2aad8bc1399180b5934b"
+    },
+    "training/diagnostics/step_017000/allmask.json": {
+      "bytes": 807,
+      "sha256": "39975ccd094cfb9bc8ffcf5739ae44cd3208a2880b213897dd1feaab99a219fc"
+    },
+    "training/diagnostics/step_017000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "ca1e81e73cba2bc5bf43a6c5ebbea457bae926c237eb80c577cc443cb3217010"
+    },
+    "training/diagnostics/step_017000/allmask_W48.npz": {
+      "bytes": 510,
+      "sha256": "15a8fe5f3226bca7945318a5b40de82bcc11ace35c88d2a24790056dca23b623"
+    },
+    "training/diagnostics/step_017000/allmask_W64.npz": {
+      "bytes": 520,
+      "sha256": "9e446ece1b14446b8979f150406fd6ce6a598f6eb5f5b07f32a88ea9a7e6593d"
+    },
+    "training/diagnostics/step_017000/validation.json": {
+      "bytes": 2977,
+      "sha256": "eff19d053e870442f34215ae835dad49d8e5e12066e903b6347cda26cce874e5"
+    },
+    "training/diagnostics/step_017500/allmask.json": {
+      "bytes": 801,
+      "sha256": "2f599da68038468cdac9447ff5f1badbc57e62ab616d72d47cadc12a1d5074d8"
+    },
+    "training/diagnostics/step_017500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "a28fc23941c1cf38c0cfd10bfadad8d8c1b31dad7693a2bd00209ab3de935159"
+    },
+    "training/diagnostics/step_017500/allmask_W48.npz": {
+      "bytes": 509,
+      "sha256": "9a74b32f973ab1eb3daebb2751539b644ffc9a9772b237fc54c6a66d284af3d2"
+    },
+    "training/diagnostics/step_017500/allmask_W64.npz": {
+      "bytes": 519,
+      "sha256": "faff4fe626a3925657c40576b805a3adae2ffd376ee5c8da462a99a3f6a9ebdb"
+    },
+    "training/diagnostics/step_017500/validation.json": {
+      "bytes": 2968,
+      "sha256": "c0d3aa7bbb8eedbf851192201bbb8203044e3cd06ee7d5ef24efd0e2468fd65b"
+    },
+    "training/diagnostics/step_018000/allmask.json": {
+      "bytes": 813,
+      "sha256": "01ca271d02bd310a3060297ca66a511c606d3b0fb39bd08251b1bd5c332a726b"
+    },
+    "training/diagnostics/step_018000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "ff35d7e1b38ba0d55f3f284baa19450504b9b07620c415d10a5c792895d7d9cd"
+    },
+    "training/diagnostics/step_018000/allmask_W48.npz": {
+      "bytes": 512,
+      "sha256": "8b906fb4fd4f4b683a78515d1a21d312f443f9b6131f28af04cf18cb1dc1b1a6"
+    },
+    "training/diagnostics/step_018000/allmask_W64.npz": {
+      "bytes": 521,
+      "sha256": "d4f4ddae328f0a56b0b5499e5a843432dd3e840ff264377e929666795ba9333a"
+    },
+    "training/diagnostics/step_018000/validation.json": {
+      "bytes": 2968,
+      "sha256": "7f0669fbc3b88db0d554aa90b54e8337b5671fb42fa61fc77fd3f901cf109182"
+    },
+    "training/diagnostics/step_018500/allmask.json": {
+      "bytes": 807,
+      "sha256": "66aae0c520b3b89898d32171d1486652fb6f80021883501482752f0240d35b51"
+    },
+    "training/diagnostics/step_018500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "6d5e557d54bcc238378b19015ccea47de24e125389ba161d42e7aad6cd18c30c"
+    },
+    "training/diagnostics/step_018500/allmask_W48.npz": {
+      "bytes": 507,
+      "sha256": "c9e7ab572998f64114a05175fc385918241902cd727d0097b1709f9934bfc70f"
+    },
+    "training/diagnostics/step_018500/allmask_W64.npz": {
+      "bytes": 517,
+      "sha256": "29a0e1ec8780682ef294421b92dec782819a1a4aa7ca4dae642c15c416e3cd3e"
+    },
+    "training/diagnostics/step_018500/validation.json": {
+      "bytes": 2975,
+      "sha256": "a047d9f2042780e3f1f107cdbeb3dc835e419e567392c64ec96bc87c39805f53"
+    },
+    "training/diagnostics/step_019000/allmask.json": {
+      "bytes": 801,
+      "sha256": "3c578aedd5f964784be903f14315fcc4fd5ecd762b22e9a97e6c46a3270a3957"
+    },
+    "training/diagnostics/step_019000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "d536266381a837bf68538435c3a774942df6014334bc8d3f56b7e30ca228961f"
+    },
+    "training/diagnostics/step_019000/allmask_W48.npz": {
+      "bytes": 507,
+      "sha256": "deb12ae5a56cfd59df11e6e76f0806c9fd0a413f0479cd9035258fc1c931f283"
+    },
+    "training/diagnostics/step_019000/allmask_W64.npz": {
+      "bytes": 517,
+      "sha256": "8aad55d3ded0ec31d5b683e92fbbbccefebe7e7e8fbfc5d301ae3b34df27b255"
+    },
+    "training/diagnostics/step_019000/validation.json": {
+      "bytes": 2972,
+      "sha256": "b1a878712e19d02b549f210ff135117e6a735e9962987ce1898bfff63d4c6c77"
+    },
+    "training/diagnostics/step_019500/allmask.json": {
+      "bytes": 807,
+      "sha256": "97dd959f38b039f9a84efc02b21cbcc834ebf7152d31eed3b6fbe1856ad5aee2"
+    },
+    "training/diagnostics/step_019500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "eb5e65698911e79a2308fabed6958cd34261ccccc7026d4cee01aa9f45f8a448"
+    },
+    "training/diagnostics/step_019500/allmask_W48.npz": {
+      "bytes": 510,
+      "sha256": "777545fb0dab152a7dc20200ad99b091c6942709d955799e2c9090dd34d2de2e"
+    },
+    "training/diagnostics/step_019500/allmask_W64.npz": {
+      "bytes": 520,
+      "sha256": "e22118ff9978792b8e0a2dd3bca17f4181683e9ec160504a641a52fb0e821a3c"
+    },
+    "training/diagnostics/step_019500/validation.json": {
+      "bytes": 2967,
+      "sha256": "2e37f68846494e642394dc507a144075103d18a9d2977b40328dbf22b1b89f95"
+    },
+    "training/diagnostics/step_020000/allmask.json": {
+      "bytes": 816,
+      "sha256": "1cd68f28f4d0c5298456ed75f2fadb83efa21e060669d7303508b4db6c790c70"
+    },
+    "training/diagnostics/step_020000/allmask_W32.npz": {
+      "bytes": 479,
+      "sha256": "50d2d32fae409d5bfc7596acf5f83958f300dacb85028c51c11571ddaf36dd7f"
+    },
+    "training/diagnostics/step_020000/allmask_W48.npz": {
+      "bytes": 503,
+      "sha256": "346a89bb8f3ea9fa853eca117cfef8b3fa757d14cc6fd233e3e83744782b778d"
+    },
+    "training/diagnostics/step_020000/allmask_W64.npz": {
+      "bytes": 514,
+      "sha256": "7193a1b8e7a4b51c8a856c00d8894c62970c50a6999f283b47cfb69c9edb986b"
+    },
+    "training/diagnostics/step_020000/single_response.json": {
+      "bytes": 1752,
+      "sha256": "0c9ca7e40e0ef38231ca0a707d3ee6b4901d3884a9734a987aeb5d22ac0e4cb1"
+    },
+    "training/diagnostics/step_020000/single_response_W32.npz": {
+      "bytes": 10073,
+      "sha256": "caa829b9e84da9b6005e9ba6522bda31415d103939c209fcf3f5a3aa1619382f"
+    },
+    "training/diagnostics/step_020000/single_response_W48.npz": {
+      "bytes": 15529,
+      "sha256": "2aa51300a0757ee129bdbe70a9617a319bda29d5ab1a698b914bdae6d01fe1c3"
+    },
+    "training/diagnostics/step_020000/single_response_W64.npz": {
+      "bytes": 33893,
+      "sha256": "2f244b061ba10def1879eb7da4a4804ce08eb6b402de5a419b6545cd41e75a06"
+    },
+    "training/diagnostics/step_020000/validation.json": {
+      "bytes": 2966,
+      "sha256": "84df62f51db7d7aec85f5fe9042d4e6943a635219cd4e50f2a947624cf851488"
+    },
+    "training/diagnostics/step_020500/allmask.json": {
+      "bytes": 810,
+      "sha256": "4ca9ed1702e39871f2156208c5cc5f0054f0623f02452f23f9c04b80d4e5d017"
+    },
+    "training/diagnostics/step_020500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "44655f1e63f9336532fa1da013df42460d20ba1b59d743754c5150e0eaa7e7cd"
+    },
+    "training/diagnostics/step_020500/allmask_W48.npz": {
+      "bytes": 509,
+      "sha256": "7d1cfc9df2d4b4683a60a8fedc02bbe301b9c59a8c2b4cd636ab229f0bb825dd"
+    },
+    "training/diagnostics/step_020500/allmask_W64.npz": {
+      "bytes": 518,
+      "sha256": "3c9fb4ad651307409a701851f58587477da2d363e17d1e249133dbdd89cab106"
+    },
+    "training/diagnostics/step_020500/validation.json": {
+      "bytes": 2972,
+      "sha256": "49127bb5c2fb7f37f4a69fd3b78c0c2e0eff1788bb4b4bd4a486da4c7eef202e"
+    },
+    "training/diagnostics/step_021000/allmask.json": {
+      "bytes": 810,
+      "sha256": "7c3ca7d2922da3a408a6603a3ce147b5d230a83f38b97a4be712cfab02c4eecc"
+    },
+    "training/diagnostics/step_021000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "fece520bfd67cb2039c190bf983e077534bb1c091cf6ad0f9ffe33d8c7d38c2d"
+    },
+    "training/diagnostics/step_021000/allmask_W48.npz": {
+      "bytes": 510,
+      "sha256": "cbdc95f10821217925b74af5b7bafa58c30e7daceb714a6ba238c1aabee8e2d4"
+    },
+    "training/diagnostics/step_021000/allmask_W64.npz": {
+      "bytes": 520,
+      "sha256": "22c710c654674137b3402d61140f18ce4980500eadce5d428057e1e5e0100a83"
+    },
+    "training/diagnostics/step_021000/validation.json": {
+      "bytes": 2961,
+      "sha256": "494b6db699873e35cb2f9326d31922a21bc9a97bf6002565131fc717b978e11e"
+    },
+    "training/diagnostics/step_021500/allmask.json": {
+      "bytes": 807,
+      "sha256": "b7fc21f7e9509cd72475e56e111fd070a57ee6cf5e4155ee204039ace58c38bb"
+    },
+    "training/diagnostics/step_021500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "0b4267fa9baa45ce60dce6f41508307f734ef73100d5d98585d41638cb2b2470"
+    },
+    "training/diagnostics/step_021500/allmask_W48.npz": {
+      "bytes": 509,
+      "sha256": "6a88f43e61b33e9d7032a52e1da1a2839bdfda5491b2f7b6f8b646c944140f0e"
+    },
+    "training/diagnostics/step_021500/allmask_W64.npz": {
+      "bytes": 519,
+      "sha256": "084cb31b4ab57aa570a8cbc7a42b831c344cb6abb05ca48b1608126ee760369c"
+    },
+    "training/diagnostics/step_021500/validation.json": {
+      "bytes": 2974,
+      "sha256": "61069a869cb866f2da8958926eb45ae7aca4c334d518fe3acde524df74b209af"
+    },
+    "training/diagnostics/step_022000/allmask.json": {
+      "bytes": 825,
+      "sha256": "5352fddf1f81435578df78ec5a01a633c32f022bc2a96ffc1836de10cc5e8942"
+    },
+    "training/diagnostics/step_022000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "75b9f0936aa2412b05b7c54ebd5f96a90de725cc7f5cdbb29f64a8429dba6237"
+    },
+    "training/diagnostics/step_022000/allmask_W48.npz": {
+      "bytes": 507,
+      "sha256": "0638d6c465a1a93f8d896e20e87d2b0387c5c881bfdc892d43a89bdb627ed396"
+    },
+    "training/diagnostics/step_022000/allmask_W64.npz": {
+      "bytes": 517,
+      "sha256": "753d5961741bf9611589b7592a9a9f0ced909fd059115b383e3e8b5979d510e2"
+    },
+    "training/diagnostics/step_022000/validation.json": {
+      "bytes": 2967,
+      "sha256": "2a38b5ba79c3bd0f9f3f65459a667527fc4cfe9bd2bc4111ea6e40a710d66f52"
+    },
+    "training/diagnostics/step_022500/allmask.json": {
+      "bytes": 813,
+      "sha256": "8fe761e2a6618f7fa9611d36f6de1db39895b78bf96f660c9e58d0009912baa1"
+    },
+    "training/diagnostics/step_022500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "c8305098d189cb0baa5e06f49f02f72ebd58039ccc54a55b2e5c0473f4a51483"
+    },
+    "training/diagnostics/step_022500/allmask_W48.npz": {
+      "bytes": 510,
+      "sha256": "d655e1a358870ae235cd0c435106d66ea3286613e7f7ff1f1d3941e17ce5d0c4"
+    },
+    "training/diagnostics/step_022500/allmask_W64.npz": {
+      "bytes": 520,
+      "sha256": "922e40000be14d8b460acfad0a33b3a8be8c8aa7b1af33d9e7dece49567025d8"
+    },
+    "training/diagnostics/step_022500/validation.json": {
+      "bytes": 2973,
+      "sha256": "235e4067b9029f42c099c5be21d616a5500e978d48bee32988236cda2367c8a8"
+    },
+    "training/diagnostics/step_023000/allmask.json": {
+      "bytes": 804,
+      "sha256": "e720330f577146c87935cf83ec205af7abd2fd0c5893cb753bd960b225bdd8e2"
+    },
+    "training/diagnostics/step_023000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "125ba97b261620efa7ebd2abfffbe6520afbb8384c632f3fca7dae14c34838ae"
+    },
+    "training/diagnostics/step_023000/allmask_W48.npz": {
+      "bytes": 509,
+      "sha256": "0f69c58dda3490f54242b17df74235c0b9760aaf40afd1314225c3a55327a424"
+    },
+    "training/diagnostics/step_023000/allmask_W64.npz": {
+      "bytes": 518,
+      "sha256": "d4591161be1f754804981068bc999875ab4f065f609b984bd016a4797c7edc54"
+    },
+    "training/diagnostics/step_023000/validation.json": {
+      "bytes": 2969,
+      "sha256": "9993678d72ca98b4b01671bd31e2c770cf5bd7b6339bb865c050d8786b5099fc"
+    },
+    "training/diagnostics/step_023500/allmask.json": {
+      "bytes": 813,
+      "sha256": "2328bf623573e69ae1349c4a8e579d683a8e624b80bd3f1268d3ba8b6a8ad40d"
+    },
+    "training/diagnostics/step_023500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "e8de66af50b59eade61c01991bd62b2c19e70ad78a1cb501aeb0a879ac317691"
+    },
+    "training/diagnostics/step_023500/allmask_W48.npz": {
+      "bytes": 507,
+      "sha256": "163455d356eec7e6ee41ae96ce13865cb7d62ea2a4fb94ea368fe618d6e4da1e"
+    },
+    "training/diagnostics/step_023500/allmask_W64.npz": {
+      "bytes": 516,
+      "sha256": "083f559763986f1d6341add0ab6abd52eaa114feafa565be7bd4d55527b6d15d"
+    },
+    "training/diagnostics/step_023500/validation.json": {
+      "bytes": 2974,
+      "sha256": "57f4b792642bf85191fa4f7ee7353783906d40aa88bb7ae55f5975dd627f5bd2"
+    },
+    "training/diagnostics/step_024000/allmask.json": {
+      "bytes": 819,
+      "sha256": "0feed5ab3d129e1eea3063a60cf5657b653ae6eeea6dbab7b9ce46d835f46dc4"
+    },
+    "training/diagnostics/step_024000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "5660f4d84937f5333548d4abf14a57d3f215163edd4e456821825a520f1e2d3d"
+    },
+    "training/diagnostics/step_024000/allmask_W48.npz": {
+      "bytes": 506,
+      "sha256": "74e0c38627ad1d4208e52c9ebc0196f64d51438ef4c2e7d5608db556c6e36c9b"
+    },
+    "training/diagnostics/step_024000/allmask_W64.npz": {
+      "bytes": 516,
+      "sha256": "c7ca195404b236b8183c81a3fb62494d828e7f9b5d799531a3c2c3530acf803a"
+    },
+    "training/diagnostics/step_024000/validation.json": {
+      "bytes": 2972,
+      "sha256": "31b1c77449f2f0faef6f7ab94c5253d2cf553d2d28af112b8b3c741a264c0e3b"
+    },
+    "training/diagnostics/step_024500/allmask.json": {
+      "bytes": 804,
+      "sha256": "8bc8982640baacac257ac6f74257afdbc54b29c1690bd2c4d52db8d5c8dd51c7"
+    },
+    "training/diagnostics/step_024500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "1b151c9d8a3bf97955115cb6248d428b6b93b34e22b4e49c2702f3c9c276b0d5"
+    },
+    "training/diagnostics/step_024500/allmask_W48.npz": {
+      "bytes": 508,
+      "sha256": "9d5be9ab11e43e8205443b451a35ae254e317dd954bd6baa62955bb06168bf75"
+    },
+    "training/diagnostics/step_024500/allmask_W64.npz": {
+      "bytes": 519,
+      "sha256": "0fc85921a4fd42e854ba1efd82fd061f8b57d2a135882a79c5b971765444df11"
+    },
+    "training/diagnostics/step_024500/validation.json": {
+      "bytes": 2972,
+      "sha256": "d0a2e6a507eefb7dd4c90260e5903ba2732d52a8c9f3bea9127923e20d367153"
+    },
+    "training/diagnostics/step_025000/allmask.json": {
+      "bytes": 816,
+      "sha256": "1291a66adb294068ed6152a8e070524d0c70584363af6917f065aad362424878"
+    },
+    "training/diagnostics/step_025000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "a2660e219616dca761d32db778375e7346dd2ec0a685b54ccccdb92ff5f77ebf"
+    },
+    "training/diagnostics/step_025000/allmask_W48.npz": {
+      "bytes": 511,
+      "sha256": "efc8112e507dfa64512a065c940a2701ce31ec02c9d71e0503b00ee6ed249b48"
+    },
+    "training/diagnostics/step_025000/allmask_W64.npz": {
+      "bytes": 521,
+      "sha256": "c4d1b81b5c7a5c0b823de5804ef6b50050d3e8930f4a59613c9ec8ce31f099ab"
+    },
+    "training/diagnostics/step_025000/validation.json": {
+      "bytes": 2969,
+      "sha256": "d1204316e00a77f27fa5625c6db3ec2a294f6e83d053a53a51d8ac4ad7174ac3"
+    },
+    "training/diagnostics/step_025500/allmask.json": {
+      "bytes": 812,
+      "sha256": "f001ef579c0c63041f168c3c2a03d8bc8982c0deeb8f269502dc5471816c64f1"
+    },
+    "training/diagnostics/step_025500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "0e2c18deba31c89b832ce59b0526a912693a46ee8ece5c6f13be50d7bcd7d3ca"
+    },
+    "training/diagnostics/step_025500/allmask_W48.npz": {
+      "bytes": 509,
+      "sha256": "c7dd57b7d2b772eb20734db7fa5e44192b3c0b220c18d66b59049ade673379de"
+    },
+    "training/diagnostics/step_025500/allmask_W64.npz": {
+      "bytes": 519,
+      "sha256": "9eab544dbc8a6131ed021cde9967fe3228435a934cee4668ace4b4cdba31dd35"
+    },
+    "training/diagnostics/step_025500/validation.json": {
+      "bytes": 2969,
+      "sha256": "061221c752c566b0b3373362341d8de8ac21f4895ed00bf68ffeacdc17dbccc7"
+    },
+    "training/diagnostics/step_026000/allmask.json": {
+      "bytes": 819,
+      "sha256": "91131ed606c715d7ef89a4b7f1bc4d7ab617aacc4c697c05d850988cf0caa02d"
+    },
+    "training/diagnostics/step_026000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "ad54bb00efd37fd75bba66e5e97295b7a0d4eef8ddeed84e2c520b48be9a00f9"
+    },
+    "training/diagnostics/step_026000/allmask_W48.npz": {
+      "bytes": 509,
+      "sha256": "26b56b3b92860ced44fc551ea1f1b84db91088495f173b364056d153d6e8aa7f"
+    },
+    "training/diagnostics/step_026000/allmask_W64.npz": {
+      "bytes": 519,
+      "sha256": "c1b61f7ceff15e23771ced2b963f23c6109f9da8e6efe61e12d19c5c43f41ed1"
+    },
+    "training/diagnostics/step_026000/validation.json": {
+      "bytes": 2966,
+      "sha256": "5939398adce9328c0d61559bcd97b14e719fca6a7c81dacd008f9c094126c959"
+    },
+    "training/diagnostics/step_026500/allmask.json": {
+      "bytes": 813,
+      "sha256": "36613f684b485628caa56ac4740665a6923b86eaf9253bbb81ef3957824d426e"
+    },
+    "training/diagnostics/step_026500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "12e5a720eda6dd0e1f87cab9fbfe00d8a35611b4f9ebb4dd57a5ceae66dab11a"
+    },
+    "training/diagnostics/step_026500/allmask_W48.npz": {
+      "bytes": 509,
+      "sha256": "414d1ff8afa279fb49efaf6c06ad38336e71a2d346f79431c3d792ac28dfdf74"
+    },
+    "training/diagnostics/step_026500/allmask_W64.npz": {
+      "bytes": 519,
+      "sha256": "db40fac1cb75d5fd61ecc5de396b941350883857f423effe4ea5ba134c636c1d"
+    },
+    "training/diagnostics/step_026500/validation.json": {
+      "bytes": 2964,
+      "sha256": "61019290bbe4b49e73e40fd9b62f0f265019f4c85875503ebe74bf8ee6863874"
+    },
+    "training/diagnostics/step_027000/allmask.json": {
+      "bytes": 807,
+      "sha256": "7bfcee03b951979cfb260e7f6a53351545d16336aaa57435efbe3500fa7cf1fe"
+    },
+    "training/diagnostics/step_027000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "f7e7345273dc6d856767beee7866a30fc1fd6c1fb8da03b12008813d71493a4c"
+    },
+    "training/diagnostics/step_027000/allmask_W48.npz": {
+      "bytes": 509,
+      "sha256": "1127d328e501cc5dd2593a76534ae38902c9081bac0fdeb414b3fcef7df6b005"
+    },
+    "training/diagnostics/step_027000/allmask_W64.npz": {
+      "bytes": 520,
+      "sha256": "9a0628fb0c0f9349e05b18df7b450ac084fd6000927d5aa6a4fa0bead04e9558"
+    },
+    "training/diagnostics/step_027000/validation.json": {
+      "bytes": 2972,
+      "sha256": "ed40981777a3447d7c2b1bff4b763f74bf1009628955a9fb5acae10e73569dd5"
+    },
+    "training/diagnostics/step_027500/allmask.json": {
+      "bytes": 813,
+      "sha256": "aca48dae4f61ab0e428b472a4d044b00b01089733c4b8ff3dbd9059f1e10b91c"
+    },
+    "training/diagnostics/step_027500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "0969cfeea1642952432aba91804d8c9c010f0a8fe2d2b215cfc1732c84a0be84"
+    },
+    "training/diagnostics/step_027500/allmask_W48.npz": {
+      "bytes": 507,
+      "sha256": "7a1bb75effccd36f5dc44e050a2d5a80b8ae801bad405957bfc9f44e4ac4d4f2"
+    },
+    "training/diagnostics/step_027500/allmask_W64.npz": {
+      "bytes": 518,
+      "sha256": "56d6eac82348dc2383e68d26808619656c777226cd69d9cef7fddfe66350846e"
+    },
+    "training/diagnostics/step_027500/validation.json": {
+      "bytes": 2970,
+      "sha256": "952019341a650d22410eff41bad1229b2b21cb7266f2d23c674515ca896d35b1"
+    },
+    "training/diagnostics/step_028000/allmask.json": {
+      "bytes": 810,
+      "sha256": "22c87d280808d07ea5145aff0bc3a3e8c55415c7e398369c2dffc44959351412"
+    },
+    "training/diagnostics/step_028000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "1435371078c8ddbc84e10d54f13b4c9ebc2c2b1d6c17c8e090a1dd70d2ad8009"
+    },
+    "training/diagnostics/step_028000/allmask_W48.npz": {
+      "bytes": 508,
+      "sha256": "28e26c929820be95a0510eb652c7099fd93a25280cde708752385487f8f24182"
+    },
+    "training/diagnostics/step_028000/allmask_W64.npz": {
+      "bytes": 518,
+      "sha256": "725cee2b8031397dcfa02b0cb56227a205f1ea5d9754d1c234931e215fe1da23"
+    },
+    "training/diagnostics/step_028000/validation.json": {
+      "bytes": 2970,
+      "sha256": "7dd16e74b9342713582a362a8bac634f831cd88f1506dbdcd6e996718e025672"
+    },
+    "training/diagnostics/step_028500/allmask.json": {
+      "bytes": 807,
+      "sha256": "ad1a6fe2d25792dc2d41ab4bf92a08666d822d5963f4b9f6a619d89234d3ec75"
+    },
+    "training/diagnostics/step_028500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "63efde2ab2dc8308ff859650cae280855c8af6e33ee7d07f74081deb8a3d2edd"
+    },
+    "training/diagnostics/step_028500/allmask_W48.npz": {
+      "bytes": 508,
+      "sha256": "a89487d2a808070dfac657ede856a0f2a43ac0fcfd61b732eeadff0a7b935311"
+    },
+    "training/diagnostics/step_028500/allmask_W64.npz": {
+      "bytes": 518,
+      "sha256": "fa8bae286c8c6f601916f684057258bef4a367627ac30ecb86d844d2f481bf17"
+    },
+    "training/diagnostics/step_028500/validation.json": {
+      "bytes": 2971,
+      "sha256": "212d6e8dc07272ddac382dc0753f1c43a9ace4bfc2218cc12f8f6ad7ef451163"
+    },
+    "training/diagnostics/step_029000/allmask.json": {
+      "bytes": 801,
+      "sha256": "fd0a41e7ce02335c65acef0411394eda25d463b46e1c6f0c1efd7074f34c3d6e"
+    },
+    "training/diagnostics/step_029000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "3d6651831749fbe1f848f3bf1f1c9e36e3689a22c527853c8d594324a66c3a47"
+    },
+    "training/diagnostics/step_029000/allmask_W48.npz": {
+      "bytes": 509,
+      "sha256": "3a42ec7b83fbef146d4f748f2af7e486228212225950ec2403984314c4595c9f"
+    },
+    "training/diagnostics/step_029000/allmask_W64.npz": {
+      "bytes": 519,
+      "sha256": "603bbc8f9181d04238f494c75b1fd4827f468fa2fb8d5b0b6a384849e10afed4"
+    },
+    "training/diagnostics/step_029000/validation.json": {
+      "bytes": 2981,
+      "sha256": "6f5068e4ef31ea6c950b9430727c27b473d090c9b496a3b079a4da22bfbe053f"
+    },
+    "training/diagnostics/step_029500/allmask.json": {
+      "bytes": 813,
+      "sha256": "b31b8a9ef32d938c77c9ce4e009ca833cc2920784f4f22f3b74b6bb681a49880"
+    },
+    "training/diagnostics/step_029500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "1ed82e23b8d60683e83e353dd461a490967828fc839a6f86939b15044fd203d6"
+    },
+    "training/diagnostics/step_029500/allmask_W48.npz": {
+      "bytes": 511,
+      "sha256": "143ab8628da8e564a7a0e5daa2223964673fcb265fb055f5e2730bac955941e5"
+    },
+    "training/diagnostics/step_029500/allmask_W64.npz": {
+      "bytes": 522,
+      "sha256": "0da819a50f708e6cd97c3713f41d73114b05037582dc8d03c7b4ff7e84d010a8"
+    },
+    "training/diagnostics/step_029500/validation.json": {
+      "bytes": 2970,
+      "sha256": "3eb147b5ba0f2a7ed81020506b95f3d85864bd2dec188ff4c91b333cc55779f0"
+    },
+    "training/diagnostics/step_030000/allmask.json": {
+      "bytes": 816,
+      "sha256": "2c91ea9124e8bb8a0625384a2dfbb9e076cae75d5f52e9d190f5f9e037e7c923"
+    },
+    "training/diagnostics/step_030000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "25210ee95b59a6d2081cf326a60d7d0f7e92c03c3e932a51ca231c6419d8dddd"
+    },
+    "training/diagnostics/step_030000/allmask_W48.npz": {
+      "bytes": 509,
+      "sha256": "b86c2de7a0b030e4e21964ae2a9b0e804ce28a97e5754ab0c3bbd1c53963cc3c"
+    },
+    "training/diagnostics/step_030000/allmask_W64.npz": {
+      "bytes": 519,
+      "sha256": "b445f45cf9279ef78e38693e0776816895aa6c1d3667410749e82c04f8b29d42"
+    },
+    "training/diagnostics/step_030000/single_response.json": {
+      "bytes": 1758,
+      "sha256": "69f118849a25de903f4087264b47e45e11e1b732ec7d778f84a8be6d1600c1ca"
+    },
+    "training/diagnostics/step_030000/single_response_W32.npz": {
+      "bytes": 9854,
+      "sha256": "431cc1fc93e8a36b63c10bc670968516bae66c21e28955436d14b72456bb8d90"
+    },
+    "training/diagnostics/step_030000/single_response_W48.npz": {
+      "bytes": 15343,
+      "sha256": "0f4937d0a6e4451fe5b06202a11d8796fffc240b84bf479b72b09c51cdda80b4"
+    },
+    "training/diagnostics/step_030000/single_response_W64.npz": {
+      "bytes": 27050,
+      "sha256": "8479fee88046526b302f2e87cdd1c4522523d0ec82cfaed5972735a90b3fc4ba"
+    },
+    "training/diagnostics/step_030000/validation.json": {
+      "bytes": 2971,
+      "sha256": "391b79cc633501923ab5df95468403c6dbd3b942a6183a287daf98c943a6d096"
+    },
+    "training/diagnostics/step_030500/allmask.json": {
+      "bytes": 804,
+      "sha256": "69406ef218ff3973ba0050d45985b62044c5a6c7eb03d6bdddfc1a1440367bc9"
+    },
+    "training/diagnostics/step_030500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "3214edce9a6d9302260a7172f461c7674c8311f8bed307b9183d9eed7bc7da5d"
+    },
+    "training/diagnostics/step_030500/allmask_W48.npz": {
+      "bytes": 507,
+      "sha256": "df3c1584c1a1dbfb5f94d1f4e300118eb3378faa10393bea9c4ac8f4fae44e81"
+    },
+    "training/diagnostics/step_030500/allmask_W64.npz": {
+      "bytes": 517,
+      "sha256": "0172237f05d7b3ac2121f69f8893468245f192972a0499ce8128b780090805ea"
+    },
+    "training/diagnostics/step_030500/validation.json": {
+      "bytes": 2967,
+      "sha256": "c763cd2119cc2b6eb9d271efa8e5cd909a7c94e8d2dff46fd7af3edfe340ae24"
+    },
+    "training/diagnostics/step_031000/allmask.json": {
+      "bytes": 804,
+      "sha256": "320ed46565277e2ef72c0aa4ff78439f6b106665f7110f7c342c41ce98a0db23"
+    },
+    "training/diagnostics/step_031000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "958ec588f4903a4ef80cbd730ee9be5022eefdfd733f6bb48a1fef7f44917f2a"
+    },
+    "training/diagnostics/step_031000/allmask_W48.npz": {
+      "bytes": 508,
+      "sha256": "f2bd781dec082b389b9401187b0eaf52231ab3aaf4c82260edabfebc41ffa894"
+    },
+    "training/diagnostics/step_031000/allmask_W64.npz": {
+      "bytes": 518,
+      "sha256": "956ff903a4738f1bd7aa7f36cb9f4ca42ee683633b85f16f580eba645afc0884"
+    },
+    "training/diagnostics/step_031000/validation.json": {
+      "bytes": 2971,
+      "sha256": "1bc9d9a8e53a25b94763bf817ad64bb9a630b1b02440807fbb82030bf043466d"
+    },
+    "training/diagnostics/step_031500/allmask.json": {
+      "bytes": 807,
+      "sha256": "59fb3035abb6855e5b2ade6a9a4e2951b3204696e6bb86c64dc4cf0fbc902372"
+    },
+    "training/diagnostics/step_031500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "eb5e65698911e79a2308fabed6958cd34261ccccc7026d4cee01aa9f45f8a448"
+    },
+    "training/diagnostics/step_031500/allmask_W48.npz": {
+      "bytes": 510,
+      "sha256": "777545fb0dab152a7dc20200ad99b091c6942709d955799e2c9090dd34d2de2e"
+    },
+    "training/diagnostics/step_031500/allmask_W64.npz": {
+      "bytes": 520,
+      "sha256": "e22118ff9978792b8e0a2dd3bca17f4181683e9ec160504a641a52fb0e821a3c"
+    },
+    "training/diagnostics/step_031500/validation.json": {
+      "bytes": 2975,
+      "sha256": "aa0af743ef73ff4bd2dcba5193a50f04ec857a1358bbfad00373804b0f0179df"
+    },
+    "training/diagnostics/step_032000/allmask.json": {
+      "bytes": 804,
+      "sha256": "fb9eaf022991787e7f7391540d83884ee4b19ad7af02199def0ea1ee9307f8b3"
+    },
+    "training/diagnostics/step_032000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "125ba97b261620efa7ebd2abfffbe6520afbb8384c632f3fca7dae14c34838ae"
+    },
+    "training/diagnostics/step_032000/allmask_W48.npz": {
+      "bytes": 509,
+      "sha256": "0f69c58dda3490f54242b17df74235c0b9760aaf40afd1314225c3a55327a424"
+    },
+    "training/diagnostics/step_032000/allmask_W64.npz": {
+      "bytes": 518,
+      "sha256": "d4591161be1f754804981068bc999875ab4f065f609b984bd016a4797c7edc54"
+    },
+    "training/diagnostics/step_032000/validation.json": {
+      "bytes": 2969,
+      "sha256": "a197341535cbc9bb2ca08c4295793ced833914011accf18000864da7513fc1b0"
+    },
+    "training/diagnostics/step_032500/allmask.json": {
+      "bytes": 819,
+      "sha256": "76525f97f1e1bd326ec6a70f460b69ebc80edb192403abbdb6f1025c12b86410"
+    },
+    "training/diagnostics/step_032500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "24b0efbbdcf9bac74269ce573353e27248756fb5e23cf1e4aecc3b1ee55e591d"
+    },
+    "training/diagnostics/step_032500/allmask_W48.npz": {
+      "bytes": 509,
+      "sha256": "863cc050df958adf221d8521d983f1034861a0862e4ea504b82a5d231543ee67"
+    },
+    "training/diagnostics/step_032500/allmask_W64.npz": {
+      "bytes": 519,
+      "sha256": "a5ec5fede76b0ad8436172cdcb0b5f5e1fd6be77431583ce84c45d9192b2156d"
+    },
+    "training/diagnostics/step_032500/validation.json": {
+      "bytes": 2970,
+      "sha256": "f87facd7606a59ad53a695c9fc844fc56e3e96f055d1451498caaf7e85a56fef"
+    },
+    "training/diagnostics/step_033000/allmask.json": {
+      "bytes": 815,
+      "sha256": "64f0c1a42d49259b2b615613a8f1d260e2a9b2bc3ba6912d71b075dc4167a4f1"
+    },
+    "training/diagnostics/step_033000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "8acb42ef7d3c1a0fe8bbfd3bd53830a6c3adf02821a2da9f3964b686149b0f96"
+    },
+    "training/diagnostics/step_033000/allmask_W48.npz": {
+      "bytes": 510,
+      "sha256": "8c8fd1524a70319f790f81c78ac2008099def553f63df1a6cb5b87d653f63f1d"
+    },
+    "training/diagnostics/step_033000/allmask_W64.npz": {
+      "bytes": 520,
+      "sha256": "f5be7fdc4dd4238d0094a8f7fa2a24fa8b40f3fc4d0c44b7d9ea2cd97279a42d"
+    },
+    "training/diagnostics/step_033000/validation.json": {
+      "bytes": 2970,
+      "sha256": "33b5d3dbf5e0416bf36d68f6e09b441970659962041fe57f2f42d29e93373249"
+    },
+    "training/diagnostics/step_033500/allmask.json": {
+      "bytes": 816,
+      "sha256": "6e347da18bb22e0d8c989332b6c7f783443e0c07b403bd3cc12928681697d6c0"
+    },
+    "training/diagnostics/step_033500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "dd6e8da94a6daf68d6896fc8a6f34a3fd4e580efc539b1901e512a41564d4b72"
+    },
+    "training/diagnostics/step_033500/allmask_W48.npz": {
+      "bytes": 509,
+      "sha256": "66a7736b7235f1be160d5f8a8c9fb70746865fcf3aa70506c5bfae97e5b32b0c"
+    },
+    "training/diagnostics/step_033500/allmask_W64.npz": {
+      "bytes": 520,
+      "sha256": "7c9d3a75cfb0b66faef38f7ee2fa4e308adc8e6018582677a78a2e02848d2c40"
+    },
+    "training/diagnostics/step_033500/validation.json": {
+      "bytes": 2973,
+      "sha256": "e2588b8a90320859272ed2eeeab0cc5bc1b65e105da6a61494592c5ea5db4c30"
+    },
+    "training/diagnostics/step_034000/allmask.json": {
+      "bytes": 777,
+      "sha256": "e922152f9d0d0e95733cfa050ad60e49dfb54f347e67971d4e53d6de73f76485"
+    },
+    "training/diagnostics/step_034000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "4017b48162d6203a8e7f301eca4d9c8c276d310f2fa6befdfc81e9fa6371b2c2"
+    },
+    "training/diagnostics/step_034000/allmask_W48.npz": {
+      "bytes": 505,
+      "sha256": "484eca5bb1fa1092ec233741d7175fdf266f924ffab5246c5180d1c0f166cf26"
+    },
+    "training/diagnostics/step_034000/allmask_W64.npz": {
+      "bytes": 516,
+      "sha256": "44b464bdb5e0887e3e9e373e9c65e3588d2f8b9ceeae7721ed682318170a6262"
+    },
+    "training/diagnostics/step_034000/validation.json": {
+      "bytes": 2969,
+      "sha256": "98d957a191a9d3d948ea78db8bcac23bd5a806574730da22a860bcd999ca7d66"
+    },
+    "training/diagnostics/step_034500/allmask.json": {
+      "bytes": 807,
+      "sha256": "829173f4c53215bbf3389077b3a272068fe0db3b21f15a436e48322990fcdfe2"
+    },
+    "training/diagnostics/step_034500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "3fb15d8dd856559d885b4d0544740e5fcc941b4404ef4ad1928fec580f7229a0"
+    },
+    "training/diagnostics/step_034500/allmask_W48.npz": {
+      "bytes": 508,
+      "sha256": "084f2dea6a78b8773d4053c2772a2b87a83a7a827b27d5349725efa77b54f688"
+    },
+    "training/diagnostics/step_034500/allmask_W64.npz": {
+      "bytes": 518,
+      "sha256": "8ccaf2d50f3a5518cd1466b11ad66b03b4423077cd5ae61fe0fa7f15df0f1981"
+    },
+    "training/diagnostics/step_034500/validation.json": {
+      "bytes": 2973,
+      "sha256": "d288fc401aa8a9adeb1e265d87a16c0aa924cd0696721f4b784ac5c75c06b5df"
+    },
+    "training/diagnostics/step_035000/allmask.json": {
+      "bytes": 807,
+      "sha256": "9b451707309da7c6086b32345e91beadb37dfdc74bab4b64b115fd993c261fe6"
+    },
+    "training/diagnostics/step_035000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "b122c53af2792451b952350e470c8659174485421b4f8a08ce91f42b01a0e273"
+    },
+    "training/diagnostics/step_035000/allmask_W48.npz": {
+      "bytes": 509,
+      "sha256": "2929426d14aae6f682fb3c5b3029abf8e152469c3ea54339a9c17acd06f09485"
+    },
+    "training/diagnostics/step_035000/allmask_W64.npz": {
+      "bytes": 519,
+      "sha256": "f497f2666200d98551e023f5543964319a32ebc7eb2a646966cd188dc5d1f159"
+    },
+    "training/diagnostics/step_035000/validation.json": {
+      "bytes": 2971,
+      "sha256": "d8912ad7ec33c50f5168d81c03c50a949b31bc202dc2f4f5e0f623e844f80802"
+    },
+    "training/diagnostics/step_035500/allmask.json": {
+      "bytes": 822,
+      "sha256": "44af2e60b3cea01dd947946bacd2b85845262bfa5811cef8a172ea991077f958"
+    },
+    "training/diagnostics/step_035500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "8d5556029cb1e7698fc5119f4737e65bd9b741f084ff51f5f1955e949b4d4c6b"
+    },
+    "training/diagnostics/step_035500/allmask_W48.npz": {
+      "bytes": 510,
+      "sha256": "6793466624deef19a38b5ae417f0d4ab5524090d3300c2bc68b97b943933bb64"
+    },
+    "training/diagnostics/step_035500/allmask_W64.npz": {
+      "bytes": 520,
+      "sha256": "1352db1b77c127c482ea8958b03489049350f39a58a28ebf59979478691d33f1"
+    },
+    "training/diagnostics/step_035500/validation.json": {
+      "bytes": 2972,
+      "sha256": "e6c2aef3fd390c4b88f30b6b300ee3f358b5d3ae04f3ac66728f163d98759b3f"
+    },
+    "training/diagnostics/step_036000/allmask.json": {
+      "bytes": 795,
+      "sha256": "19b7c1eb7770b4fc78379f50410ad7c35341b331b43a48dbd671142c2791a944"
+    },
+    "training/diagnostics/step_036000/allmask_W32.npz": {
+      "bytes": 479,
+      "sha256": "eec0ac8fb6a13922a103042bc95310c8c8be359672781c1183696ce297f20cb9"
+    },
+    "training/diagnostics/step_036000/allmask_W48.npz": {
+      "bytes": 508,
+      "sha256": "ae575d9f38d71365fccddcf0a2d504530e4caa06a35de3f870c1b73b0692e672"
+    },
+    "training/diagnostics/step_036000/allmask_W64.npz": {
+      "bytes": 518,
+      "sha256": "af658889db54d2551f5b2e44abefbddc0599e557ddd013dfe5dfedf88f453e90"
+    },
+    "training/diagnostics/step_036000/validation.json": {
+      "bytes": 2970,
+      "sha256": "39c728fd71d56619e32798fb48379b465441051e48d138b3aad01d9fb631f886"
+    },
+    "training/diagnostics/step_036500/allmask.json": {
+      "bytes": 817,
+      "sha256": "e2b580fc8553ad712d2d8af492aed744f280ed4b8483949692c5cd79d406910c"
+    },
+    "training/diagnostics/step_036500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "ec152dd0f656cc80cb57ec7df2b8f0ee06d8bb4de1ef2d0466e2a035ebe1e900"
+    },
+    "training/diagnostics/step_036500/allmask_W48.npz": {
+      "bytes": 508,
+      "sha256": "8997485a52d9cff4efdc2f024cea8af9e99dcd735955a46950af25dba82c8c76"
+    },
+    "training/diagnostics/step_036500/allmask_W64.npz": {
+      "bytes": 518,
+      "sha256": "6ee9a3725c1c5ae921e5c5a6f526109b1a3d01b689ab14da8d2daf3484398950"
+    },
+    "training/diagnostics/step_036500/validation.json": {
+      "bytes": 2969,
+      "sha256": "d695a184ed9c5a3221bf642314535ac0d4951dab5440dce813bdfb5efd91cde9"
+    },
+    "training/diagnostics/step_037000/allmask.json": {
+      "bytes": 819,
+      "sha256": "b26a85aa32890e65855c75df131afbcfdce16255c4478669baa9a02518a5a966"
+    },
+    "training/diagnostics/step_037000/allmask_W32.npz": {
+      "bytes": 479,
+      "sha256": "ef8f2942f7466a0608ff41ab4c6062a04c703ca6e98b9c8c20a9810725ee3686"
+    },
+    "training/diagnostics/step_037000/allmask_W48.npz": {
+      "bytes": 507,
+      "sha256": "f196d9edfccc58f4d61316d7b63779ccb9e4c5cf5ec27d09fe0af9789d40fbce"
+    },
+    "training/diagnostics/step_037000/allmask_W64.npz": {
+      "bytes": 516,
+      "sha256": "6a1e5ca2c454797dffc4ea5bbf2b01a70a01ae24074d109ebd8755beca53328e"
+    },
+    "training/diagnostics/step_037000/validation.json": {
+      "bytes": 2972,
+      "sha256": "1e98d8d5e6c40dfee27b0f89e04bd571b201640934c7e4975ce90381bd460b32"
+    },
+    "training/diagnostics/step_037500/allmask.json": {
+      "bytes": 825,
+      "sha256": "f04e923bbfcff82d86969225e94ce62d46473b508ba854e65f3fc792ef224070"
+    },
+    "training/diagnostics/step_037500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "682684381eade134a937ce2215d18e7b2be25901fa520f4b0da24fcc7db13856"
+    },
+    "training/diagnostics/step_037500/allmask_W48.npz": {
+      "bytes": 512,
+      "sha256": "480290c5ae52d261496b222a72b9b340c279d5f2d0e3df7556b34db31f939e9f"
+    },
+    "training/diagnostics/step_037500/allmask_W64.npz": {
+      "bytes": 522,
+      "sha256": "ba4171eb38fc3762be9e55b0cd4c07783d5af7d576973e886f709c792864ec4a"
+    },
+    "training/diagnostics/step_037500/validation.json": {
+      "bytes": 2975,
+      "sha256": "bb2db49bc3e22ad72a24607607ebc5bdf729fb2d567a06f8e25f679f989c3ddf"
+    },
+    "training/diagnostics/step_038000/allmask.json": {
+      "bytes": 810,
+      "sha256": "0d87fa5665b3ae7ee405d17925b915216520d49544b81ca6320c9ed1d1ab516d"
+    },
+    "training/diagnostics/step_038000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "de583cd62098e1a28d8fe0a53cbf56c31508447f08f54afb8c418b5140300fa9"
+    },
+    "training/diagnostics/step_038000/allmask_W48.npz": {
+      "bytes": 506,
+      "sha256": "4dfb9894d0f5a26639ea824a74b61e64e353936edb970275798da11a0566a402"
+    },
+    "training/diagnostics/step_038000/allmask_W64.npz": {
+      "bytes": 516,
+      "sha256": "9c029e1e27ae696cbb9e7daead489e31c9687afc8dc446d70357aba99a84d8e8"
+    },
+    "training/diagnostics/step_038000/validation.json": {
+      "bytes": 2971,
+      "sha256": "0e57a89b51a48d6b40c70fe5bd3462b3ff15de421c567625819665827201d0a5"
+    },
+    "training/diagnostics/step_038500/allmask.json": {
+      "bytes": 813,
+      "sha256": "b669466ee617b6fa7d31f5373102fa366fc1b05da973ada78dac60d589785b24"
+    },
+    "training/diagnostics/step_038500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "6162a57a9db8f1677b1e1d223ca30edc0dbdb5e67f55c30ffadf1bb06ad2abf2"
+    },
+    "training/diagnostics/step_038500/allmask_W48.npz": {
+      "bytes": 507,
+      "sha256": "0bd0f13c51d91e8b345cb9f3e97c01cec13323c30fcc0b35cdc69af0b3e85480"
+    },
+    "training/diagnostics/step_038500/allmask_W64.npz": {
+      "bytes": 517,
+      "sha256": "f0cc9f2403d849810dff3c544490d09aab72fb354a5fcbb772fea8bb489652ce"
+    },
+    "training/diagnostics/step_038500/validation.json": {
+      "bytes": 2970,
+      "sha256": "dbedb9e3d1db12fcd7d7f61a587088f81d6b5e4d9a0418a48b5f3428a33663d4"
+    },
+    "training/diagnostics/step_039000/allmask.json": {
+      "bytes": 810,
+      "sha256": "09904deceaacc46f0c938d700219e9c1bd41335429c705e0a30c17bd2171a636"
+    },
+    "training/diagnostics/step_039000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "33d7c0ac81a0cb80ca88a7188233ed589b2176b7e8ad3c624219adc3e1ab5e13"
+    },
+    "training/diagnostics/step_039000/allmask_W48.npz": {
+      "bytes": 510,
+      "sha256": "9e7810fa0a71aeb1e8e621c2f58c42a8525c63a25aff5b4f91bd2412e73d3f1f"
+    },
+    "training/diagnostics/step_039000/allmask_W64.npz": {
+      "bytes": 520,
+      "sha256": "423dc7aa3db177434eb913e9dd9a2c092d7d886028927761eb3c8c54d66ca6e9"
+    },
+    "training/diagnostics/step_039000/validation.json": {
+      "bytes": 2971,
+      "sha256": "7c4b766cbf176a3e23903c6fe1c02cd627ed6e89b128f3122996fa3ab041c453"
+    },
+    "training/diagnostics/step_039500/allmask.json": {
+      "bytes": 807,
+      "sha256": "4bb864e8b0ccab84b5f77a70be00af4c7be9246602e6caefe9ffcd27832c8321"
+    },
+    "training/diagnostics/step_039500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "8c85cd62a61f0d93a41bda3f529185fcdad62eb526ab6593d8b2f3c4ad67a7fe"
+    },
+    "training/diagnostics/step_039500/allmask_W48.npz": {
+      "bytes": 508,
+      "sha256": "ddb9fc32de8cba4d97cc19abe2ec4913ce7e40a87f1bb2ee8a4b9626e188a51b"
+    },
+    "training/diagnostics/step_039500/allmask_W64.npz": {
+      "bytes": 518,
+      "sha256": "4541f98c464ad60894c7616d823bde420e7c85c2cb8defd5c942622332c338a2"
+    },
+    "training/diagnostics/step_039500/validation.json": {
+      "bytes": 2970,
+      "sha256": "1793f567993e1d285063f8499aa58483ea98c1b5c0150b9c7a651df99cf34553"
+    },
+    "training/diagnostics/step_040000/allmask.json": {
+      "bytes": 807,
+      "sha256": "43e0bef48fd7767541280dd6dda8d92e27defe7fb8f3613d6d18d1cbc36a957f"
+    },
+    "training/diagnostics/step_040000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "fe7099fd57ae39da4e3b01302a905f2a466d312b5bf927814d59fec76c491850"
+    },
+    "training/diagnostics/step_040000/allmask_W48.npz": {
+      "bytes": 507,
+      "sha256": "8a4066ce729af363567b20540872f80b5fed130aae9d03db35898328a9a5c0e4"
+    },
+    "training/diagnostics/step_040000/allmask_W64.npz": {
+      "bytes": 517,
+      "sha256": "12dc0b766984347e8f2b0b1a5515011c119dbc5d0f642889a2f30d92bdef7cd4"
+    },
+    "training/diagnostics/step_040000/single_response.json": {
+      "bytes": 1752,
+      "sha256": "33b828f50bead505142982220d5cebc5d022c02c268aff743e9d91e4c00d6838"
+    },
+    "training/diagnostics/step_040000/single_response_W32.npz": {
+      "bytes": 11017,
+      "sha256": "b3530145e5da0d89834ff87e5e01b0bfb2f90a99c5bbf747ce299295d298154e"
+    },
+    "training/diagnostics/step_040000/single_response_W48.npz": {
+      "bytes": 18326,
+      "sha256": "44fdd84c67d68c7efaf090d039c0c218e6247ea9ccea7b9e9ac6e2419b64e755"
+    },
+    "training/diagnostics/step_040000/single_response_W64.npz": {
+      "bytes": 35436,
+      "sha256": "9e4ad3c54ba0c88d2f2fd1934e3e8fbc1ec34fa412852f5fb437f5fbde0d8628"
+    },
+    "training/diagnostics/step_040000/validation.json": {
+      "bytes": 2969,
+      "sha256": "c5490cfdaa68b745a4581b60f00a1c8a3105d60bacc4df997a6848d216e4e499"
+    },
+    "training/diagnostics/step_040500/allmask.json": {
+      "bytes": 798,
+      "sha256": "b293539a9a99756c82fa6fa874bf2fa49a391dfae0bcb6f7d8503995d65b1b64"
+    },
+    "training/diagnostics/step_040500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "b7b0c241bb6d5480694e8be622fe7c1406915655febf19f72617c359ccbc5c14"
+    },
+    "training/diagnostics/step_040500/allmask_W48.npz": {
+      "bytes": 507,
+      "sha256": "bb4a015a5f98aedd8f1f006b90970a9f25c269675c05276dffe5790e3ec308ab"
+    },
+    "training/diagnostics/step_040500/allmask_W64.npz": {
+      "bytes": 518,
+      "sha256": "9286bea2f7541b174febf9db4ace7a92ce0f18330b81923a672a5ab03ad614ec"
+    },
+    "training/diagnostics/step_040500/validation.json": {
+      "bytes": 2974,
+      "sha256": "113470b8ae59e67132024d040c79bb616bc6bacb8bc28b864c16bd7a4ab609ca"
+    },
+    "training/diagnostics/step_041000/allmask.json": {
+      "bytes": 789,
+      "sha256": "a41df0797af07160f46beb29b648e91f80d17ef0dbe3eaf3d8753a62a7308f3e"
+    },
+    "training/diagnostics/step_041000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "0a046bab67c96ae985a4580cf4056e3a6f1527b2a65b22d765487be2fc1ea4b5"
+    },
+    "training/diagnostics/step_041000/allmask_W48.npz": {
+      "bytes": 505,
+      "sha256": "24f284720b747843cc4c5b9940f9627530e8a2147b88df4c794e3c39c78c9b20"
+    },
+    "training/diagnostics/step_041000/allmask_W64.npz": {
+      "bytes": 516,
+      "sha256": "403a0ec6ffecb3df7cba9c1c490c27103f14e974aea2b82fb84aeaef5307123d"
+    },
+    "training/diagnostics/step_041000/validation.json": {
+      "bytes": 2968,
+      "sha256": "01877f09a0d1b88fa607e8ea46f9ff88476b6db5149bd3c6555f6a3b23d907ea"
+    },
+    "training/diagnostics/step_041500/allmask.json": {
+      "bytes": 804,
+      "sha256": "c05fce4591c0b7516d6073efe8b403568474872af5735da5a422c4783b4e3c74"
+    },
+    "training/diagnostics/step_041500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "d9d28aeac2cc21514ede686d6bf683ce2a0cda77c76fd0341aa99d2891812e60"
+    },
+    "training/diagnostics/step_041500/allmask_W48.npz": {
+      "bytes": 506,
+      "sha256": "ca0102be2a7996bbb302afd7ebb4ce074d238c48d75d618eab7f9c6b3c01886b"
+    },
+    "training/diagnostics/step_041500/allmask_W64.npz": {
+      "bytes": 516,
+      "sha256": "d795fe49d217f0a51495b59d7a0ff237b42b409e645c4316ea9bab45065e3df7"
+    },
+    "training/diagnostics/step_041500/validation.json": {
+      "bytes": 2969,
+      "sha256": "def008b59dfa3cddd76b21d6d3432be0f35bc14aa181edf994ace0ccc538f088"
+    },
+    "training/diagnostics/step_042000/allmask.json": {
+      "bytes": 804,
+      "sha256": "0a22700469bb231c24dedc9849d398bcdfe019988705cd7922304464d56aad7b"
+    },
+    "training/diagnostics/step_042000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "4632f127c72be01e57c74541997438c705646fd8cb3d69999e9cf08c1e26c804"
+    },
+    "training/diagnostics/step_042000/allmask_W48.npz": {
+      "bytes": 507,
+      "sha256": "0fe38062b5d4b33254a4948caf3af6cef8e3ca64711d98c985df8399ed6b50b7"
+    },
+    "training/diagnostics/step_042000/allmask_W64.npz": {
+      "bytes": 517,
+      "sha256": "3d385ab07a9efab9d4b12ce1bcab03084d5bf5c609930d3b58ea4474b823f310"
+    },
+    "training/diagnostics/step_042000/validation.json": {
+      "bytes": 2969,
+      "sha256": "b96f5abad511bb3d0c169f5f338667c9ffc6762d25e6ae0149c94284b86c0fd5"
+    },
+    "training/diagnostics/step_042500/allmask.json": {
+      "bytes": 811,
+      "sha256": "ba4e4470b4ed95766ad5fbd0d5a01eaf9c594d95c5b1765061a81be3f8cb13d0"
+    },
+    "training/diagnostics/step_042500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "61166e3d1c1a84005a0ce6034124e4052570d35f204c92b17492de6fef32d510"
+    },
+    "training/diagnostics/step_042500/allmask_W48.npz": {
+      "bytes": 509,
+      "sha256": "19dbf08490def3e128917d73504456dff4f0593dc1d7a718c1beab8ba322358b"
+    },
+    "training/diagnostics/step_042500/allmask_W64.npz": {
+      "bytes": 520,
+      "sha256": "925073dbf908fb232cd438d958428487a6fc85a9333e8bf78646d01e89920fd9"
+    },
+    "training/diagnostics/step_042500/validation.json": {
+      "bytes": 2965,
+      "sha256": "5bafee283482ce4ab09823d33173ce97675d99c3bb839341899222db70e8f379"
+    },
+    "training/diagnostics/step_043000/allmask.json": {
+      "bytes": 801,
+      "sha256": "ae2b506d613c66c0930c6ba0ed1679055e07fdcf35760fcb2807043ccab9ee6f"
+    },
+    "training/diagnostics/step_043000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "15020000754219f217f58dbebf4bbd55470a63c288318d8ead09dda8d2fd62d0"
+    },
+    "training/diagnostics/step_043000/allmask_W48.npz": {
+      "bytes": 507,
+      "sha256": "d88b22d35276338abf481b5bd14b9d719425474cc6378ccc821af666b155a6f9"
+    },
+    "training/diagnostics/step_043000/allmask_W64.npz": {
+      "bytes": 517,
+      "sha256": "f70dc66232c4f2496f9efffac821db2035041d3a9e91ebb3e917757afdd5b439"
+    },
+    "training/diagnostics/step_043000/validation.json": {
+      "bytes": 2973,
+      "sha256": "0e377a844aac6537f840504271d53cc0d81cbd09619625d69f4fb0d0fe329b90"
+    },
+    "training/diagnostics/step_043500/allmask.json": {
+      "bytes": 801,
+      "sha256": "1631a1b0d7c8ed8c8bf84052cf02fe62514fee7917f46f410d4505aab37812a9"
+    },
+    "training/diagnostics/step_043500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "7d930bb03966a399e814fce0b0b31e02295ea7569b6fa036c58f0536b6a8b6a3"
+    },
+    "training/diagnostics/step_043500/allmask_W48.npz": {
+      "bytes": 507,
+      "sha256": "5f89441f40f20bbca06101a7fa62f14f1a4c7cb168c4a1cf58f23a4cb07753b5"
+    },
+    "training/diagnostics/step_043500/allmask_W64.npz": {
+      "bytes": 517,
+      "sha256": "bbe71026779f8fc4eb53ba0d5914a8d038ac106fbdb4b4b0c90ab33ac77c8089"
+    },
+    "training/diagnostics/step_043500/validation.json": {
+      "bytes": 2967,
+      "sha256": "d6bfbf8a0d1be1d1a03c87a0e378a2a67d5033ddc6b77d3458175defa87ece80"
+    },
+    "training/diagnostics/step_044000/allmask.json": {
+      "bytes": 804,
+      "sha256": "36d25fa7ff3d626eec8d4fec89321bf9aac4fa583120eb47f241fc1efd68aeba"
+    },
+    "training/diagnostics/step_044000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "aa6f241635671891a20f4b8427a7e43060fa629ca5faaf2f69429bae9704009d"
+    },
+    "training/diagnostics/step_044000/allmask_W48.npz": {
+      "bytes": 507,
+      "sha256": "c7a45d615f6cab2df4e7507f13c3745ecbea4b493ee7230d712d6f84d08d27b4"
+    },
+    "training/diagnostics/step_044000/allmask_W64.npz": {
+      "bytes": 517,
+      "sha256": "495ca0932b03e9e02c90ccd6abb30222275d167ad2b4f188cdb260594f629453"
+    },
+    "training/diagnostics/step_044000/validation.json": {
+      "bytes": 2971,
+      "sha256": "eb4752b97bb4970cb697983ee11913edf335e8a525f5adff4476f44f628ffe51"
+    },
+    "training/diagnostics/step_044500/allmask.json": {
+      "bytes": 804,
+      "sha256": "d89e6205b07c7f32f94262d79a559c6bfd6bdf20af33eedd59b172bea6ecc8d2"
+    },
+    "training/diagnostics/step_044500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "8b5a841415ab80a827132060a6287ab6b0bb92069289f735847ce0c7de163d08"
+    },
+    "training/diagnostics/step_044500/allmask_W48.npz": {
+      "bytes": 508,
+      "sha256": "01b055ba44d646f9d9a2663374d8dacf70833541007acd27921d3a650b123bb5"
+    },
+    "training/diagnostics/step_044500/allmask_W64.npz": {
+      "bytes": 518,
+      "sha256": "91cfd45cc494376c1a903aa9d534e576e5e28427c1d0ff32f198139509aea405"
+    },
+    "training/diagnostics/step_044500/validation.json": {
+      "bytes": 2977,
+      "sha256": "070bf7c6e79b859dc714a3521ff8ab9775f09fd9d158322d883e6ced0cfa1f6d"
+    },
+    "training/diagnostics/step_045000/allmask.json": {
+      "bytes": 816,
+      "sha256": "8a25b3099b62c40a9daf037b76efbbfee98a3c265946b0b4602f92a3411258a9"
+    },
+    "training/diagnostics/step_045000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "725e423cb72f4e637180ee8556a3c05cdd224167ffde81bca449957b377170ce"
+    },
+    "training/diagnostics/step_045000/allmask_W48.npz": {
+      "bytes": 510,
+      "sha256": "e62c3929c37dd8c1f5e0fe66b30392b83731adf596b2d1b6c149d6e34a2a0848"
+    },
+    "training/diagnostics/step_045000/allmask_W64.npz": {
+      "bytes": 521,
+      "sha256": "abdb1f55b8c261ed0f0dfb8c52c0db2d0cfe417ca7c5fc5f8369e171b6abe27d"
+    },
+    "training/diagnostics/step_045000/validation.json": {
+      "bytes": 2973,
+      "sha256": "7b6d64f4c232c9f9bcc08d36fa55f5995b41f0a3cc5c3fe28dd8037a6da6d203"
+    },
+    "training/diagnostics/step_045500/allmask.json": {
+      "bytes": 807,
+      "sha256": "be438a3cc5463263e606acbbba23bb54e9afd67c9f92d2263d50d64513a285a1"
+    },
+    "training/diagnostics/step_045500/allmask_W32.npz": {
+      "bytes": 479,
+      "sha256": "40fa4bf466021c3f59861c30a23ea1c930e121bfb96b322007e7bb9e86f5907e"
+    },
+    "training/diagnostics/step_045500/allmask_W48.npz": {
+      "bytes": 507,
+      "sha256": "90ed6131d3960e1ddb9ce40a992a5f7e37c7ace8e19977a69d870064f46784dd"
+    },
+    "training/diagnostics/step_045500/allmask_W64.npz": {
+      "bytes": 518,
+      "sha256": "f814f12c0979b0a88ba742c0b30339e092e355f85d46d4e98ace3ca3909906ed"
+    },
+    "training/diagnostics/step_045500/validation.json": {
+      "bytes": 2960,
+      "sha256": "dad121ce0258af4fdf6e48697328b8b80bd9f10cc0bf2986972af9f62f40ada4"
+    },
+    "training/diagnostics/step_046000/allmask.json": {
+      "bytes": 813,
+      "sha256": "8290a0722ebe6ee2256bf00a6a94ed0d8b9d206841334905f31a80a65bfcc2da"
+    },
+    "training/diagnostics/step_046000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "2ac7883c5f263eb4fa49789c54d441a5b2deb3360ebfeea25bddc00c25108e2c"
+    },
+    "training/diagnostics/step_046000/allmask_W48.npz": {
+      "bytes": 510,
+      "sha256": "29eba852404680260d97f1746a7f10b599aa5fcc3993758666a46c6a21a1eec6"
+    },
+    "training/diagnostics/step_046000/allmask_W64.npz": {
+      "bytes": 520,
+      "sha256": "a0ed09961d90992ceeef7b2adaf8f0e505982ce413761d520feb26559be2617c"
+    },
+    "training/diagnostics/step_046000/validation.json": {
+      "bytes": 2969,
+      "sha256": "6aeb6fcdb6fe264012ff192b4a308dd8cf0698e3af3d0f8d3b46f7d76c9c491c"
+    },
+    "training/diagnostics/step_046500/allmask.json": {
+      "bytes": 804,
+      "sha256": "c08fbd046f00fceb7a0fe8da63facfab7634d88ab7283ffaa914833b97d17b3e"
+    },
+    "training/diagnostics/step_046500/allmask_W32.npz": {
+      "bytes": 479,
+      "sha256": "96d1119f9858363e86e86376c3a17eb28784db2904efb9a830911a187c14d25c"
+    },
+    "training/diagnostics/step_046500/allmask_W48.npz": {
+      "bytes": 506,
+      "sha256": "27d320ac8aba3acc301c3ca72ea2f597d0dde0258050739b8649c3ffe64f07ca"
+    },
+    "training/diagnostics/step_046500/allmask_W64.npz": {
+      "bytes": 516,
+      "sha256": "90dac46b27fec09d257747d584dab898bf4fae51055c4f00bc156866c05ec45a"
+    },
+    "training/diagnostics/step_046500/validation.json": {
+      "bytes": 2971,
+      "sha256": "da0a92ec8cecf0d1652250756db12ff09605319968c891044f4e57d69d0516bb"
+    },
+    "training/diagnostics/step_047000/allmask.json": {
+      "bytes": 822,
+      "sha256": "a40944f89d0b5a9451d770dc99b418c4a3c2c35977eecaee601a437c49e6935b"
+    },
+    "training/diagnostics/step_047000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "35991d740e1c44974026f9479d5db7408fb90a4b58d1d3b10eac29052fc1c3ea"
+    },
+    "training/diagnostics/step_047000/allmask_W48.npz": {
+      "bytes": 507,
+      "sha256": "aa5fe7b8ed83b3956ec28c951e97686fdc746dc4430eb88d93f17d241dd1946a"
+    },
+    "training/diagnostics/step_047000/allmask_W64.npz": {
+      "bytes": 517,
+      "sha256": "e40185019ca4f1b4ae8fbf578683d1965d0ec10a0187543b32798eeb03da49f2"
+    },
+    "training/diagnostics/step_047000/validation.json": {
+      "bytes": 2974,
+      "sha256": "28c221a54988092c4c064098d6de46d9552099ec540af878e4406e161e82adcf"
+    },
+    "training/diagnostics/step_047500/allmask.json": {
+      "bytes": 816,
+      "sha256": "b0cba78fdb383f26bf814d4931f946ead443e5c14fc61cfce9d9333e8700e655"
+    },
+    "training/diagnostics/step_047500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "a3fcaa45addda7f63bfdd2a4c3400a42d8324f1e025d905834307a9e46e19e74"
+    },
+    "training/diagnostics/step_047500/allmask_W48.npz": {
+      "bytes": 511,
+      "sha256": "545d2b886db24fdbdd44332264092e33eefb180117e2bfc3de454ab6e23588b1"
+    },
+    "training/diagnostics/step_047500/allmask_W64.npz": {
+      "bytes": 521,
+      "sha256": "c5d5370d8f3d392ce8a6d2aa711deaf8107e6af56cf2b4ab5088e89d3c1b37a1"
+    },
+    "training/diagnostics/step_047500/validation.json": {
+      "bytes": 2971,
+      "sha256": "ce538ed9adcd0b6ffbb149a1fad4bd28d5379b0f6ec07b1bf412d642209f1871"
+    },
+    "training/diagnostics/step_048000/allmask.json": {
+      "bytes": 819,
+      "sha256": "f8d6deeec088ecccd485ca1135a0e41cddd2107fa36d73c50cc83b02d3aa41b0"
+    },
+    "training/diagnostics/step_048000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "cb6520711cdd5bb641b116307dade1dbbf338003bac8337d13a7cae8baf85150"
+    },
+    "training/diagnostics/step_048000/allmask_W48.npz": {
+      "bytes": 506,
+      "sha256": "5d0aa68cc44615439065d29f5cd9f89b963ac7e4455e19f2b4d23af0f5d5c8a0"
+    },
+    "training/diagnostics/step_048000/allmask_W64.npz": {
+      "bytes": 517,
+      "sha256": "a4265025fe37cce20909d558d3d17b756b7056d52358888253bc7de80985a43e"
+    },
+    "training/diagnostics/step_048000/validation.json": {
+      "bytes": 2963,
+      "sha256": "3ff268c87cf136cd2a13a15397f8c80b5a629b446a936eb7ee6f93923c506934"
+    },
+    "training/diagnostics/step_048500/allmask.json": {
+      "bytes": 826,
+      "sha256": "e7757470c251d74e5257b91236fd284dd83985e53508280bdffec0b4dc4619bc"
+    },
+    "training/diagnostics/step_048500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "5b3aa6cc4d08c3ecc7257155ce797c04cd62d1d9f720d7a6858252fd4aaf6694"
+    },
+    "training/diagnostics/step_048500/allmask_W48.npz": {
+      "bytes": 510,
+      "sha256": "baf14e971fb06146cb746a62d361e4f4e1b4db5d60dbf7c80e3ea7baf3d268e4"
+    },
+    "training/diagnostics/step_048500/allmask_W64.npz": {
+      "bytes": 520,
+      "sha256": "ef63f071c7de69e457e6fbe8ebb35a2b445e44dac8a6b1e6a6cd7404ffdbe098"
+    },
+    "training/diagnostics/step_048500/validation.json": {
+      "bytes": 2972,
+      "sha256": "bfc3c12cca44d0085fd90bc452e8f12e18b0a7657af47d18dbb65ba9faa2a903"
+    },
+    "training/diagnostics/step_049000/allmask.json": {
+      "bytes": 819,
+      "sha256": "3fb2aa17dadfdf1d8f4b4469d433d0366dfe733370552a07fac57b0261051b77"
+    },
+    "training/diagnostics/step_049000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "e957c0f518ec74e9e9cf8ab379f5ebe83973ebebad68c63c14bede4d5d17b4c1"
+    },
+    "training/diagnostics/step_049000/allmask_W48.npz": {
+      "bytes": 510,
+      "sha256": "5ed4a82337c1ad866d8fc4a257da522eb0b9ca6db3780d89ccdfa564d283d2ad"
+    },
+    "training/diagnostics/step_049000/allmask_W64.npz": {
+      "bytes": 521,
+      "sha256": "a5e975c7d70653e76ddfc8e97e6aad52accf026041851cec6ab1484bebabd166"
+    },
+    "training/diagnostics/step_049000/validation.json": {
+      "bytes": 2973,
+      "sha256": "9de2dac2d36cdabf6f4a96eb8b8df531c2923d82066209cea965d4367e0bd611"
+    },
+    "training/diagnostics/step_049500/allmask.json": {
+      "bytes": 810,
+      "sha256": "d9075a4ab9f7bce2a29cfec04c51150c961f5077eb92de1ba86906631d338633"
+    },
+    "training/diagnostics/step_049500/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "a9a8f3876171426a7d44d4fbaabd19d7d8781900a89d85da10750cf7cde0f700"
+    },
+    "training/diagnostics/step_049500/allmask_W48.npz": {
+      "bytes": 506,
+      "sha256": "ff8bc9cac98be3dcba0d5fde969b5621b2c433fa907b8007852ee842949843f1"
+    },
+    "training/diagnostics/step_049500/allmask_W64.npz": {
+      "bytes": 517,
+      "sha256": "37e2e78179328ee56a4e015fe17a8590c452d1b8aab0b7ed3a541a22d1478ee4"
+    },
+    "training/diagnostics/step_049500/validation.json": {
+      "bytes": 2974,
+      "sha256": "4d8f49d6e371f8bafe5052efccbc504b14df4cba15c985e5a2b57cb79da81f05"
+    },
+    "training/diagnostics/step_050000/allmask.json": {
+      "bytes": 813,
+      "sha256": "ab9ff9a10bbc18570e8b2ee4e347935a3092f93e9e5911e2c012690e32af1e39"
+    },
+    "training/diagnostics/step_050000/allmask_W32.npz": {
+      "bytes": 480,
+      "sha256": "270c8b784f5630f976b81c9de67fa297f8c3c1ec54a72d28eefafdd2390a0998"
+    },
+    "training/diagnostics/step_050000/allmask_W48.npz": {
+      "bytes": 509,
+      "sha256": "1de56fb75a641a0b478de3acbc7514c0b8441c71c9c876864ace31fa999273c3"
+    },
+    "training/diagnostics/step_050000/allmask_W64.npz": {
+      "bytes": 519,
+      "sha256": "b4b381a5dfcf1b52d6e83820049fe3b54e9f3affdbc89a50f53938e199ba9c04"
+    },
+    "training/diagnostics/step_050000/single_response.json": {
+      "bytes": 1758,
+      "sha256": "958b7ba4b8a09e54f55fe6e9fee8f7613bb60ff051883a4088bc4c424ddd5d04"
+    },
+    "training/diagnostics/step_050000/single_response_W32.npz": {
+      "bytes": 11187,
+      "sha256": "eba0a8f25c235f6038ba5fc6ebabc08a7cc3abba168483621773ee7210c63839"
+    },
+    "training/diagnostics/step_050000/single_response_W48.npz": {
+      "bytes": 18055,
+      "sha256": "1db61435e715a82382246f9b18329059524665ff8b039a30d677cc2a4a28eaa7"
+    },
+    "training/diagnostics/step_050000/single_response_W64.npz": {
+      "bytes": 34659,
+      "sha256": "264795f2521f3f37f913607cafb4eb7baa9a195fce368d77b2b10e1c09e7bb2c"
+    },
+    "training/diagnostics/step_050000/validation.json": {
+      "bytes": 2978,
+      "sha256": "8119c8e75bcc8916f8e3b6e2b94f58db5b593d9855a5a1c915a9e359264254d9"
+    },
+    "training/environment.json": {
+      "bytes": 541,
+      "sha256": "daa8635af645b7063f0d3d0f5c3f9bee16d381c55f4a4d5e0a80d559d3152e20"
+    },
+    "training/run_config.json": {
+      "bytes": 2999,
+      "sha256": "c6273bfe8f6983ac4f1e64ca54ad29585984ce6dfe2b2a0939971516f525bf10"
+    },
+    "training/train_parent_subset.json": {
+      "bytes": 45351,
+      "sha256": "3980da2f0bb7f6ab38a06acdd52596cb62f450d1aa4eba2392208c727ebe8525"
+    },
+    "training/training_history.json": {
+      "bytes": 18463554,
+      "sha256": "55cddbefa77d6629d58514db8a210c7285148152caaef48dbe8cadf28445402b"
+    },
+    "training/training_summary.json": {
+      "bytes": 3349,
+      "sha256": "1af50d92e04d94231741b75d43680b072e62d70b533a44edd4ae13b7fffcf51e"
+    },
+    "training/validation_bank/W32.npz": {
+      "bytes": 186752,
+      "sha256": "121d7fa4e153f69a997ec5e56746b3f9b6654c3c2d5aea0a14c93ff9e4407f7f"
+    },
+    "training/validation_bank/W48.npz": {
+      "bytes": 417446,
+      "sha256": "e405ef564c531febef9eeaee87fe11e7b5853c2887534864cdd26a5a7b5a3555"
+    },
+    "training/validation_bank/W64.npz": {
+      "bytes": 735111,
+      "sha256": "353a99c84cb9a8040be74b6afdc604b2a4399f054389d97dd24447042f5358a5"
+    },
+    "training/validation_bank/manifest.json": {
+      "bytes": 1065,
+      "sha256": "1fcc8e89ad339969ba7c0a16a5131e68ce970f0f231711d25651e9c36d58ed7e"
+    }
+  },
+  "publication_commit": "fb55b85fa413128c401941871c68a70706a24722",
+  "publication_directory": "results/stage1_replication_20261203"
+}

@@ -1,0 +1,38 @@
+{
+  "analysis_protocol_sha256": "566dc822367fa6ec04b77e443173f53841a972eba636b9908f92347dc63244db",
+  "arm_order": [
+    "F",
+    "M"
+  ],
+  "block_rule": {
+    "block_length": 10,
+    "chain_counts": [
+      512,
+      512
+    ],
+    "chain_ids": [
+      0,
+      1
+    ],
+    "effective_blocks": 102.4,
+    "g_max": [
+      4.874150780298871,
+      3.256670232592979
+    ],
+    "limitation": "Only within-chain block uncertainty; fixed two chain identities do not estimate between-chain population uncertainty.",
+    "method": "fixed-chain stratified circular moving blocks",
+    "minimum_effective_blocks": 20,
+    "rule": "max(4, ceil(2*max(g_max_chains)))",
+    "sufficient_effective_blocks": true
+  },
+  "kind": "best",
+  "raw_sha256": {
+    "raw_samples/F/best/W48.npz": "4fdae4f4e77c7f80640aab7c9882f2c13acaceb309a3d57ab23e0a2b074fd47b",
+    "raw_samples/M/best/W48.npz": "1c39f53232966959933b168c068be914d726c666ac977dc9d69e05c811399646",
+    "raw_samples/mc/W48.npz": "97f9b176263dc312032004e584649b5143823d6704fb3947ad75e9198bf9736e"
+  },
+  "repeats": 2000,
+  "schema": "msrope01_comparison_v1",
+  "seed": 418271,
+  "width": 48
+}

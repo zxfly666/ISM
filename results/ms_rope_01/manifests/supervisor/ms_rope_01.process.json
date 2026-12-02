@@ -1,0 +1,18 @@
+{
+  "supervisor_pid": 12695,
+  "child_pid": 12759,
+  "started_unix": 1796242316.216236,
+  "command": [
+    "/usr/bin/python",
+    "/root/q0_medium_20261202/msrope01/scripts/run_experiment.py",
+    "--run-dir",
+    "/root/q0_medium_20261202/msrope01/runs/ms_rope_01",
+    "--fixed-run",
+    "/root/q0_medium_20261202/s1r/runs/stage1_replication_20261203",
+    "--source-run",
+    "/root/q0_medium_20261202/q0_w96_l1_medium_early20/runs/20261202_seed271829_deterministic",
+    "--pinned-archive",
+    "/root/q0_medium_20261202/pinned_q0a"
+  ],
+  "log": "/root/q0_medium_20261202/msrope01/runs/ms_rope_01.console.log"
+}

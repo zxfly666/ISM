@@ -1,0 +1,95 @@
+{
+  "F_best_update": 46500,
+  "M_best_update": 49500,
+  "attention_description": {
+    "F": {
+      "median_W96_power_rate": 2.426409333199854,
+      "median_drift_W128": 0.11878735539695512,
+      "median_drift_W96": 0.1162808309455677
+    },
+    "M": {
+      "median_W96_power_rate": 1.3731512096664493,
+      "median_drift_W128": 0.2015248733907083,
+      "median_drift_W96": 0.19562330422133997
+    }
+  },
+  "decision": {
+    "accurate_W96": {
+      "checks": {
+        "raw_far_at_most_010": true,
+        "stage1_gate": false
+      },
+      "passed": false
+    },
+    "interpretation": "One trained seed pair; conclusions concern context-size extrapolation with frozen checkpoints, not all unseen physical separations.",
+    "primary_benefit": {
+      "absolute_far_improvement": 0.46103900318541186,
+      "checks": {
+        "absolute_far_improvement": true,
+        "main_error_increase_at_most_002": true,
+        "paired_delta_far_ci_upper_below_zero": true,
+        "relative_far_improvement": true,
+        "signed_magnetization_w1_at_most_010": false,
+        "sufficient_mc_effective_blocks": true,
+        "training_in_gate": true
+      },
+      "delta_far_ci95": {
+        "estimate": -0.46103900318541186,
+        "finite_repeats": 2000,
+        "high": -0.3460486855893505,
+        "low": -0.5277416110496268,
+        "total_repeats": 2000
+      },
+      "fixed_far_error": 0.487798429274935,
+      "floor_context": "Independent MC-vs-MC is a contextual finite-reference error scale; it does not change any threshold.",
+      "independent_mc_far_error": 0.04750476814275148,
+      "multiscale_far_error": 0.026759426089523166,
+      "passed": false,
+      "relative_far_improvement": 0.9451424513004307
+    },
+    "secondary_W128": {
+      "absolute_far_improvement": 0.9463632727818657,
+      "checks": {
+        "absolute_far_improvement": true,
+        "main_error_increase_at_most_002": true,
+        "paired_delta_far_ci_upper_below_zero": true,
+        "relative_far_improvement": true,
+        "signed_magnetization_w1_at_most_010": false,
+        "sufficient_mc_effective_blocks": true
+      },
+      "delta_far_ci95": {
+        "estimate": -0.9463632727818657,
+        "finite_repeats": 2000,
+        "high": -0.831265303273871,
+        "low": -1.0183887992658969,
+        "total_repeats": 2000
+      },
+      "fixed_far_error": 0.9734066782987707,
+      "floor_context": "Independent MC-vs-MC is a contextual finite-reference error scale; it does not change any threshold.",
+      "independent_mc_far_error": 0.059464061954950756,
+      "multiscale_far_error": 0.02704340551690494,
+      "passed": false,
+      "relative_far_improvement": 0.9722177727769765
+    },
+    "training_in_by_width": {
+      "32": true,
+      "48": true,
+      "64": true
+    },
+    "training_in_passed": true
+  },
+  "primary_F": 0.487798429274935,
+  "primary_M": 0.026759426089523166,
+  "primary_ci": {
+    "estimate": -0.46103900318541186,
+    "finite_repeats": 2000,
+    "high": -0.3460486855893505,
+    "low": -0.5277416110496268,
+    "total_repeats": 2000
+  },
+  "primary_delta": -0.46103900318541186,
+  "relative_improvement": 0.9451424513004307,
+  "report_sha256": "8bfa16c63c6ec29f887c2297d6aadc1a441bf8deac2d4ec5149fc92ce738b79e",
+  "route": "B",
+  "route_finding": "W96 远区间关联误差有配对改善，完整的收益或训练内门槛未同时满足"
+}

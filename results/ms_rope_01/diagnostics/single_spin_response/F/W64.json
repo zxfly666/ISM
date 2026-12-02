@@ -1,0 +1,47 @@
+{
+  "allmask": {
+    "mean_abs_p_minus_half": 0.009764373302459717,
+    "mean_p_plus": 0.5097643136978149
+  },
+  "arm": "F",
+  "arrays": "diagnostics/single_spin_response/F/W64.npz",
+  "center": [
+    32,
+    32
+  ],
+  "reference": "diagnostics/single_spin_response/reference_W64.npz",
+  "reference_count": 1024,
+  "single_relative_errors": [
+    {
+      "far": 0.614970530799539,
+      "fixed_2_16": 0.35333288753710274,
+      "main": 0.35333288753710274,
+      "sampled_t": 0.999755859375
+    },
+    {
+      "far": 0.614970530799539,
+      "fixed_2_16": 0.35333288753710274,
+      "main": 0.35333288753710274,
+      "sampled_t": 0.9996988186962042
+    }
+  ],
+  "single_times": [
+    0.999755859375,
+    0.9996988186962042
+  ],
+  "sum_minus_one": [
+    {
+      "max_abs": 0.037589430809020996,
+      "mean": -0.026006536558270454,
+      "mean_abs": 0.02602524869143963,
+      "sampled_t": 0.999755859375
+    },
+    {
+      "max_abs": 0.037589430809020996,
+      "mean": -0.026006536558270454,
+      "mean_abs": 0.02602524869143963,
+      "sampled_t": 0.9996988186962042
+    }
+  ],
+  "width": 64
+}

@@ -1,0 +1,159 @@
+{
+  "analysis_report_and_io_reserve_seconds": 420,
+  "budget_seconds": 10800,
+  "diagnostics_preflight": null,
+  "diagnostics_seconds_estimate": 480,
+  "feasible": true,
+  "generation_seconds_estimate": 1626.9564318656921,
+  "maximum_new_samples": 6400,
+  "projected_total_seconds": 7252.539674327398,
+  "safety_factor": 1.25,
+  "sampling_preflight": {
+    "checkpoint": {
+      "checkpoint_sha256": "6a5aca69c9fb7d949949edc474b376db8ddf7481e31a852f86bc6a495fa6c4e3",
+      "model_config": {
+        "bias": true,
+        "dropout": 0.05,
+        "mask_token": 2,
+        "mlp_ratio": 4,
+        "n_embd": 64,
+        "n_head": 4,
+        "n_layer": 4,
+        "rope_base": 10000.0,
+        "rope_coordinate_scale": 1.0,
+        "vocab_size": 3
+      },
+      "model_sha256": "9149cfa511e4758ea026e98d68b401994186e28bbabee5b15165a604a3ad12cc",
+      "update": 46500
+    },
+    "complete": true,
+    "estimated_generation_seconds": 1626.9564318656921,
+    "maximum_new_samples": 6400,
+    "timing_only": true,
+    "widths": {
+      "128": {
+        "batch_size": 1,
+        "max_allocated_gpu_mib": 48.7529296875,
+        "max_reserved_gpu_mib": 72.0,
+        "maximum_new_batches": 1536,
+        "maximum_new_samples": 1536,
+        "seconds_per_full_batch": [
+          0.41460318863391876,
+          0.41296007484197617,
+          0.4129050150513649,
+          0.41314075142145157
+        ]
+      },
+      "32": {
+        "batch_size": 8,
+        "max_allocated_gpu_mib": 35.51904296875,
+        "max_reserved_gpu_mib": 52.0,
+        "maximum_new_batches": 128,
+        "maximum_new_samples": 1024,
+        "seconds_per_full_batch": [
+          0.4020465947687626,
+          0.39702198281884193,
+          0.38504166528582573,
+          0.38298967853188515
+        ]
+      },
+      "48": {
+        "batch_size": 4,
+        "max_allocated_gpu_mib": 36.2978515625,
+        "max_reserved_gpu_mib": 52.0,
+        "maximum_new_batches": 256,
+        "maximum_new_samples": 1024,
+        "seconds_per_full_batch": [
+          0.38072163611650467,
+          0.37920014932751656,
+          0.377264779061079,
+          0.3838011398911476
+        ]
+      },
+      "64": {
+        "batch_size": 2,
+        "max_allocated_gpu_mib": 35.5185546875,
+        "max_reserved_gpu_mib": 52.0,
+        "maximum_new_batches": 640,
+        "maximum_new_samples": 1280,
+        "seconds_per_full_batch": [
+          0.3933134451508522,
+          0.3850095756351948,
+          0.38109559193253517,
+          0.381900142878294
+        ]
+      },
+      "96": {
+        "batch_size": 1,
+        "max_allocated_gpu_mib": 36.2978515625,
+        "max_reserved_gpu_mib": 52.0,
+        "maximum_new_batches": 1536,
+        "maximum_new_samples": 1536,
+        "seconds_per_full_batch": [
+          0.380192544311285,
+          0.3807046376168728,
+          0.38326189666986465,
+          0.3801289573311806
+        ]
+      }
+    }
+  },
+  "spent_at_gate_seconds": 45.24877142906189,
+  "statistics_preflight": null,
+  "statistics_seconds_estimate": 720,
+  "training_preflight": {
+    "complete": true,
+    "diagnostic_measurements_seconds": {
+      "allmask": 0.04752667248249054,
+      "checkpoint": 0.029316242784261703,
+      "single_response": 0.09661366790533066
+    },
+    "estimated_extra_seconds": 13.555398378521204,
+    "fixed_validation_arrays_match": true,
+    "formal_updates_consumed": 0,
+    "initial_warmup_and_scale_prefix_identical_to_formal": true,
+    "measured_updates": 30,
+    "parameters": 204672,
+    "peak_cuda_memory_mb": 81.07763671875,
+    "per_width": {
+      "32": {
+        "mean_seconds": 0.018866049684584142,
+        "microbatches": 20
+      },
+      "48": {
+        "mean_seconds": 0.018722834624350072,
+        "microbatches": 20
+      },
+      "64": {
+        "mean_seconds": 0.018521476164460184,
+        "microbatches": 20
+      }
+    },
+    "preflight_endpoint_is_not_formal": true,
+    "preparation_seconds": 2.758050177246332,
+    "pure_update_mean_seconds": 0.03740690698226293,
+    "seconds_per_update": 0.03773663031558196,
+    "seconds_per_validation": 6.95534035935998,
+    "update_p95_seconds": 0.03840815257281065,
+    "validation_batches": 896,
+    "validation_events": 101,
+    "validation_observations": [
+      {
+        "batches": 896,
+        "rope_scale": 1.0,
+        "seconds": 6.95534035935998,
+        "update": 1
+      },
+      {
+        "batches": 896,
+        "rope_scale": 1.0,
+        "seconds": 6.949487961828709,
+        "update": 90
+      }
+    ],
+    "validation_preparation_seconds": 2.542039606720209,
+    "warmup_updates": 60
+  },
+  "training_seconds_estimate": 2602.8762904529767,
+  "training_updates": 50000
+}

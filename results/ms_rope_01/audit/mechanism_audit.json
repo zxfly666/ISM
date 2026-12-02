@@ -1,0 +1,47 @@
+{
+  "attention": {
+    "fields_each": 8,
+    "fit_csv_rows": 2304,
+    "heads": 4,
+    "independently_replayed_query_indices_and_geometry": true,
+    "layers": 4,
+    "limitation": "Saved masses aggregate queries. Individual query softmax rows and QK logits cannot be replayed from these arrays.",
+    "masked_queries_each": 16,
+    "normalization": "Each field/layer/head: mean over its 16 selected MASK queries sums to one across all keys",
+    "profile_csv_rows": 155904,
+    "records": 24,
+    "shared_banks": 12
+  },
+  "conditional": {
+    "field_time_evaluations": 7680,
+    "note": "Saved CE/hits are checked algebraically; logits are not saved, so inference itself is not replayed.",
+    "output_arrays": 12,
+    "pooled_CE_accuracy_and_fixed_N_NELBO_recomputed": true,
+    "records": 60,
+    "shared_banks": 6,
+    "shared_hidden_sites": 25769460
+  },
+  "cpu_only": true,
+  "elapsed_seconds": 32.45889740437269,
+  "files_checked": 142,
+  "files_rehashed": 70,
+  "limitation": "This checks saved probabilities, CE/hits, geometry and aggregated attention evidence; it does not rerun neural inference or independently recover per-query attention rows.",
+  "mechanism_figure_artifacts": 63,
+  "no_production_functions_used": true,
+  "passed": true,
+  "result_directory": "/root/q0_medium_20261202/msrope01/runs/ms_rope_01",
+  "result_files_written": 0,
+  "single_spin": {
+    "MC_fields_recomputed": 3072,
+    "groups": 6,
+    "probabilities_D_B_maps_curves_errors_and_offsets_recomputed": true,
+    "probes": 12
+  },
+  "timing_seconds": {
+    "attention_geometry_CSV_and_fits": 22.72624535486102,
+    "conditional": 0.21557673439383507,
+    "hashes_and_contract": 0.08002488687634468,
+    "single_spin_and_independent_MC": 9.340601857751608
+  },
+  "verification_source_sha256": "816e8a20290a50cd52d32156d6ca9570e2db2f62ecaad8a22eff5eb288c91195"
+}

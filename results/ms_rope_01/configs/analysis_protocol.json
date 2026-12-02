@@ -1,0 +1,129 @@
+{
+  "accurate_extrapolation": "W96: same eight Stage1 thresholds and both strict patch controls, plus raw far error <=0.10.",
+  "bootstrap": {
+    "confidence_level": 0.95,
+    "generation_unit": "paired whole native batches within each sampling repeat",
+    "mc_block_rule": "max(4, ceil(2*max(g_max_chains)))",
+    "minimum_block_length": 4,
+    "minimum_effective_blocks": 20,
+    "repeats": 2000,
+    "seed": 418271
+  },
+  "config_sha256": "26b24836999b80bfffa50a83fc4231815f76f4a39fa9544371c373565dff5a13",
+  "criteria": {
+    "absolute_far_improvement_minimum": 0.02,
+    "accurate_far_error_maximum": 0.1,
+    "delta_far_ci95_upper_strictly_below": 0.0,
+    "maximum_magnetization_w1": 0.1,
+    "maximum_main_error_increase": 0.02,
+    "primary_far": [
+      25,
+      48
+    ],
+    "primary_width": 96,
+    "relative_far_improvement_minimum": 0.2
+  },
+  "generation_resampling": "Fixed sampling-seed strata; resample whole native batch IDs within each seed, preserve within-batch order, identical identities for all arms.",
+  "interval": "Pointwise 95% percentile; all 2000 finite replicates required for primary statistical-support gate.",
+  "mc_resampling": "Stratified within original main chain; circular blocks, preserve each chain count, shared across every compared arm.",
+  "patch_shuffle": {
+    "extrapolation_note": "Native Stage1 tile fraction and seed recipe extended to W96/128.",
+    "repeats": 8,
+    "seed_rule": "271829+30000+100*W+k",
+    "source": "independent_spins chains2/3",
+    "tile_size_rule": "W//4"
+  },
+  "protocol_sha256": "3288935368fc6acac133b84018344380a2964fe081b1229c7fe9b564dbcc9f0d",
+  "reference": {
+    "count_each": 1024,
+    "crop_seed_offsets": [
+      20000,
+      25000
+    ],
+    "independent_chains": [
+      2,
+      3
+    ],
+    "patch_shuffle_repeats": 8,
+    "primary_chains": [
+      0,
+      1
+    ]
+  },
+  "sampling": {
+    "batch_size_by_width": {
+      "128": 1,
+      "32": 8,
+      "48": 4,
+      "64": 2,
+      "96": 1
+    },
+    "best_count_by_width": {
+      "128": 512,
+      "32": 1024,
+      "48": 1024,
+      "64": 1024,
+      "96": 512
+    },
+    "final_count": 256,
+    "final_prefixes": {
+      "128": {
+        "repeat_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "samples_each": 64
+      },
+      "64": {
+        "repeat_indices": [
+          0
+        ],
+        "samples_each": 256
+      },
+      "96": {
+        "repeat_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "samples_each": 64
+      }
+    },
+    "final_widths": [
+      64,
+      96,
+      128
+    ],
+    "max_new_generation": 6400,
+    "scale": 1.0,
+    "schedule": "cosine",
+    "seed_repeats": 4,
+    "seed_stride": 1000003,
+    "steps": 64,
+    "temperature": 1.0,
+    "widths": [
+      32,
+      48,
+      64,
+      96,
+      128
+    ]
+  },
+  "schema": "msrope01_analysis_protocol_v1",
+  "scope": "Fixed trained weights and two existing test chains; excludes training-seed, model-selection and between-chain population uncertainty.",
+  "sensitivity": "W64 repeat0 first256; W96/W128 each of four repeats first64; joint four-arm Best-prefix/Final draws.",
+  "stage1_thresholds": {
+    "max_abs_magnetization_wasserstein": 0.1,
+    "max_binder_absolute_error": 0.08,
+    "max_energy_wasserstein": 0.1,
+    "max_g_axis_relative_l2": 0.15,
+    "max_g_connected_relative_l2": 0.12,
+    "max_g_diagonal_relative_l2": 0.15,
+    "max_g_relative_l2": 0.1,
+    "max_magnetization_wasserstein": 0.1
+  },
+  "symmetry": "Empirical mixture x/-x; same effective identities, no new generation; even observables reused exactly."
+}

@@ -1,0 +1,53 @@
+{
+  "complete": true,
+  "diagnostic_measurements_seconds": {
+    "allmask": 0.04752667248249054,
+    "checkpoint": 0.029316242784261703,
+    "single_response": 0.09661366790533066
+  },
+  "estimated_extra_seconds": 13.555398378521204,
+  "fixed_validation_arrays_match": true,
+  "formal_updates_consumed": 0,
+  "initial_warmup_and_scale_prefix_identical_to_formal": true,
+  "measured_updates": 30,
+  "parameters": 204672,
+  "peak_cuda_memory_mb": 81.07763671875,
+  "per_width": {
+    "32": {
+      "mean_seconds": 0.018866049684584142,
+      "microbatches": 20
+    },
+    "48": {
+      "mean_seconds": 0.018722834624350072,
+      "microbatches": 20
+    },
+    "64": {
+      "mean_seconds": 0.018521476164460184,
+      "microbatches": 20
+    }
+  },
+  "preflight_endpoint_is_not_formal": true,
+  "preparation_seconds": 2.758050177246332,
+  "pure_update_mean_seconds": 0.03740690698226293,
+  "seconds_per_update": 0.03773663031558196,
+  "seconds_per_validation": 6.95534035935998,
+  "update_p95_seconds": 0.03840815257281065,
+  "validation_batches": 896,
+  "validation_events": 101,
+  "validation_observations": [
+    {
+      "batches": 896,
+      "rope_scale": 1.0,
+      "seconds": 6.95534035935998,
+      "update": 1
+    },
+    {
+      "batches": 896,
+      "rope_scale": 1.0,
+      "seconds": 6.949487961828709,
+      "update": 90
+    }
+  ],
+  "validation_preparation_seconds": 2.542039606720209,
+  "warmup_updates": 60
+}

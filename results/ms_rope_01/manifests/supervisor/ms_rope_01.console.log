@@ -1,0 +1,1099 @@
+update    1/90 loss=0.6798 acc=0.605 lr=1.00e-07 W=32,48 rope_scale=1.5,2.5 val=0.6962/0.498
+MSROPE_BUDGET True 7253
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'F', 'checkpoint_role': 'best', 'width': 96, 'completed': 1, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'F', 'checkpoint_role': 'best', 'width': 96, 'completed': 64, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'F', 'checkpoint_role': 'best', 'width': 96, 'completed': 128, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'F', 'checkpoint_role': 'best', 'width': 96, 'completed': 192, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'F', 'checkpoint_role': 'best', 'width': 96, 'completed': 256, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'F', 'checkpoint_role': 'best', 'width': 96, 'completed': 320, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'F', 'checkpoint_role': 'best', 'width': 96, 'completed': 384, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'F', 'checkpoint_role': 'best', 'width': 96, 'completed': 448, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'F', 'checkpoint_role': 'best', 'width': 96, 'completed': 512, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'F', 'checkpoint_role': 'best', 'width': 128, 'completed': 1, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'F', 'checkpoint_role': 'best', 'width': 128, 'completed': 64, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'F', 'checkpoint_role': 'best', 'width': 128, 'completed': 128, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'F', 'checkpoint_role': 'best', 'width': 128, 'completed': 192, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'F', 'checkpoint_role': 'best', 'width': 128, 'completed': 256, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'F', 'checkpoint_role': 'best', 'width': 128, 'completed': 320, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'F', 'checkpoint_role': 'best', 'width': 128, 'completed': 384, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'F', 'checkpoint_role': 'best', 'width': 128, 'completed': 448, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'F', 'checkpoint_role': 'best', 'width': 128, 'completed': 512, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'F', 'checkpoint_role': 'final', 'width': 96, 'completed': 1, 'total': 256}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'F', 'checkpoint_role': 'final', 'width': 96, 'completed': 64, 'total': 256}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'F', 'checkpoint_role': 'final', 'width': 96, 'completed': 128, 'total': 256}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'F', 'checkpoint_role': 'final', 'width': 96, 'completed': 192, 'total': 256}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'F', 'checkpoint_role': 'final', 'width': 96, 'completed': 256, 'total': 256}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'F', 'checkpoint_role': 'final', 'width': 128, 'completed': 1, 'total': 256}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'F', 'checkpoint_role': 'final', 'width': 128, 'completed': 64, 'total': 256}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'F', 'checkpoint_role': 'final', 'width': 128, 'completed': 128, 'total': 256}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'F', 'checkpoint_role': 'final', 'width': 128, 'completed': 192, 'total': 256}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'F', 'checkpoint_role': 'final', 'width': 128, 'completed': 256, 'total': 256}
+update    1/50000 loss=0.6798 acc=0.605 lr=1.00e-07 W=32,48 rope_scale=1.5,2.5 val=0.6962/0.498
+update  100/50000 loss=0.5701 acc=0.781 lr=1.00e-05 W=32,48 rope_scale=1.8,2
+update  200/50000 loss=0.4243 acc=0.847 lr=2.00e-05 W=64,32 rope_scale=1.7,1.6
+update  300/50000 loss=0.4544 acc=0.836 lr=3.00e-05 W=48,64 rope_scale=1.8,0.4
+update  400/50000 loss=0.5353 acc=0.808 lr=4.00e-05 W=32,48 rope_scale=3,1.8
+update  500/50000 loss=0.5501 acc=0.773 lr=5.00e-05 W=64,32 rope_scale=1.5,2.6 val=0.5511/0.726
+update  600/50000 loss=0.6061 acc=0.656 lr=6.00e-05 W=48,64 rope_scale=1.8,1.6
+update  700/50000 loss=0.5385 acc=0.740 lr=7.00e-05 W=32,48 rope_scale=1.1,1.9
+update  800/50000 loss=0.4584 acc=0.827 lr=8.00e-05 W=64,32 rope_scale=1.3,1.2
+update  900/50000 loss=0.4023 acc=0.858 lr=9.00e-05 W=48,64 rope_scale=2.6,1.6
+update 1000/50000 loss=0.4605 acc=0.806 lr=1.00e-04 W=32,48 rope_scale=0.7,0.7 val=0.4615/0.807
+update 1100/50000 loss=0.3947 acc=0.856 lr=1.00e-04 W=64,32 rope_scale=0.3,2.4
+update 1200/50000 loss=0.5383 acc=0.740 lr=1.00e-04 W=48,64 rope_scale=2.1,2.9
+update 1300/50000 loss=0.4615 acc=0.809 lr=1.00e-04 W=32,48 rope_scale=2.5,0.6
+update 1400/50000 loss=0.3900 acc=0.848 lr=1.00e-04 W=64,32 rope_scale=1.6,2.2
+update 1500/50000 loss=0.4258 acc=0.813 lr=1.00e-04 W=48,64 rope_scale=1.9,1.8 val=0.4018/0.840
+update 1600/50000 loss=0.3686 acc=0.848 lr=1.00e-04 W=32,48 rope_scale=2.8,1.8
+update 1700/50000 loss=0.3856 acc=0.844 lr=1.00e-04 W=64,32 rope_scale=0.8,1.8
+update 1800/50000 loss=0.3804 acc=0.856 lr=9.99e-05 W=48,64 rope_scale=0.8,0.5
+update 1900/50000 loss=0.4068 acc=0.828 lr=9.99e-05 W=32,48 rope_scale=1.9,0.8
+update 2000/50000 loss=0.3566 acc=0.866 lr=9.99e-05 W=64,32 rope_scale=0.6,2.4 val=0.3607/0.861
+update 2100/50000 loss=0.3852 acc=0.847 lr=9.99e-05 W=48,64 rope_scale=0.8,1.2
+update 2200/50000 loss=0.3593 acc=0.858 lr=9.99e-05 W=32,48 rope_scale=2,2.6
+update 2300/50000 loss=0.3055 acc=0.884 lr=9.98e-05 W=64,32 rope_scale=1.9,2.9
+update 2400/50000 loss=0.3834 acc=0.845 lr=9.98e-05 W=48,64 rope_scale=1,2.6
+update 2500/50000 loss=0.3416 acc=0.877 lr=9.98e-05 W=32,48 rope_scale=2,3 val=0.3477/0.866
+update 2600/50000 loss=0.3793 acc=0.844 lr=9.98e-05 W=64,32 rope_scale=1.1,2.5
+update 2700/50000 loss=0.3293 acc=0.875 lr=9.97e-05 W=48,64 rope_scale=2.5,2.8
+update 2800/50000 loss=0.3188 acc=0.887 lr=9.97e-05 W=32,48 rope_scale=1.8,1.5
+update 2900/50000 loss=0.3499 acc=0.869 lr=9.97e-05 W=64,32 rope_scale=2.7,0.4
+update 3000/50000 loss=0.3838 acc=0.848 lr=9.96e-05 W=48,64 rope_scale=2.2,2.5 val=0.3414/0.868
+update 3100/50000 loss=0.3800 acc=0.846 lr=9.96e-05 W=32,48 rope_scale=1.9,1.8
+update 3200/50000 loss=0.3949 acc=0.840 lr=9.96e-05 W=64,32 rope_scale=0.4,2.4
+update 3300/50000 loss=0.3380 acc=0.872 lr=9.95e-05 W=48,64 rope_scale=2.8,1.8
+update 3400/50000 loss=0.3399 acc=0.860 lr=9.95e-05 W=32,48 rope_scale=1.8,0.6
+update 3500/50000 loss=0.3379 acc=0.854 lr=9.94e-05 W=64,32 rope_scale=1.2,0.3 val=0.3332/0.872
+update 3600/50000 loss=0.4080 acc=0.822 lr=9.94e-05 W=48,64 rope_scale=1.8,1.1
+update 3700/50000 loss=0.3540 acc=0.862 lr=9.93e-05 W=32,48 rope_scale=3,2.2
+update 3800/50000 loss=0.3207 acc=0.877 lr=9.93e-05 W=64,32 rope_scale=2.7,2.5
+update 3900/50000 loss=0.3297 acc=0.876 lr=9.92e-05 W=48,64 rope_scale=1.3,1.6
+update 4000/50000 loss=0.3394 acc=0.872 lr=9.92e-05 W=32,48 rope_scale=2.4,0.9 val=0.3316/0.872
+update 4100/50000 loss=0.4088 acc=0.826 lr=9.91e-05 W=64,32 rope_scale=0.8,2.7
+update 4200/50000 loss=0.3144 acc=0.883 lr=9.91e-05 W=48,64 rope_scale=0.6,2.8
+update 4300/50000 loss=0.3469 acc=0.864 lr=9.90e-05 W=32,48 rope_scale=2,1.8
+update 4400/50000 loss=0.2995 acc=0.889 lr=9.89e-05 W=64,32 rope_scale=1.2,1.2
+update 4500/50000 loss=0.3399 acc=0.863 lr=9.89e-05 W=48,64 rope_scale=2.6,0.6 val=0.3332/0.871
+update 4600/50000 loss=0.3027 acc=0.888 lr=9.88e-05 W=32,48 rope_scale=1.7,1.8
+update 4700/50000 loss=0.2997 acc=0.886 lr=9.87e-05 W=64,32 rope_scale=2.9,1.4
+update 4800/50000 loss=0.3022 acc=0.883 lr=9.87e-05 W=48,64 rope_scale=2,1.4
+update 4900/50000 loss=0.3702 acc=0.844 lr=9.86e-05 W=32,48 rope_scale=2.5,3
+update 5000/50000 loss=0.3408 acc=0.869 lr=9.85e-05 W=64,32 rope_scale=1.7,0.9 val=0.3343/0.871
+update 5100/50000 loss=0.3119 acc=0.886 lr=9.85e-05 W=48,64 rope_scale=1.1,1.1
+update 5200/50000 loss=0.3583 acc=0.863 lr=9.84e-05 W=32,48 rope_scale=1,0.3
+update 5300/50000 loss=0.3531 acc=0.862 lr=9.83e-05 W=64,32 rope_scale=2.6,2.5
+update 5400/50000 loss=0.3094 acc=0.880 lr=9.82e-05 W=48,64 rope_scale=1.9,1.8
+update 5500/50000 loss=0.3693 acc=0.854 lr=9.81e-05 W=32,48 rope_scale=0.5,1 val=0.3343/0.870
+update 5600/50000 loss=0.3082 acc=0.888 lr=9.81e-05 W=64,32 rope_scale=1,1.8
+update 5700/50000 loss=0.3503 acc=0.866 lr=9.80e-05 W=48,64 rope_scale=0.6,0.7
+update 5800/50000 loss=0.3279 acc=0.876 lr=9.79e-05 W=32,48 rope_scale=1.9,2.1
+update 5900/50000 loss=0.3306 acc=0.883 lr=9.78e-05 W=64,32 rope_scale=0.5,1.6
+update 6000/50000 loss=0.3571 acc=0.853 lr=9.77e-05 W=48,64 rope_scale=3,2.7 val=0.3303/0.873
+update 6100/50000 loss=0.3575 acc=0.865 lr=9.76e-05 W=32,48 rope_scale=2,1.7
+update 6200/50000 loss=0.2944 acc=0.892 lr=9.75e-05 W=64,32 rope_scale=2.2,0.5
+update 6300/50000 loss=0.3709 acc=0.855 lr=9.74e-05 W=48,64 rope_scale=2.8,2.3
+update 6400/50000 loss=0.3339 acc=0.877 lr=9.73e-05 W=32,48 rope_scale=2.6,1.7
+update 6500/50000 loss=0.3257 acc=0.874 lr=9.72e-05 W=64,32 rope_scale=1.4,0.4 val=0.3313/0.872
+update 6600/50000 loss=0.3211 acc=0.876 lr=9.71e-05 W=48,64 rope_scale=2.9,2.6
+update 6700/50000 loss=0.3613 acc=0.859 lr=9.70e-05 W=32,48 rope_scale=0.8,2.1
+update 6800/50000 loss=0.3391 acc=0.866 lr=9.69e-05 W=64,32 rope_scale=2.7,2.6
+update 6900/50000 loss=0.3644 acc=0.855 lr=9.68e-05 W=48,64 rope_scale=0.3,2.7
+update 7000/50000 loss=0.3337 acc=0.865 lr=9.67e-05 W=32,48 rope_scale=1.8,1.5 val=0.3284/0.874
+update 7100/50000 loss=0.3188 acc=0.882 lr=9.66e-05 W=64,32 rope_scale=1.9,2.7
+update 7200/50000 loss=0.3495 acc=0.867 lr=9.65e-05 W=48,64 rope_scale=0.5,0.8
+update 7300/50000 loss=0.3516 acc=0.861 lr=9.64e-05 W=32,48 rope_scale=0.8,2.7
+update 7400/50000 loss=0.3251 acc=0.884 lr=9.63e-05 W=64,32 rope_scale=0.4,0.6
+update 7500/50000 loss=0.3172 acc=0.870 lr=9.61e-05 W=48,64 rope_scale=1.4,1.8 val=0.3338/0.870
+update 7600/50000 loss=0.3651 acc=0.857 lr=9.60e-05 W=32,48 rope_scale=1.6,1.6
+update 7700/50000 loss=0.3681 acc=0.856 lr=9.59e-05 W=64,32 rope_scale=0.9,3
+update 7800/50000 loss=0.3432 acc=0.874 lr=9.58e-05 W=48,64 rope_scale=1.3,3
+update 7900/50000 loss=0.3093 acc=0.892 lr=9.57e-05 W=32,48 rope_scale=2.3,1.5
+update 8000/50000 loss=0.2951 acc=0.889 lr=9.55e-05 W=64,32 rope_scale=2.3,1.8 val=0.3282/0.874
+update 8100/50000 loss=0.3529 acc=0.862 lr=9.54e-05 W=48,64 rope_scale=1,2.5
+update 8200/50000 loss=0.3412 acc=0.864 lr=9.53e-05 W=32,48 rope_scale=1,2
+update 8300/50000 loss=0.3047 acc=0.889 lr=9.52e-05 W=64,32 rope_scale=0.6,2.5
+update 8400/50000 loss=0.3130 acc=0.886 lr=9.50e-05 W=48,64 rope_scale=2.7,0.9
+update 8500/50000 loss=0.3907 acc=0.841 lr=9.49e-05 W=32,48 rope_scale=1.6,0.9 val=0.3318/0.871
+update 8600/50000 loss=0.3594 acc=0.860 lr=9.48e-05 W=64,32 rope_scale=0.5,1.8
+update 8700/50000 loss=0.2906 acc=0.894 lr=9.46e-05 W=48,64 rope_scale=2.1,1.3
+update 8800/50000 loss=0.3155 acc=0.876 lr=9.45e-05 W=32,48 rope_scale=0.5,1.1
+update 8900/50000 loss=0.3132 acc=0.879 lr=9.44e-05 W=64,32 rope_scale=0.8,1.1
+update 9000/50000 loss=0.2766 acc=0.898 lr=9.42e-05 W=48,64 rope_scale=0.7,1 val=0.3288/0.873
+update 9100/50000 loss=0.3086 acc=0.880 lr=9.41e-05 W=32,48 rope_scale=3,2.6
+update 9200/50000 loss=0.3393 acc=0.872 lr=9.39e-05 W=64,32 rope_scale=1.3,0.3
+update 9300/50000 loss=0.2914 acc=0.892 lr=9.38e-05 W=48,64 rope_scale=1.7,0.5
+update 9400/50000 loss=0.3896 acc=0.840 lr=9.36e-05 W=32,48 rope_scale=1.6,0.6
+update 9500/50000 loss=0.3334 acc=0.879 lr=9.35e-05 W=64,32 rope_scale=3,2.3 val=0.3315/0.872
+update 9600/50000 loss=0.3588 acc=0.869 lr=9.33e-05 W=48,64 rope_scale=1.5,2.7
+update 9700/50000 loss=0.3371 acc=0.881 lr=9.32e-05 W=32,48 rope_scale=0.9,1.1
+update 9800/50000 loss=0.3488 acc=0.861 lr=9.30e-05 W=64,32 rope_scale=1.6,1.6
+update 9900/50000 loss=0.3059 acc=0.889 lr=9.29e-05 W=48,64 rope_scale=2.3,2
+update 10000/50000 loss=0.4161 acc=0.831 lr=9.27e-05 W=32,48 rope_scale=2,2.2 val=0.3298/0.873
+update 10100/50000 loss=0.3251 acc=0.873 lr=9.26e-05 W=64,32 rope_scale=2.2,2.4
+update 10200/50000 loss=0.3124 acc=0.883 lr=9.24e-05 W=48,64 rope_scale=2.1,2.6
+update 10300/50000 loss=0.3500 acc=0.864 lr=9.22e-05 W=32,48 rope_scale=1.5,1.9
+update 10400/50000 loss=0.3236 acc=0.876 lr=9.21e-05 W=64,32 rope_scale=1.3,2.5
+update 10500/50000 loss=0.2978 acc=0.889 lr=9.19e-05 W=48,64 rope_scale=1.8,3 val=0.3287/0.874
+update 10600/50000 loss=0.3324 acc=0.875 lr=9.17e-05 W=32,48 rope_scale=2.7,2.9
+update 10700/50000 loss=0.3194 acc=0.876 lr=9.16e-05 W=64,32 rope_scale=1.8,2.8
+update 10800/50000 loss=0.3134 acc=0.883 lr=9.14e-05 W=48,64 rope_scale=0.8,2.3
+update 10900/50000 loss=0.3702 acc=0.847 lr=9.12e-05 W=32,48 rope_scale=1,0.3
+update 11000/50000 loss=0.2928 acc=0.890 lr=9.11e-05 W=64,32 rope_scale=1.9,2.3 val=0.3290/0.874
+update 11100/50000 loss=0.3090 acc=0.886 lr=9.09e-05 W=48,64 rope_scale=2.6,1.7
+update 11200/50000 loss=0.4158 acc=0.833 lr=9.07e-05 W=32,48 rope_scale=1.6,1.3
+update 11300/50000 loss=0.3701 acc=0.850 lr=9.05e-05 W=64,32 rope_scale=0.4,0.7
+update 11400/50000 loss=0.4425 acc=0.798 lr=9.04e-05 W=48,64 rope_scale=1.2,0.9
+update 11500/50000 loss=0.3082 acc=0.884 lr=9.02e-05 W=32,48 rope_scale=1,1 val=0.3295/0.873
+update 11600/50000 loss=0.3505 acc=0.863 lr=9.00e-05 W=64,32 rope_scale=1.9,1.9
+update 11700/50000 loss=0.2979 acc=0.891 lr=8.98e-05 W=48,64 rope_scale=2.9,2.2
+update 11800/50000 loss=0.3097 acc=0.878 lr=8.96e-05 W=32,48 rope_scale=0.8,2.4
+update 11900/50000 loss=0.3196 acc=0.883 lr=8.95e-05 W=64,32 rope_scale=2.6,3
+update 12000/50000 loss=0.3670 acc=0.858 lr=8.93e-05 W=48,64 rope_scale=0.7,1.5 val=0.3305/0.873
+update 12100/50000 loss=0.3445 acc=0.872 lr=8.91e-05 W=32,48 rope_scale=1,2.3
+update 12200/50000 loss=0.3435 acc=0.875 lr=8.89e-05 W=64,32 rope_scale=1.7,0.3
+update 12300/50000 loss=0.3107 acc=0.882 lr=8.87e-05 W=48,64 rope_scale=0.4,1.9
+update 12400/50000 loss=0.3629 acc=0.855 lr=8.85e-05 W=32,48 rope_scale=1.6,1.9
+update 12500/50000 loss=0.3344 acc=0.868 lr=8.83e-05 W=64,32 rope_scale=2.4,2 val=0.3288/0.874
+update 12600/50000 loss=0.3285 acc=0.872 lr=8.81e-05 W=48,64 rope_scale=1.1,1.4
+update 12700/50000 loss=0.3492 acc=0.865 lr=8.79e-05 W=32,48 rope_scale=2.6,1.9
+update 12800/50000 loss=0.4603 acc=0.797 lr=8.77e-05 W=64,32 rope_scale=0.9,0.8
+update 12900/50000 loss=0.3876 acc=0.842 lr=8.75e-05 W=48,64 rope_scale=2.5,0.3
+update 13000/50000 loss=0.3313 acc=0.871 lr=8.73e-05 W=32,48 rope_scale=1.9,1.1 val=0.3277/0.875
+update 13100/50000 loss=0.3755 acc=0.847 lr=8.71e-05 W=64,32 rope_scale=2.2,2
+update 13200/50000 loss=0.3482 acc=0.857 lr=8.69e-05 W=48,64 rope_scale=1.6,0.6
+update 13300/50000 loss=0.3569 acc=0.862 lr=8.67e-05 W=32,48 rope_scale=2,0.5
+update 13400/50000 loss=0.2789 acc=0.892 lr=8.65e-05 W=64,32 rope_scale=2,1.9
+update 13500/50000 loss=0.3134 acc=0.888 lr=8.63e-05 W=48,64 rope_scale=2,2.3 val=0.3272/0.875
+update 13600/50000 loss=0.3437 acc=0.865 lr=8.61e-05 W=32,48 rope_scale=0.8,0.9
+update 13700/50000 loss=0.3462 acc=0.862 lr=8.59e-05 W=64,32 rope_scale=0.6,2.7
+update 13800/50000 loss=0.4516 acc=0.806 lr=8.57e-05 W=48,64 rope_scale=2.7,1
+update 13900/50000 loss=0.3331 acc=0.873 lr=8.55e-05 W=32,48 rope_scale=0.5,1.2
+update 14000/50000 loss=0.3452 acc=0.861 lr=8.53e-05 W=64,32 rope_scale=0.7,0.8 val=0.3269/0.874
+update 14100/50000 loss=0.3058 acc=0.885 lr=8.50e-05 W=48,64 rope_scale=1.2,1.3
+update 14200/50000 loss=0.3892 acc=0.847 lr=8.48e-05 W=32,48 rope_scale=1.8,0.8
+update 14300/50000 loss=0.3204 acc=0.883 lr=8.46e-05 W=64,32 rope_scale=0.7,1.1
+update 14400/50000 loss=0.3619 acc=0.853 lr=8.44e-05 W=48,64 rope_scale=1.1,0.5
+update 14500/50000 loss=0.2942 acc=0.886 lr=8.42e-05 W=32,48 rope_scale=0.5,3 val=0.3262/0.875
+update 14600/50000 loss=0.3068 acc=0.878 lr=8.39e-05 W=64,32 rope_scale=0.6,0.6
+update 14700/50000 loss=0.3369 acc=0.872 lr=8.37e-05 W=48,64 rope_scale=2.6,2
+update 14800/50000 loss=0.3405 acc=0.873 lr=8.35e-05 W=32,48 rope_scale=1.5,0.3
+update 14900/50000 loss=0.4121 acc=0.824 lr=8.33e-05 W=64,32 rope_scale=1,1.1
+update 15000/50000 loss=0.3107 acc=0.881 lr=8.31e-05 W=48,64 rope_scale=2.7,2.4 val=0.3251/0.875
+update 15100/50000 loss=0.3182 acc=0.880 lr=8.28e-05 W=32,48 rope_scale=0.6,0.6
+update 15200/50000 loss=0.3840 acc=0.836 lr=8.26e-05 W=64,32 rope_scale=1.5,0.9
+update 15300/50000 loss=0.3470 acc=0.866 lr=8.24e-05 W=48,64 rope_scale=2.9,3
+update 15400/50000 loss=0.3426 acc=0.860 lr=8.21e-05 W=32,48 rope_scale=1.6,2
+update 15500/50000 loss=0.4044 acc=0.830 lr=8.19e-05 W=64,32 rope_scale=0.6,0.9 val=0.3266/0.875
+update 15600/50000 loss=0.3812 acc=0.850 lr=8.17e-05 W=48,64 rope_scale=2.6,1.7
+update 15700/50000 loss=0.3479 acc=0.857 lr=8.15e-05 W=32,48 rope_scale=2.4,1.3
+update 15800/50000 loss=0.3231 acc=0.880 lr=8.12e-05 W=64,32 rope_scale=1.6,1.8
+update 15900/50000 loss=0.3034 acc=0.883 lr=8.10e-05 W=48,64 rope_scale=2.1,2.7
+update 16000/50000 loss=0.3283 acc=0.877 lr=8.07e-05 W=32,48 rope_scale=2.1,1.8 val=0.3253/0.876
+update 16100/50000 loss=0.3324 acc=0.867 lr=8.05e-05 W=64,32 rope_scale=0.9,1
+update 16200/50000 loss=0.3095 acc=0.882 lr=8.03e-05 W=48,64 rope_scale=0.5,2.8
+update 16300/50000 loss=0.3296 acc=0.872 lr=8.00e-05 W=32,48 rope_scale=1.9,2.6
+update 16400/50000 loss=0.3916 acc=0.840 lr=7.98e-05 W=64,32 rope_scale=0.6,2.8
+update 16500/50000 loss=0.3821 acc=0.848 lr=7.95e-05 W=48,64 rope_scale=0.4,2.2 val=0.3264/0.875
+update 16600/50000 loss=0.3177 acc=0.875 lr=7.93e-05 W=32,48 rope_scale=0.6,2.4
+update 16700/50000 loss=0.3150 acc=0.875 lr=7.91e-05 W=64,32 rope_scale=1.7,1
+update 16800/50000 loss=0.3795 acc=0.846 lr=7.88e-05 W=48,64 rope_scale=2.3,2.1
+update 16900/50000 loss=0.3595 acc=0.853 lr=7.86e-05 W=32,48 rope_scale=1.3,1.2
+update 17000/50000 loss=0.4007 acc=0.835 lr=7.83e-05 W=64,32 rope_scale=3,1.5 val=0.3271/0.875
+update 17100/50000 loss=0.4047 acc=0.832 lr=7.81e-05 W=48,64 rope_scale=1.6,2.8
+update 17200/50000 loss=0.3308 acc=0.874 lr=7.78e-05 W=32,48 rope_scale=2,0.8
+update 17300/50000 loss=0.2990 acc=0.880 lr=7.76e-05 W=64,32 rope_scale=0.3,2.5
+update 17400/50000 loss=0.3398 acc=0.866 lr=7.73e-05 W=48,64 rope_scale=0.5,1.1
+update 17500/50000 loss=0.2929 acc=0.896 lr=7.71e-05 W=32,48 rope_scale=2.4,2.9 val=0.3264/0.875
+update 17600/50000 loss=0.4101 acc=0.822 lr=7.68e-05 W=64,32 rope_scale=0.6,2.2
+update 17700/50000 loss=0.3112 acc=0.882 lr=7.66e-05 W=48,64 rope_scale=1.6,0.4
+update 17800/50000 loss=0.2898 acc=0.892 lr=7.63e-05 W=32,48 rope_scale=2,0.5
+update 17900/50000 loss=0.3804 acc=0.849 lr=7.61e-05 W=64,32 rope_scale=2.3,0.7
+update 18000/50000 loss=0.3351 acc=0.866 lr=7.58e-05 W=48,64 rope_scale=1.2,2.1 val=0.3270/0.874
+update 18100/50000 loss=0.3355 acc=0.861 lr=7.56e-05 W=32,48 rope_scale=2.9,2.9
+update 18200/50000 loss=0.3809 acc=0.848 lr=7.53e-05 W=64,32 rope_scale=2.5,0.8
+update 18300/50000 loss=0.3784 acc=0.862 lr=7.50e-05 W=48,64 rope_scale=1.5,2.3
+update 18400/50000 loss=0.3247 acc=0.877 lr=7.48e-05 W=32,48 rope_scale=1.6,0.7
+update 18500/50000 loss=0.3381 acc=0.867 lr=7.45e-05 W=64,32 rope_scale=2.5,0.9 val=0.3280/0.874
+update 18600/50000 loss=0.3661 acc=0.857 lr=7.43e-05 W=48,64 rope_scale=2.7,2.2
+update 18700/50000 loss=0.2775 acc=0.896 lr=7.40e-05 W=32,48 rope_scale=0.8,1
+update 18800/50000 loss=0.2948 acc=0.886 lr=7.37e-05 W=64,32 rope_scale=2.5,3
+update 18900/50000 loss=0.3180 acc=0.882 lr=7.35e-05 W=48,64 rope_scale=2.7,1.5
+update 19000/50000 loss=0.2641 acc=0.906 lr=7.32e-05 W=32,48 rope_scale=1.1,0.5 val=0.3253/0.875
+update 19100/50000 loss=0.3183 acc=0.868 lr=7.30e-05 W=64,32 rope_scale=1.5,1.2
+update 19200/50000 loss=0.2735 acc=0.895 lr=7.27e-05 W=48,64 rope_scale=1.7,2.2
+update 19300/50000 loss=0.3140 acc=0.882 lr=7.24e-05 W=32,48 rope_scale=1,1
+update 19400/50000 loss=0.3523 acc=0.859 lr=7.22e-05 W=64,32 rope_scale=2.6,2.9
+update 19500/50000 loss=0.3382 acc=0.867 lr=7.19e-05 W=48,64 rope_scale=1.6,1.8 val=0.3248/0.876
+update 19600/50000 loss=0.3082 acc=0.890 lr=7.16e-05 W=32,48 rope_scale=1.6,2.1
+update 19700/50000 loss=0.3099 acc=0.887 lr=7.14e-05 W=64,32 rope_scale=2.6,2.7
+update 19800/50000 loss=0.3499 acc=0.863 lr=7.11e-05 W=48,64 rope_scale=1.7,0.4
+update 19900/50000 loss=0.3191 acc=0.874 lr=7.08e-05 W=32,48 rope_scale=1.6,1.1
+update 20000/50000 loss=0.3629 acc=0.862 lr=7.05e-05 W=64,32 rope_scale=1.1,1.7 val=0.3253/0.876
+update 20100/50000 loss=0.3361 acc=0.880 lr=7.03e-05 W=48,64 rope_scale=1.1,2.7
+update 20200/50000 loss=0.3139 acc=0.885 lr=7.00e-05 W=32,48 rope_scale=2.7,2.9
+update 20300/50000 loss=0.3144 acc=0.877 lr=6.97e-05 W=64,32 rope_scale=1.5,1.7
+update 20400/50000 loss=0.3652 acc=0.854 lr=6.95e-05 W=48,64 rope_scale=2.5,1.8
+update 20500/50000 loss=0.3559 acc=0.863 lr=6.92e-05 W=32,48 rope_scale=0.4,1.4 val=0.3251/0.876
+update 20600/50000 loss=0.3319 acc=0.869 lr=6.89e-05 W=64,32 rope_scale=2.3,0.4
+update 20700/50000 loss=0.3570 acc=0.858 lr=6.86e-05 W=48,64 rope_scale=2.1,2.6
+update 20800/50000 loss=0.3542 acc=0.862 lr=6.84e-05 W=32,48 rope_scale=3,1.6
+update 20900/50000 loss=0.3307 acc=0.876 lr=6.81e-05 W=64,32 rope_scale=0.9,0.7
+update 21000/50000 loss=0.3397 acc=0.868 lr=6.78e-05 W=48,64 rope_scale=1.4,1.2 val=0.3243/0.876
+update 21100/50000 loss=0.3629 acc=0.852 lr=6.75e-05 W=32,48 rope_scale=1.6,2.6
+update 21200/50000 loss=0.3163 acc=0.881 lr=6.72e-05 W=64,32 rope_scale=1.4,2.1
+update 21300/50000 loss=0.3125 acc=0.881 lr=6.70e-05 W=48,64 rope_scale=1.1,0.4
+update 21400/50000 loss=0.3106 acc=0.884 lr=6.67e-05 W=32,48 rope_scale=2.3,0.7
+update 21500/50000 loss=0.2847 acc=0.899 lr=6.64e-05 W=64,32 rope_scale=1.7,0.3 val=0.3259/0.875
+update 21600/50000 loss=0.3231 acc=0.880 lr=6.61e-05 W=48,64 rope_scale=1.1,2.4
+update 21700/50000 loss=0.3880 acc=0.832 lr=6.59e-05 W=32,48 rope_scale=2.7,1.5
+update 21800/50000 loss=0.2952 acc=0.884 lr=6.56e-05 W=64,32 rope_scale=1.1,1.8
+update 21900/50000 loss=0.3474 acc=0.868 lr=6.53e-05 W=48,64 rope_scale=0.5,0.6
+update 22000/50000 loss=0.3561 acc=0.861 lr=6.50e-05 W=32,48 rope_scale=1.7,1.1 val=0.3245/0.876
+update 22100/50000 loss=0.3477 acc=0.862 lr=6.47e-05 W=64,32 rope_scale=2.1,1.8
+update 22200/50000 loss=0.3054 acc=0.882 lr=6.45e-05 W=48,64 rope_scale=1,1.2
+update 22300/50000 loss=0.3583 acc=0.844 lr=6.42e-05 W=32,48 rope_scale=2.6,2.3
+update 22400/50000 loss=0.2909 acc=0.892 lr=6.39e-05 W=64,32 rope_scale=0.6,1.9
+update 22500/50000 loss=0.3764 acc=0.848 lr=6.36e-05 W=48,64 rope_scale=2.3,0.4 val=0.3237/0.876
+update 22600/50000 loss=0.3044 acc=0.882 lr=6.33e-05 W=32,48 rope_scale=2.2,1.1
+update 22700/50000 loss=0.3021 acc=0.888 lr=6.30e-05 W=64,32 rope_scale=0.6,2.6
+update 22800/50000 loss=0.3266 acc=0.872 lr=6.28e-05 W=48,64 rope_scale=1.5,3
+update 22900/50000 loss=0.3195 acc=0.878 lr=6.25e-05 W=32,48 rope_scale=1.3,2.1
+update 23000/50000 loss=0.3464 acc=0.871 lr=6.22e-05 W=64,32 rope_scale=1,2.9 val=0.3239/0.876
+update 23100/50000 loss=0.2974 acc=0.890 lr=6.19e-05 W=48,64 rope_scale=1,1.9
+update 23200/50000 loss=0.3148 acc=0.881 lr=6.16e-05 W=32,48 rope_scale=0.8,2.3
+update 23300/50000 loss=0.3309 acc=0.876 lr=6.13e-05 W=64,32 rope_scale=1.7,1.8
+update 23400/50000 loss=0.3307 acc=0.876 lr=6.10e-05 W=48,64 rope_scale=2.2,1.2
+update 23500/50000 loss=0.2982 acc=0.888 lr=6.08e-05 W=32,48 rope_scale=0.9,1.9 val=0.3246/0.875
+update 23600/50000 loss=0.3048 acc=0.891 lr=6.05e-05 W=64,32 rope_scale=1.6,1.5
+update 23700/50000 loss=0.2777 acc=0.897 lr=6.02e-05 W=48,64 rope_scale=1.5,1.3
+update 23800/50000 loss=0.3074 acc=0.881 lr=5.99e-05 W=32,48 rope_scale=1.9,2.2
+update 23900/50000 loss=0.2926 acc=0.893 lr=5.96e-05 W=64,32 rope_scale=3,0.9
+update 24000/50000 loss=0.3048 acc=0.881 lr=5.93e-05 W=48,64 rope_scale=3,1.1 val=0.3243/0.876
+update 24100/50000 loss=0.3502 acc=0.860 lr=5.90e-05 W=32,48 rope_scale=1.2,1
+update 24200/50000 loss=0.3107 acc=0.883 lr=5.87e-05 W=64,32 rope_scale=2.3,0.4
+update 24300/50000 loss=0.4352 acc=0.738 lr=5.85e-05 W=48,64 rope_scale=0.5,2.1
+update 24400/50000 loss=0.3665 acc=0.849 lr=5.82e-05 W=32,48 rope_scale=1.1,1.8
+update 24500/50000 loss=0.3527 acc=0.866 lr=5.79e-05 W=64,32 rope_scale=0.5,0.4 val=0.3235/0.876
+update 24600/50000 loss=0.3291 acc=0.878 lr=5.76e-05 W=48,64 rope_scale=1.6,2.8
+update 24700/50000 loss=0.4057 acc=0.828 lr=5.73e-05 W=32,48 rope_scale=1.9,2.3
+update 24800/50000 loss=0.3160 acc=0.888 lr=5.70e-05 W=64,32 rope_scale=2.5,1.4
+update 24900/50000 loss=0.3975 acc=0.837 lr=5.67e-05 W=48,64 rope_scale=1.2,0.6
+update 25000/50000 loss=0.3038 acc=0.885 lr=5.64e-05 W=32,48 rope_scale=2.4,0.6 val=0.3234/0.877
+update 25100/50000 loss=0.4266 acc=0.814 lr=5.62e-05 W=64,32 rope_scale=0.5,0.6
+update 25200/50000 loss=0.3556 acc=0.873 lr=5.59e-05 W=48,64 rope_scale=1.8,2.1
+update 25300/50000 loss=0.3551 acc=0.858 lr=5.56e-05 W=32,48 rope_scale=1.7,2.8
+update 25400/50000 loss=0.3338 acc=0.874 lr=5.53e-05 W=64,32 rope_scale=2.1,2.8
+update 25500/50000 loss=0.3154 acc=0.880 lr=5.50e-05 W=48,64 rope_scale=1.9,2.6 val=0.3235/0.876
+update 25600/50000 loss=0.3848 acc=0.854 lr=5.47e-05 W=32,48 rope_scale=3,0.8
+update 25700/50000 loss=0.3375 acc=0.873 lr=5.44e-05 W=64,32 rope_scale=2.4,2.2
+update 25800/50000 loss=0.3517 acc=0.860 lr=5.41e-05 W=48,64 rope_scale=2.1,0.7
+update 25900/50000 loss=0.3252 acc=0.883 lr=5.38e-05 W=32,48 rope_scale=2,1
+update 26000/50000 loss=0.3602 acc=0.862 lr=5.36e-05 W=64,32 rope_scale=0.3,1.9 val=0.3235/0.876
+update 26100/50000 loss=0.3054 acc=0.887 lr=5.33e-05 W=48,64 rope_scale=1.4,0.6
+update 26200/50000 loss=0.3509 acc=0.868 lr=5.30e-05 W=32,48 rope_scale=0.6,2.3
+update 26300/50000 loss=0.3778 acc=0.850 lr=5.27e-05 W=64,32 rope_scale=2.9,0.3
+update 26400/50000 loss=0.3388 acc=0.881 lr=5.24e-05 W=48,64 rope_scale=2.2,1.6
+update 26500/50000 loss=0.4134 acc=0.817 lr=5.21e-05 W=32,48 rope_scale=2.9,1.1 val=0.3233/0.876
+update 26600/50000 loss=0.2775 acc=0.902 lr=5.18e-05 W=64,32 rope_scale=1.4,2.3
+update 26700/50000 loss=0.3701 acc=0.847 lr=5.15e-05 W=48,64 rope_scale=1.3,2.3
+update 26800/50000 loss=0.3548 acc=0.846 lr=5.13e-05 W=32,48 rope_scale=1.2,0.4
+update 26900/50000 loss=0.3327 acc=0.879 lr=5.10e-05 W=64,32 rope_scale=2.4,2.4
+update 27000/50000 loss=0.3896 acc=0.835 lr=5.07e-05 W=48,64 rope_scale=0.4,0.3 val=0.3230/0.877
+update 27100/50000 loss=0.3068 acc=0.881 lr=5.04e-05 W=32,48 rope_scale=2.8,1.7
+update 27200/50000 loss=0.3300 acc=0.877 lr=5.01e-05 W=64,32 rope_scale=1,1.7
+update 27300/50000 loss=0.3569 acc=0.858 lr=4.98e-05 W=48,64 rope_scale=0.3,0.3
+update 27400/50000 loss=0.3331 acc=0.881 lr=4.95e-05 W=32,48 rope_scale=2.5,1.6
+update 27500/50000 loss=0.3352 acc=0.873 lr=4.92e-05 W=64,32 rope_scale=2.1,0.6 val=0.3233/0.876
+update 27600/50000 loss=0.3065 acc=0.885 lr=4.90e-05 W=48,64 rope_scale=2,1
+update 27700/50000 loss=0.3189 acc=0.881 lr=4.87e-05 W=32,48 rope_scale=1.8,2.3
+update 27800/50000 loss=0.2832 acc=0.894 lr=4.84e-05 W=64,32 rope_scale=1.9,1.4
+update 27900/50000 loss=0.2541 acc=0.912 lr=4.81e-05 W=48,64 rope_scale=1.5,1.9
+update 28000/50000 loss=0.2859 acc=0.897 lr=4.78e-05 W=32,48 rope_scale=1.4,2.1 val=0.3236/0.876
+update 28100/50000 loss=0.3507 acc=0.857 lr=4.75e-05 W=64,32 rope_scale=2.4,1
+update 28200/50000 loss=0.4539 acc=0.796 lr=4.72e-05 W=48,64 rope_scale=2.9,3
+update 28300/50000 loss=0.3146 acc=0.881 lr=4.70e-05 W=32,48 rope_scale=2,0.3
+update 28400/50000 loss=0.3107 acc=0.884 lr=4.67e-05 W=64,32 rope_scale=1.4,2.1
+update 28500/50000 loss=0.3189 acc=0.873 lr=4.64e-05 W=48,64 rope_scale=1,1.1 val=0.3228/0.877
+update 28600/50000 loss=0.3800 acc=0.843 lr=4.61e-05 W=32,48 rope_scale=2.5,1.5
+update 28700/50000 loss=0.3186 acc=0.884 lr=4.58e-05 W=64,32 rope_scale=1.5,2.7
+update 28800/50000 loss=0.3231 acc=0.873 lr=4.55e-05 W=48,64 rope_scale=1.4,2.3
+update 28900/50000 loss=0.3821 acc=0.841 lr=4.53e-05 W=32,48 rope_scale=1.6,1.2
+update 29000/50000 loss=0.3455 acc=0.874 lr=4.50e-05 W=64,32 rope_scale=1.2,0.8 val=0.3241/0.876
+update 29100/50000 loss=0.3017 acc=0.887 lr=4.47e-05 W=48,64 rope_scale=1.4,2.6
+update 29200/50000 loss=0.3287 acc=0.871 lr=4.44e-05 W=32,48 rope_scale=1.2,2.3
+update 29300/50000 loss=0.3351 acc=0.872 lr=4.41e-05 W=64,32 rope_scale=2.9,1.8
+update 29400/50000 loss=0.3209 acc=0.878 lr=4.39e-05 W=48,64 rope_scale=2.3,2.6
+update 29500/50000 loss=0.3205 acc=0.873 lr=4.36e-05 W=32,48 rope_scale=2.3,0.4 val=0.3234/0.876
+update 29600/50000 loss=0.3283 acc=0.878 lr=4.33e-05 W=64,32 rope_scale=0.9,0.5
+update 29700/50000 loss=0.3120 acc=0.875 lr=4.30e-05 W=48,64 rope_scale=0.9,2.8
+update 29800/50000 loss=0.3560 acc=0.863 lr=4.28e-05 W=32,48 rope_scale=1.7,2.2
+update 29900/50000 loss=0.3351 acc=0.875 lr=4.25e-05 W=64,32 rope_scale=1.2,0.6
+update 30000/50000 loss=0.3337 acc=0.877 lr=4.22e-05 W=48,64 rope_scale=0.7,2.5 val=0.3230/0.877
+update 30100/50000 loss=0.2877 acc=0.890 lr=4.19e-05 W=32,48 rope_scale=0.3,1.4
+update 30200/50000 loss=0.3444 acc=0.869 lr=4.16e-05 W=64,32 rope_scale=0.4,0.9
+update 30300/50000 loss=0.3114 acc=0.876 lr=4.14e-05 W=48,64 rope_scale=1.8,0.4
+update 30400/50000 loss=0.3276 acc=0.877 lr=4.11e-05 W=32,48 rope_scale=0.8,2.3
+update 30500/50000 loss=0.2936 acc=0.889 lr=4.08e-05 W=64,32 rope_scale=0.9,1.9 val=0.3248/0.875
+update 30600/50000 loss=0.3498 acc=0.870 lr=4.05e-05 W=48,64 rope_scale=2.2,0.9
+update 30700/50000 loss=0.3276 acc=0.873 lr=4.03e-05 W=32,48 rope_scale=1.3,2.3
+update 30800/50000 loss=0.3190 acc=0.881 lr=4.00e-05 W=64,32 rope_scale=1.4,1.5
+update 30900/50000 loss=0.3250 acc=0.874 lr=3.97e-05 W=48,64 rope_scale=2,1.6
+update 31000/50000 loss=0.3668 acc=0.849 lr=3.95e-05 W=32,48 rope_scale=2.7,1 val=0.3232/0.876
+update 31100/50000 loss=0.2959 acc=0.893 lr=3.92e-05 W=64,32 rope_scale=1.4,0.4
+update 31200/50000 loss=0.3301 acc=0.879 lr=3.89e-05 W=48,64 rope_scale=1.9,0.4
+update 31300/50000 loss=0.3678 acc=0.849 lr=3.86e-05 W=32,48 rope_scale=2.1,1.4
+update 31400/50000 loss=0.3052 acc=0.888 lr=3.84e-05 W=64,32 rope_scale=1.6,2.5
+update 31500/50000 loss=0.2814 acc=0.904 lr=3.81e-05 W=48,64 rope_scale=1.4,2.7 val=0.3229/0.877
+update 31600/50000 loss=0.3317 acc=0.870 lr=3.78e-05 W=32,48 rope_scale=0.4,2
+update 31700/50000 loss=0.2825 acc=0.900 lr=3.76e-05 W=64,32 rope_scale=2.6,2.3
+update 31800/50000 loss=0.3065 acc=0.886 lr=3.73e-05 W=48,64 rope_scale=2.8,1.3
+update 31900/50000 loss=0.3968 acc=0.837 lr=3.70e-05 W=32,48 rope_scale=1.1,1.7
+update 32000/50000 loss=0.3009 acc=0.891 lr=3.68e-05 W=64,32 rope_scale=3,1.7 val=0.3231/0.877
+update 32100/50000 loss=0.2748 acc=0.901 lr=3.65e-05 W=48,64 rope_scale=2.4,1.3
+update 32200/50000 loss=0.3317 acc=0.876 lr=3.63e-05 W=32,48 rope_scale=1.5,0.9
+update 32300/50000 loss=0.2821 acc=0.896 lr=3.60e-05 W=64,32 rope_scale=2.5,2.3
+update 32400/50000 loss=0.3144 acc=0.883 lr=3.57e-05 W=48,64 rope_scale=2.9,3
+update 32500/50000 loss=0.3734 acc=0.844 lr=3.55e-05 W=32,48 rope_scale=0.8,1.9 val=0.3227/0.877
+update 32600/50000 loss=0.4493 acc=0.798 lr=3.52e-05 W=64,32 rope_scale=2.2,2.7
+update 32700/50000 loss=0.4561 acc=0.797 lr=3.50e-05 W=48,64 rope_scale=0.3,2.4
+update 32800/50000 loss=0.3082 acc=0.889 lr=3.47e-05 W=32,48 rope_scale=2.8,1.3
+update 32900/50000 loss=0.3474 acc=0.869 lr=3.44e-05 W=64,32 rope_scale=0.7,0.9
+update 33000/50000 loss=0.3277 acc=0.872 lr=3.42e-05 W=48,64 rope_scale=2.2,1.5 val=0.3226/0.877
+update 33100/50000 loss=0.3568 acc=0.858 lr=3.39e-05 W=32,48 rope_scale=1.1,1.5
+update 33200/50000 loss=0.3153 acc=0.888 lr=3.37e-05 W=64,32 rope_scale=2.9,1.6
+update 33300/50000 loss=0.3005 acc=0.887 lr=3.34e-05 W=48,64 rope_scale=2.3,0.5
+update 33400/50000 loss=0.2836 acc=0.894 lr=3.32e-05 W=32,48 rope_scale=2.4,2.2
+update 33500/50000 loss=0.2959 acc=0.889 lr=3.29e-05 W=64,32 rope_scale=1.8,1.5 val=0.3229/0.877
+update 33600/50000 loss=0.3308 acc=0.874 lr=3.27e-05 W=48,64 rope_scale=2,2.3
+update 33700/50000 loss=0.3065 acc=0.886 lr=3.24e-05 W=32,48 rope_scale=2.2,3
+update 33800/50000 loss=0.3339 acc=0.872 lr=3.22e-05 W=64,32 rope_scale=0.9,1.7
+update 33900/50000 loss=0.3282 acc=0.872 lr=3.19e-05 W=48,64 rope_scale=0.7,1.9
+update 34000/50000 loss=0.3439 acc=0.864 lr=3.17e-05 W=32,48 rope_scale=0.7,0.3 val=0.3226/0.877
+update 34100/50000 loss=0.3073 acc=0.885 lr=3.14e-05 W=64,32 rope_scale=2.4,2
+update 34200/50000 loss=0.3287 acc=0.874 lr=3.12e-05 W=48,64 rope_scale=3,1.1
+update 34300/50000 loss=0.3449 acc=0.865 lr=3.09e-05 W=32,48 rope_scale=0.5,1
+update 34400/50000 loss=0.3039 acc=0.886 lr=3.07e-05 W=64,32 rope_scale=0.7,0.9
+update 34500/50000 loss=0.3020 acc=0.891 lr=3.05e-05 W=48,64 rope_scale=2,1.3 val=0.3228/0.877
+update 34600/50000 loss=0.3633 acc=0.859 lr=3.02e-05 W=32,48 rope_scale=0.9,1.2
+update 34700/50000 loss=0.3323 acc=0.877 lr=3.00e-05 W=64,32 rope_scale=1.9,1.5
+update 34800/50000 loss=0.3525 acc=0.859 lr=2.97e-05 W=48,64 rope_scale=2.7,1.5
+update 34900/50000 loss=0.3410 acc=0.865 lr=2.95e-05 W=32,48 rope_scale=0.4,1
+update 35000/50000 loss=0.3000 acc=0.891 lr=2.93e-05 W=64,32 rope_scale=3,0.8 val=0.3225/0.877
+update 35100/50000 loss=0.3628 acc=0.856 lr=2.90e-05 W=48,64 rope_scale=1.5,0.3
+update 35200/50000 loss=0.3115 acc=0.881 lr=2.88e-05 W=32,48 rope_scale=0.9,2.9
+update 35300/50000 loss=0.3328 acc=0.870 lr=2.85e-05 W=64,32 rope_scale=1.8,2.1
+update 35400/50000 loss=0.2985 acc=0.886 lr=2.83e-05 W=48,64 rope_scale=1.2,3
+update 35500/50000 loss=0.3247 acc=0.879 lr=2.81e-05 W=32,48 rope_scale=2.4,1.7 val=0.3227/0.877
+update 35600/50000 loss=0.2828 acc=0.895 lr=2.79e-05 W=64,32 rope_scale=0.5,0.8
+update 35700/50000 loss=0.3845 acc=0.856 lr=2.76e-05 W=48,64 rope_scale=0.3,0.4
+update 35800/50000 loss=0.3544 acc=0.863 lr=2.74e-05 W=32,48 rope_scale=2.7,1.1
+update 35900/50000 loss=0.3114 acc=0.882 lr=2.72e-05 W=64,32 rope_scale=0.8,1.1
+update 36000/50000 loss=0.3302 acc=0.878 lr=2.69e-05 W=48,64 rope_scale=1.5,0.6 val=0.3223/0.877
+update 36100/50000 loss=0.3177 acc=0.893 lr=2.67e-05 W=32,48 rope_scale=2.4,0.5
+update 36200/50000 loss=0.4283 acc=0.793 lr=2.65e-05 W=64,32 rope_scale=2.6,1.2
+update 36300/50000 loss=0.4104 acc=0.815 lr=2.63e-05 W=48,64 rope_scale=2.5,2.8
+update 36400/50000 loss=0.3532 acc=0.857 lr=2.61e-05 W=32,48 rope_scale=2.4,2.7
+update 36500/50000 loss=0.3871 acc=0.791 lr=2.58e-05 W=64,32 rope_scale=2.4,2.6 val=0.3223/0.877
+update 36600/50000 loss=0.3014 acc=0.891 lr=2.56e-05 W=48,64 rope_scale=2.6,0.9
+update 36700/50000 loss=0.3202 acc=0.878 lr=2.54e-05 W=32,48 rope_scale=2.1,0.3
+update 36800/50000 loss=0.3211 acc=0.867 lr=2.52e-05 W=64,32 rope_scale=1.1,1.8
+update 36900/50000 loss=0.3227 acc=0.878 lr=2.50e-05 W=48,64 rope_scale=1.2,2.5
+update 37000/50000 loss=0.2940 acc=0.889 lr=2.47e-05 W=32,48 rope_scale=0.9,1.1 val=0.3231/0.876
+update 37100/50000 loss=0.3481 acc=0.854 lr=2.45e-05 W=64,32 rope_scale=1.9,1.5
+update 37200/50000 loss=0.3690 acc=0.851 lr=2.43e-05 W=48,64 rope_scale=3,2.7
+update 37300/50000 loss=0.3140 acc=0.887 lr=2.41e-05 W=32,48 rope_scale=1.5,2.8
+update 37400/50000 loss=0.2903 acc=0.900 lr=2.39e-05 W=64,32 rope_scale=1.3,0.6
+update 37500/50000 loss=0.3987 acc=0.853 lr=2.37e-05 W=48,64 rope_scale=1.1,2.7 val=0.3227/0.877
+update 37600/50000 loss=0.2963 acc=0.886 lr=2.35e-05 W=32,48 rope_scale=2.5,2
+update 37700/50000 loss=0.3376 acc=0.868 lr=2.33e-05 W=64,32 rope_scale=2.9,2.1
+update 37800/50000 loss=0.4164 acc=0.822 lr=2.31e-05 W=48,64 rope_scale=1.5,2.4
+update 37900/50000 loss=0.2885 acc=0.899 lr=2.29e-05 W=32,48 rope_scale=1.5,1.3
+update 38000/50000 loss=0.2741 acc=0.901 lr=2.27e-05 W=64,32 rope_scale=2.6,1.7 val=0.3225/0.877
+update 38100/50000 loss=0.3300 acc=0.868 lr=2.25e-05 W=48,64 rope_scale=2,1.9
+update 38200/50000 loss=0.3049 acc=0.882 lr=2.23e-05 W=32,48 rope_scale=3,1.9
+update 38300/50000 loss=0.3610 acc=0.858 lr=2.21e-05 W=64,32 rope_scale=2.7,1.8
+update 38400/50000 loss=0.3203 acc=0.871 lr=2.19e-05 W=48,64 rope_scale=1.2,2.2
+update 38500/50000 loss=0.4225 acc=0.825 lr=2.17e-05 W=32,48 rope_scale=1.5,0.5 val=0.3226/0.877
+update 38600/50000 loss=0.3594 acc=0.855 lr=2.15e-05 W=64,32 rope_scale=2.3,0.7
+update 38700/50000 loss=0.3811 acc=0.843 lr=2.13e-05 W=48,64 rope_scale=2.9,1.5
+update 38800/50000 loss=0.3381 acc=0.869 lr=2.11e-05 W=32,48 rope_scale=2.6,2.1
+update 38900/50000 loss=0.2949 acc=0.893 lr=2.09e-05 W=64,32 rope_scale=0.4,2.4
+update 39000/50000 loss=0.3381 acc=0.867 lr=2.07e-05 W=48,64 rope_scale=1.2,3 val=0.3224/0.877
+update 39100/50000 loss=0.3455 acc=0.864 lr=2.05e-05 W=32,48 rope_scale=2.7,0.9
+update 39200/50000 loss=0.3267 acc=0.871 lr=2.04e-05 W=64,32 rope_scale=1.4,1.4
+update 39300/50000 loss=0.2963 acc=0.889 lr=2.02e-05 W=48,64 rope_scale=2.8,0.3
+update 39400/50000 loss=0.3280 acc=0.880 lr=2.00e-05 W=32,48 rope_scale=1.7,3
+update 39500/50000 loss=0.3432 acc=0.862 lr=1.98e-05 W=64,32 rope_scale=1.7,1.6 val=0.3227/0.877
+update 39600/50000 loss=0.2947 acc=0.892 lr=1.96e-05 W=48,64 rope_scale=2.3,1.8
+update 39700/50000 loss=0.3019 acc=0.882 lr=1.95e-05 W=32,48 rope_scale=2.2,3
+update 39800/50000 loss=0.3779 acc=0.845 lr=1.93e-05 W=64,32 rope_scale=1.2,1.4
+update 39900/50000 loss=0.3171 acc=0.876 lr=1.91e-05 W=48,64 rope_scale=2.2,1.4
+update 40000/50000 loss=0.3709 acc=0.853 lr=1.89e-05 W=32,48 rope_scale=2.7,0.6 val=0.3226/0.877
+update 40100/50000 loss=0.3140 acc=0.885 lr=1.88e-05 W=64,32 rope_scale=2.2,1.9
+update 40200/50000 loss=0.3129 acc=0.886 lr=1.86e-05 W=48,64 rope_scale=2.6,2.5
+update 40300/50000 loss=0.3753 acc=0.845 lr=1.84e-05 W=32,48 rope_scale=2.9,0.9
+update 40400/50000 loss=0.3104 acc=0.874 lr=1.83e-05 W=64,32 rope_scale=1.9,1.2
+update 40500/50000 loss=0.3349 acc=0.867 lr=1.81e-05 W=48,64 rope_scale=0.5,2.2 val=0.3227/0.877
+update 40600/50000 loss=0.3318 acc=0.868 lr=1.79e-05 W=32,48 rope_scale=1.7,1.2
+update 40700/50000 loss=0.2915 acc=0.890 lr=1.78e-05 W=64,32 rope_scale=0.4,1.9
+update 40800/50000 loss=0.2979 acc=0.886 lr=1.76e-05 W=48,64 rope_scale=2,1.7
+update 40900/50000 loss=0.3487 acc=0.869 lr=1.74e-05 W=32,48 rope_scale=0.9,0.9
+update 41000/50000 loss=0.3700 acc=0.862 lr=1.73e-05 W=64,32 rope_scale=2.7,2 val=0.3223/0.877
+update 41100/50000 loss=0.3713 acc=0.851 lr=1.71e-05 W=48,64 rope_scale=2.7,0.5
+update 41200/50000 loss=0.2962 acc=0.891 lr=1.70e-05 W=32,48 rope_scale=1.7,1.4
+update 41300/50000 loss=0.3387 acc=0.874 lr=1.68e-05 W=64,32 rope_scale=0.3,1.4
+update 41400/50000 loss=0.2752 acc=0.901 lr=1.67e-05 W=48,64 rope_scale=2.4,2.4
+update 41500/50000 loss=0.3165 acc=0.883 lr=1.65e-05 W=32,48 rope_scale=1.6,2.5 val=0.3222/0.877
+update 41600/50000 loss=0.3198 acc=0.874 lr=1.64e-05 W=64,32 rope_scale=2.2,1
+update 41700/50000 loss=0.3680 acc=0.862 lr=1.62e-05 W=48,64 rope_scale=1.8,0.9
+update 41800/50000 loss=0.3237 acc=0.875 lr=1.61e-05 W=32,48 rope_scale=2.3,1.5
+update 41900/50000 loss=0.3792 acc=0.842 lr=1.59e-05 W=64,32 rope_scale=2.8,3
+update 42000/50000 loss=0.3130 acc=0.880 lr=1.58e-05 W=48,64 rope_scale=2.5,1.4 val=0.3223/0.877
+update 42100/50000 loss=0.3468 acc=0.869 lr=1.56e-05 W=32,48 rope_scale=1,0.7
+update 42200/50000 loss=0.3012 acc=0.884 lr=1.55e-05 W=64,32 rope_scale=0.5,2.4
+update 42300/50000 loss=0.2987 acc=0.880 lr=1.54e-05 W=48,64 rope_scale=2,2.9
+update 42400/50000 loss=0.3752 acc=0.852 lr=1.52e-05 W=32,48 rope_scale=0.7,2.7
+update 42500/50000 loss=0.3229 acc=0.876 lr=1.51e-05 W=64,32 rope_scale=0.6,2.3 val=0.3225/0.877
+update 42600/50000 loss=0.2866 acc=0.895 lr=1.50e-05 W=48,64 rope_scale=1.9,2.6
+update 42700/50000 loss=0.3006 acc=0.881 lr=1.48e-05 W=32,48 rope_scale=2.3,1.6
+update 42800/50000 loss=0.3288 acc=0.874 lr=1.47e-05 W=64,32 rope_scale=2.4,0.5
+update 42900/50000 loss=0.3199 acc=0.879 lr=1.46e-05 W=48,64 rope_scale=0.3,1
+update 43000/50000 loss=0.3489 acc=0.868 lr=1.45e-05 W=32,48 rope_scale=2.2,2.3 val=0.3224/0.877
+update 43100/50000 loss=0.3854 acc=0.850 lr=1.43e-05 W=64,32 rope_scale=0.4,2.6
+update 43200/50000 loss=0.3180 acc=0.876 lr=1.42e-05 W=48,64 rope_scale=0.9,2.4
+update 43300/50000 loss=0.2963 acc=0.894 lr=1.41e-05 W=32,48 rope_scale=2.8,1.2
+update 43400/50000 loss=0.3322 acc=0.871 lr=1.40e-05 W=64,32 rope_scale=1.4,1
+update 43500/50000 loss=0.3001 acc=0.888 lr=1.39e-05 W=48,64 rope_scale=1.6,0.5 val=0.3225/0.877
+update 43600/50000 loss=0.3694 acc=0.848 lr=1.37e-05 W=32,48 rope_scale=2.4,0.7
+update 43700/50000 loss=0.2971 acc=0.881 lr=1.36e-05 W=64,32 rope_scale=2.1,2.8
+update 43800/50000 loss=0.3153 acc=0.880 lr=1.35e-05 W=48,64 rope_scale=2.6,0.8
+update 43900/50000 loss=0.3581 acc=0.856 lr=1.34e-05 W=32,48 rope_scale=1.5,0.9
+update 44000/50000 loss=0.3277 acc=0.871 lr=1.33e-05 W=64,32 rope_scale=1.1,2.9 val=0.3222/0.877
+update 44100/50000 loss=0.3030 acc=0.881 lr=1.32e-05 W=48,64 rope_scale=1.7,0.3
+update 44200/50000 loss=0.3541 acc=0.861 lr=1.31e-05 W=32,48 rope_scale=0.6,2
+update 44300/50000 loss=0.3450 acc=0.869 lr=1.30e-05 W=64,32 rope_scale=0.8,0.9
+update 44400/50000 loss=0.2863 acc=0.897 lr=1.29e-05 W=48,64 rope_scale=0.7,0.4
+update 44500/50000 loss=0.3437 acc=0.862 lr=1.28e-05 W=32,48 rope_scale=0.5,2.7 val=0.3223/0.877
+update 44600/50000 loss=0.3426 acc=0.869 lr=1.27e-05 W=64,32 rope_scale=2.7,0.9
+update 44700/50000 loss=0.3676 acc=0.852 lr=1.26e-05 W=48,64 rope_scale=2.1,1.7
+update 44800/50000 loss=0.3185 acc=0.875 lr=1.25e-05 W=32,48 rope_scale=0.5,2.7
+update 44900/50000 loss=0.3899 acc=0.826 lr=1.24e-05 W=64,32 rope_scale=0.3,1.5
+update 45000/50000 loss=0.3476 acc=0.870 lr=1.23e-05 W=48,64 rope_scale=2.2,0.3 val=0.3220/0.877
+update 45100/50000 loss=0.2877 acc=0.894 lr=1.22e-05 W=32,48 rope_scale=2.2,2.1
+update 45200/50000 loss=0.3508 acc=0.813 lr=1.21e-05 W=64,32 rope_scale=0.5,2.6
+update 45300/50000 loss=0.3400 acc=0.867 lr=1.20e-05 W=48,64 rope_scale=1.3,1.9
+update 45400/50000 loss=0.3322 acc=0.874 lr=1.19e-05 W=32,48 rope_scale=2.3,2.9
+update 45500/50000 loss=0.2968 acc=0.877 lr=1.19e-05 W=64,32 rope_scale=1,0.4 val=0.3221/0.877
+update 45600/50000 loss=0.3126 acc=0.878 lr=1.18e-05 W=48,64 rope_scale=1.3,2.4
+update 45700/50000 loss=0.3189 acc=0.877 lr=1.17e-05 W=32,48 rope_scale=1.2,1.3
+update 45800/50000 loss=0.3537 acc=0.856 lr=1.16e-05 W=64,32 rope_scale=2.4,3
+update 45900/50000 loss=0.2998 acc=0.893 lr=1.15e-05 W=48,64 rope_scale=2.9,1.5
+update 46000/50000 loss=0.3673 acc=0.843 lr=1.15e-05 W=32,48 rope_scale=2,2.8 val=0.3220/0.877
+update 46100/50000 loss=0.3523 acc=0.861 lr=1.14e-05 W=64,32 rope_scale=0.7,1.5
+update 46200/50000 loss=0.3380 acc=0.874 lr=1.13e-05 W=48,64 rope_scale=0.9,1
+update 46300/50000 loss=0.3330 acc=0.874 lr=1.13e-05 W=32,48 rope_scale=2.6,0.9
+update 46400/50000 loss=0.3673 acc=0.852 lr=1.12e-05 W=64,32 rope_scale=2.7,0.7
+update 46500/50000 loss=0.3221 acc=0.869 lr=1.11e-05 W=48,64 rope_scale=2.3,1 val=0.3221/0.877
+update 46600/50000 loss=0.3176 acc=0.881 lr=1.11e-05 W=32,48 rope_scale=3,0.6
+update 46700/50000 loss=0.3072 acc=0.886 lr=1.10e-05 W=64,32 rope_scale=2.3,2.7
+update 46800/50000 loss=0.3305 acc=0.874 lr=1.09e-05 W=48,64 rope_scale=2.5,1.4
+update 46900/50000 loss=0.3061 acc=0.884 lr=1.09e-05 W=32,48 rope_scale=1.3,1.7
+update 47000/50000 loss=0.2813 acc=0.897 lr=1.08e-05 W=64,32 rope_scale=1.6,2.7 val=0.3224/0.877
+update 47100/50000 loss=0.2956 acc=0.879 lr=1.08e-05 W=48,64 rope_scale=0.3,1.7
+update 47200/50000 loss=0.3161 acc=0.881 lr=1.07e-05 W=32,48 rope_scale=0.5,1.8
+update 47300/50000 loss=0.3049 acc=0.881 lr=1.07e-05 W=64,32 rope_scale=2.7,0.6
+update 47400/50000 loss=0.4157 acc=0.831 lr=1.06e-05 W=48,64 rope_scale=0.6,2
+update 47500/50000 loss=0.3165 acc=0.881 lr=1.06e-05 W=32,48 rope_scale=2,1.6 val=0.3221/0.877
+update 47600/50000 loss=0.3430 acc=0.866 lr=1.05e-05 W=64,32 rope_scale=1.5,2.5
+update 47700/50000 loss=0.2946 acc=0.890 lr=1.05e-05 W=48,64 rope_scale=1.2,1.5
+update 47800/50000 loss=0.3448 acc=0.868 lr=1.04e-05 W=32,48 rope_scale=0.7,1.7
+update 47900/50000 loss=0.2935 acc=0.889 lr=1.04e-05 W=64,32 rope_scale=2.9,2.3
+update 48000/50000 loss=0.3632 acc=0.866 lr=1.04e-05 W=48,64 rope_scale=0.7,2.5 val=0.3225/0.877
+update 48100/50000 loss=0.3299 acc=0.864 lr=1.03e-05 W=32,48 rope_scale=1.4,2.3
+update 48200/50000 loss=0.3239 acc=0.880 lr=1.03e-05 W=64,32 rope_scale=1.7,2
+update 48300/50000 loss=0.3242 acc=0.880 lr=1.03e-05 W=48,64 rope_scale=2.1,0.7
+update 48400/50000 loss=0.4035 acc=0.788 lr=1.02e-05 W=32,48 rope_scale=0.4,1.9
+update 48500/50000 loss=0.3490 acc=0.855 lr=1.02e-05 W=64,32 rope_scale=0.9,0.4 val=0.3219/0.877
+update 48600/50000 loss=0.3301 acc=0.871 lr=1.02e-05 W=48,64 rope_scale=1.8,1.8
+update 48700/50000 loss=0.3143 acc=0.885 lr=1.02e-05 W=32,48 rope_scale=0.6,1.9
+update 48800/50000 loss=0.3009 acc=0.889 lr=1.01e-05 W=64,32 rope_scale=1.9,2.6
+update 48900/50000 loss=0.2972 acc=0.893 lr=1.01e-05 W=48,64 rope_scale=1,2.4
+update 49000/50000 loss=0.3089 acc=0.887 lr=1.01e-05 W=32,48 rope_scale=1.1,2.2 val=0.3223/0.877
+update 49100/50000 loss=0.2954 acc=0.886 lr=1.01e-05 W=64,32 rope_scale=2.9,2.9
+update 49200/50000 loss=0.3158 acc=0.879 lr=1.01e-05 W=48,64 rope_scale=2.3,0.8
+update 49300/50000 loss=0.3069 acc=0.894 lr=1.00e-05 W=32,48 rope_scale=1.2,2.7
+update 49400/50000 loss=0.2660 acc=0.902 lr=1.00e-05 W=64,32 rope_scale=1.5,0.3
+update 49500/50000 loss=0.2830 acc=0.891 lr=1.00e-05 W=48,64 rope_scale=0.5,2.3 val=0.3219/0.877
+update 49600/50000 loss=0.3348 acc=0.868 lr=1.00e-05 W=32,48 rope_scale=1.9,1.8
+update 49700/50000 loss=0.3252 acc=0.869 lr=1.00e-05 W=64,32 rope_scale=2,0.8
+update 49800/50000 loss=0.3001 acc=0.884 lr=1.00e-05 W=48,64 rope_scale=2.7,0.6
+update 49900/50000 loss=0.3301 acc=0.875 lr=1.00e-05 W=32,48 rope_scale=2.9,0.5
+update 50000/50000 loss=0.3476 acc=0.863 lr=1.00e-05 W=64,32 rope_scale=1.8,2.9 val=0.3220/0.877
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 32, 'completed': 8, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 32, 'completed': 64, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 32, 'completed': 128, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 32, 'completed': 192, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 32, 'completed': 256, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 32, 'completed': 320, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 32, 'completed': 384, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 32, 'completed': 448, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 32, 'completed': 512, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 32, 'completed': 576, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 32, 'completed': 640, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 32, 'completed': 704, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 32, 'completed': 768, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 32, 'completed': 832, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 32, 'completed': 896, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 32, 'completed': 960, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 32, 'completed': 1024, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 48, 'completed': 4, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 48, 'completed': 64, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 48, 'completed': 128, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 48, 'completed': 192, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 48, 'completed': 256, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 48, 'completed': 320, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 48, 'completed': 384, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 48, 'completed': 448, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 48, 'completed': 512, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 48, 'completed': 576, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 48, 'completed': 640, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 48, 'completed': 704, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 48, 'completed': 768, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 48, 'completed': 832, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 48, 'completed': 896, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 48, 'completed': 960, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 48, 'completed': 1024, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 64, 'completed': 2, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 64, 'completed': 64, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 64, 'completed': 128, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 64, 'completed': 192, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 64, 'completed': 256, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 64, 'completed': 320, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 64, 'completed': 384, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 64, 'completed': 448, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 64, 'completed': 512, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 64, 'completed': 576, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 64, 'completed': 640, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 64, 'completed': 704, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 64, 'completed': 768, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 64, 'completed': 832, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 64, 'completed': 896, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 64, 'completed': 960, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 64, 'completed': 1024, 'total': 1024}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 96, 'completed': 1, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 96, 'completed': 64, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 96, 'completed': 128, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 96, 'completed': 192, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 96, 'completed': 256, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 96, 'completed': 320, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 96, 'completed': 384, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 96, 'completed': 448, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 96, 'completed': 512, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 128, 'completed': 1, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 128, 'completed': 64, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 128, 'completed': 128, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 128, 'completed': 192, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 128, 'completed': 256, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 128, 'completed': 320, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 128, 'completed': 384, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 128, 'completed': 448, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'best', 'width': 128, 'completed': 512, 'total': 512}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'final', 'width': 64, 'completed': 2, 'total': 256}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'final', 'width': 64, 'completed': 64, 'total': 256}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'final', 'width': 64, 'completed': 128, 'total': 256}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'final', 'width': 64, 'completed': 192, 'total': 256}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'final', 'width': 64, 'completed': 256, 'total': 256}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'final', 'width': 96, 'completed': 1, 'total': 256}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'final', 'width': 96, 'completed': 64, 'total': 256}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'final', 'width': 96, 'completed': 128, 'total': 256}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'final', 'width': 96, 'completed': 192, 'total': 256}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'final', 'width': 96, 'completed': 256, 'total': 256}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'final', 'width': 128, 'completed': 1, 'total': 256}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'final', 'width': 128, 'completed': 64, 'total': 256}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'final', 'width': 128, 'completed': 128, 'total': 256}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'final', 'width': 128, 'completed': 192, 'total': 256}
+MSROPE_PROGRESS {'event': 'generation', 'arm': 'M', 'checkpoint_role': 'final', 'width': 128, 'completed': 256, 'total': 256}
+MSROPE_PROGRESS {'event': 'msrope_single_spin', 'arm': 'F', 'width': 64}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'F', 'split': 'val', 'width': 64, 't': 0.3, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'F', 'split': 'val', 'width': 64, 't': 0.5, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'F', 'split': 'val', 'width': 64, 't': 0.7, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'F', 'split': 'val', 'width': 64, 't': 0.9, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'F', 'split': 'val', 'width': 64, 't': 0.99, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'F', 'split': 'test', 'width': 64, 't': 0.3, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'F', 'split': 'test', 'width': 64, 't': 0.5, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'F', 'split': 'test', 'width': 64, 't': 0.7, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'F', 'split': 'test', 'width': 64, 't': 0.9, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'F', 'split': 'test', 'width': 64, 't': 0.99, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_attention', 'arm': 'F', 'width': 64, 'condition': 't030'}
+MSROPE_PROGRESS {'event': 'msrope_attention', 'arm': 'F', 'width': 64, 'condition': 't070'}
+MSROPE_PROGRESS {'event': 'msrope_attention', 'arm': 'F', 'width': 64, 'condition': 't090'}
+MSROPE_PROGRESS {'event': 'msrope_attention', 'arm': 'F', 'width': 64, 'condition': 'single_visible'}
+MSROPE_PROGRESS {'event': 'msrope_single_spin', 'arm': 'F', 'width': 96}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'F', 'split': 'val', 'width': 96, 't': 0.3, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'F', 'split': 'val', 'width': 96, 't': 0.5, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'F', 'split': 'val', 'width': 96, 't': 0.7, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'F', 'split': 'val', 'width': 96, 't': 0.9, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'F', 'split': 'val', 'width': 96, 't': 0.99, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'F', 'split': 'test', 'width': 96, 't': 0.3, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'F', 'split': 'test', 'width': 96, 't': 0.5, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'F', 'split': 'test', 'width': 96, 't': 0.7, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'F', 'split': 'test', 'width': 96, 't': 0.9, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'F', 'split': 'test', 'width': 96, 't': 0.99, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_attention', 'arm': 'F', 'width': 96, 'condition': 't030'}
+MSROPE_PROGRESS {'event': 'msrope_attention', 'arm': 'F', 'width': 96, 'condition': 't070'}
+MSROPE_PROGRESS {'event': 'msrope_attention', 'arm': 'F', 'width': 96, 'condition': 't090'}
+MSROPE_PROGRESS {'event': 'msrope_attention', 'arm': 'F', 'width': 96, 'condition': 'single_visible'}
+MSROPE_PROGRESS {'event': 'msrope_single_spin', 'arm': 'F', 'width': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'F', 'split': 'val', 'width': 128, 't': 0.3, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'F', 'split': 'val', 'width': 128, 't': 0.5, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'F', 'split': 'val', 'width': 128, 't': 0.7, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'F', 'split': 'val', 'width': 128, 't': 0.9, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'F', 'split': 'val', 'width': 128, 't': 0.99, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'F', 'split': 'test', 'width': 128, 't': 0.3, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'F', 'split': 'test', 'width': 128, 't': 0.5, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'F', 'split': 'test', 'width': 128, 't': 0.7, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'F', 'split': 'test', 'width': 128, 't': 0.9, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'F', 'split': 'test', 'width': 128, 't': 0.99, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_attention', 'arm': 'F', 'width': 128, 'condition': 't030'}
+MSROPE_PROGRESS {'event': 'msrope_attention', 'arm': 'F', 'width': 128, 'condition': 't070'}
+MSROPE_PROGRESS {'event': 'msrope_attention', 'arm': 'F', 'width': 128, 'condition': 't090'}
+MSROPE_PROGRESS {'event': 'msrope_attention', 'arm': 'F', 'width': 128, 'condition': 'single_visible'}
+MSROPE_PROGRESS {'event': 'msrope_single_spin', 'arm': 'M', 'width': 64}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'M', 'split': 'val', 'width': 64, 't': 0.3, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'M', 'split': 'val', 'width': 64, 't': 0.5, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'M', 'split': 'val', 'width': 64, 't': 0.7, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'M', 'split': 'val', 'width': 64, 't': 0.9, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'M', 'split': 'val', 'width': 64, 't': 0.99, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'M', 'split': 'test', 'width': 64, 't': 0.3, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'M', 'split': 'test', 'width': 64, 't': 0.5, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'M', 'split': 'test', 'width': 64, 't': 0.7, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'M', 'split': 'test', 'width': 64, 't': 0.9, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'M', 'split': 'test', 'width': 64, 't': 0.99, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_attention', 'arm': 'M', 'width': 64, 'condition': 't030'}
+MSROPE_PROGRESS {'event': 'msrope_attention', 'arm': 'M', 'width': 64, 'condition': 't070'}
+MSROPE_PROGRESS {'event': 'msrope_attention', 'arm': 'M', 'width': 64, 'condition': 't090'}
+MSROPE_PROGRESS {'event': 'msrope_attention', 'arm': 'M', 'width': 64, 'condition': 'single_visible'}
+MSROPE_PROGRESS {'event': 'msrope_single_spin', 'arm': 'M', 'width': 96}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'M', 'split': 'val', 'width': 96, 't': 0.3, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'M', 'split': 'val', 'width': 96, 't': 0.5, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'M', 'split': 'val', 'width': 96, 't': 0.7, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'M', 'split': 'val', 'width': 96, 't': 0.9, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'M', 'split': 'val', 'width': 96, 't': 0.99, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'M', 'split': 'test', 'width': 96, 't': 0.3, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'M', 'split': 'test', 'width': 96, 't': 0.5, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'M', 'split': 'test', 'width': 96, 't': 0.7, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'M', 'split': 'test', 'width': 96, 't': 0.9, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'M', 'split': 'test', 'width': 96, 't': 0.99, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_attention', 'arm': 'M', 'width': 96, 'condition': 't030'}
+MSROPE_PROGRESS {'event': 'msrope_attention', 'arm': 'M', 'width': 96, 'condition': 't070'}
+MSROPE_PROGRESS {'event': 'msrope_attention', 'arm': 'M', 'width': 96, 'condition': 't090'}
+MSROPE_PROGRESS {'event': 'msrope_attention', 'arm': 'M', 'width': 96, 'condition': 'single_visible'}
+MSROPE_PROGRESS {'event': 'msrope_single_spin', 'arm': 'M', 'width': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'M', 'split': 'val', 'width': 128, 't': 0.3, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'M', 'split': 'val', 'width': 128, 't': 0.5, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'M', 'split': 'val', 'width': 128, 't': 0.7, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'M', 'split': 'val', 'width': 128, 't': 0.9, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'M', 'split': 'val', 'width': 128, 't': 0.99, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'M', 'split': 'test', 'width': 128, 't': 0.3, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'M', 'split': 'test', 'width': 128, 't': 0.5, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'M', 'split': 'test', 'width': 128, 't': 0.7, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'M', 'split': 'test', 'width': 128, 't': 0.9, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_conditional', 'arm': 'M', 'split': 'test', 'width': 128, 't': 0.99, 'fields': 128}
+MSROPE_PROGRESS {'event': 'msrope_attention', 'arm': 'M', 'width': 128, 'condition': 't030'}
+MSROPE_PROGRESS {'event': 'msrope_attention', 'arm': 'M', 'width': 128, 'condition': 't070'}
+MSROPE_PROGRESS {'event': 'msrope_attention', 'arm': 'M', 'width': 128, 'condition': 't090'}
+MSROPE_PROGRESS {'event': 'msrope_attention', 'arm': 'M', 'width': 128, 'condition': 'single_visible'}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 50, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 100, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 150, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 200, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 250, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 300, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 350, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 400, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 450, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 500, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 550, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 600, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 650, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 700, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 750, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 800, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 850, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 900, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 950, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 1000, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 1050, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 1100, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 1150, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 1200, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 1250, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 1300, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 1350, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 1400, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 1450, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 1500, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 1550, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 1600, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 1650, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 1700, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 1750, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 1800, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 1850, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 1900, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 1950, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 32, 'completed': 2000, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_statistics_width_complete', 'width': 32}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 50, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 100, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 150, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 200, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 250, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 300, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 350, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 400, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 450, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 500, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 550, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 600, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 650, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 700, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 750, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 800, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 850, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 900, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 950, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 1000, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 1050, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 1100, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 1150, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 1200, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 1250, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 1300, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 1350, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 1400, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 1450, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 1500, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 1550, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 1600, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 1650, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 1700, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 1750, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 1800, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 1850, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 1900, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 1950, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 48, 'completed': 2000, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_statistics_width_complete', 'width': 48}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 50, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 100, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 150, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 200, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 250, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 300, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 350, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 400, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 450, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 500, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 550, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 600, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 650, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 700, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 750, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 800, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 850, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 900, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 950, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 1000, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 1050, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 1100, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 1150, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 1200, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 1250, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 1300, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 1350, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 1400, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 1450, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 1500, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 1550, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 1600, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 1650, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 1700, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 1750, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 1800, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 1850, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 1900, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 1950, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 64, 'completed': 2000, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 50, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 100, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 150, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 200, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 250, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 300, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 350, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 400, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 450, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 500, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 550, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 600, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 650, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 700, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 750, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 800, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 850, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 900, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 950, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 1000, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 1050, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 1100, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 1150, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 1200, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 1250, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 1300, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 1350, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 1400, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 1450, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 1500, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 1550, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 1600, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 1650, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 1700, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 1750, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 1800, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 1850, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 1900, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 1950, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 2000, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_statistics_width_complete', 'width': 64}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 50, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 100, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 150, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 200, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 250, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 300, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 350, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 400, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 450, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 500, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 550, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 600, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 650, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 700, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 750, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 800, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 850, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 900, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 950, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 1000, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 1050, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 1100, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 1150, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 1200, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 1250, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 1300, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 1350, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 1400, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 1450, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 1500, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 1550, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 1600, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 1650, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 1700, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 1750, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 1800, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 1850, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 1900, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 1950, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 96, 'completed': 2000, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 50, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 100, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 150, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 200, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 250, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 300, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 350, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 400, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 450, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 500, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 550, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 600, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 650, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 700, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 750, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 800, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 850, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 900, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 950, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 1000, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 1050, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 1100, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 1150, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 1200, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 1250, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 1300, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 1350, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 1400, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 1450, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 1500, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 1550, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 1600, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 1650, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 1700, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 1750, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 1800, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 1850, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 1900, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 1950, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 2000, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_statistics_width_complete', 'width': 96}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 50, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 100, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 150, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 200, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 250, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 300, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 350, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 400, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 450, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 500, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 550, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 600, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 650, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 700, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 750, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 800, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 850, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 900, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 950, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 1000, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 1050, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 1100, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 1150, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 1200, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 1250, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 1300, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 1350, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 1400, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 1450, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 1500, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 1550, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 1600, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 1650, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 1700, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 1750, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 1800, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 1850, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 1900, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 1950, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'best', 'width': 128, 'completed': 2000, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 50, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 100, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 150, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 200, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 250, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 300, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 350, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 400, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 450, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 500, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 550, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 600, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 650, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 700, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 750, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 800, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 850, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 900, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 950, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 1000, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 1050, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 1100, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 1150, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 1200, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 1250, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 1300, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 1350, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 1400, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 1450, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 1500, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 1550, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 1600, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 1650, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 1700, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 1750, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 1800, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 1850, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 1900, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 1950, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 2000, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_statistics_width_complete', 'width': 128}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 32, 'completed': 250, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 32, 'completed': 500, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 32, 'completed': 750, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 32, 'completed': 1000, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 32, 'completed': 1250, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 32, 'completed': 1500, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 32, 'completed': 1750, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 32, 'completed': 2000, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_numerical_audit_width_complete', 'width': 32}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 48, 'completed': 250, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 48, 'completed': 500, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 48, 'completed': 750, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 48, 'completed': 1000, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 48, 'completed': 1250, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 48, 'completed': 1500, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 48, 'completed': 1750, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 48, 'completed': 2000, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_numerical_audit_width_complete', 'width': 48}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 64, 'completed': 250, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 64, 'completed': 500, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 64, 'completed': 750, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 64, 'completed': 1000, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 64, 'completed': 1250, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 64, 'completed': 1500, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 64, 'completed': 1750, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 64, 'completed': 2000, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 250, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 500, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 750, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 1000, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 1250, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 1500, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 1750, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'sensitivity', 'width': 64, 'completed': 2000, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_numerical_audit_width_complete', 'width': 64}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 96, 'completed': 250, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 96, 'completed': 500, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 96, 'completed': 750, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 96, 'completed': 1000, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 96, 'completed': 1250, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 96, 'completed': 1500, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 96, 'completed': 1750, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 96, 'completed': 2000, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 250, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 500, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 750, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 1000, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 1250, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 1500, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 1750, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'sensitivity', 'width': 96, 'completed': 2000, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_numerical_audit_width_complete', 'width': 96}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 128, 'completed': 250, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 128, 'completed': 500, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 128, 'completed': 750, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 128, 'completed': 1000, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 128, 'completed': 1250, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 128, 'completed': 1500, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 128, 'completed': 1750, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'best', 'width': 128, 'completed': 2000, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 250, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 500, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 750, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 1000, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 1250, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 1500, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 1750, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_audit_bootstrap', 'kind': 'sensitivity', 'width': 128, 'completed': 2000, 'total': 2000}
+MSROPE_PROGRESS {'event': 'msrope_numerical_audit_width_complete', 'width': 128}

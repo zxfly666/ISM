@@ -1,0 +1,324 @@
+{
+  "analysis_protocol_sha256": "566dc822367fa6ec04b77e443173f53841a972eba636b9908f92347dc63244db",
+  "audit_source_sha256": "2b4ffa8799536266bfbce14b6896c937d2018d8a2948e7b5068659b218be1682",
+  "comparisons": [
+    {
+      "all_intervals_reaggregated": true,
+      "all_paired_identities_replayed": true,
+      "all_scalar_and_curve_draws_recomputed": true,
+      "all_symmetry_draws_recomputed": true,
+      "arms": [
+        "F",
+        "M"
+      ],
+      "draws": 2000,
+      "kind": "best",
+      "passed": true,
+      "width": 32
+    },
+    {
+      "all_intervals_reaggregated": true,
+      "all_paired_identities_replayed": true,
+      "all_scalar_and_curve_draws_recomputed": true,
+      "all_symmetry_draws_recomputed": true,
+      "arms": [
+        "F",
+        "M"
+      ],
+      "draws": 2000,
+      "kind": "best",
+      "passed": true,
+      "width": 48
+    },
+    {
+      "all_intervals_reaggregated": true,
+      "all_paired_identities_replayed": true,
+      "all_scalar_and_curve_draws_recomputed": true,
+      "all_symmetry_draws_recomputed": true,
+      "arms": [
+        "F",
+        "M"
+      ],
+      "draws": 2000,
+      "kind": "best",
+      "passed": true,
+      "width": 64
+    },
+    {
+      "all_intervals_reaggregated": true,
+      "all_paired_identities_replayed": true,
+      "all_scalar_and_curve_draws_recomputed": true,
+      "all_symmetry_draws_recomputed": true,
+      "arms": [
+        "F_best_prefix",
+        "M_best_prefix",
+        "F_final",
+        "M_final"
+      ],
+      "draws": 2000,
+      "kind": "sensitivity",
+      "passed": true,
+      "width": 64
+    },
+    {
+      "all_intervals_reaggregated": true,
+      "all_paired_identities_replayed": true,
+      "all_scalar_and_curve_draws_recomputed": true,
+      "all_symmetry_draws_recomputed": true,
+      "arms": [
+        "F",
+        "M"
+      ],
+      "draws": 2000,
+      "kind": "best",
+      "passed": true,
+      "width": 96
+    },
+    {
+      "all_intervals_reaggregated": true,
+      "all_paired_identities_replayed": true,
+      "all_scalar_and_curve_draws_recomputed": true,
+      "all_symmetry_draws_recomputed": true,
+      "arms": [
+        "F_best_prefix",
+        "M_best_prefix",
+        "F_final",
+        "M_final"
+      ],
+      "draws": 2000,
+      "kind": "sensitivity",
+      "passed": true,
+      "width": 96
+    },
+    {
+      "all_intervals_reaggregated": true,
+      "all_paired_identities_replayed": true,
+      "all_scalar_and_curve_draws_recomputed": true,
+      "all_symmetry_draws_recomputed": true,
+      "arms": [
+        "F",
+        "M"
+      ],
+      "draws": 2000,
+      "kind": "best",
+      "passed": true,
+      "width": 128
+    },
+    {
+      "all_intervals_reaggregated": true,
+      "all_paired_identities_replayed": true,
+      "all_scalar_and_curve_draws_recomputed": true,
+      "all_symmetry_draws_recomputed": true,
+      "arms": [
+        "F_best_prefix",
+        "M_best_prefix",
+        "F_final",
+        "M_final"
+      ],
+      "draws": 2000,
+      "kind": "sensitivity",
+      "passed": true,
+      "width": 128
+    }
+  ],
+  "comparisons_checked": 8,
+  "complete": true,
+  "draws_checked": 16000,
+  "method": "Independent odd-padding rFFT and integer products; independent support-mass W1; every bootstrap identity and scalar/curve replicate, symmetry diagnostic, CI, contrast and gate recomputed.",
+  "passed": true,
+  "provenance": {
+    "actual_microbatch_count": 100000,
+    "fixed_validation_arrays_rechecked": true,
+    "generated_files_checked": 16,
+    "independent_minimum_validation_selection": true,
+    "limitation": "Historical F per-update RNG states were not saved; no claim of proven bitwise F/M training trajectory pairing.",
+    "m_checkpoint_files_rehashed": true,
+    "native_git_and_server_hashes_distinguished": true,
+    "new_samples": 6400,
+    "parent_files": {
+      "checked_files": 16,
+      "files": [
+        {
+          "chain": 0,
+          "sha256": "db9469021c6ed9fdc4c901f4ebde6b2ad3d97266a4f1bd629450c291b9a5e424",
+          "split": "train"
+        },
+        {
+          "chain": 1,
+          "sha256": "a5bad4b6b584a5f7db7546e0d5774150096e739431f3a433e607330acbd1249f",
+          "split": "train"
+        },
+        {
+          "chain": 2,
+          "sha256": "7328d0486c8f2e805b954d111e924b53c3f8e146720016b4b1f9dabfc03aedf6",
+          "split": "train"
+        },
+        {
+          "chain": 3,
+          "sha256": "ed2d3d2e752a3d05467df020c30f74e4610c1ac3379b953d03f99b845ec4d791",
+          "split": "train"
+        },
+        {
+          "chain": 4,
+          "sha256": "64fa72fbf39182691175ccaf28dc823b9755b258a6e3f353502e4fb1659a6dbc",
+          "split": "train"
+        },
+        {
+          "chain": 5,
+          "sha256": "04a34d25568547f1e70dc0a34dc3526d495bd0dc67a3b3a158908e9d9dafb929",
+          "split": "train"
+        },
+        {
+          "chain": 6,
+          "sha256": "638745a8e49d4b40b9f08c33e2f3126fb0b7c59005fc600d01cddd1fc67cc713",
+          "split": "train"
+        },
+        {
+          "chain": 7,
+          "sha256": "bae8b7c264df7e2fc240642e310000d0d4fb7a84b42f9b4bebe3aea13612dd07",
+          "split": "train"
+        },
+        {
+          "chain": 0,
+          "sha256": "a8ff5ecdc46bb97b3085496ca86f034abe9e478d04e6ba5f39fa3c581b3b1f69",
+          "split": "val"
+        },
+        {
+          "chain": 1,
+          "sha256": "a6ce096f445eb7f9af6d6cdf08d7e36914696568124f564e71b6410f249701cb",
+          "split": "val"
+        },
+        {
+          "chain": 2,
+          "sha256": "91cde06cd831e5dcf3a4779dc40529e1a26a1e530c9e05fcfa5e84488e368b15",
+          "split": "val"
+        },
+        {
+          "chain": 3,
+          "sha256": "41d630e45be696dfaf9540f4d2b43cb0e53a7f60abeda60627b5f9316a9a6b38",
+          "split": "val"
+        },
+        {
+          "chain": 0,
+          "sha256": "1e10f595d5f75e28a7ccbe4eb2641d1cdeeedcd895b19f915a7d23635cfd6988",
+          "split": "test"
+        },
+        {
+          "chain": 1,
+          "sha256": "833637aa295bbbf0c3092e0de4219c45188242809e70973a4abf9b9dd5aface4",
+          "split": "test"
+        },
+        {
+          "chain": 2,
+          "sha256": "c896e3a7c14a6e5b0b91d7467a17bb744f3fa0d166b12215dbca2139d972b11c",
+          "split": "test"
+        },
+        {
+          "chain": 3,
+          "sha256": "99ef8bf8503ee769ab9791c9eac6eaba5c0004bfb7c1ceff38126ef9d42aa13e",
+          "split": "test"
+        }
+      ],
+      "passed": true,
+      "source_root": "/root/q0_medium_20261202/q0_w96_l1_medium_early20/runs/20261202_seed271829_deterministic"
+    },
+    "passed": true,
+    "realized_scale_counts": [
+      [
+        1191,
+        1191,
+        1191,
+        1190,
+        1190,
+        1191,
+        1191,
+        1191,
+        1190,
+        1190,
+        1191,
+        1191,
+        1191,
+        1191,
+        1190,
+        1190,
+        1190,
+        1190,
+        1190,
+        1190,
+        1191,
+        1190,
+        1191,
+        1190,
+        1190,
+        1191,
+        1191,
+        1190
+      ],
+      [
+        1190,
+        1191,
+        1191,
+        1190,
+        1191,
+        1191,
+        1190,
+        1191,
+        1190,
+        1191,
+        1191,
+        1191,
+        1191,
+        1190,
+        1190,
+        1191,
+        1191,
+        1191,
+        1190,
+        1190,
+        1190,
+        1191,
+        1190,
+        1190,
+        1190,
+        1190,
+        1190,
+        1190
+      ],
+      [
+        1191,
+        1190,
+        1190,
+        1191,
+        1191,
+        1190,
+        1190,
+        1190,
+        1190,
+        1190,
+        1191,
+        1190,
+        1191,
+        1190,
+        1191,
+        1191,
+        1191,
+        1190,
+        1191,
+        1191,
+        1191,
+        1190,
+        1191,
+        1190,
+        1190,
+        1190,
+        1190,
+        1191
+      ]
+    ],
+    "source_files_checked": 21,
+    "training_updates": 50000
+  },
+  "schema": "msrope01_independent_numerical_audit_v1",
+  "scope": "Physics and saved provenance only; no new GPU inference. Mechanism computation requires its own implementation checks; historical RNG-state equality is not established.",
+  "statistics_summary_sha256": "fb255b341911ef48db23471d099b640b452fb37ed3129b4509a14c444b2f55ec"
+}

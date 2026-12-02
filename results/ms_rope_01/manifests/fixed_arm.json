@@ -1,0 +1,67 @@
+{
+  "checkpoints": {
+    "46500": {
+      "model_config": {
+        "bias": true,
+        "dropout": 0.05,
+        "mask_token": 2,
+        "mlp_ratio": 4,
+        "n_embd": 64,
+        "n_head": 4,
+        "n_layer": 4,
+        "rope_base": 10000.0,
+        "rope_coordinate_scale": 1.0,
+        "vocab_size": 3
+      },
+      "path": "checkpoint_46500.pt",
+      "sha256": "5be9cf388c007440696175b69d2297dc497fa34a24de78614d3c711f11a96c18",
+      "update": 46500
+    },
+    "best": {
+      "model_config": {
+        "bias": true,
+        "dropout": 0.05,
+        "mask_token": 2,
+        "mlp_ratio": 4,
+        "n_embd": 64,
+        "n_head": 4,
+        "n_layer": 4,
+        "rope_base": 10000.0,
+        "rope_coordinate_scale": 1.0,
+        "vocab_size": 3
+      },
+      "path": "checkpoint_best.pt",
+      "sha256": "6a5aca69c9fb7d949949edc474b376db8ddf7481e31a852f86bc6a495fa6c4e3",
+      "update": 46500,
+      "validation_nelbo": 0.3179291844800381
+    },
+    "final": {
+      "model_config": {
+        "bias": true,
+        "dropout": 0.05,
+        "mask_token": 2,
+        "mlp_ratio": 4,
+        "n_embd": 64,
+        "n_head": 4,
+        "n_layer": 4,
+        "rope_base": 10000.0,
+        "rope_coordinate_scale": 1.0,
+        "vocab_size": 3
+      },
+      "path": "checkpoint_final.pt",
+      "sha256": "5ab4b1e0d5d8c7c0992da876ad0603aeaf7c2a6c81062019fae0cfeac6324cb4",
+      "update": 50000
+    }
+  },
+  "config_sha256": "0ae591f1b03639ed011934091118978450d28f9087b11b9cd1ef1d145fd3d1fa",
+  "files_checked": 553,
+  "model_refit": false,
+  "parent_identity_sha256": "61d359df91ca34d6f68e59b09f58781966e163fd0818ddfd64eb7bbbe3e45aac",
+  "publication_commit": "fb55b85fa413128c401941871c68a70706a24722",
+  "selected_update": 46500,
+  "training_code_identity": {
+    "scripts/supervise.py": "70ffeac8a052323b39521be3b84cfd2b73d6b4682a51a5a41146cdaa023ce169",
+    "src/s1r/runner.py": "b2ed146a99ee3417ae891ad9df45c05a3eddc49f2a2b4331793de661116993b0",
+    "src/s1r/training.py": "f0b3c05f6ce7e687ac77da1076ee97d1287122df086bfc5e3ad1971dbee7e2e2"
+  }
+}

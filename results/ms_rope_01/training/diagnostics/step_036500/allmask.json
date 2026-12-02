@@ -1,0 +1,28 @@
+{
+  "rope_scale": 1.0,
+  "sampled_t": 1.0,
+  "update": 36500,
+  "widths": {
+    "32": {
+      "maximum_abs_p_minus_half": 0.026738405227661133,
+      "mean_p_plus": 0.5267384052276611,
+      "raw_logit_difference_mean": 0.1070556640625,
+      "spatial_mean_abs_p_minus_half": 0.026738405227661133,
+      "width": 32
+    },
+    "48": {
+      "maximum_abs_p_minus_half": 0.026738405227661133,
+      "mean_p_plus": 0.5267384052276611,
+      "raw_logit_difference_mean": 0.1070556640625,
+      "spatial_mean_abs_p_minus_half": 0.026738405227661133,
+      "width": 48
+    },
+    "64": {
+      "maximum_abs_p_minus_half": 0.026738405227661133,
+      "mean_p_plus": 0.5267384052276611,
+      "raw_logit_difference_mean": 0.1070556640625,
+      "spatial_mean_abs_p_minus_half": 0.026738405227661133,
+      "width": 64
+    }
+  }
+}

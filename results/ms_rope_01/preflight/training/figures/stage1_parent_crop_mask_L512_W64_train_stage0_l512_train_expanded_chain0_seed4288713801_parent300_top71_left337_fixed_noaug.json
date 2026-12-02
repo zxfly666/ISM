@@ -1,0 +1,18 @@
+{
+  "figure_png": "/root/q0_medium_20261202/msrope01/runs/ms_rope_01/preflight/training/figures/stage1_parent_crop_mask_L512_W64_train_stage0_l512_train_expanded_chain0_seed4288713801_parent300_top71_left337_fixed_noaug.png",
+  "figure_pdf": "/root/q0_medium_20261202/msrope01/runs/ms_rope_01/preflight/training/figures/stage1_parent_crop_mask_L512_W64_train_stage0_l512_train_expanded_chain0_seed4288713801_parent300_top71_left337_fixed_noaug.pdf",
+  "source_key": "stage0_l512_train_expanded:chain=0:seed=4288713801",
+  "source_path": "/root/q0_medium_20261202/q0_w96_l1_medium_early20/runs/20261202_seed271829_deterministic/outputs/stage0_l512_train_expanded/samples/chain_000/parents.npz",
+  "parent_index": 300,
+  "parent_length": 512,
+  "crop_width": 64,
+  "top": 71,
+  "left": 337,
+  "sampled_t": 0.5,
+  "realized_mask_ratio": 0.49462890625,
+  "crop_seed": 321829,
+  "mask_seed": 322829,
+  "d4_index": 0,
+  "global_spin_flip": false,
+  "note": "Fixed representative example; historical training microbatch provenance was not recorded."
+}
