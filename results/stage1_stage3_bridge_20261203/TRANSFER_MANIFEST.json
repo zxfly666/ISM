@@ -1,0 +1,53 @@
+{
+  "delivery_files": {
+    "EVIDENCE_PARTS.json": {
+      "bytes": 818,
+      "sha256": "169d72bff60857104d7df44f4edda30ee2a71134656c9454450086f39086d368"
+    },
+    "EXPORT_MANIFEST.json": {
+      "bytes": 316469,
+      "sha256": "dc61f374033d9be77d3cfed275f9a03800b8171874ab8057aceb959c75d40fc3"
+    },
+    "EXPORT_VALIDATION.json": {
+      "bytes": 746,
+      "sha256": "1ac64085ca170344eb188e9ee32ecc65091c866992dad862984b8931675c6066"
+    },
+    "SOURCE_MANIFEST.json": {
+      "bytes": 17930,
+      "sha256": "588d571a30672f3d2b20745de7263a1415bb46019d04c080b629f8a7957e6ad8"
+    },
+    "bridge_frozen_code.tar.gz": {
+      "bytes": 398551,
+      "sha256": "54873a0122f4bfac17982e461294744d524a8e02c502de3d093b09faa515eb61"
+    },
+    "export_bridge.py": {
+      "bytes": 25576,
+      "sha256": "a034c67ae0815c49f7dfa7a9fa65dc7fb1fccd0e9e8d83f2476d63c3675937a8"
+    },
+    "review_files.tar.gz": {
+      "bytes": 11954958,
+      "sha256": "edcf3c27d91e0ab84aa821ae23e85a57954b102d7080204bb83b4c3199a89c4e"
+    },
+    "run_evidence.tar.gz.part01": {
+      "bytes": 33554432,
+      "sha256": "668e87c35be7bdb4feb3701d38437a8ece87233582ebdfbc0a04d05779b34859"
+    },
+    "run_evidence.tar.gz.part02": {
+      "bytes": 33554432,
+      "sha256": "46877145a6f8f2abe675d56283a2e9988bd0f06e79477fffc1ed20c2247319ab"
+    },
+    "run_evidence.tar.gz.part03": {
+      "bytes": 33554432,
+      "sha256": "0e40b9b34daf2300ec2887bc39f2f4355196c8a34918a499d6201871091c4cc2"
+    },
+    "run_evidence.tar.gz.part04": {
+      "bytes": 19385032,
+      "sha256": "d0e97fc7ced25f32da470760fa18fad8931b0ad8ff7015b1dda2604702fef166"
+    }
+  },
+  "excluded_remote_work_files": [
+    "run_evidence.tar.gz"
+  ],
+  "instruction": "SFTP TRANSFER_MANIFEST.json plus every delivery_files basename; the whole archive is represented by its parts.",
+  "schema": "bridge-transfer-v1"
+}

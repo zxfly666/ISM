@@ -1,0 +1,75 @@
+{
+  "complete": true,
+  "diagnostic_counts": {
+    "allmask": 100,
+    "checkpoint": 6,
+    "lambda1_full_validation": 5,
+    "single_response": 5
+  },
+  "diagnostic_measurements_seconds": {
+    "allmask": 0.024498652666807175,
+    "checkpoint": 0.05064990743994713,
+    "lambda1_validation": 7.524113018065691,
+    "single_response": 0.03600069880485535
+  },
+  "estimated_diagnostics_seconds": 40.55433329567313,
+  "formal_lr_endpoint": 50000,
+  "formal_updates_consumed": 0,
+  "initial_warmup_prefix_identical_to_formal": true,
+  "legacy_validation_observations": [
+    {
+      "batches": 960,
+      "rope_scale": 0.3,
+      "seconds": 7.419752810150385,
+      "update": 1
+    },
+    {
+      "batches": 960,
+      "rope_scale": 0.3,
+      "seconds": 7.439377896487713,
+      "update": 30
+    }
+  ],
+  "measured_updates": 25,
+  "parameters": 204672,
+  "peak_cuda_memory_mb": 144.0068359375,
+  "per_width": {
+    "32": {
+      "batch_size": 4,
+      "includes_optimizer_in_half_the_observations": true,
+      "mean_seconds": 0.01784530095756054,
+      "microbatches": 10
+    },
+    "48": {
+      "batch_size": 2,
+      "includes_optimizer_in_half_the_observations": true,
+      "mean_seconds": 0.017692187428474428,
+      "microbatches": 10
+    },
+    "64": {
+      "batch_size": 1,
+      "includes_optimizer_in_half_the_observations": true,
+      "mean_seconds": 0.0178001556545496,
+      "microbatches": 10
+    },
+    "80": {
+      "batch_size": 1,
+      "includes_optimizer_in_half_the_observations": true,
+      "mean_seconds": 0.017846085131168365,
+      "microbatches": 10
+    },
+    "96": {
+      "batch_size": 1,
+      "includes_optimizer_in_half_the_observations": true,
+      "mean_seconds": 0.01760042868554592,
+      "microbatches": 10
+    }
+  },
+  "preflight_endpoint_is_not_formal": true,
+  "pure_update_mean_seconds": 0.03551366314291954,
+  "seconds_per_legacy_validation": 7.439377896487713,
+  "seconds_per_update": 0.03585757315158844,
+  "update_p95_seconds": 0.036190980672836305,
+  "validation_batches": 960,
+  "warmup_updates": 5
+}

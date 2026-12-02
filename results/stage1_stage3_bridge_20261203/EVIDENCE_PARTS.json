@@ -1,0 +1,27 @@
+{
+  "archive": "run_evidence.tar.gz",
+  "bytes": 120048328,
+  "parts": [
+    {
+      "bytes": 33554432,
+      "name": "run_evidence.tar.gz.part01",
+      "sha256": "668e87c35be7bdb4feb3701d38437a8ece87233582ebdfbc0a04d05779b34859"
+    },
+    {
+      "bytes": 33554432,
+      "name": "run_evidence.tar.gz.part02",
+      "sha256": "46877145a6f8f2abe675d56283a2e9988bd0f06e79477fffc1ed20c2247319ab"
+    },
+    {
+      "bytes": 33554432,
+      "name": "run_evidence.tar.gz.part03",
+      "sha256": "0e40b9b34daf2300ec2887bc39f2f4355196c8a34918a499d6201871091c4cc2"
+    },
+    {
+      "bytes": 19385032,
+      "name": "run_evidence.tar.gz.part04",
+      "sha256": "d0e97fc7ced25f32da470760fa18fad8931b0ad8ff7015b1dda2604702fef166"
+    }
+  ],
+  "sha256": "4373c326ec722f7ed6cd8dc5b739aaba09e91a235d234b9504fb7880cd4f47c2"
+}

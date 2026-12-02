@@ -1,0 +1,32 @@
+{
+  "arms": {
+    "A": {
+      "name": "Stage 1",
+      "public_report_checkpoint_update": 46500,
+      "status": "checkpoint_not_obtained"
+    },
+    "B": {
+      "historical_parent_hash_manifest_available": false,
+      "name": "Stage 3 Fixed λ=1",
+      "required_checkpoint_update": 50000,
+      "rope_base": 32,
+      "schedule_seed": 332829,
+      "status": "checkpoint_not_obtained",
+      "training_lambda": 1,
+      "training_seed": 271829
+    },
+    "D": {
+      "name": "Stage 3 Grouped",
+      "public_report_checkpoint_update": 50000,
+      "status": "checkpoint_not_obtained"
+    }
+  },
+  "pinned_upstream_commit": "75294f8e5c29f882c718e4f6d2bb69db34c305cf",
+  "pinned_upstream_repository": "zdacongming-glitch/Hackathon-3",
+  "references": [
+    "https://github.com/zdacongming-glitch/Hackathon-3/blob/75294f8e5c29f882c718e4f6d2bb69db34c305cf/results/stage3_multiscale/README.md",
+    "https://github.com/zdacongming-glitch/Hackathon-3/blob/75294f8e5c29f882c718e4f6d2bb69db34c305cf/results/stage1_baseline_64step/README.md"
+  ],
+  "schema": "bridge-historical-availability-v1",
+  "scope_note": "已检查公开 GitHub 版本树和 Releases、项目本地工作区及实验服务器。历史公开汇总采用不同的评价或权重选择口径，本轮只将其作为历史背景。严格因果比较还需要 B 的 final-50k checkpoint、数据哈希及训练记录。"
+}

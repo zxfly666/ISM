@@ -1,0 +1,26 @@
+{
+  "best_validation_update": 45500,
+  "checkpoint": "training/checkpoint_final.pt",
+  "microbatches_by_width": {
+    "32": 20000,
+    "48": 20000,
+    "64": 20000,
+    "80": 20000,
+    "96": 20000
+  },
+  "model_config": {
+    "bias": true,
+    "dropout": 0.05,
+    "mask_token": 2,
+    "mlp_ratio": 4,
+    "n_embd": 64,
+    "n_head": 4,
+    "n_layer": 4,
+    "rope_base": 10000.0,
+    "rope_coordinate_scale": 0.3,
+    "vocab_size": 3
+  },
+  "reported_weight_rule": "final_50000",
+  "sha256": "99840e07eba7a7b868cb0fe86523263ce5cf9f62600779be1eed44c0c9584309",
+  "update": 50000
+}

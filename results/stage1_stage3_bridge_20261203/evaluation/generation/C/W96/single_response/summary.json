@@ -1,0 +1,28 @@
+{
+  "arrays_sha256": "f1321aaf164003726b45bf508c4e87327d4ee1f2952df4a3992394e4b581334b",
+  "complete": true,
+  "curve_geometry": "Equal target-pixel weights about a fixed visible point, exact-displacement matched test-MC; center excluded.",
+  "interval_note": "Point estimates; matched-reference bootstrap intervals are added at finalization.",
+  "reference_split": "test",
+  "single_center": [
+    48,
+    48
+  ],
+  "single_relative_errors": [
+    {
+      "far": 0.1851552793242748,
+      "main": 0.08409881620329814,
+      "sampled_t": 0.9998914930555556
+    },
+    {
+      "far": 0.1851552793242748,
+      "main": 0.08409881620329814,
+      "sampled_t": 0.9996988186962042
+    }
+  ],
+  "single_times": [
+    0.9998914930555556,
+    0.9996988186962042
+  ],
+  "width": 96
+}

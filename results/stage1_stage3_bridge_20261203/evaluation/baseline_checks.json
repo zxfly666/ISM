@@ -1,0 +1,193 @@
+{
+  "B_C_fixed_checkpoint_comparison_available": false,
+  "point_estimate_screening_only": true,
+  "route": "B",
+  "widths": {
+    "128": {
+      "G_axis_main_relative_error": {
+        "label": "轴向关联主区间",
+        "passed": true,
+        "point_estimate": 0.02953143167559544,
+        "threshold": 0.15
+      },
+      "G_connected_main_relative_error": {
+        "label": "连通 Gc 主区间",
+        "passed": false,
+        "point_estimate": 0.40586256915066,
+        "threshold": 0.12
+      },
+      "G_diagonal_main_relative_error": {
+        "label": "对角关联主区间",
+        "passed": true,
+        "point_estimate": 0.06539364477431711,
+        "threshold": 0.15
+      },
+      "G_raw_far_relative_error": {
+        "label": "原始 G 远区间",
+        "passed": false,
+        "point_estimate": 0.19148950631004744,
+        "threshold": 0.1
+      },
+      "G_raw_main_relative_error": {
+        "label": "原始 G 主区间",
+        "passed": true,
+        "point_estimate": 0.03102355852923212,
+        "threshold": 0.1
+      },
+      "W1_M": {
+        "label": "磁化 W₁",
+        "passed": false,
+        "point_estimate": 0.42264479398727417,
+        "threshold": 0.1
+      },
+      "W1_abs_M": {
+        "label": "绝对磁化 W₁",
+        "passed": true,
+        "point_estimate": 0.05420714616775513,
+        "threshold": 0.1
+      },
+      "W1_energy": {
+        "label": "能量 W₁",
+        "passed": true,
+        "point_estimate": 0.025040333665262045,
+        "threshold": 0.1
+      },
+      "abs_delta_Binder": {
+        "label": "Binder 绝对差",
+        "passed": true,
+        "point_estimate": 0.024556660603597624,
+        "threshold": 0.08
+      },
+      "abs_mean_M": {
+        "label": "绝对平均磁化",
+        "passed": false,
+        "point_estimate": 0.39970970153808594,
+        "threshold": 0.05
+      }
+    },
+    "64": {
+      "G_axis_main_relative_error": {
+        "label": "轴向关联主区间",
+        "passed": true,
+        "point_estimate": 0.03385111938119978,
+        "threshold": 0.15
+      },
+      "G_connected_main_relative_error": {
+        "label": "连通 Gc 主区间",
+        "passed": false,
+        "point_estimate": 0.14707321971079113,
+        "threshold": 0.12
+      },
+      "G_diagonal_main_relative_error": {
+        "label": "对角关联主区间",
+        "passed": true,
+        "point_estimate": 0.028862868656172262,
+        "threshold": 0.15
+      },
+      "G_raw_far_relative_error": {
+        "label": "原始 G 远区间",
+        "passed": true,
+        "point_estimate": 0.022231710275095344,
+        "threshold": 0.1
+      },
+      "G_raw_main_relative_error": {
+        "label": "原始 G 主区间",
+        "passed": true,
+        "point_estimate": 0.02998323151468012,
+        "threshold": 0.1
+      },
+      "W1_M": {
+        "label": "磁化 W₁",
+        "passed": false,
+        "point_estimate": 0.24213099479675293,
+        "threshold": 0.1
+      },
+      "W1_abs_M": {
+        "label": "绝对磁化 W₁",
+        "passed": true,
+        "point_estimate": 0.011626005172729492,
+        "threshold": 0.1
+      },
+      "W1_energy": {
+        "label": "能量 W₁",
+        "passed": true,
+        "point_estimate": 0.00842091393849207,
+        "threshold": 0.1
+      },
+      "abs_delta_Binder": {
+        "label": "Binder 绝对差",
+        "passed": true,
+        "point_estimate": 0.00966150676570865,
+        "threshold": 0.08
+      },
+      "abs_mean_M": {
+        "label": "绝对平均磁化",
+        "passed": false,
+        "point_estimate": 0.22644996643066406,
+        "threshold": 0.05
+      }
+    },
+    "96": {
+      "G_axis_main_relative_error": {
+        "label": "轴向关联主区间",
+        "passed": true,
+        "point_estimate": 0.016366233191350617,
+        "threshold": 0.15
+      },
+      "G_connected_main_relative_error": {
+        "label": "连通 Gc 主区间",
+        "passed": false,
+        "point_estimate": 0.28035817290377973,
+        "threshold": 0.12
+      },
+      "G_diagonal_main_relative_error": {
+        "label": "对角关联主区间",
+        "passed": true,
+        "point_estimate": 0.046485767807515524,
+        "threshold": 0.15
+      },
+      "G_raw_far_relative_error": {
+        "label": "原始 G 远区间",
+        "passed": false,
+        "point_estimate": 0.13856267287389032,
+        "threshold": 0.1
+      },
+      "G_raw_main_relative_error": {
+        "label": "原始 G 主区间",
+        "passed": true,
+        "point_estimate": 0.018894793425265004,
+        "threshold": 0.1
+      },
+      "W1_M": {
+        "label": "磁化 W₁",
+        "passed": false,
+        "point_estimate": 0.3560327953762479,
+        "threshold": 0.1
+      },
+      "W1_abs_M": {
+        "label": "绝对磁化 W₁",
+        "passed": true,
+        "point_estimate": 0.04974439409044054,
+        "threshold": 0.1
+      },
+      "W1_energy": {
+        "label": "能量 W₁",
+        "passed": true,
+        "point_estimate": 0.01545613606770833,
+        "threshold": 0.1
+      },
+      "abs_delta_Binder": {
+        "label": "Binder 绝对差",
+        "passed": true,
+        "point_estimate": 0.03355163160247154,
+        "threshold": 0.08
+      },
+      "abs_mean_M": {
+        "label": "绝对平均磁化",
+        "passed": false,
+        "point_estimate": 0.3445120917426215,
+        "threshold": 0.05
+      }
+    }
+  }
+}

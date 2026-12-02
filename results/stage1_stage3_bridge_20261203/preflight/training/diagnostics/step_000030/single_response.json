@@ -1,0 +1,19 @@
+{
+  "center": [
+    48,
+    48
+  ],
+  "physical_comparison": "Raw D maps only; MC comparison belongs to the final independent evaluation",
+  "response_definition": "p(+|visible +)-p(+|visible -)",
+  "rope_scale": 1.0,
+  "sign_order": [
+    -1,
+    1
+  ],
+  "times": [
+    0.9998914930555556,
+    0.9996988186962042
+  ],
+  "update": 30,
+  "width": 96
+}

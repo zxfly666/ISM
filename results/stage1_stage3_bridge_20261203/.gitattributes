@@ -1,0 +1,3 @@
+# Preserve every published evidence byte.
+* -text whitespace=cr-at-eol
+training/checkpoint_final.pt -filter -diff -merge

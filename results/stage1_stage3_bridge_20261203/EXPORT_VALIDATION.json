@@ -1,0 +1,26 @@
+{
+  "checkpoint_sha256": "99840e07eba7a7b868cb0fe86523263ce5cf9f62600779be1eed44c0c9584309",
+  "historical_B_comparison_available": false,
+  "passed": true,
+  "schema": "bridge-export-structural-check-v1",
+  "scientific_audit_included": true,
+  "scope": "Persisted completion declarations, protocol/counts and bound checkpoint/reference hashes; does not independently recompute scientific metrics or checkpoint tensors",
+  "training_updates": 50000,
+  "widths": {
+    "128": {
+      "bootstrap": 2000,
+      "generated": 256,
+      "reference": 2048
+    },
+    "64": {
+      "bootstrap": 2000,
+      "generated": 256,
+      "reference": 2048
+    },
+    "96": {
+      "bootstrap": 2000,
+      "generated": 256,
+      "reference": 2048
+    }
+  }
+}

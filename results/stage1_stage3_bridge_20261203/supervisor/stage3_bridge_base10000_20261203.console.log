@@ -1,0 +1,506 @@
+{"event": "bridge_parents_verified", "unix_time": 1796231191.5490644, "utc": "2026-12-02T17:06:31.549065+00:00", "source_identity": "248db01eb97ac94ba54250929543dd556a04cba719ae4b94096ae11634ec5c3e", "arms": ["C"]}
+update    1/30 loss=0.6798 acc=0.605 lr=1.00e-07 W=32,48 rope_scale=1,1 val=0.6937/0.511
+{"event": "bridge_budget_gate", "unix_time": 1796231232.3871076, "utc": "2026-12-02T17:07:12.387124+00:00", "feasible": true, "projected_seconds": 4436.262901284589}
+{"event": "bridge_fresh_50k_training_started", "unix_time": 1796231232.3921645, "utc": "2026-12-02T17:07:12.392165+00:00", "update": 0, "seed": 271829}
+update    1/50000 loss=0.6798 acc=0.605 lr=1.00e-07 W=32,48 rope_scale=1,1 val=0.6937/0.511
+update  100/50000 loss=0.6331 acc=0.751 lr=1.00e-05 W=80,96 rope_scale=1,1
+update  200/50000 loss=0.5036 acc=0.794 lr=2.00e-05 W=80,96 rope_scale=1,1
+update  300/50000 loss=0.4918 acc=0.803 lr=3.00e-05 W=80,96 rope_scale=1,1
+update  400/50000 loss=0.4875 acc=0.802 lr=4.00e-05 W=80,96 rope_scale=1,1
+update  500/50000 loss=0.4557 acc=0.826 lr=5.00e-05 W=80,96 rope_scale=1,1 val=0.5174/0.777
+update  600/50000 loss=0.5747 acc=0.690 lr=6.00e-05 W=80,96 rope_scale=1,1
+update  700/50000 loss=0.4897 acc=0.810 lr=7.00e-05 W=80,96 rope_scale=1,1
+update  800/50000 loss=0.4185 acc=0.853 lr=8.00e-05 W=80,96 rope_scale=1,1
+update  900/50000 loss=0.4613 acc=0.825 lr=9.00e-05 W=80,96 rope_scale=1,1
+update 1000/50000 loss=0.4237 acc=0.845 lr=1.00e-04 W=80,96 rope_scale=1,1 val=0.5045/0.771
+update 1100/50000 loss=0.6110 acc=0.677 lr=1.00e-04 W=80,96 rope_scale=1,1
+update 1200/50000 loss=0.3963 acc=0.849 lr=1.00e-04 W=80,96 rope_scale=1,1
+update 1300/50000 loss=0.4258 acc=0.820 lr=1.00e-04 W=80,96 rope_scale=1,1
+update 1400/50000 loss=0.4563 acc=0.813 lr=1.00e-04 W=80,96 rope_scale=1,1
+update 1500/50000 loss=0.4652 acc=0.791 lr=1.00e-04 W=80,96 rope_scale=1,1 val=0.4236/0.829
+update 1600/50000 loss=0.4676 acc=0.801 lr=1.00e-04 W=80,96 rope_scale=1,1
+update 1700/50000 loss=0.3540 acc=0.863 lr=1.00e-04 W=80,96 rope_scale=1,1
+update 1800/50000 loss=0.3937 acc=0.834 lr=9.99e-05 W=80,96 rope_scale=1,1
+update 1900/50000 loss=0.4436 acc=0.803 lr=9.99e-05 W=80,96 rope_scale=1,1
+update 2000/50000 loss=0.3259 acc=0.876 lr=9.99e-05 W=80,96 rope_scale=1,1 val=0.3822/0.850
+update 2100/50000 loss=0.3453 acc=0.866 lr=9.99e-05 W=80,96 rope_scale=1,1
+update 2200/50000 loss=0.3550 acc=0.867 lr=9.99e-05 W=80,96 rope_scale=1,1
+update 2300/50000 loss=0.3935 acc=0.843 lr=9.98e-05 W=80,96 rope_scale=1,1
+update 2400/50000 loss=0.3367 acc=0.878 lr=9.98e-05 W=80,96 rope_scale=1,1
+update 2500/50000 loss=0.3467 acc=0.869 lr=9.98e-05 W=80,96 rope_scale=1,1 val=0.3830/0.847
+update 2600/50000 loss=0.2872 acc=0.888 lr=9.98e-05 W=80,96 rope_scale=1,1
+update 2700/50000 loss=0.3594 acc=0.862 lr=9.97e-05 W=80,96 rope_scale=1,1
+update 2800/50000 loss=0.3380 acc=0.876 lr=9.97e-05 W=80,96 rope_scale=1,1
+update 2900/50000 loss=0.3243 acc=0.878 lr=9.97e-05 W=80,96 rope_scale=1,1
+update 3000/50000 loss=0.3500 acc=0.871 lr=9.96e-05 W=80,96 rope_scale=1,1 val=0.3749/0.852
+update 3100/50000 loss=0.3155 acc=0.887 lr=9.96e-05 W=80,96 rope_scale=1,1
+update 3200/50000 loss=0.3308 acc=0.874 lr=9.96e-05 W=80,96 rope_scale=1,1
+update 3300/50000 loss=0.2728 acc=0.903 lr=9.95e-05 W=80,96 rope_scale=1,1
+update 3400/50000 loss=0.3175 acc=0.881 lr=9.95e-05 W=80,96 rope_scale=1,1
+update 3500/50000 loss=0.3130 acc=0.877 lr=9.94e-05 W=80,96 rope_scale=1,1 val=0.3748/0.852
+update 3600/50000 loss=0.3206 acc=0.875 lr=9.94e-05 W=80,96 rope_scale=1,1
+update 3700/50000 loss=0.3346 acc=0.872 lr=9.93e-05 W=80,96 rope_scale=1,1
+update 3800/50000 loss=0.3642 acc=0.860 lr=9.93e-05 W=80,96 rope_scale=1,1
+update 3900/50000 loss=0.2928 acc=0.893 lr=9.92e-05 W=80,96 rope_scale=1,1
+update 4000/50000 loss=0.3019 acc=0.883 lr=9.92e-05 W=80,96 rope_scale=1,1 val=0.3792/0.849
+update 4100/50000 loss=0.3108 acc=0.881 lr=9.91e-05 W=80,96 rope_scale=1,1
+update 4200/50000 loss=0.3037 acc=0.882 lr=9.91e-05 W=80,96 rope_scale=1,1
+update 4300/50000 loss=0.3843 acc=0.850 lr=9.90e-05 W=80,96 rope_scale=1,1
+update 4400/50000 loss=0.3281 acc=0.883 lr=9.89e-05 W=80,96 rope_scale=1,1
+update 4500/50000 loss=0.3103 acc=0.886 lr=9.89e-05 W=80,96 rope_scale=1,1 val=0.3794/0.850
+update 4600/50000 loss=0.3491 acc=0.861 lr=9.88e-05 W=80,96 rope_scale=1,1
+update 4700/50000 loss=0.3112 acc=0.881 lr=9.87e-05 W=80,96 rope_scale=1,1
+update 4800/50000 loss=0.3135 acc=0.880 lr=9.87e-05 W=80,96 rope_scale=1,1
+update 4900/50000 loss=0.3696 acc=0.857 lr=9.86e-05 W=80,96 rope_scale=1,1
+update 5000/50000 loss=0.3203 acc=0.880 lr=9.85e-05 W=80,96 rope_scale=1,1 val=0.3827/0.849
+update 5100/50000 loss=0.4266 acc=0.821 lr=9.85e-05 W=80,96 rope_scale=1,1
+update 5200/50000 loss=0.4158 acc=0.837 lr=9.84e-05 W=80,96 rope_scale=1,1
+update 5300/50000 loss=0.2803 acc=0.898 lr=9.83e-05 W=80,96 rope_scale=1,1
+update 5400/50000 loss=0.3258 acc=0.873 lr=9.82e-05 W=80,96 rope_scale=1,1
+update 5500/50000 loss=0.3449 acc=0.866 lr=9.81e-05 W=80,96 rope_scale=1,1 val=0.3807/0.849
+update 5600/50000 loss=0.3028 acc=0.886 lr=9.81e-05 W=80,96 rope_scale=1,1
+update 5700/50000 loss=0.2934 acc=0.892 lr=9.80e-05 W=80,96 rope_scale=1,1
+update 5800/50000 loss=0.3502 acc=0.872 lr=9.79e-05 W=80,96 rope_scale=1,1
+update 5900/50000 loss=0.3763 acc=0.851 lr=9.78e-05 W=80,96 rope_scale=1,1
+update 6000/50000 loss=0.3400 acc=0.862 lr=9.77e-05 W=80,96 rope_scale=1,1 val=0.3778/0.849
+update 6100/50000 loss=0.3087 acc=0.883 lr=9.76e-05 W=80,96 rope_scale=1,1
+update 6200/50000 loss=0.3505 acc=0.864 lr=9.75e-05 W=80,96 rope_scale=1,1
+update 6300/50000 loss=0.2980 acc=0.884 lr=9.74e-05 W=80,96 rope_scale=1,1
+update 6400/50000 loss=0.3736 acc=0.855 lr=9.73e-05 W=80,96 rope_scale=1,1
+update 6500/50000 loss=0.3338 acc=0.869 lr=9.72e-05 W=80,96 rope_scale=1,1 val=0.3724/0.852
+update 6600/50000 loss=0.4022 acc=0.833 lr=9.71e-05 W=80,96 rope_scale=1,1
+update 6700/50000 loss=0.3085 acc=0.882 lr=9.70e-05 W=80,96 rope_scale=1,1
+update 6800/50000 loss=0.3249 acc=0.874 lr=9.69e-05 W=80,96 rope_scale=1,1
+update 6900/50000 loss=0.3003 acc=0.891 lr=9.68e-05 W=80,96 rope_scale=1,1
+update 7000/50000 loss=0.3096 acc=0.881 lr=9.67e-05 W=80,96 rope_scale=1,1 val=0.3793/0.849
+update 7100/50000 loss=0.3575 acc=0.855 lr=9.66e-05 W=80,96 rope_scale=1,1
+update 7200/50000 loss=0.3298 acc=0.874 lr=9.65e-05 W=80,96 rope_scale=1,1
+update 7300/50000 loss=0.3136 acc=0.882 lr=9.64e-05 W=80,96 rope_scale=1,1
+update 7400/50000 loss=0.3366 acc=0.875 lr=9.63e-05 W=80,96 rope_scale=1,1
+update 7500/50000 loss=0.3973 acc=0.834 lr=9.61e-05 W=80,96 rope_scale=1,1 val=0.3741/0.851
+update 7600/50000 loss=0.4077 acc=0.836 lr=9.60e-05 W=80,96 rope_scale=1,1
+update 7700/50000 loss=0.3039 acc=0.884 lr=9.59e-05 W=80,96 rope_scale=1,1
+update 7800/50000 loss=0.3881 acc=0.844 lr=9.58e-05 W=80,96 rope_scale=1,1
+update 7900/50000 loss=0.3213 acc=0.878 lr=9.57e-05 W=80,96 rope_scale=1,1
+update 8000/50000 loss=0.4265 acc=0.803 lr=9.55e-05 W=80,96 rope_scale=1,1 val=0.3757/0.851
+update 8100/50000 loss=0.3051 acc=0.887 lr=9.54e-05 W=80,96 rope_scale=1,1
+update 8200/50000 loss=0.3103 acc=0.889 lr=9.53e-05 W=80,96 rope_scale=1,1
+update 8300/50000 loss=0.3259 acc=0.878 lr=9.52e-05 W=80,96 rope_scale=1,1
+update 8400/50000 loss=0.3086 acc=0.880 lr=9.50e-05 W=80,96 rope_scale=1,1
+update 8500/50000 loss=0.3591 acc=0.857 lr=9.49e-05 W=80,96 rope_scale=1,1 val=0.3880/0.844
+update 8600/50000 loss=0.3669 acc=0.854 lr=9.48e-05 W=80,96 rope_scale=1,1
+update 8700/50000 loss=0.3705 acc=0.866 lr=9.46e-05 W=80,96 rope_scale=1,1
+update 8800/50000 loss=0.3059 acc=0.885 lr=9.45e-05 W=80,96 rope_scale=1,1
+update 8900/50000 loss=0.2945 acc=0.894 lr=9.44e-05 W=80,96 rope_scale=1,1
+update 9000/50000 loss=0.2763 acc=0.894 lr=9.42e-05 W=80,96 rope_scale=1,1 val=0.3702/0.853
+update 9100/50000 loss=0.3422 acc=0.863 lr=9.41e-05 W=80,96 rope_scale=1,1
+update 9200/50000 loss=0.3296 acc=0.867 lr=9.39e-05 W=80,96 rope_scale=1,1
+update 9300/50000 loss=0.3047 acc=0.882 lr=9.38e-05 W=80,96 rope_scale=1,1
+update 9400/50000 loss=0.2991 acc=0.887 lr=9.36e-05 W=80,96 rope_scale=1,1
+update 9500/50000 loss=0.3342 acc=0.873 lr=9.35e-05 W=80,96 rope_scale=1,1 val=0.3780/0.850
+update 9600/50000 loss=0.2870 acc=0.892 lr=9.33e-05 W=80,96 rope_scale=1,1
+update 9700/50000 loss=0.4175 acc=0.821 lr=9.32e-05 W=80,96 rope_scale=1,1
+update 9800/50000 loss=0.3174 acc=0.882 lr=9.30e-05 W=80,96 rope_scale=1,1
+update 9900/50000 loss=0.3040 acc=0.885 lr=9.29e-05 W=80,96 rope_scale=1,1
+update 10000/50000 loss=0.3129 acc=0.880 lr=9.27e-05 W=80,96 rope_scale=1,1 val=0.3712/0.854
+update 10100/50000 loss=0.3019 acc=0.889 lr=9.26e-05 W=80,96 rope_scale=1,1
+update 10200/50000 loss=0.3595 acc=0.854 lr=9.24e-05 W=80,96 rope_scale=1,1
+update 10300/50000 loss=0.2876 acc=0.897 lr=9.22e-05 W=80,96 rope_scale=1,1
+update 10400/50000 loss=0.3721 acc=0.845 lr=9.21e-05 W=80,96 rope_scale=1,1
+update 10500/50000 loss=0.3614 acc=0.863 lr=9.19e-05 W=80,96 rope_scale=1,1 val=0.3716/0.853
+update 10600/50000 loss=0.3293 acc=0.874 lr=9.17e-05 W=80,96 rope_scale=1,1
+update 10700/50000 loss=0.3118 acc=0.882 lr=9.16e-05 W=80,96 rope_scale=1,1
+update 10800/50000 loss=0.3744 acc=0.857 lr=9.14e-05 W=80,96 rope_scale=1,1
+update 10900/50000 loss=0.3670 acc=0.856 lr=9.12e-05 W=80,96 rope_scale=1,1
+update 11000/50000 loss=0.2825 acc=0.894 lr=9.11e-05 W=80,96 rope_scale=1,1 val=0.3818/0.848
+update 11100/50000 loss=0.3388 acc=0.867 lr=9.09e-05 W=80,96 rope_scale=1,1
+update 11200/50000 loss=0.3319 acc=0.873 lr=9.07e-05 W=80,96 rope_scale=1,1
+update 11300/50000 loss=0.3493 acc=0.861 lr=9.05e-05 W=80,96 rope_scale=1,1
+update 11400/50000 loss=0.3501 acc=0.864 lr=9.04e-05 W=80,96 rope_scale=1,1
+update 11500/50000 loss=0.3105 acc=0.884 lr=9.02e-05 W=80,96 rope_scale=1,1 val=0.3827/0.848
+update 11600/50000 loss=0.3037 acc=0.884 lr=9.00e-05 W=80,96 rope_scale=1,1
+update 11700/50000 loss=0.3390 acc=0.874 lr=8.98e-05 W=80,96 rope_scale=1,1
+update 11800/50000 loss=0.3019 acc=0.882 lr=8.96e-05 W=80,96 rope_scale=1,1
+update 11900/50000 loss=0.3277 acc=0.877 lr=8.95e-05 W=80,96 rope_scale=1,1
+update 12000/50000 loss=0.3074 acc=0.886 lr=8.93e-05 W=80,96 rope_scale=1,1 val=0.3737/0.852
+update 12100/50000 loss=0.3021 acc=0.891 lr=8.91e-05 W=80,96 rope_scale=1,1
+update 12200/50000 loss=0.2947 acc=0.890 lr=8.89e-05 W=80,96 rope_scale=1,1
+update 12300/50000 loss=0.2995 acc=0.887 lr=8.87e-05 W=80,96 rope_scale=1,1
+update 12400/50000 loss=0.2744 acc=0.898 lr=8.85e-05 W=80,96 rope_scale=1,1
+update 12500/50000 loss=0.3977 acc=0.837 lr=8.83e-05 W=80,96 rope_scale=1,1 val=0.3771/0.850
+update 12600/50000 loss=0.3540 acc=0.858 lr=8.81e-05 W=80,96 rope_scale=1,1
+update 12700/50000 loss=0.3163 acc=0.883 lr=8.79e-05 W=80,96 rope_scale=1,1
+update 12800/50000 loss=0.3020 acc=0.883 lr=8.77e-05 W=80,96 rope_scale=1,1
+update 12900/50000 loss=0.3478 acc=0.867 lr=8.75e-05 W=80,96 rope_scale=1,1
+update 13000/50000 loss=0.3108 acc=0.878 lr=8.73e-05 W=80,96 rope_scale=1,1 val=0.3820/0.848
+update 13100/50000 loss=0.3963 acc=0.838 lr=8.71e-05 W=80,96 rope_scale=1,1
+update 13200/50000 loss=0.3458 acc=0.866 lr=8.69e-05 W=80,96 rope_scale=1,1
+update 13300/50000 loss=0.3469 acc=0.872 lr=8.67e-05 W=80,96 rope_scale=1,1
+update 13400/50000 loss=0.3009 acc=0.884 lr=8.65e-05 W=80,96 rope_scale=1,1
+update 13500/50000 loss=0.2735 acc=0.901 lr=8.63e-05 W=80,96 rope_scale=1,1 val=0.3772/0.851
+update 13600/50000 loss=0.3008 acc=0.889 lr=8.61e-05 W=80,96 rope_scale=1,1
+update 13700/50000 loss=0.3831 acc=0.843 lr=8.59e-05 W=80,96 rope_scale=1,1
+update 13800/50000 loss=0.3228 acc=0.880 lr=8.57e-05 W=80,96 rope_scale=1,1
+update 13900/50000 loss=0.3228 acc=0.879 lr=8.55e-05 W=80,96 rope_scale=1,1
+update 14000/50000 loss=0.3098 acc=0.881 lr=8.53e-05 W=80,96 rope_scale=1,1 val=0.3765/0.851
+update 14100/50000 loss=0.3914 acc=0.852 lr=8.50e-05 W=80,96 rope_scale=1,1
+update 14200/50000 loss=0.3192 acc=0.881 lr=8.48e-05 W=80,96 rope_scale=1,1
+update 14300/50000 loss=0.3672 acc=0.854 lr=8.46e-05 W=80,96 rope_scale=1,1
+update 14400/50000 loss=0.3969 acc=0.844 lr=8.44e-05 W=80,96 rope_scale=1,1
+update 14500/50000 loss=0.3269 acc=0.876 lr=8.42e-05 W=80,96 rope_scale=1,1 val=0.3812/0.850
+update 14600/50000 loss=0.3687 acc=0.857 lr=8.39e-05 W=80,96 rope_scale=1,1
+update 14700/50000 loss=0.3076 acc=0.882 lr=8.37e-05 W=80,96 rope_scale=1,1
+update 14800/50000 loss=0.3792 acc=0.852 lr=8.35e-05 W=80,96 rope_scale=1,1
+update 14900/50000 loss=0.3622 acc=0.859 lr=8.33e-05 W=80,96 rope_scale=1,1
+update 15000/50000 loss=0.2979 acc=0.887 lr=8.31e-05 W=80,96 rope_scale=1,1 val=0.3726/0.853
+update 15100/50000 loss=0.2982 acc=0.888 lr=8.28e-05 W=80,96 rope_scale=1,1
+update 15200/50000 loss=0.3126 acc=0.879 lr=8.26e-05 W=80,96 rope_scale=1,1
+update 15300/50000 loss=0.2905 acc=0.892 lr=8.24e-05 W=80,96 rope_scale=1,1
+update 15400/50000 loss=0.3120 acc=0.878 lr=8.21e-05 W=80,96 rope_scale=1,1
+update 15500/50000 loss=0.3768 acc=0.849 lr=8.19e-05 W=80,96 rope_scale=1,1 val=0.3759/0.851
+update 15600/50000 loss=0.3243 acc=0.871 lr=8.17e-05 W=80,96 rope_scale=1,1
+update 15700/50000 loss=0.3098 acc=0.879 lr=8.15e-05 W=80,96 rope_scale=1,1
+update 15800/50000 loss=0.3249 acc=0.874 lr=8.12e-05 W=80,96 rope_scale=1,1
+update 15900/50000 loss=0.4037 acc=0.838 lr=8.10e-05 W=80,96 rope_scale=1,1
+update 16000/50000 loss=0.2979 acc=0.883 lr=8.07e-05 W=80,96 rope_scale=1,1 val=0.3728/0.852
+update 16100/50000 loss=0.2795 acc=0.897 lr=8.05e-05 W=80,96 rope_scale=1,1
+update 16200/50000 loss=0.3095 acc=0.881 lr=8.03e-05 W=80,96 rope_scale=1,1
+update 16300/50000 loss=0.3427 acc=0.868 lr=8.00e-05 W=80,96 rope_scale=1,1
+update 16400/50000 loss=0.3546 acc=0.865 lr=7.98e-05 W=80,96 rope_scale=1,1
+update 16500/50000 loss=0.3500 acc=0.866 lr=7.95e-05 W=80,96 rope_scale=1,1 val=0.3699/0.854
+update 16600/50000 loss=0.3394 acc=0.870 lr=7.93e-05 W=80,96 rope_scale=1,1
+update 16700/50000 loss=0.3112 acc=0.876 lr=7.91e-05 W=80,96 rope_scale=1,1
+update 16800/50000 loss=0.3068 acc=0.883 lr=7.88e-05 W=80,96 rope_scale=1,1
+update 16900/50000 loss=0.3923 acc=0.835 lr=7.86e-05 W=80,96 rope_scale=1,1
+update 17000/50000 loss=0.3027 acc=0.882 lr=7.83e-05 W=80,96 rope_scale=1,1 val=0.3696/0.854
+update 17100/50000 loss=0.4360 acc=0.819 lr=7.81e-05 W=80,96 rope_scale=1,1
+update 17200/50000 loss=0.3693 acc=0.851 lr=7.78e-05 W=80,96 rope_scale=1,1
+update 17300/50000 loss=0.3063 acc=0.885 lr=7.76e-05 W=80,96 rope_scale=1,1
+update 17400/50000 loss=0.4492 acc=0.809 lr=7.73e-05 W=80,96 rope_scale=1,1
+update 17500/50000 loss=0.3286 acc=0.875 lr=7.71e-05 W=80,96 rope_scale=1,1 val=0.3756/0.850
+update 17600/50000 loss=0.3337 acc=0.872 lr=7.68e-05 W=80,96 rope_scale=1,1
+update 17700/50000 loss=0.2919 acc=0.894 lr=7.66e-05 W=80,96 rope_scale=1,1
+update 17800/50000 loss=0.2792 acc=0.896 lr=7.63e-05 W=80,96 rope_scale=1,1
+update 17900/50000 loss=0.2923 acc=0.890 lr=7.61e-05 W=80,96 rope_scale=1,1
+update 18000/50000 loss=0.2990 acc=0.886 lr=7.58e-05 W=80,96 rope_scale=1,1 val=0.3795/0.849
+update 18100/50000 loss=0.2914 acc=0.888 lr=7.56e-05 W=80,96 rope_scale=1,1
+update 18200/50000 loss=0.2980 acc=0.886 lr=7.53e-05 W=80,96 rope_scale=1,1
+update 18300/50000 loss=0.3193 acc=0.877 lr=7.50e-05 W=80,96 rope_scale=1,1
+update 18400/50000 loss=0.4092 acc=0.828 lr=7.48e-05 W=80,96 rope_scale=1,1
+update 18500/50000 loss=0.3164 acc=0.877 lr=7.45e-05 W=80,96 rope_scale=1,1 val=0.3816/0.849
+update 18600/50000 loss=0.2832 acc=0.895 lr=7.43e-05 W=80,96 rope_scale=1,1
+update 18700/50000 loss=0.3293 acc=0.874 lr=7.40e-05 W=80,96 rope_scale=1,1
+update 18800/50000 loss=0.3195 acc=0.879 lr=7.37e-05 W=80,96 rope_scale=1,1
+update 18900/50000 loss=0.3851 acc=0.858 lr=7.35e-05 W=80,96 rope_scale=1,1
+update 19000/50000 loss=0.4799 acc=0.788 lr=7.32e-05 W=80,96 rope_scale=1,1 val=0.3751/0.852
+update 19100/50000 loss=0.3170 acc=0.876 lr=7.30e-05 W=80,96 rope_scale=1,1
+update 19200/50000 loss=0.2927 acc=0.884 lr=7.27e-05 W=80,96 rope_scale=1,1
+update 19300/50000 loss=0.3255 acc=0.873 lr=7.24e-05 W=80,96 rope_scale=1,1
+update 19400/50000 loss=0.3388 acc=0.869 lr=7.22e-05 W=80,96 rope_scale=1,1
+update 19500/50000 loss=0.4304 acc=0.844 lr=7.19e-05 W=80,96 rope_scale=1,1 val=0.3769/0.850
+update 19600/50000 loss=0.2805 acc=0.901 lr=7.16e-05 W=80,96 rope_scale=1,1
+update 19700/50000 loss=0.3429 acc=0.878 lr=7.14e-05 W=80,96 rope_scale=1,1
+update 19800/50000 loss=0.3350 acc=0.871 lr=7.11e-05 W=80,96 rope_scale=1,1
+update 19900/50000 loss=0.3680 acc=0.857 lr=7.08e-05 W=80,96 rope_scale=1,1
+update 20000/50000 loss=0.3042 acc=0.887 lr=7.05e-05 W=80,96 rope_scale=1,1 val=0.3697/0.854
+update 20100/50000 loss=0.3424 acc=0.871 lr=7.03e-05 W=80,96 rope_scale=1,1
+update 20200/50000 loss=0.3433 acc=0.873 lr=7.00e-05 W=80,96 rope_scale=1,1
+update 20300/50000 loss=0.2891 acc=0.891 lr=6.97e-05 W=80,96 rope_scale=1,1
+update 20400/50000 loss=0.3150 acc=0.886 lr=6.95e-05 W=80,96 rope_scale=1,1
+update 20500/50000 loss=0.4095 acc=0.839 lr=6.92e-05 W=80,96 rope_scale=1,1 val=0.3708/0.852
+update 20600/50000 loss=0.3283 acc=0.876 lr=6.89e-05 W=80,96 rope_scale=1,1
+update 20700/50000 loss=0.3426 acc=0.869 lr=6.86e-05 W=80,96 rope_scale=1,1
+update 20800/50000 loss=0.2904 acc=0.888 lr=6.84e-05 W=80,96 rope_scale=1,1
+update 20900/50000 loss=0.3479 acc=0.870 lr=6.81e-05 W=80,96 rope_scale=1,1
+update 21000/50000 loss=0.3094 acc=0.878 lr=6.78e-05 W=80,96 rope_scale=1,1 val=0.3744/0.851
+update 21100/50000 loss=0.3092 acc=0.882 lr=6.75e-05 W=80,96 rope_scale=1,1
+update 21200/50000 loss=0.3396 acc=0.869 lr=6.72e-05 W=80,96 rope_scale=1,1
+update 21300/50000 loss=0.3163 acc=0.888 lr=6.70e-05 W=80,96 rope_scale=1,1
+update 21400/50000 loss=0.4205 acc=0.836 lr=6.67e-05 W=80,96 rope_scale=1,1
+update 21500/50000 loss=0.4037 acc=0.823 lr=6.64e-05 W=80,96 rope_scale=1,1 val=0.3701/0.853
+update 21600/50000 loss=0.3237 acc=0.878 lr=6.61e-05 W=80,96 rope_scale=1,1
+update 21700/50000 loss=0.3211 acc=0.874 lr=6.59e-05 W=80,96 rope_scale=1,1
+update 21800/50000 loss=0.3460 acc=0.865 lr=6.56e-05 W=80,96 rope_scale=1,1
+update 21900/50000 loss=0.2760 acc=0.903 lr=6.53e-05 W=80,96 rope_scale=1,1
+update 22000/50000 loss=0.2897 acc=0.889 lr=6.50e-05 W=80,96 rope_scale=1,1 val=0.3735/0.852
+update 22100/50000 loss=0.2878 acc=0.885 lr=6.47e-05 W=80,96 rope_scale=1,1
+update 22200/50000 loss=0.2978 acc=0.882 lr=6.45e-05 W=80,96 rope_scale=1,1
+update 22300/50000 loss=0.2964 acc=0.887 lr=6.42e-05 W=80,96 rope_scale=1,1
+update 22400/50000 loss=0.3720 acc=0.847 lr=6.39e-05 W=80,96 rope_scale=1,1
+update 22500/50000 loss=0.3288 acc=0.875 lr=6.36e-05 W=80,96 rope_scale=1,1 val=0.3765/0.851
+update 22600/50000 loss=0.3211 acc=0.877 lr=6.33e-05 W=80,96 rope_scale=1,1
+update 22700/50000 loss=0.3026 acc=0.890 lr=6.30e-05 W=80,96 rope_scale=1,1
+update 22800/50000 loss=0.3982 acc=0.834 lr=6.28e-05 W=80,96 rope_scale=1,1
+update 22900/50000 loss=0.3503 acc=0.868 lr=6.25e-05 W=80,96 rope_scale=1,1
+update 23000/50000 loss=0.2881 acc=0.896 lr=6.22e-05 W=80,96 rope_scale=1,1 val=0.3756/0.850
+update 23100/50000 loss=0.3944 acc=0.843 lr=6.19e-05 W=80,96 rope_scale=1,1
+update 23200/50000 loss=0.4308 acc=0.806 lr=6.16e-05 W=80,96 rope_scale=1,1
+update 23300/50000 loss=0.3307 acc=0.870 lr=6.13e-05 W=80,96 rope_scale=1,1
+update 23400/50000 loss=0.3492 acc=0.868 lr=6.10e-05 W=80,96 rope_scale=1,1
+update 23500/50000 loss=0.3128 acc=0.883 lr=6.08e-05 W=80,96 rope_scale=1,1 val=0.3710/0.853
+update 23600/50000 loss=0.2926 acc=0.892 lr=6.05e-05 W=80,96 rope_scale=1,1
+update 23700/50000 loss=0.3154 acc=0.881 lr=6.02e-05 W=80,96 rope_scale=1,1
+update 23800/50000 loss=0.3351 acc=0.872 lr=5.99e-05 W=80,96 rope_scale=1,1
+update 23900/50000 loss=0.3093 acc=0.885 lr=5.96e-05 W=80,96 rope_scale=1,1
+update 24000/50000 loss=0.3432 acc=0.865 lr=5.93e-05 W=80,96 rope_scale=1,1 val=0.3746/0.852
+update 24100/50000 loss=0.3366 acc=0.871 lr=5.90e-05 W=80,96 rope_scale=1,1
+update 24200/50000 loss=0.3129 acc=0.883 lr=5.87e-05 W=80,96 rope_scale=1,1
+update 24300/50000 loss=0.3228 acc=0.875 lr=5.85e-05 W=80,96 rope_scale=1,1
+update 24400/50000 loss=0.3076 acc=0.882 lr=5.82e-05 W=80,96 rope_scale=1,1
+update 24500/50000 loss=0.3514 acc=0.863 lr=5.79e-05 W=80,96 rope_scale=1,1 val=0.3693/0.854
+update 24600/50000 loss=0.2788 acc=0.894 lr=5.76e-05 W=80,96 rope_scale=1,1
+update 24700/50000 loss=0.3256 acc=0.874 lr=5.73e-05 W=80,96 rope_scale=1,1
+update 24800/50000 loss=0.2960 acc=0.886 lr=5.70e-05 W=80,96 rope_scale=1,1
+update 24900/50000 loss=0.3232 acc=0.883 lr=5.67e-05 W=80,96 rope_scale=1,1
+update 25000/50000 loss=0.3345 acc=0.867 lr=5.64e-05 W=80,96 rope_scale=1,1 val=0.3736/0.852
+update 25100/50000 loss=0.2912 acc=0.892 lr=5.62e-05 W=80,96 rope_scale=1,1
+update 25200/50000 loss=0.3768 acc=0.849 lr=5.59e-05 W=80,96 rope_scale=1,1
+update 25300/50000 loss=0.2825 acc=0.897 lr=5.56e-05 W=80,96 rope_scale=1,1
+update 25400/50000 loss=0.3076 acc=0.882 lr=5.53e-05 W=80,96 rope_scale=1,1
+update 25500/50000 loss=0.3507 acc=0.866 lr=5.50e-05 W=80,96 rope_scale=1,1 val=0.3674/0.854
+update 25600/50000 loss=0.3389 acc=0.872 lr=5.47e-05 W=80,96 rope_scale=1,1
+update 25700/50000 loss=0.3072 acc=0.885 lr=5.44e-05 W=80,96 rope_scale=1,1
+update 25800/50000 loss=0.3233 acc=0.881 lr=5.41e-05 W=80,96 rope_scale=1,1
+update 25900/50000 loss=0.3698 acc=0.851 lr=5.38e-05 W=80,96 rope_scale=1,1
+update 26000/50000 loss=0.3042 acc=0.890 lr=5.36e-05 W=80,96 rope_scale=1,1 val=0.3750/0.851
+update 26100/50000 loss=0.3363 acc=0.872 lr=5.33e-05 W=80,96 rope_scale=1,1
+update 26200/50000 loss=0.3268 acc=0.875 lr=5.30e-05 W=80,96 rope_scale=1,1
+update 26300/50000 loss=0.3280 acc=0.875 lr=5.27e-05 W=80,96 rope_scale=1,1
+update 26400/50000 loss=0.3934 acc=0.843 lr=5.24e-05 W=80,96 rope_scale=1,1
+update 26500/50000 loss=0.3651 acc=0.864 lr=5.21e-05 W=80,96 rope_scale=1,1 val=0.3712/0.853
+update 26600/50000 loss=0.3508 acc=0.863 lr=5.18e-05 W=80,96 rope_scale=1,1
+update 26700/50000 loss=0.3125 acc=0.883 lr=5.15e-05 W=80,96 rope_scale=1,1
+update 26800/50000 loss=0.3243 acc=0.881 lr=5.13e-05 W=80,96 rope_scale=1,1
+update 26900/50000 loss=0.2823 acc=0.898 lr=5.10e-05 W=80,96 rope_scale=1,1
+update 27000/50000 loss=0.3231 acc=0.871 lr=5.07e-05 W=80,96 rope_scale=1,1 val=0.3717/0.853
+update 27100/50000 loss=0.4616 acc=0.785 lr=5.04e-05 W=80,96 rope_scale=1,1
+update 27200/50000 loss=0.3187 acc=0.877 lr=5.01e-05 W=80,96 rope_scale=1,1
+update 27300/50000 loss=0.3082 acc=0.888 lr=4.98e-05 W=80,96 rope_scale=1,1
+update 27400/50000 loss=0.3749 acc=0.853 lr=4.95e-05 W=80,96 rope_scale=1,1
+update 27500/50000 loss=0.2936 acc=0.898 lr=4.92e-05 W=80,96 rope_scale=1,1 val=0.3736/0.851
+update 27600/50000 loss=0.3061 acc=0.884 lr=4.90e-05 W=80,96 rope_scale=1,1
+update 27700/50000 loss=0.2896 acc=0.893 lr=4.87e-05 W=80,96 rope_scale=1,1
+update 27800/50000 loss=0.3114 acc=0.880 lr=4.84e-05 W=80,96 rope_scale=1,1
+update 27900/50000 loss=0.2836 acc=0.900 lr=4.81e-05 W=80,96 rope_scale=1,1
+update 28000/50000 loss=0.3157 acc=0.882 lr=4.78e-05 W=80,96 rope_scale=1,1 val=0.3692/0.853
+update 28100/50000 loss=0.3058 acc=0.878 lr=4.75e-05 W=80,96 rope_scale=1,1
+update 28200/50000 loss=0.3427 acc=0.867 lr=4.72e-05 W=80,96 rope_scale=1,1
+update 28300/50000 loss=0.3467 acc=0.864 lr=4.70e-05 W=80,96 rope_scale=1,1
+update 28400/50000 loss=0.3144 acc=0.882 lr=4.67e-05 W=80,96 rope_scale=1,1
+update 28500/50000 loss=0.3312 acc=0.878 lr=4.64e-05 W=80,96 rope_scale=1,1 val=0.3748/0.852
+update 28600/50000 loss=0.3681 acc=0.855 lr=4.61e-05 W=80,96 rope_scale=1,1
+update 28700/50000 loss=0.3043 acc=0.885 lr=4.58e-05 W=80,96 rope_scale=1,1
+update 28800/50000 loss=0.3046 acc=0.887 lr=4.55e-05 W=80,96 rope_scale=1,1
+update 28900/50000 loss=0.3258 acc=0.874 lr=4.53e-05 W=80,96 rope_scale=1,1
+update 29000/50000 loss=0.3385 acc=0.871 lr=4.50e-05 W=80,96 rope_scale=1,1 val=0.3714/0.853
+update 29100/50000 loss=0.3650 acc=0.861 lr=4.47e-05 W=80,96 rope_scale=1,1
+update 29200/50000 loss=0.3289 acc=0.869 lr=4.44e-05 W=80,96 rope_scale=1,1
+update 29300/50000 loss=0.3417 acc=0.866 lr=4.41e-05 W=80,96 rope_scale=1,1
+update 29400/50000 loss=0.3041 acc=0.884 lr=4.39e-05 W=80,96 rope_scale=1,1
+update 29500/50000 loss=0.2773 acc=0.894 lr=4.36e-05 W=80,96 rope_scale=1,1 val=0.3743/0.851
+update 29600/50000 loss=0.2775 acc=0.898 lr=4.33e-05 W=80,96 rope_scale=1,1
+update 29700/50000 loss=0.2718 acc=0.896 lr=4.30e-05 W=80,96 rope_scale=1,1
+update 29800/50000 loss=0.3865 acc=0.853 lr=4.28e-05 W=80,96 rope_scale=1,1
+update 29900/50000 loss=0.3118 acc=0.875 lr=4.25e-05 W=80,96 rope_scale=1,1
+update 30000/50000 loss=0.2964 acc=0.886 lr=4.22e-05 W=80,96 rope_scale=1,1 val=0.3725/0.852
+update 30100/50000 loss=0.3410 acc=0.874 lr=4.19e-05 W=80,96 rope_scale=1,1
+update 30200/50000 loss=0.2577 acc=0.908 lr=4.16e-05 W=80,96 rope_scale=1,1
+update 30300/50000 loss=0.2950 acc=0.892 lr=4.14e-05 W=80,96 rope_scale=1,1
+update 30400/50000 loss=0.2951 acc=0.891 lr=4.11e-05 W=80,96 rope_scale=1,1
+update 30500/50000 loss=0.4209 acc=0.841 lr=4.08e-05 W=80,96 rope_scale=1,1 val=0.3688/0.854
+update 30600/50000 loss=0.4496 acc=0.798 lr=4.05e-05 W=80,96 rope_scale=1,1
+update 30700/50000 loss=0.3006 acc=0.884 lr=4.03e-05 W=80,96 rope_scale=1,1
+update 30800/50000 loss=0.3352 acc=0.874 lr=4.00e-05 W=80,96 rope_scale=1,1
+update 30900/50000 loss=0.3637 acc=0.857 lr=3.97e-05 W=80,96 rope_scale=1,1
+update 31000/50000 loss=0.3705 acc=0.860 lr=3.95e-05 W=80,96 rope_scale=1,1 val=0.3740/0.852
+update 31100/50000 loss=0.3155 acc=0.880 lr=3.92e-05 W=80,96 rope_scale=1,1
+update 31200/50000 loss=0.2717 acc=0.898 lr=3.89e-05 W=80,96 rope_scale=1,1
+update 31300/50000 loss=0.3901 acc=0.842 lr=3.86e-05 W=80,96 rope_scale=1,1
+update 31400/50000 loss=0.3257 acc=0.879 lr=3.84e-05 W=80,96 rope_scale=1,1
+update 31500/50000 loss=0.5067 acc=0.756 lr=3.81e-05 W=80,96 rope_scale=1,1 val=0.3751/0.852
+update 31600/50000 loss=0.3276 acc=0.875 lr=3.78e-05 W=80,96 rope_scale=1,1
+update 31700/50000 loss=0.3344 acc=0.873 lr=3.76e-05 W=80,96 rope_scale=1,1
+update 31800/50000 loss=0.2911 acc=0.892 lr=3.73e-05 W=80,96 rope_scale=1,1
+update 31900/50000 loss=0.3139 acc=0.882 lr=3.70e-05 W=80,96 rope_scale=1,1
+update 32000/50000 loss=0.3616 acc=0.860 lr=3.68e-05 W=80,96 rope_scale=1,1 val=0.3702/0.853
+update 32100/50000 loss=0.3033 acc=0.888 lr=3.65e-05 W=80,96 rope_scale=1,1
+update 32200/50000 loss=0.3161 acc=0.880 lr=3.63e-05 W=80,96 rope_scale=1,1
+update 32300/50000 loss=0.3621 acc=0.854 lr=3.60e-05 W=80,96 rope_scale=1,1
+update 32400/50000 loss=0.3032 acc=0.887 lr=3.57e-05 W=80,96 rope_scale=1,1
+update 32500/50000 loss=0.3398 acc=0.872 lr=3.55e-05 W=80,96 rope_scale=1,1 val=0.3694/0.853
+update 32600/50000 loss=0.5102 acc=0.760 lr=3.52e-05 W=80,96 rope_scale=1,1
+update 32700/50000 loss=0.3007 acc=0.886 lr=3.50e-05 W=80,96 rope_scale=1,1
+update 32800/50000 loss=0.3823 acc=0.852 lr=3.47e-05 W=80,96 rope_scale=1,1
+update 32900/50000 loss=0.3641 acc=0.864 lr=3.44e-05 W=80,96 rope_scale=1,1
+update 33000/50000 loss=0.3146 acc=0.884 lr=3.42e-05 W=80,96 rope_scale=1,1 val=0.3706/0.853
+update 33100/50000 loss=0.3756 acc=0.856 lr=3.39e-05 W=80,96 rope_scale=1,1
+update 33200/50000 loss=0.3350 acc=0.870 lr=3.37e-05 W=80,96 rope_scale=1,1
+update 33300/50000 loss=0.2799 acc=0.898 lr=3.34e-05 W=80,96 rope_scale=1,1
+update 33400/50000 loss=0.3037 acc=0.883 lr=3.32e-05 W=80,96 rope_scale=1,1
+update 33500/50000 loss=0.3157 acc=0.880 lr=3.29e-05 W=80,96 rope_scale=1,1 val=0.3712/0.853
+update 33600/50000 loss=0.3342 acc=0.872 lr=3.27e-05 W=80,96 rope_scale=1,1
+update 33700/50000 loss=0.3216 acc=0.877 lr=3.24e-05 W=80,96 rope_scale=1,1
+update 33800/50000 loss=0.3791 acc=0.849 lr=3.22e-05 W=80,96 rope_scale=1,1
+update 33900/50000 loss=0.3943 acc=0.845 lr=3.19e-05 W=80,96 rope_scale=1,1
+update 34000/50000 loss=0.2739 acc=0.901 lr=3.17e-05 W=80,96 rope_scale=1,1 val=0.3665/0.855
+update 34100/50000 loss=0.2921 acc=0.885 lr=3.14e-05 W=80,96 rope_scale=1,1
+update 34200/50000 loss=0.3158 acc=0.875 lr=3.12e-05 W=80,96 rope_scale=1,1
+update 34300/50000 loss=0.2855 acc=0.889 lr=3.09e-05 W=80,96 rope_scale=1,1
+update 34400/50000 loss=0.2857 acc=0.889 lr=3.07e-05 W=80,96 rope_scale=1,1
+update 34500/50000 loss=0.3160 acc=0.885 lr=3.05e-05 W=80,96 rope_scale=1,1 val=0.3693/0.854
+update 34600/50000 loss=0.2909 acc=0.893 lr=3.02e-05 W=80,96 rope_scale=1,1
+update 34700/50000 loss=0.3255 acc=0.874 lr=3.00e-05 W=80,96 rope_scale=1,1
+update 34800/50000 loss=0.3038 acc=0.886 lr=2.97e-05 W=80,96 rope_scale=1,1
+update 34900/50000 loss=0.3262 acc=0.875 lr=2.95e-05 W=80,96 rope_scale=1,1
+update 35000/50000 loss=0.4178 acc=0.817 lr=2.93e-05 W=80,96 rope_scale=1,1 val=0.3694/0.853
+update 35100/50000 loss=0.2896 acc=0.892 lr=2.90e-05 W=80,96 rope_scale=1,1
+update 35200/50000 loss=0.3290 acc=0.870 lr=2.88e-05 W=80,96 rope_scale=1,1
+update 35300/50000 loss=0.3183 acc=0.877 lr=2.85e-05 W=80,96 rope_scale=1,1
+update 35400/50000 loss=0.3265 acc=0.876 lr=2.83e-05 W=80,96 rope_scale=1,1
+update 35500/50000 loss=0.4019 acc=0.834 lr=2.81e-05 W=80,96 rope_scale=1,1 val=0.3684/0.854
+update 35600/50000 loss=0.3880 acc=0.854 lr=2.79e-05 W=80,96 rope_scale=1,1
+update 35700/50000 loss=0.2864 acc=0.896 lr=2.76e-05 W=80,96 rope_scale=1,1
+update 35800/50000 loss=0.2920 acc=0.896 lr=2.74e-05 W=80,96 rope_scale=1,1
+update 35900/50000 loss=0.4320 acc=0.822 lr=2.72e-05 W=80,96 rope_scale=1,1
+update 36000/50000 loss=0.3522 acc=0.872 lr=2.69e-05 W=80,96 rope_scale=1,1 val=0.3700/0.853
+update 36100/50000 loss=0.3027 acc=0.887 lr=2.67e-05 W=80,96 rope_scale=1,1
+update 36200/50000 loss=0.3353 acc=0.873 lr=2.65e-05 W=80,96 rope_scale=1,1
+update 36300/50000 loss=0.3306 acc=0.872 lr=2.63e-05 W=80,96 rope_scale=1,1
+update 36400/50000 loss=0.3273 acc=0.877 lr=2.61e-05 W=80,96 rope_scale=1,1
+update 36500/50000 loss=0.3075 acc=0.882 lr=2.58e-05 W=80,96 rope_scale=1,1 val=0.3691/0.854
+update 36600/50000 loss=0.3278 acc=0.878 lr=2.56e-05 W=80,96 rope_scale=1,1
+update 36700/50000 loss=0.3623 acc=0.858 lr=2.54e-05 W=80,96 rope_scale=1,1
+update 36800/50000 loss=0.3817 acc=0.847 lr=2.52e-05 W=80,96 rope_scale=1,1
+update 36900/50000 loss=0.3521 acc=0.863 lr=2.50e-05 W=80,96 rope_scale=1,1
+update 37000/50000 loss=0.4412 acc=0.816 lr=2.47e-05 W=80,96 rope_scale=1,1 val=0.3679/0.855
+update 37100/50000 loss=0.4037 acc=0.839 lr=2.45e-05 W=80,96 rope_scale=1,1
+update 37200/50000 loss=0.3510 acc=0.858 lr=2.43e-05 W=80,96 rope_scale=1,1
+update 37300/50000 loss=0.3338 acc=0.875 lr=2.41e-05 W=80,96 rope_scale=1,1
+update 37400/50000 loss=0.3107 acc=0.883 lr=2.39e-05 W=80,96 rope_scale=1,1
+update 37500/50000 loss=0.2718 acc=0.900 lr=2.37e-05 W=80,96 rope_scale=1,1 val=0.3705/0.853
+update 37600/50000 loss=0.3276 acc=0.875 lr=2.35e-05 W=80,96 rope_scale=1,1
+update 37700/50000 loss=0.3251 acc=0.877 lr=2.33e-05 W=80,96 rope_scale=1,1
+update 37800/50000 loss=0.3186 acc=0.876 lr=2.31e-05 W=80,96 rope_scale=1,1
+update 37900/50000 loss=0.3521 acc=0.866 lr=2.29e-05 W=80,96 rope_scale=1,1
+update 38000/50000 loss=0.3117 acc=0.881 lr=2.27e-05 W=80,96 rope_scale=1,1 val=0.3671/0.854
+update 38100/50000 loss=0.3812 acc=0.841 lr=2.25e-05 W=80,96 rope_scale=1,1
+update 38200/50000 loss=0.2937 acc=0.886 lr=2.23e-05 W=80,96 rope_scale=1,1
+update 38300/50000 loss=0.3216 acc=0.881 lr=2.21e-05 W=80,96 rope_scale=1,1
+update 38400/50000 loss=0.3055 acc=0.887 lr=2.19e-05 W=80,96 rope_scale=1,1
+update 38500/50000 loss=0.3271 acc=0.873 lr=2.17e-05 W=80,96 rope_scale=1,1 val=0.3690/0.854
+update 38600/50000 loss=0.3381 acc=0.874 lr=2.15e-05 W=80,96 rope_scale=1,1
+update 38700/50000 loss=0.3584 acc=0.860 lr=2.13e-05 W=80,96 rope_scale=1,1
+update 38800/50000 loss=0.3007 acc=0.887 lr=2.11e-05 W=80,96 rope_scale=1,1
+update 38900/50000 loss=0.3898 acc=0.840 lr=2.09e-05 W=80,96 rope_scale=1,1
+update 39000/50000 loss=0.3255 acc=0.874 lr=2.07e-05 W=80,96 rope_scale=1,1 val=0.3700/0.853
+update 39100/50000 loss=0.3080 acc=0.880 lr=2.05e-05 W=80,96 rope_scale=1,1
+update 39200/50000 loss=0.3107 acc=0.881 lr=2.04e-05 W=80,96 rope_scale=1,1
+update 39300/50000 loss=0.2843 acc=0.897 lr=2.02e-05 W=80,96 rope_scale=1,1
+update 39400/50000 loss=0.2970 acc=0.885 lr=2.00e-05 W=80,96 rope_scale=1,1
+update 39500/50000 loss=0.3137 acc=0.880 lr=1.98e-05 W=80,96 rope_scale=1,1 val=0.3671/0.855
+update 39600/50000 loss=0.3060 acc=0.887 lr=1.96e-05 W=80,96 rope_scale=1,1
+update 39700/50000 loss=0.3116 acc=0.882 lr=1.95e-05 W=80,96 rope_scale=1,1
+update 39800/50000 loss=0.4432 acc=0.800 lr=1.93e-05 W=80,96 rope_scale=1,1
+update 39900/50000 loss=0.2846 acc=0.899 lr=1.91e-05 W=80,96 rope_scale=1,1
+update 40000/50000 loss=0.2583 acc=0.904 lr=1.89e-05 W=80,96 rope_scale=1,1 val=0.3704/0.853
+update 40100/50000 loss=0.2758 acc=0.900 lr=1.88e-05 W=80,96 rope_scale=1,1
+update 40200/50000 loss=0.3974 acc=0.831 lr=1.86e-05 W=80,96 rope_scale=1,1
+update 40300/50000 loss=0.3359 acc=0.876 lr=1.84e-05 W=80,96 rope_scale=1,1
+update 40400/50000 loss=0.3213 acc=0.877 lr=1.83e-05 W=80,96 rope_scale=1,1
+update 40500/50000 loss=0.3090 acc=0.883 lr=1.81e-05 W=80,96 rope_scale=1,1 val=0.3671/0.855
+update 40600/50000 loss=0.3365 acc=0.869 lr=1.79e-05 W=80,96 rope_scale=1,1
+update 40700/50000 loss=0.3044 acc=0.885 lr=1.78e-05 W=80,96 rope_scale=1,1
+update 40800/50000 loss=0.3297 acc=0.874 lr=1.76e-05 W=80,96 rope_scale=1,1
+update 40900/50000 loss=0.2999 acc=0.882 lr=1.74e-05 W=80,96 rope_scale=1,1
+update 41000/50000 loss=0.3325 acc=0.875 lr=1.73e-05 W=80,96 rope_scale=1,1 val=0.3673/0.855
+update 41100/50000 loss=0.3388 acc=0.869 lr=1.71e-05 W=80,96 rope_scale=1,1
+update 41200/50000 loss=0.3659 acc=0.855 lr=1.70e-05 W=80,96 rope_scale=1,1
+update 41300/50000 loss=0.2951 acc=0.888 lr=1.68e-05 W=80,96 rope_scale=1,1
+update 41400/50000 loss=0.3246 acc=0.874 lr=1.67e-05 W=80,96 rope_scale=1,1
+update 41500/50000 loss=0.3012 acc=0.884 lr=1.65e-05 W=80,96 rope_scale=1,1 val=0.3688/0.854
+update 41600/50000 loss=0.2767 acc=0.900 lr=1.64e-05 W=80,96 rope_scale=1,1
+update 41700/50000 loss=0.2775 acc=0.893 lr=1.62e-05 W=80,96 rope_scale=1,1
+update 41800/50000 loss=0.2965 acc=0.879 lr=1.61e-05 W=80,96 rope_scale=1,1
+update 41900/50000 loss=0.2850 acc=0.891 lr=1.59e-05 W=80,96 rope_scale=1,1
+update 42000/50000 loss=0.3242 acc=0.878 lr=1.58e-05 W=80,96 rope_scale=1,1 val=0.3677/0.854
+update 42100/50000 loss=0.3109 acc=0.879 lr=1.56e-05 W=80,96 rope_scale=1,1
+update 42200/50000 loss=0.3233 acc=0.877 lr=1.55e-05 W=80,96 rope_scale=1,1
+update 42300/50000 loss=0.3620 acc=0.858 lr=1.54e-05 W=80,96 rope_scale=1,1
+update 42400/50000 loss=0.2744 acc=0.895 lr=1.52e-05 W=80,96 rope_scale=1,1
+update 42500/50000 loss=0.3544 acc=0.863 lr=1.51e-05 W=80,96 rope_scale=1,1 val=0.3688/0.854
+update 42600/50000 loss=0.3238 acc=0.871 lr=1.50e-05 W=80,96 rope_scale=1,1
+update 42700/50000 loss=0.2939 acc=0.892 lr=1.48e-05 W=80,96 rope_scale=1,1
+update 42800/50000 loss=0.3190 acc=0.883 lr=1.47e-05 W=80,96 rope_scale=1,1
+update 42900/50000 loss=0.3247 acc=0.874 lr=1.46e-05 W=80,96 rope_scale=1,1
+update 43000/50000 loss=0.2804 acc=0.897 lr=1.45e-05 W=80,96 rope_scale=1,1 val=0.3676/0.855
+update 43100/50000 loss=0.3690 acc=0.856 lr=1.43e-05 W=80,96 rope_scale=1,1
+update 43200/50000 loss=0.3151 acc=0.877 lr=1.42e-05 W=80,96 rope_scale=1,1
+update 43300/50000 loss=0.2855 acc=0.893 lr=1.41e-05 W=80,96 rope_scale=1,1
+update 43400/50000 loss=0.3110 acc=0.880 lr=1.40e-05 W=80,96 rope_scale=1,1
+update 43500/50000 loss=0.3028 acc=0.890 lr=1.39e-05 W=80,96 rope_scale=1,1 val=0.3680/0.854
+update 43600/50000 loss=0.3510 acc=0.863 lr=1.37e-05 W=80,96 rope_scale=1,1
+update 43700/50000 loss=0.3390 acc=0.868 lr=1.36e-05 W=80,96 rope_scale=1,1
+update 43800/50000 loss=0.3672 acc=0.847 lr=1.35e-05 W=80,96 rope_scale=1,1
+update 43900/50000 loss=0.2916 acc=0.891 lr=1.34e-05 W=80,96 rope_scale=1,1
+update 44000/50000 loss=0.3114 acc=0.881 lr=1.33e-05 W=80,96 rope_scale=1,1 val=0.3695/0.853
+update 44100/50000 loss=0.3158 acc=0.881 lr=1.32e-05 W=80,96 rope_scale=1,1
+update 44200/50000 loss=0.3381 acc=0.868 lr=1.31e-05 W=80,96 rope_scale=1,1
+update 44300/50000 loss=0.3233 acc=0.876 lr=1.30e-05 W=80,96 rope_scale=1,1
+update 44400/50000 loss=0.3468 acc=0.861 lr=1.29e-05 W=80,96 rope_scale=1,1
+update 44500/50000 loss=0.3086 acc=0.882 lr=1.28e-05 W=80,96 rope_scale=1,1 val=0.3706/0.854
+update 44600/50000 loss=0.3267 acc=0.876 lr=1.27e-05 W=80,96 rope_scale=1,1
+update 44700/50000 loss=0.2763 acc=0.901 lr=1.26e-05 W=80,96 rope_scale=1,1
+update 44800/50000 loss=0.3279 acc=0.877 lr=1.25e-05 W=80,96 rope_scale=1,1
+update 44900/50000 loss=0.3065 acc=0.880 lr=1.24e-05 W=80,96 rope_scale=1,1
+update 45000/50000 loss=0.3484 acc=0.864 lr=1.23e-05 W=80,96 rope_scale=1,1 val=0.3655/0.855
+update 45100/50000 loss=0.3219 acc=0.877 lr=1.22e-05 W=80,96 rope_scale=1,1
+update 45200/50000 loss=0.3015 acc=0.886 lr=1.21e-05 W=80,96 rope_scale=1,1
+update 45300/50000 loss=0.3576 acc=0.866 lr=1.20e-05 W=80,96 rope_scale=1,1
+update 45400/50000 loss=0.3201 acc=0.878 lr=1.19e-05 W=80,96 rope_scale=1,1
+update 45500/50000 loss=0.3303 acc=0.879 lr=1.19e-05 W=80,96 rope_scale=1,1 val=0.3646/0.856
+update 45600/50000 loss=0.3081 acc=0.887 lr=1.18e-05 W=80,96 rope_scale=1,1
+update 45700/50000 loss=0.3034 acc=0.885 lr=1.17e-05 W=80,96 rope_scale=1,1
+update 45800/50000 loss=0.3522 acc=0.862 lr=1.16e-05 W=80,96 rope_scale=1,1
+update 45900/50000 loss=0.3218 acc=0.874 lr=1.15e-05 W=80,96 rope_scale=1,1
+update 46000/50000 loss=0.3413 acc=0.865 lr=1.15e-05 W=80,96 rope_scale=1,1 val=0.3680/0.854
+update 46100/50000 loss=0.3588 acc=0.864 lr=1.14e-05 W=80,96 rope_scale=1,1
+update 46200/50000 loss=0.3481 acc=0.863 lr=1.13e-05 W=80,96 rope_scale=1,1
+update 46300/50000 loss=0.3802 acc=0.848 lr=1.13e-05 W=80,96 rope_scale=1,1
+update 46400/50000 loss=0.3277 acc=0.871 lr=1.12e-05 W=80,96 rope_scale=1,1
+update 46500/50000 loss=0.3193 acc=0.876 lr=1.11e-05 W=80,96 rope_scale=1,1 val=0.3677/0.854
+update 46600/50000 loss=0.2829 acc=0.894 lr=1.11e-05 W=80,96 rope_scale=1,1
+update 46700/50000 loss=0.3561 acc=0.859 lr=1.10e-05 W=80,96 rope_scale=1,1
+update 46800/50000 loss=0.3403 acc=0.868 lr=1.09e-05 W=80,96 rope_scale=1,1
+update 46900/50000 loss=0.3201 acc=0.875 lr=1.09e-05 W=80,96 rope_scale=1,1
+update 47000/50000 loss=0.2829 acc=0.894 lr=1.08e-05 W=80,96 rope_scale=1,1 val=0.3653/0.855
+update 47100/50000 loss=0.3267 acc=0.876 lr=1.08e-05 W=80,96 rope_scale=1,1
+update 47200/50000 loss=0.3106 acc=0.881 lr=1.07e-05 W=80,96 rope_scale=1,1
+update 47300/50000 loss=0.3288 acc=0.876 lr=1.07e-05 W=80,96 rope_scale=1,1
+update 47400/50000 loss=0.4269 acc=0.824 lr=1.06e-05 W=80,96 rope_scale=1,1
+update 47500/50000 loss=0.4612 acc=0.805 lr=1.06e-05 W=80,96 rope_scale=1,1 val=0.3666/0.855
+update 47600/50000 loss=0.3276 acc=0.878 lr=1.05e-05 W=80,96 rope_scale=1,1
+update 47700/50000 loss=0.3350 acc=0.871 lr=1.05e-05 W=80,96 rope_scale=1,1
+update 47800/50000 loss=0.2811 acc=0.897 lr=1.04e-05 W=80,96 rope_scale=1,1
+update 47900/50000 loss=0.3442 acc=0.871 lr=1.04e-05 W=80,96 rope_scale=1,1
+update 48000/50000 loss=0.3128 acc=0.882 lr=1.04e-05 W=80,96 rope_scale=1,1 val=0.3652/0.855
+update 48100/50000 loss=0.3317 acc=0.872 lr=1.03e-05 W=80,96 rope_scale=1,1
+update 48200/50000 loss=0.3047 acc=0.882 lr=1.03e-05 W=80,96 rope_scale=1,1
+update 48300/50000 loss=0.3309 acc=0.879 lr=1.03e-05 W=80,96 rope_scale=1,1
+update 48400/50000 loss=0.3273 acc=0.874 lr=1.02e-05 W=80,96 rope_scale=1,1
+update 48500/50000 loss=0.3311 acc=0.867 lr=1.02e-05 W=80,96 rope_scale=1,1 val=0.3664/0.855
+update 48600/50000 loss=0.3839 acc=0.841 lr=1.02e-05 W=80,96 rope_scale=1,1
+update 48700/50000 loss=0.2774 acc=0.896 lr=1.02e-05 W=80,96 rope_scale=1,1
+update 48800/50000 loss=0.3117 acc=0.877 lr=1.01e-05 W=80,96 rope_scale=1,1
+update 48900/50000 loss=0.3434 acc=0.863 lr=1.01e-05 W=80,96 rope_scale=1,1
+update 49000/50000 loss=0.3899 acc=0.849 lr=1.01e-05 W=80,96 rope_scale=1,1 val=0.3654/0.855
+update 49100/50000 loss=0.3074 acc=0.878 lr=1.01e-05 W=80,96 rope_scale=1,1
+update 49200/50000 loss=0.3149 acc=0.879 lr=1.01e-05 W=80,96 rope_scale=1,1
+update 49300/50000 loss=0.3624 acc=0.859 lr=1.00e-05 W=80,96 rope_scale=1,1
+update 49400/50000 loss=0.2903 acc=0.886 lr=1.00e-05 W=80,96 rope_scale=1,1
+update 49500/50000 loss=0.3008 acc=0.883 lr=1.00e-05 W=80,96 rope_scale=1,1 val=0.3660/0.855
+update 49600/50000 loss=0.3231 acc=0.882 lr=1.00e-05 W=80,96 rope_scale=1,1
+update 49700/50000 loss=0.2911 acc=0.890 lr=1.00e-05 W=80,96 rope_scale=1,1
+update 49800/50000 loss=0.2733 acc=0.900 lr=1.00e-05 W=80,96 rope_scale=1,1
+update 49900/50000 loss=0.3047 acc=0.885 lr=1.00e-05 W=80,96 rope_scale=1,1
+update 50000/50000 loss=0.3352 acc=0.872 lr=1.00e-05 W=80,96 rope_scale=1,1 val=0.3668/0.855
+{"event": "bridge_final_weights_verified", "unix_time": 1796233985.1394129, "utc": "2026-12-02T17:53:05.139449+00:00", "sha256": "99840e07eba7a7b868cb0fe86523263ce5cf9f62600779be1eed44c0c9584309", "checkpoint": "training/checkpoint_final.pt", "update": 50000, "microbatches_by_width": {"32": 20000, "48": 20000, "64": 20000, "80": 20000, "96": 20000}, "model_config": {"n_layer": 4, "n_head": 4, "n_embd": 64, "dropout": 0.05, "bias": true, "mlp_ratio": 4, "rope_base": 10000.0, "vocab_size": 3, "mask_token": 2, "rope_coordinate_scale": 0.3}, "best_validation_update": 45500, "reported_weight_rule": "final_50000"}

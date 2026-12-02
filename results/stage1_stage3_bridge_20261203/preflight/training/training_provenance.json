@@ -1,0 +1,15 @@
+{
+  "automatic_resume_implemented": false,
+  "config_sha256": "49d1152d35be8cea479fd9a143e5dbc6e8e2830ba4e09a79f71c55a816e41cbc",
+  "final_selection": "50k final weights only; original best checkpoint is retained but never selected",
+  "fresh_initialization": true,
+  "legacy_validation_rope_scale": 0.3,
+  "original_stage3_sha256": "d4cae757aa2fde504df9b9fdcfe16007f67ccc5d488e163c84fb93159429e4ee",
+  "original_trainer_sha256": "82b9e33db20439731a1977b51a494c41d3b9b95874b4fd0f28ff1d5815946257",
+  "parameter_count": 204672,
+  "rope_schedule_sha256": "2c0e5e65cdf2c2539bb8a69a7fe19f0a5ceb8efd76787e7af96b50e37c085c95",
+  "schema": "bridge-original-stage3-training-v1",
+  "seed": 271829,
+  "training_rope_scale": 1.0,
+  "wrapper_sha256": "9e82a37036c2532b61c4f49d75fc203fb09a97c03364f51c3cf6129995f507e0"
+}

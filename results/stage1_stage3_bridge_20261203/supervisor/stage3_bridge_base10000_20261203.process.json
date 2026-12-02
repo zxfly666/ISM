@@ -1,0 +1,18 @@
+{
+  "supervisor_pid": 8389,
+  "child_pid": 8453,
+  "started_unix": 1796231187.8034627,
+  "command": [
+    "/usr/bin/python",
+    "/root/q0_medium_20261202/bridge/scripts/run_bridge.py",
+    "--run-dir",
+    "/root/q0_medium_20261202/bridge/runs/stage3_bridge_base10000_20261203",
+    "--source-run",
+    "/root/q0_medium_20261202/q0_w96_l1_medium_early20/runs/20261202_seed271829_deterministic",
+    "--pinned-archive",
+    "/root/q0_medium_20261202/pinned_q0a",
+    "--historical-catalog",
+    "/root/q0_medium_20261202/bridge/configs/historical_catalog.json"
+  ],
+  "log": "/root/q0_medium_20261202/bridge/runs/stage3_bridge_base10000_20261203.console.log"
+}

@@ -1,0 +1,143 @@
+{
+  "config_sha256": "49d1152d35be8cea479fd9a143e5dbc6e8e2830ba4e09a79f71c55a816e41cbc",
+  "data_identity_sha256": "248db01eb97ac94ba54250929543dd556a04cba719ae4b94096ae11634ec5c3e",
+  "evaluation_and_report_unscaled_seconds": 551.9137128574007,
+  "evaluation_margin": 1.25,
+  "feasible": true,
+  "fixed_generation_count_per_width": 256,
+  "formal_arms": [
+    "C"
+  ],
+  "measured_evaluation": {
+    "bootstrap_seconds_per_replicate_by_width": {
+      "128": 0.005954146012663841,
+      "64": 0.004900408536195755,
+      "96": 0.005140871554613113
+    },
+    "complete": true,
+    "estimate_note": "One arm; generation uses maximum observed full-sample time at each width. CPU estimate includes physics, matched single-spin MC, 2000 draws; apply external IO/safety reserve.",
+    "estimated_generation_seconds": 318.3890905380249,
+    "estimated_statistics_seconds": 53.524622319375766,
+    "final_samples_reused": false,
+    "max_seconds_per_sample_by_width": {
+      "128": 0.43385693803429604,
+      "64": 0.4079693369567394,
+      "96": 0.4018811099231243
+    },
+    "model_sha256": "d1750ba910c58dc5e7c1101ed98c012f89b77cc3d0be9fc6a35105a870db0e44",
+    "physical_statistics_seconds_by_width": {
+      "128": 6.36178274715648,
+      "64": 1.4774296423968147,
+      "96": 2.9276726666618793
+    },
+    "raw_seconds_by_width": {
+      "128": [
+        0.4334905855357647,
+        0.43385693803429604
+      ],
+      "64": [
+        0.4079693369567394,
+        0.3939225822687149
+      ],
+      "96": [
+        0.4018811099231243,
+        0.3995906300842762
+      ]
+    },
+    "repeats_per_width": 2,
+    "seconds_per_sample_by_width": {
+      "128": 0.43367376178503036,
+      "64": 0.40094595961272717,
+      "96": 0.40073587000370026
+    },
+    "timing_only": true
+  },
+  "measured_training": {
+    "complete": true,
+    "diagnostic_counts": {
+      "allmask": 100,
+      "checkpoint": 6,
+      "lambda1_full_validation": 5,
+      "single_response": 5
+    },
+    "diagnostic_measurements_seconds": {
+      "allmask": 0.024498652666807175,
+      "checkpoint": 0.05064990743994713,
+      "lambda1_validation": 7.524113018065691,
+      "single_response": 0.03600069880485535
+    },
+    "estimated_diagnostics_seconds": 40.55433329567313,
+    "formal_lr_endpoint": 50000,
+    "formal_updates_consumed": 0,
+    "initial_warmup_prefix_identical_to_formal": true,
+    "legacy_validation_observations": [
+      {
+        "batches": 960,
+        "rope_scale": 0.3,
+        "seconds": 7.419752810150385,
+        "update": 1
+      },
+      {
+        "batches": 960,
+        "rope_scale": 0.3,
+        "seconds": 7.439377896487713,
+        "update": 30
+      }
+    ],
+    "measured_updates": 25,
+    "parameters": 204672,
+    "peak_cuda_memory_mb": 144.0068359375,
+    "per_width": {
+      "32": {
+        "batch_size": 4,
+        "includes_optimizer_in_half_the_observations": true,
+        "mean_seconds": 0.01784530095756054,
+        "microbatches": 10
+      },
+      "48": {
+        "batch_size": 2,
+        "includes_optimizer_in_half_the_observations": true,
+        "mean_seconds": 0.017692187428474428,
+        "microbatches": 10
+      },
+      "64": {
+        "batch_size": 1,
+        "includes_optimizer_in_half_the_observations": true,
+        "mean_seconds": 0.0178001556545496,
+        "microbatches": 10
+      },
+      "80": {
+        "batch_size": 1,
+        "includes_optimizer_in_half_the_observations": true,
+        "mean_seconds": 0.017846085131168365,
+        "microbatches": 10
+      },
+      "96": {
+        "batch_size": 1,
+        "includes_optimizer_in_half_the_observations": true,
+        "mean_seconds": 0.01760042868554592,
+        "microbatches": 10
+      }
+    },
+    "preflight_endpoint_is_not_formal": true,
+    "pure_update_mean_seconds": 0.03551366314291954,
+    "seconds_per_legacy_validation": 7.439377896487713,
+    "seconds_per_update": 0.03585757315158844,
+    "update_p95_seconds": 0.036190980672836305,
+    "validation_batches": 960,
+    "warmup_updates": 5
+  },
+  "projected_total_seconds": 4436.262901284589,
+  "required_updates": 50000,
+  "reserve_seconds": 600,
+  "source_sha256": "6b3b660c579fdb532d5b8e00e6898cc9f6395df7fbfb3fd5458d76719efc7a1b",
+  "spent_at_gate_seconds": 44.598570108413696,
+  "training_margin": 1.2,
+  "training_plus_validation_unscaled_seconds": 2584.810158420354,
+  "wall_clock": {
+    "deadline_unix": 1796245587.783743,
+    "scope": "source verification, measured preflight, fixed 50k training, final generation and statistics",
+    "started_unix": 1796231187.783743,
+    "total_seconds": 14400
+  }
+}

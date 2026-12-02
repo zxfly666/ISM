@@ -1,0 +1,27 @@
+{
+  "budget": {
+    "evaluation_margin": 1.25,
+    "hard_stop_grace_seconds": 30,
+    "report_io_seconds": 180,
+    "reserve_seconds": 600,
+    "total_seconds": 14400,
+    "training_margin": 1.2
+  },
+  "name": "stage1_stage3_rope_base_bridge",
+  "required_microbatches": 100000,
+  "required_training_updates": 50000,
+  "sampling": {
+    "bootstrap_repeats": 2000,
+    "generation_count_per_model_width": 256,
+    "reference_split": "test",
+    "rope_scale": 1.0,
+    "schedule": "cosine",
+    "steps": 64,
+    "temperature": 1.0,
+    "widths": [
+      64,
+      96,
+      128
+    ]
+  }
+}
