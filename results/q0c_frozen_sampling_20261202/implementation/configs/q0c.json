@@ -1,0 +1,43 @@
+{
+  "name": "q0c_frozen_symmetry_schedule_2x2",
+  "parent_update": 15000,
+  "training_updates": 0,
+  "source": {
+    "repository": "zxfly666/ISM",
+    "publication_commit": "c0693904a9859b072c4c4c7fdb07793abc0867bf",
+    "checkpoint_sha256": "2c77fda2358c0e7558da97e584107adb09557f98e52a8efeb7c65d106240de2a",
+    "source_aggregate_sha256": "432b4128826814b459ae60cc536da540618091df3662efcbbb7b27ad0f358221"
+  },
+  "arms": {
+    "R64": {"steps": 64, "symmetric": false},
+    "R256": {"steps": 256, "symmetric": false},
+    "S64": {"steps": 64, "symmetric": true},
+    "S256": {"steps": 256, "symmetric": true}
+  },
+  "sampling": {
+    "width": 96,
+    "rope_scale": 1.0,
+    "temperature": 1.0,
+    "batch_size": 1,
+    "schedule": "cosine",
+    "seed_source": "original Q0-A ordered generation seeds",
+    "common_candidates": [128, 64],
+    "precision": "bf16",
+    "reference_split": "test"
+  },
+  "statistics": {
+    "reference_split": "test",
+    "paired_bootstrap_repeats": 2000,
+    "seed": 271832,
+    "posthoc_source": "R64"
+  },
+  "budget": {
+    "total_seconds": 5400,
+    "basis": "Q0-B's 90-minute single-4090 cap, used as the operational assumption because the final Q0-C approval did not specify a numeric cap",
+    "reserve_seconds": 600,
+    "timing_margin": 1.25,
+    "timed_samples_per_arm": 3,
+    "output_io_and_report_unscaled_seconds": 120,
+    "hard_stop_grace_seconds": 15
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "feasible": true,
+  "identity": {
+    "clock_sha256": "35c4bd48248f1e08f782a3ee022b6abf0ee3426f6e04d3db1d0e5f0ae41bcde2",
+    "config_sha256": "1c7b3e0e7cce60b138cd74e51bf5f38a8e6215fdab636c9b1b25ada30b266acb",
+    "model_sha256": "33e947742c8adcca6d4f98c5e5e2394eed19b3367fd1399720f1cfdbc5389bba",
+    "q0a_checkpoint_sha256": "2c77fda2358c0e7558da97e584107adb09557f98e52a8efeb7c65d106240de2a",
+    "q0a_source_sha256": "c59d43aedaeba92d9e03a7649499a2b792ce68f9fe6bc838c16792a0b83c0bd2",
+    "source_sha256": "1aa67026ea15fe3735191cd189a0fedf0a3295671bcb200c79d08d6779bed52f"
+  },
+  "measurements": {
+    "analysis_seconds": 24.230491392314434,
+    "arms": {
+      "R256": {
+        "conservative_seconds_per_sample": 4.450176611542702,
+        "mean_seconds_per_sample": 4.360711095233758,
+        "samples": [
+          {
+            "network_forwards": 256,
+            "seconds": 4.297146629542112,
+            "seed": 7176934867527543048
+          },
+          {
+            "network_forwards": 256,
+            "seconds": 4.334810044616461,
+            "seed": 4716057000326895140
+          },
+          {
+            "network_forwards": 256,
+            "seconds": 4.450176611542702,
+            "seed": 5857228328007535733
+          }
+        ]
+      },
+      "R64": {
+        "conservative_seconds_per_sample": 1.0828485451638699,
+        "mean_seconds_per_sample": 1.0801324831942718,
+        "samples": [
+          {
+            "network_forwards": 64,
+            "seconds": 1.0828485451638699,
+            "seed": 3393781938034481897
+          },
+          {
+            "network_forwards": 64,
+            "seconds": 1.0792205519974232,
+            "seed": 2401701505194293631
+          },
+          {
+            "network_forwards": 64,
+            "seconds": 1.0783283524215221,
+            "seed": 1643665652113870988
+          }
+        ]
+      },
+      "S256": {
+        "conservative_seconds_per_sample": 8.392754882574081,
+        "mean_seconds_per_sample": 8.317029930651188,
+        "samples": [
+          {
+            "network_forwards": 510,
+            "seconds": 8.392754882574081,
+            "seed": 7176934867527543048
+          },
+          {
+            "network_forwards": 509,
+            "seconds": 8.348712179809809,
+            "seed": 4716057000326895140
+          },
+          {
+            "network_forwards": 510,
+            "seconds": 8.209622729569674,
+            "seed": 5857228328007535733
+          }
+        ]
+      },
+      "S64": {
+        "conservative_seconds_per_sample": 2.1132304556667805,
+        "mean_seconds_per_sample": 2.0834486534198127,
+        "samples": [
+          {
+            "network_forwards": 126,
+            "seconds": 2.0841797031462193,
+            "seed": 3393781938034481897
+          },
+          {
+            "network_forwards": 127,
+            "seconds": 2.1132304556667805,
+            "seed": 2401701505194293631
+          },
+          {
+            "network_forwards": 127,
+            "seconds": 2.052935801446438,
+            "seed": 1643665652113870988
+          }
+        ]
+      }
+    },
+    "peak_cuda_allocated_bytes": 73465856
+  },
+  "predicted_seconds_by_count": {
+    "128": {
+      "fits": true,
+      "generation_unscaled_seconds": 2052.9933433532715,
+      "maximum_network_forwards": 122880,
+      "total_projected_seconds": 3426.7063133027405
+    },
+    "64": {
+      "fits": true,
+      "generation_unscaled_seconds": 1026.4966716766357,
+      "maximum_network_forwards": 61440,
+      "total_projected_seconds": 2143.585473706946
+    }
+  },
+  "reserve_seconds": 600,
+  "rule": "Prefer 128 if it fits, otherwise 64 for every arm; leave all four locked if neither fits.",
+  "sample_count_per_arm": 128,
+  "spent_at_gate_seconds": 80.17651987075806,
+  "timing_margin": 1.25,
+  "wall_clock": {
+    "basis": "Q0-B's 90-minute single-4090 cap, used as the operational assumption because the final Q0-C approval did not specify a numeric cap",
+    "deadline_unix": 1796229899.28228,
+    "scope": "source verification, preflight, four arms, statistics and report",
+    "started_unix": 1796224499.28228,
+    "total_seconds": 5400
+  }
+}

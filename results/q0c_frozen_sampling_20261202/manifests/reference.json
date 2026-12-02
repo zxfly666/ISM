@@ -1,0 +1,23 @@
+{
+  "conditional_test": {
+    "path": "banks/conditional_test.npz",
+    "sha256": "09066b28de77dbd5e455a8281cf56515ed5852621b37066163057fbb893b6a9b"
+  },
+  "definition": "Original Q0-A fixed test crops; no resampling or augmentation",
+  "g_max": [
+    4.874150780298871,
+    3.256670232592979,
+    2.6929936444805427,
+    4.169574050019339
+  ],
+  "independent_parent_chains": 4,
+  "reference_count": 2048,
+  "reference_test": {
+    "path": "banks/reference_test.npz",
+    "sha256": "d8bbd7233f2e8ca1b773e39735c9879c24268dc0bbd3003fdb55879d15653756"
+  },
+  "schema": "q0c-frozen-test-reference-v1",
+  "source_identity_sha256": "25171beaae1280f34e849183ed82b33343d610519f724e8de0491adc15b4c15c",
+  "split": "test",
+  "width": 96
+}

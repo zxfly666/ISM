@@ -1,0 +1,9 @@
+{
+  "across_step_counts": "Same seed and sample identity; different schedule, reveal paths do not have to match.",
+  "generation_seeds_aligned_across_four_arms": true,
+  "passed": true,
+  "strict_same_step_reveal_pairs": {
+    "R256_vs_S256": 128,
+    "R64_vs_S64": 128
+  }
+}

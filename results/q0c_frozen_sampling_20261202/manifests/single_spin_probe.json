@@ -1,0 +1,48 @@
+{
+  "arrays": {
+    "available": true,
+    "path": "evaluation/final/conditional_test/probes/probe_predictions.npz",
+    "sha256": "a4ce1f5cd4132d1b4f337438b2dc89405326af5070df66eab771731876b8bd59"
+  },
+  "interpretation": "Original raw Q0-A single-spin response; mathematical symmetrization preserves D at fixed inputs",
+  "reference_split": "test",
+  "single_relative_errors": [
+    {
+      "far": 0.6302894461778099,
+      "far_reference_uncertainty": {
+        "finite_replicates": 2000,
+        "lower": 0.5781013774309985,
+        "total_replicates": 2000,
+        "upper": 0.6843845002740584
+      },
+      "main": 0.4536967061251782,
+      "main_reference_uncertainty": {
+        "finite_replicates": 2000,
+        "lower": 0.43413085720818656,
+        "total_replicates": 2000,
+        "upper": 0.4728978930082625
+      },
+      "sampled_t": 0.9998914930555556
+    },
+    {
+      "far": 0.6302894461778099,
+      "far_reference_uncertainty": {
+        "finite_replicates": 2000,
+        "lower": 0.5781013774309985,
+        "total_replicates": 2000,
+        "upper": 0.6843845002740584
+      },
+      "main": 0.4536967061251782,
+      "main_reference_uncertainty": {
+        "finite_replicates": 2000,
+        "lower": 0.43413085720818656,
+        "total_replicates": 2000,
+        "upper": 0.4728978930082625
+      },
+      "sampled_t": 0.9996988186962042
+    }
+  ],
+  "summary_path": "evaluation/final/conditional_test/summary.json",
+  "summary_sha256": "ded681e2621afb27cdede512f6d9c75269d92310ae439d873197e526dde6babc",
+  "width": 96
+}

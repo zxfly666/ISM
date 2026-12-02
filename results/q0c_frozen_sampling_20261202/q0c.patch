@@ -1,0 +1,2412 @@
+diff --git a/q0c/.gitignore b/q0c/.gitignore
+new file mode 100644
+index 0000000..4e99282
+--- /dev/null
++++ b/q0c/.gitignore
+@@ -0,0 +1,3 @@
++/runs/
++__pycache__/
++.pytest_cache/
+diff --git a/q0c/README.md b/q0c/README.md
+new file mode 100644
+index 0000000..ffb0189
+--- /dev/null
++++ b/q0c/README.md
+@@ -0,0 +1,29 @@
++# Q0-C 冻结权重的对称化与采样粒度实验
++
++使用 Q0-A 15k 最终模型，四组共享相同权重、W96、RoPE λ=1、温度 1 及原 absorbing diffusion sampler。每组重新生成同样数量的构型。
++
++| 组 | 条件预测 | Cosine 反向揭示步数 |
++| --- | --- | --- |
++| R64 | 原始预测 | 64 |
++| R256 | 原始预测 | 256 |
++| S64 | 全程翻转对称概率 | 64 |
++| S256 | 全程翻转对称概率 | 256 |
++
++令 F(x) 翻转已知自旋并保留 MASK。对称概率为 `[q(x)+1−q(F(x))]/2`。这会消除翻转输入的概率中心偏差，保留两输入原有的响应差。已生成的 R64 构型及其反号副本另作零 GPU 成本的解析对照。一个原构型及其反号共享同一个独立样本身份。
++
++单张 RTX 4090 的 90 分钟上限沿用上一轮的运行预算。预检实测四组和统计吞吐，统一锁定 128 张或 64 张，优先 128 张。每个步数下，R/S 样本共用原 Q0-A 的冻结种子，并逐步核对相同揭示位置。跨步数保留同样的种子身份和顺序，揭示路径随日程而异。
++
++从 Q0-A 基础仓库根目录运行。需要同一份已验证的 Q0-A 原始运行目录、固定发布归档 `pinned_q0a` 以及 Q0-B 中的只读来源校验组件。
++
++```bash
++ORIGIN="$PWD/q0_w96_l1_medium_early20/runs/20261202_seed271829_deterministic"
++NEW_RUN="$PWD/q0c/runs/q0c_frozen_15k_20261202"
++mkdir -p "$(dirname "$NEW_RUN")"
++nohup python q0c/scripts/supervise.py \
++  --run-dir "$NEW_RUN" --source-run "$ORIGIN" --pinned-archive "$PWD/pinned_q0a" \
++  > "${NEW_RUN}.supervisor.log" 2>&1 < /dev/null &
++```
++
++恢复使用同一命令与相同目录，并添加 `--resume`。原始时钟和样本数保持锁定，持久化的完整样本经过校验后复用。终点报告为 `REPORT_ZH.md`。
++
++原始径向关联、磁化二阶矩、磁化幅度分布、能量分布和 Binder 为主要读数。平均磁化和连通关联用于辅助诊断。四组在同一冻结 Q0-A test MC 参考上比较，配对区间按共同生成身份及 MC 链时间块计算。步数变化会同时改变条件时间和揭示粒度，因此比较反映这套固定模型对推断干预的响应。
+diff --git a/q0c/configs/q0c.json b/q0c/configs/q0c.json
+new file mode 100644
+index 0000000..a19c38a
+--- /dev/null
++++ b/q0c/configs/q0c.json
+@@ -0,0 +1,43 @@
++{
++  "name": "q0c_frozen_symmetry_schedule_2x2",
++  "parent_update": 15000,
++  "training_updates": 0,
++  "source": {
++    "repository": "zxfly666/ISM",
++    "publication_commit": "c0693904a9859b072c4c4c7fdb07793abc0867bf",
++    "checkpoint_sha256": "2c77fda2358c0e7558da97e584107adb09557f98e52a8efeb7c65d106240de2a",
++    "source_aggregate_sha256": "432b4128826814b459ae60cc536da540618091df3662efcbbb7b27ad0f358221"
++  },
++  "arms": {
++    "R64": {"steps": 64, "symmetric": false},
++    "R256": {"steps": 256, "symmetric": false},
++    "S64": {"steps": 64, "symmetric": true},
++    "S256": {"steps": 256, "symmetric": true}
++  },
++  "sampling": {
++    "width": 96,
++    "rope_scale": 1.0,
++    "temperature": 1.0,
++    "batch_size": 1,
++    "schedule": "cosine",
++    "seed_source": "original Q0-A ordered generation seeds",
++    "common_candidates": [128, 64],
++    "precision": "bf16",
++    "reference_split": "test"
++  },
++  "statistics": {
++    "reference_split": "test",
++    "paired_bootstrap_repeats": 2000,
++    "seed": 271832,
++    "posthoc_source": "R64"
++  },
++  "budget": {
++    "total_seconds": 5400,
++    "basis": "Q0-B's 90-minute single-4090 cap, used as the operational assumption because the final Q0-C approval did not specify a numeric cap",
++    "reserve_seconds": 600,
++    "timing_margin": 1.25,
++    "timed_samples_per_arm": 3,
++    "output_io_and_report_unscaled_seconds": 120,
++    "hard_stop_grace_seconds": 15
++  }
++}
+diff --git a/q0c/scripts/run_q0c.py b/q0c/scripts/run_q0c.py
+new file mode 100644
+index 0000000..86d7b50
+--- /dev/null
++++ b/q0c/scripts/run_q0c.py
+@@ -0,0 +1,29 @@
++#!/usr/bin/env python3
++"""Run the frozen Q0-C four-arm experiment."""
++
++import argparse
++import os
++from pathlib import Path
++import sys
++
++
++ROOT = Path(__file__).resolve().parents[2]
++for path in ("src", "q0_w96_l1_medium_early20/src", "q0b/src", "q0c/src"):
++    sys.path.insert(0, str(ROOT / path))
++
++
++def main():
++    p = argparse.ArgumentParser(description=__doc__)
++    p.add_argument("--run-dir", required=True, type=Path)
++    p.add_argument("--source-run", required=True, type=Path)
++    p.add_argument("--pinned-archive", required=True, type=Path)
++    p.add_argument("--resume", action="store_true")
++    args = p.parse_args()
++    os.environ["CUBLAS_WORKSPACE_CONFIG"] = ":4096:8"
++    from q0c.runner import run
++
++    return run(args.run_dir.resolve(), args.source_run.resolve(), args.pinned_archive.resolve(), resume=args.resume)
++
++
++if __name__ == "__main__":
++    raise SystemExit(main())
+diff --git a/q0c/scripts/supervise.py b/q0c/scripts/supervise.py
+new file mode 100644
+index 0000000..3163d69
+--- /dev/null
++++ b/q0c/scripts/supervise.py
+@@ -0,0 +1,76 @@
++#!/usr/bin/env python3
++"""Supervise Q0-C in a server process group, with a persistent absolute deadline."""
++
++import argparse
++import fcntl
++import os
++from pathlib import Path
++import runpy
++import sys
++import time
++
++
++ROOT = Path(__file__).resolve().parents[2]
++for path in ("src", "q0_w96_l1_medium_early20/src", "q0c/src"):
++    sys.path.insert(0, str(ROOT / path))
++from q0.common import atomic_json, read_json
++from q0c.config import load_config
++
++
++def main():
++    p = argparse.ArgumentParser(description=__doc__)
++    p.add_argument("--run-dir", required=True, type=Path)
++    p.add_argument("--source-run", required=True, type=Path)
++    p.add_argument("--pinned-archive", required=True, type=Path)
++    p.add_argument("--resume", action="store_true")
++    args = p.parse_args()
++    run, source = args.run_dir.resolve(), args.source_run.resolve()
++    if run == source or run.is_relative_to(source) or source.is_relative_to(run):
++        raise ValueError("Q0-C must use a separate experiment directory")
++    run.parent.mkdir(parents=True, exist_ok=True)
++    with run.with_name(run.name + ".supervisor.lock").open("a+") as lock:
++        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
++        return supervise(args, run, source)
++
++
++def supervise(args, run, source):
++    budget = load_config()["budget"]
++    clock = run / "manifests/runtime_budget.json"
++    if args.resume:
++        if not clock.exists():
++            raise FileNotFoundError("Original Q0-C runtime budget is missing")
++        if (run / "status.json").exists() and read_json(run / "status.json")["state"] == "complete":
++            raise ValueError("Q0-C is already complete")
++    else:
++        if run.exists() and any(run.iterdir()):
++            raise FileExistsError(f"Existing output requires --resume: {run}")
++        now = time.time()
++        atomic_json(clock, {"started_unix": now, "deadline_unix": now + budget["total_seconds"],
++                            "total_seconds": budget["total_seconds"], "basis": budget["basis"],
++                            "scope": "source verification, preflight, four arms, statistics and report"},
++                    exclusive=True)
++    saved = read_json(clock)
++    if saved["deadline_unix"] - saved["started_unix"] != budget["total_seconds"]:
++        raise ValueError("Persisted Q0-C wall-clock budget differs")
++    execute = runpy.run_path(str(ROOT / "q0_w96_l1_medium_early20/scripts/supervise.py"))["run_supervised"]
++    args_list = [sys.executable, str(Path(__file__).with_name("run_q0c.py")), "--run-dir", str(run),
++                 "--source-run", str(source), "--pinned-archive", str(args.pinned_archive.resolve())]
++    if args.resume:
++        args_list.append("--resume")
++    env = os.environ.copy()
++    env.update(PYTHONUNBUFFERED="1", OMP_NUM_THREADS="1", OPENBLAS_NUM_THREADS="1",
++               MKL_NUM_THREADS="1", MPLBACKEND="Agg", CUBLAS_WORKSPACE_CONFIG=":4096:8")
++    record = lambda suffix: run.with_name(run.name + suffix)
++    code = execute(args_list, cwd=ROOT, env=env, log_path=record(".console.log"), clock=clock,
++                   control=record(".process.json"), hard_stop=record(".hard_stop.json"),
++                   fallback_deadline=saved["deadline_unix"], deadline_warning_seconds=budget["hard_stop_grace_seconds"])
++    if record(".hard_stop.json").exists():
++        payload = read_json(record(".hard_stop.json"))
++        payload["reason"] = "absolute_q0c_budget"
++        atomic_json(record(".hard_stop.json"), payload)
++    atomic_json(record(".exit.json"), {"exit_code": code, "ended_unix": time.time()})
++    return code
++
++
++if __name__ == "__main__":
++    raise SystemExit(main())
+diff --git a/q0c/src/q0c/__init__.py b/q0c/src/q0c/__init__.py
+new file mode 100644
+index 0000000..315dacd
+--- /dev/null
++++ b/q0c/src/q0c/__init__.py
+@@ -0,0 +1 @@
++"""Q0-C fixed-weight sampling experiment."""
+diff --git a/q0c/src/q0c/config.py b/q0c/src/q0c/config.py
+new file mode 100644
+index 0000000..82a3fa1
+--- /dev/null
++++ b/q0c/src/q0c/config.py
+@@ -0,0 +1,43 @@
++"""Load the freeze file and fingerprint every executable experiment source file."""
++
++from pathlib import Path
++
++from q0.common import canonical_hash, read_json, sha256
++
++
++PACKAGE_ROOT = Path(__file__).resolve().parents[2]
++REPO_ROOT = PACKAGE_ROOT.parent
++
++
++def load_config():
++    config = read_json(PACKAGE_ROOT / "configs/q0c.json")
++    arms = {
++        "R64": {"steps": 64, "symmetric": False},
++        "R256": {"steps": 256, "symmetric": False},
++        "S64": {"steps": 64, "symmetric": True},
++        "S256": {"steps": 256, "symmetric": True},
++    }
++    inner = config["sampling"]
++    if (config["arms"] != arms or config["parent_update"] != 15000 or config["training_updates"] != 0
++            or inner["common_candidates"] != [128, 64]
++            or inner["reference_split"] != "test" or inner["width"] != 96
++            or inner["rope_scale"] != 1 or inner["temperature"] != 1 or inner["batch_size"] != 1
++            or inner["schedule"] != "cosine" or inner["precision"] != "bf16"
++            or config["statistics"]["reference_split"] != "test" or config["statistics"]["posthoc_source"] != "R64"
++            or config["statistics"]["paired_bootstrap_repeats"] != 2000):
++        raise ValueError("Frozen Q0-C protocol differs from the four-arm approval")
++    return config
++
++
++def source_manifest():
++    paths = sorted([
++        *PACKAGE_ROOT.joinpath("src").rglob("*.py"),
++        *PACKAGE_ROOT.joinpath("scripts").glob("*.py"),
++        *PACKAGE_ROOT.joinpath("configs").glob("*.json"),
++    ])
++    files = {p.relative_to(PACKAGE_ROOT).as_posix(): sha256(p) for p in paths}
++    # Q0-B contributes its already verified read-only source loader.
++    dependencies = ("q0b/src/q0b/source.py", "q0_w96_l1_medium_early20/scripts/supervise.py")
++    external = {name: sha256(REPO_ROOT / name) for name in dependencies}
++    return {"files": files, "dependency_files": external,
++            "aggregate_sha256": canonical_hash({"files": files, "dependency_files": external})}
+diff --git a/q0c/src/q0c/report.py b/q0c/src/q0c/report.py
+new file mode 100644
+index 0000000..9ff6e82
+--- /dev/null
++++ b/q0c/src/q0c/report.py
+@@ -0,0 +1,292 @@
++"""Readable Chinese Q0-C report and reproducible figures from saved evidence."""
++from __future__ import annotations
++
++import math
++from pathlib import Path
++import numpy as np
++from q0.common import read_json
++from .statistics import ARMS, CONTRASTS, EVEN_KEYS, INTERACTION
++
++
++LABELS = {'mean_M': '平均磁化', 'abs_mean_M': '平均磁化的绝对值', 'mean_abs_M': '平均绝对磁化',
++          'mean_M2': '磁化二阶矩', 'variance_M': '磁化方差', 'energy_mean': '平均能量', 'Binder': 'Binder U₄',
++          'positive_fraction': '正磁化比例', 'negative_fraction': '负磁化比例', 'zero_fraction': '零磁化比例',
++          'W1_M': 'W₁(M)', 'W1_abs_M': 'W₁(绝对磁化)', 'W1_energy': 'W₁(能量)',
++          'G_raw_main_relative_error': '原始 G 主区间误差', 'G_raw_far_relative_error': '原始 G 远区间误差',
++          'G_connected_main_relative_error': '连通 Gc 主区间误差', 'G_connected_far_relative_error': '连通 Gc 远区间误差'}
++PRIMARY = ('G_raw_main_relative_error', 'G_raw_far_relative_error', 'mean_M2', 'mean_abs_M',
++           'energy_mean', 'Binder', 'W1_abs_M', 'W1_energy')
++SECONDARY = ('mean_M', 'abs_mean_M', 'positive_fraction', 'negative_fraction', 'zero_fraction',
++             'variance_M', 'W1_M', 'G_connected_main_relative_error', 'G_connected_far_relative_error')
++COLORS = {'R64': '#B64342', 'R256': '#9A4D8E', 'S64': '#0F4D92', 'S256': '#42949E', 'reference': '#272727'}
++STYLES = {'R64': '--', 'R256': ':', 'S64': '-', 'S256': '-.', 'reference': '-'}
++
++
++def number(value, digits=5):
++    return f'{float(value):.{digits}f}' if value is not None and math.isfinite(float(value)) else '未定义'
++
++
++def is_percentage(key):
++    return key.endswith('fraction') or key.endswith('relative_error')
++
++
++def format_value(value, key, *, difference=False):
++    if value is None:
++        return '未定义'
++    if is_percentage(key):
++        return number(100*value, 2) + (' 个百分点' if difference else '%')
++    return number(value)
++
++
++def interval(value, key, *, difference=False):
++    if not value or value.get('lower') is None or value.get('upper') is None:
++        return '未定义'
++    text = f"[{format_value(value['lower'], key, difference=difference)}, {format_value(value['upper'], key, difference=difference)}]"
++    if value.get('finite_replicates') != value.get('total_replicates'):
++        text += f"（有效 {value.get('finite_replicates')}/{value.get('total_replicates')}）"
++    return text
++
++
++def table(headers, rows):
++    esc = lambda v: str(v).replace('|', '\\|').replace('\n', '<br>')
++    return ['| ' + ' | '.join(map(esc, headers)) + ' |',
++            '| ' + ' | '.join('---' for _ in headers) + ' |'] + [
++                '| ' + ' | '.join(map(esc, row)) + ' |' for row in rows] + ['']
++
++
++def _image(stem, caption):
++    return [f'![{caption}](figures/{stem}.png)', '', caption + f'。[矢量 PDF](figures/{stem}.pdf)', '']
++
++
++def _plot(root, stats_dir, result):
++    import matplotlib
++    matplotlib.use('Agg')
++    import matplotlib.pyplot as plt
++    from matplotlib.colors import ListedColormap
++    plt.rcParams.update({'font.family': 'sans-serif', 'font.sans-serif': ['Arial', 'Helvetica', 'DejaVu Sans'],
++                         'font.size': 15, 'axes.linewidth': 2., 'axes.spines.top': False,
++                         'axes.spines.right': False, 'legend.frameon': False, 'pdf.fonttype': 42})
++    folder = root/'figures'
++    folder.mkdir(exist_ok=True)
++    def save(fig, name):
++        for ext in ('png', 'pdf'):
++            fig.savefig(folder/f'{name}.{ext}', dpi=300, bbox_inches='tight', facecolor='white')
++        plt.close(fig)
++    ensembles = {a: result['arms'][a]['generated_ensemble'] for a in ARMS}
++    ensembles['reference'] = result['reference_ensemble']
++    fig, ax = plt.subplots(figsize=(10.5, 5), layout='constrained')
++    for name in ('reference', *ARMS):
++        e = ensembles[name]
++        ax.plot(e['r'][1:], e['G_raw'][1:], STYLES[name], color=COLORS[name], lw=2.2,
++                label='Test MC' if name == 'reference' else name)
++    ci = result['uncertainty']['reference_curve_intervals']['G_raw']
++    ax.fill_between(ensembles['reference']['r'][1:], ci[0][1:], ci[1][1:], color=COLORS['reference'], alpha=.12)
++    ax.axvline(24.5, color='#767676', lw=1, ls=':')
++    ax.set(xlabel='Radial displacement r', ylabel='Raw correlation G(r)', xlim=(1, 48))
++    ax.legend(ncol=3)
++    save(fig, 'raw_correlation')
++    with np.load(stats_dir/'distributions.npz', allow_pickle=False) as saved:
++        distributions = {k: saved[k] for k in saved.files}
++    def ecdf(ax, metric, names=('reference', *ARMS)):
++        for name in names:
++            values = np.sort(distributions[f'{name}_{metric}'])
++            ax.step(np.r_[values[0], values], np.arange(len(values)+1)/len(values), where='post',
++                    linestyle=STYLES[name], color=COLORS[name], lw=2., label='Test MC' if name == 'reference' else name)
++        ax.set(ylabel='Empirical CDF', ylim=(0, 1))
++    fig, axes = plt.subplots(1, 2, figsize=(13, 4.5), layout='constrained')
++    for ax, key, label in zip(axes, ('abs_M', 'energy'), ('Absolute magnetization |M|', 'Open-window energy')):
++        ecdf(ax, key)
++        ax.set_xlabel(label)
++    axes[0].legend(fontsize=12)
++    save(fig, 'even_distributions')
++    fig, axes = plt.subplots(1, 2, figsize=(13, 4.5), layout='constrained')
++    ecdf(axes[0], 'M')
++    paired = np.sort(np.r_[distributions['R64_M'], -distributions['R64_M']])
++    axes[0].step(np.r_[paired[0], paired], np.arange(len(paired)+1)/len(paired), where='post',
++                 color='#767676', ls=(0, (5, 2, 1, 2)), lw=1.8, label='R64 post-hoc +/-')
++    axes[0].set_xlabel('Signed magnetization M')
++    for name in ('reference', *ARMS):
++        e = ensembles[name]
++        axes[1].plot(e['r'][1:], e['G_connected'][1:], STYLES[name], color=COLORS[name], lw=2.)
++    axes[1].set(xlabel='Radial displacement r', ylabel='Connected correlation Gc(r)', xlim=(1, 48))
++    axes[0].legend(fontsize=11)
++    save(fig, 'secondary_statistics')
++    fig, axes = plt.subplots(2, 2, figsize=(13, 8), layout='constrained')
++    for ax, key, label in zip(axes.flat,
++                            ('G_raw_main_relative_error', 'G_raw_far_relative_error', 'W1_abs_M', 'W1_energy'),
++                            ('Difference in main G error (pp)', 'Difference in far G error (pp)',
++                             'Difference in W1(|M|)', 'Difference in W1(energy)')):
++        for i, contrast in enumerate(CONTRASTS):
++            estimate = result['contrasts'][contrast][key]
++            ci = result['uncertainty']['contrasts'][contrast][key]
++            scale = 100 if is_percentage(key) else 1
++            if ci['lower'] is not None and ci['upper'] is not None:
++                ax.plot([scale*ci['lower'], scale*ci['upper']], [i, i], color='#767676', lw=2)
++            if estimate is not None:
++                ax.scatter(scale*estimate, i, color=COLORS[CONTRASTS[contrast][0]], s=45, zorder=3)
++        ax.axvline(0, color='#272727', ls=':', lw=1)
++        ax.set(yticks=range(4), yticklabels=list(CONTRASTS), xlabel=label)
++        ax.invert_yaxis()
++    save(fig, 'paired_effects')
++    previews = stats_dir/'preview_fields.npz'
++    if previews.exists():
++        with np.load(previews, allow_pickle=False) as arrays:
++            fig, axes = plt.subplots(5, 2, figsize=(8, 16), layout='constrained')
++            for row, arm in enumerate(('reference', *ARMS)):
++                for col in range(2):
++                    x = arrays[arm][col]
++                    axes[row, col].imshow(x, cmap=ListedColormap(['#EFEFEF', '#272727']), vmin=-1, vmax=1,
++                                          interpolation='nearest', origin='upper')
++                    axes[row, col].set(xticks=[], yticks=[], xlabel=f"{'Test MC' if arm == 'reference' else arm}, ID {col}; M={x.mean():.3f}")
++            save(fig, 'fixed_samples')
++    path = stats_dir/'frozen_single_response.npz'
++    if path.exists():
++        with np.load(path, allow_pickle=False) as z:
++            fig, ax = plt.subplots(figsize=(10.5, 4.5), layout='constrained')
++            mask = z['r'] >= 1
++            ax.plot(z['r'][mask], z['reference_curve'][mask], color='#272727', lw=2.2, label='Matched test MC')
++            for i, label in enumerate(('Natural t', 'Schedule t')):
++                ax.plot(z['r'][mask], z['single_curves'][i, mask], '-' if i == 0 else '--', lw=2.,
++                        color='#0F4D92' if i == 0 else '#B64342', label=label)
++            ax.fill_between(z['r'][mask], z['reference_curve_interval'][0, mask],
++                            z['reference_curve_interval'][1, mask], color='#272727', alpha=.12)
++            ax.set(xlabel='Fixed-center displacement r', ylabel='Single-spin response / matched correlation')
++            ax.legend()
++            save(fig, 'frozen_single_response')
++
++
++def _contrast_sentence(result, name):
++    findings = []
++    for key in ('G_raw_main_relative_error', 'G_raw_far_relative_error', 'W1_abs_M', 'W1_energy'):
++        ci = result['uncertainty']['contrasts'][name][key]
++        if ci['upper'] is not None and ci['upper'] < 0:
++            findings.append(LABELS[key]+'下降')
++        elif ci['lower'] is not None and ci['lower'] > 0:
++            findings.append(LABELS[key]+'上升')
++    return f"{name}：" + ('；'.join(findings)+'，对应配对区间未跨零。' if findings else '这四项误差的配对区间均未给出一致方向的明确证据。')
++
++
++def build_report(run_dir, *, statistics_dir=None, generation_dirs=None):
++    root = Path(run_dir)
++    sd = Path(statistics_dir) if statistics_dir is not None else root/'statistics'
++    result = read_json(sd/'summary.json')
++    if not result.get('complete') or result.get('reference_split') != 'test' or result.get('reference_count') != 2048 or tuple(result.get('arm_order', ())) != ARMS:
++        raise ValueError('Report requires complete four-arm statistics on frozen test MC')
++    cfg = read_json(root/'configs/effective_config.json')
++    lock = read_json(root/'configs/budget_lock.json')
++    n = result['sample_count_per_arm']
++    if n != lock['sample_count_per_arm'] or n not in (64, 128):
++        raise ValueError('Report sample count differs from frozen common budget lock')
++    if set(result.get('posthoc', {})) != {'R64'}:
++        raise ValueError('Only the R64 CPU sign-pair control is in scope')
++    _plot(root, sd, result)
++    ref = result['reference_ensemble']
++    uncertainty = result['uncertainty']
++    lines = ['# Q0-C：冻结模型的翻转对称化与采样步数诊断', '',
++             f'本轮固定 Q0-A 的 15,000-update 最终 checkpoint，不更新模型参数。四臂各生成 {n} 张 W96 场，'
++             f'共同使用原 Q0-A 前 {n} 个有序 seed，并与同一份 2,048 张冻结 test MC 裁剪比较。'
++             '主要判读原始关联、磁化幅度与二阶矩、能量和 Binder；有符号磁化及连通关联作为次要诊断。', '',
++             '## 1. 四臂分别改变什么？', '']
++    lines += table(['臂', '条件概率', '反向步数', '每步网络前向次数'], [
++        [arm, '在线翻转对称化' if cfg['arms'][arm]['symmetric'] else '原始模型', cfg['arms'][arm]['steps'],
++         2 if cfg['arms'][arm]['symmetric'] else 1] for arm in ARMS])
++    lines += ['原始概率记为 p(x)。在线对称化使用 p_sym(x)=[p(x)+1−p(Fx)]/2，其中 F 只翻转已知自旋，保留 MASK。'
++              '这是概率混合，不是 logit 平均。每次揭示仍使用原 absorbing 规则，已揭示自旋不再修改。'
++              '64 与 256 步均用 cosine 日程；宽度、坐标倍率 λ=1、温度 1、checkpoint 和 MC 参考保持不变。', '',
++              '同一步数下 R 与 S 的 MASK/揭示位置须通过共同随机数审计；64 与 256 步的时间网格不同，'
++              '不能声称它们在每步揭示相同位置。统计配对始终使用相同生成 seed 身份。'
++              'S 每步需要两次网络前向，因此四臂不具有相同推断计算量。', '',
++              '## 2. 实际构型与主要偶统计量', '']
++    if (root/'figures/fixed_samples.png').exists():
++        lines += _image('fixed_samples', '图 1：每臂固定 ID 0、1 与 MC 固定前两张裁剪，未按外观挑选；MC 与模型并非配对物理场')
++    lines += _image('raw_correlation', f'图 2：每臂 {n} 张场的完整原始径向关联；竖线分隔 r=2–24 与 25–48，MC 灰带为点态 95% 区间')
++    lines += _image('even_distributions', '图 3：绝对磁化与开放窗口能量的完整经验累积分布，保留尾部')
++    rows = []
++    for key in PRIMARY:
++        rows.append([LABELS[key], format_value(ref.get(key), key)] + [format_value(result['arms'][a]['metrics'][key], key) for a in ARMS])
++    lines += table(['主要统计量', 'Test MC', *ARMS], rows)
++    lines += ['原始 G 使用 Q0-A 的零填充 FFT、最近整数欧氏径向分箱和有效点对加权。'
++              '相对 L2 误差分别在 r=2–24、25–48 计算。M 是单张场的平均自旋；Binder=1−E[M⁴]/(3E[M²]²)。'
++              '能量是水平、竖直最近邻乘积均值之和的负值，全同号为 −2，不跨越观测窗口边界。'
++              '有限 W96 裁剪的 Binder 不直接套用周期整格的普适值。', '',
++              '## 3. 四项配对比较与不确定性', '',
++              '以下差值严格按名称中的前臂减后臂，全部由每次 bootstrap 的完整重算统计得到。'
++              '误差指标的负差表示误差下降；E[M²]、能量均值、Binder 的差值正负本身不代表好坏，须对照 MC。'
++              '比例及关联误差的差值统一用百分点，未与相对改善百分比混用。', '']
++    for name in CONTRASTS:
++        lines += [f'### {name}', '', _contrast_sentence(result, name), '']
++        lines += table(['统计量', '配对差', '95% 配对区间'], [
++            [LABELS[key], format_value(result['contrasts'][name][key], key, difference=True),
++             interval(uncertainty['contrasts'][name][key], key, difference=True)] for key in PRIMARY])
++    lines += _image('paired_effects', '图 4：四项对照的主要误差差值及 95% 配对区间；零线只表示无差异，不是等效界限')
++    lines += ['### 描述性交互', '',
++              f'交互差定义为 `{INTERACTION}`，用于描述对称化效果是否随步数变化。'
++              '它不是第五个实验臂，不产生新的独立重复，也不唯一识别底层误差机制。', '']
++    lines += table(['统计量', '交互差', '95% 区间'], [
++        [LABELS[key], format_value(result['interaction']['estimates'][key], key, difference=True),
++         interval(uncertainty['interaction'][key], key, difference=True)] for key in PRIMARY])
++    lines += ['## 4. CPU 反号配对：零磁化不能单独证明物理恢复', '',
++              f'只对已有 R64 构型做等权 ± 配对，得到 2×{n} 个表示项；原始随机身份仍只有 {n} 个。'
++              '这是零 GPU、无需新生成的离线诊断，不是第五臂。bootstrap 仍抽原始 n 个身份，再对每个身份施加 ±，'
++              '不把反号副本当作独立样本。', '']
++    post = result['posthoc']['R64']
++    lines += table(['统计量', 'R64 原始', 'R64 CPU ±', '变化'], [
++        [LABELS.get(k, k), format_value(result['arms']['R64']['metrics'][k], k),
++         format_value(post['metrics'][k], k), format_value(post['metrics'][k]-result['arms']['R64']['metrics'][k], k, difference=True)]
++        for k in ('mean_M', 'mean_abs_M', 'mean_M2', 'energy_mean', 'Binder', 'G_raw_main_relative_error', 'G_raw_far_relative_error')])
++    checks = result['CPU_even_invariance']['R64']
++    lines += [f"直接对反号场重算的逐构型检查：{'全部通过' if checks['passed'] else '未通过'}。"
++              '绝对磁化、M²、M⁴、能量与原始 G 数组逐项不变。平均有符号磁化恰为零是配对操作强制得到的；'
++              'Gc 因均值平方项改变而变化，也不能证明原始联合统计恢复。若原始偶统计量有误，事后方向平衡不会修复它们。', '',
++              '## 5. 次要方向统计与冻结单自旋证据', '']
++    lines += _image('secondary_statistics', '图 5：有符号磁化与系综连通关联；灰色 CPU ± 曲线仅表示 R64 的离线对称混合')
++    lines += table(['次要统计量', 'Test MC', *ARMS], [
++        [LABELS[key], format_value(ref.get(key) if key != 'abs_mean_M' else abs(ref['mean_M']), key)] +
++        [format_value(result['arms'][a]['metrics'][key], key) for a in ARMS] for key in SECONDARY])
++    lines += ['Gc(r)=G(r)−E[M]²，不能替换为 G(r)−E[M²]；每次 bootstrap 都重新计算系综均值。', '']
++    probe = result['frozen_single_response']
++    lines += ['单自旋结果直接引用已冻结的 Q0-A 最终 test 证据，保持固定可见中心、整数位移和对应 MC 权重。'
++              '这不是本轮新增模型训练或前向评价，也不能用其他数据划分、几何或历史报表数字替代。', '']
++    lines += table(['conditioning t', '主区间误差', '远区间误差', '远区间 MC 参考不确定性 95% 区间'], [
++        [number(r['sampled_t'], 12), format_value(r['main'], 'G_raw_main_relative_error'),
++         format_value(r['far'], 'G_raw_far_relative_error'), interval(r['far_reference_uncertainty'], 'G_raw_far_relative_error')]
++        for r in probe['single_relative_errors']])
++    lines += _image('frozen_single_response', '图 6：冻结 Q0-A 的单自旋响应与严格匹配 test MC；灰带只反映 MC 参考不确定性')
++    lines += ['## 6. 能够回答什么，仍不能回答什么？', '',
++              'S64−R64 与 S256−R256 检验同一步数下在线概率对称化的效果；R256−R64 与 S256−S64 检验同一概率规则下增加采样步数的效果。'
++              '这些比较可揭示当前模型与采样器对干预的敏感性，不能把结果唯一归因于某个潜在偏置来源，不能据此证明机制可识别。', '',
++              '在线对称化改变整个条件概率场；更多步骤改变揭示批次及生成路径。二者都可能同时作用于方向和空间依赖，'
++              '所以方向改善不等于条件空间响应或联合生成恢复。四臂没有重新训练，不能用于容量、训练配方或独立训练 seed 的因果比较。'
++              '区间跨零表示当前精度下证据不足，不表示已等效；多个指标的区间也不是统一成功门槛。', '',
++              '## 附录：统计、预算与复查', '',
++              f"共 {uncertainty['repeats']} 次配对 bootstrap：每次对四臂抽取同一组生成身份，"
++              '再按原 MC 链及链内时间块规则抽取一份共同 test 参考。非线性统计包括绝对平均磁化、方差、Binder、Gc、W₁及关联相对误差均重新计算。'
++              '区间只涵盖固定模型的生成与 MC 参考不确定性，不涵盖重新训练变异；曲线带是点态而非同时置信带。', '',
++              f"MC 块长 {uncertainty['block_rule']['block_length']}；近似有效块数 {number(uncertainty['block_rule']['approximate_effective_blocks'], 2)}；"
++              f"可靠性标记 {uncertainty['block_rule']['interval_reliable']}；原质量警告：{uncertainty['block_rule'].get('warning') or '无'}。", '',
++              '各臂的绝对统计区间保留如下；它们与前文直接配对差区间用途不同，不能用区间是否重叠代替配对比较。', '']
++    lines += table(['臂', '主要统计量', '点估计', '95% 区间'], [
++        [arm, LABELS[key], format_value(result['arms'][arm]['metrics'][key], key),
++         interval(uncertainty['arms'][arm]['scalar_intervals'][key], key)] for arm in ARMS for key in PRIMARY])
++    predicted = lock['predicted_seconds_by_count']
++    lines += [f"预算在生成前固定为每臂 {n} 张。实现采用继承 Q0-B 的 90 分钟单卡预算假设，"
++              f"保留 {lock['reserve_seconds']/60:g} 分钟余量；没有依据生成结果临时改变样本数量或选择样本。", '']
++    lines += table(['候选每臂数量', '预算预估总秒数'], [[k, number(v['total_projected_seconds'], 2)] for k, v in predicted.items()])
++    evaluation = root/'evaluation_status.json'
++    if evaluation.exists():
++        run = read_json(evaluation)
++        lines += [f"本轮生成总数 {run['total_samples']}；实际网络前向总数 {run['total_network_forwards']}；"
++                  f"报告生成前墙钟 {run['wall_seconds_before_report']/60:.2f} 分钟。", '']
++    links = [('完整统计与区间', sd/'summary.json'), ('原始分布数组', sd/'distributions.npz'),
++             ('冻结单响应数组', sd/'frozen_single_response.npz'), ('bootstrap 身份', sd/'bootstrap/identity.json'),
++             ('配置', root/'configs/effective_config.json'), ('预算锁', root/'configs/budget_lock.json'),
++             ('生成完成与共同随机数审计', root/'evaluation_status.json'), ('固定种子', root/'manifests/locked_seeds.json'),
++             ('冻结单响应来源', root/'manifests/single_spin_probe.json'), ('GPU 预检', root/'preflight/result.json')]
++    lines += ['主要证据入口：', ''] + [f'- [{label}]({path.relative_to(root).as_posix()})' for label, path in links if path.exists()] + ['']
++    lines += [f"Q0-A 来源 commit：`{cfg['source']['publication_commit']}`；checkpoint SHA-256：`{cfg['source']['checkpoint_sha256']}`。", '',
++              '图版只使用保存的样本和统计数组；PNG 与 PDF 由同一绘图函数生成。原始精度在 NPZ/JSON 中保留。', '']
++    report = root/'REPORT_ZH.md'
++    temporary = report.with_suffix('.md.tmp')
++    temporary.write_text('\n'.join(lines), encoding='utf-8', newline='\n')
++    temporary.replace(report)
++    return report
+diff --git a/q0c/src/q0c/runner.py b/q0c/src/q0c/runner.py
+new file mode 100644
+index 0000000..88c568e
+--- /dev/null
++++ b/q0c/src/q0c/runner.py
+@@ -0,0 +1,392 @@
++"""Validate the frozen source, lock one common sample count, and run four arms."""
++
++from contextlib import contextmanager
++import hashlib
++import math
++from pathlib import Path
++import signal
++import time
++import traceback
++
++import numpy as np
++import torch
++
++from q0 import evaluation as q0e
++from q0.common import atomic_json, canonical_hash, environment_report, event, read_json, sha256, status, sync
++from q0.training import make_model
++from . import report, sampler, source, statistics
++from .config import REPO_ROOT, load_config, source_manifest
++
++
++def freeze_json(path, record):
++    if path.exists():
++        if canonical_hash(read_json(path)) != canonical_hash(record):
++            raise ValueError(f"Frozen metadata differs: {path}")
++    else:
++        atomic_json(path, record, exclusive=True)
++    return record
++
++
++def setup():
++    if not torch.cuda.is_available() or torch.cuda.device_count() != 1:
++        raise RuntimeError("Q0-C requires one available CUDA GPU")
++    name = torch.cuda.get_device_name(0)
++    if "4090" not in name or not torch.cuda.is_bf16_supported():
++        raise RuntimeError(f"Q0-C requires one BF16-capable RTX 4090, found {name}")
++    torch.set_num_threads(1)
++    torch.use_deterministic_algorithms(True, warn_only=False)
++    torch.backends.cuda.matmul.allow_tf32 = False
++    torch.backends.cudnn.allow_tf32 = False
++
++
++def load_frozen_model(bundle):
++    cfg = bundle.q0a.manifest["q0a_config"]
++    model = make_model(cfg["model"], device="cuda:0")
++    model.load_state_dict(bundle.checkpoint["model_state"], strict=True)
++    model.eval().requires_grad_(False)
++    if (sum(p.numel() for p in model.parameters()) != 1603840
++            or q0e._model_hash(model) != bundle.q0a.manifest["model_sha256"]
++            or any(p.dtype != torch.float32 or p.requires_grad for p in model.parameters())):
++        raise ValueError("Loaded frozen weight identity differs from Q0-A 15k")
++    return model
++
++
++def with_time(operation):
++    sync()
++    started = time.monotonic()
++    result = operation()
++    sync()
++    return result, time.monotonic() - started
++
++
++def choose_count(config, clock, measurements, *, now=None):
++    budget = config["budget"]
++    arms = config["arms"]
++    started = clock["started_unix"]
++    spent = (time.time() if now is None else now) - started
++    unit = sum(measurements["arms"][name]["conservative_seconds_per_sample"] for name in arms)
++    if not all(math.isfinite(x) and x >= 0 for x in (spent, unit, measurements["analysis_seconds"])) or unit <= 0:
++        raise ValueError("Invalid Q0-C timing measurements")
++    costs = {}
++    for n in config["sampling"]["common_candidates"]:
++        expected = n * unit + measurements["analysis_seconds"] + budget["output_io_and_report_unscaled_seconds"]
++        projected = spent + expected * budget["timing_margin"] + budget["reserve_seconds"]
++        costs[str(n)] = {
++            "generation_unscaled_seconds": n * unit,
++            "total_projected_seconds": projected,
++            "fits": projected <= budget["total_seconds"],
++            "maximum_network_forwards": n * sum(v["steps"] * (2 if v["symmetric"] else 1)
++                                                for v in arms.values()),
++        }
++    selected = next((n for n in config["sampling"]["common_candidates"] if costs[str(n)]["fits"]), None)
++    return {
++        "feasible": selected is not None, "sample_count_per_arm": selected,
++        "measurements": measurements, "spent_at_gate_seconds": spent,
++        "predicted_seconds_by_count": costs, "reserve_seconds": budget["reserve_seconds"],
++        "timing_margin": budget["timing_margin"], "wall_clock": clock,
++        "rule": "Prefer 128 if it fits, otherwise 64 for every arm; leave all four locked if neither fits.",
++    }
++
++
++@contextmanager
++def stop_at_boundary():
++    requested = [False]
++
++    def handler(_signum, _frame):
++        requested[0] = True
++
++    previous = {sig: signal.signal(sig, handler) for sig in (signal.SIGTERM, signal.SIGINT)}
++    try:
++        yield lambda: requested[0]
++    finally:
++        for sig, callback in previous.items():
++            signal.signal(sig, callback)
++
++
++def preflight_seed(arm, index):
++    label = f"Q0C preflight distinct from original generation:{arm}:{index}"
++    return int.from_bytes(hashlib.sha256(label.encode()).digest()[:8], "little") % (2**63 - 1)
++
++
++class Protocol:
++    def __init__(self, root, source_run, pinned_archive, cfg, clock, stopped):
++        self.root, self.source_run, self.pinned_archive = root, source_run, pinned_archive
++        self.cfg, self.clock, self.stopped = cfg, clock, stopped
++        self.deadline = clock["deadline_unix"] - cfg["budget"]["hard_stop_grace_seconds"]
++
++    def stage(self, state, **details):
++        return status(self.root, state, parent_update=15000, training_updates=0, **details)
++
++    def check_time(self, _event=None):
++        if self.stopped():
++            raise InterruptedError("Stop requested. Saved complete individual samples remain resumable.")
++        if time.time() >= self.deadline:
++            raise TimeoutError("Original Q0-C deadline reached")
++
++    def prepare(self):
++        self.stage("verifying_source")
++        root = self.root
++        self.bundle = source.verify_source(self.source_run, repo_root=REPO_ROOT, pinned_archive=self.pinned_archive)
++        self.a_config = self.bundle.q0a.manifest["q0a_config"]
++        self.model = load_frozen_model(self.bundle)
++        self.model_sha = self.bundle.q0a.manifest["model_sha256"]
++        code = source_manifest()
++        source.freeze_manifests(root / "manifests", self.bundle, config=self.cfg, code_manifest=code)
++        freeze_json(root / "configs/effective_config.json", self.cfg)
++        self.identity = freeze_json(root / "manifests/identity.json", {
++            "config_sha256": canonical_hash(self.cfg), "source_sha256": code["aggregate_sha256"],
++            "q0a_source_sha256": self.bundle.q0a.identity_sha256, "model_sha256": self.model_sha,
++            "q0a_checkpoint_sha256": self.bundle.q0a.manifest["checkpoint_sha256"],
++            "clock_sha256": sha256(root / "manifests/runtime_budget.json"),
++        })
++        env = root / "manifests/environment.json"
++        if not env.exists():
++            atomic_json(env, {**environment_report(),
++                              "allow_tf32_matmul": torch.backends.cuda.matmul.allow_tf32,
++                              "allow_tf32_cudnn": torch.backends.cudnn.allow_tf32,
++                              "model_frozen": True, "optimizer_constructed": False}, exclusive=True)
++        event(root, "q0a_15k_verified_and_frozen", identity=self.identity)
++
++    def sample(self, name, seed):
++        self.check_time()
++        arm = self.cfg["arms"][name]
++        return sampler.sample_with_trajectory(
++            self.model, seed=int(seed), steps=arm["steps"], symmetrize=arm["symmetric"],
++            width=96, record=True, deadline=self.deadline, progress=self.check_time,
++        )
++
++    def preflight(self):
++        root = self.root
++        path = root / "configs/budget_lock.json"
++        verified = root / "preflight/result.json"
++        if not path.exists() and verified.exists():
++            # Recover a gate that was fully measured and committed before its second
++            # published index reached disk. Preserve the original count decision.
++            pending = read_json(verified)["budget_lock"]
++            if pending["identity"] != self.identity or pending["wall_clock"] != self.clock:
++                raise ValueError("Recovered preflight gate has mismatched identities")
++            atomic_json(path, pending, exclusive=True)
++        if path.exists():
++            lock = read_json(path)
++            if lock["identity"] != self.identity or lock["wall_clock"] != self.clock:
++                raise ValueError("Budget lock belongs to a different protocol or runtime")
++            if not read_json(verified)["passed"]:
++                raise ValueError("Verified GPU preflight state is missing")
++            return lock
++        self.stage("preflight")
++        work = root / "preflight" / f"attempt_{time.time_ns()}"
++        work.mkdir(parents=True)
++        try:
++            seed0 = self.bundle.generation_seeds[0]
++            equivalence = sampler.check_sampler_equivalence(
++                self.model, seed=seed0, archived_spins=self.bundle.generated_spins[0], deadline=self.deadline
++            )
++            if not equivalence["passed"] or not equivalence["archived_spins_equal"]:
++                raise ValueError("R64 must reproduce the original sampler and the first archived Q0-A field")
++            atomic_json(work / "upstream_equivalence.json", {**equivalence,
++                        "first_archived_q0a_field_bitwise_equal": True}, exclusive=True)
++            single = np.full((1, 96, 96), 2, dtype=np.int64)
++            allmask_invariant = sampler.check_symmetry_invariants(self.model, single, [1.0])
++            single[0, 48, 48] = 1
++            invariant = sampler.check_symmetry_invariants(
++                self.model, single, [1 - 1 / (96 * 96)]
++            )
++            if not invariant["passed"] or not allmask_invariant["allmask_exact_half"]:
++                raise ValueError("Symmetric predictor violates complementarity or changes D")
++            atomic_json(work / "symmetry_invariants.json", {"single_spin": invariant, "allmask": allmask_invariant},
++                        exclusive=True)
++            torch.cuda.reset_peak_memory_stats()
++            measurements = {"arms": {}}
++            compare = {}
++            for name, arm in self.cfg["arms"].items():
++                rows = []
++                for i in range(self.cfg["budget"]["timed_samples_per_arm"]):
++                    # Same step count uses the same preflight seed to check independent reveal positions.
++                    seed = preflight_seed(str(arm["steps"]), i)
++                    if seed in self.bundle.generation_seeds:
++                        raise ValueError("Timing seed collides with the frozen generation seed list")
++                    (spins, trace), elapsed = with_time(lambda: self.sample(name, seed))
++                    forward_count = int(trace["actual_network_forwards"])
++                    rows.append({"seed": seed, "seconds": elapsed, "network_forwards": forward_count})
++                    compare[name, i] = trace
++                measurements["arms"][name] = {
++                    "samples": rows,
++                    "conservative_seconds_per_sample": max(row["seconds"] for row in rows),
++                    "mean_seconds_per_sample": float(np.mean([row["seconds"] for row in rows])),
++                }
++            for steps in (64, 256):
++                for i in range(self.cfg["budget"]["timed_samples_per_arm"]):
++                    compare_reveals(compare[f"R{steps}", i], compare[f"S{steps}", i])
++            del compare
++            measurements["peak_cuda_allocated_bytes"] = torch.cuda.max_memory_allocated()
++            study, elapsed = with_time(lambda: statistics.benchmark_statistics(
++                self.source_run, self.a_config, self.bundle.generated_spins,
++                self.bundle.generation_seeds, output_dir=work / "statistics",
++                seed=self.cfg["statistics"]["seed"], deadline=self.deadline, expected_count=128))
++            if not study["passed"]:
++                raise ValueError("Four-arm paired statistics did not pass the timing fixture")
++            measurements["analysis_seconds"] = elapsed
++            lock = choose_count(self.cfg, self.clock, measurements)
++            lock["identity"] = self.identity
++            payload = {"passed": True, "timing_only": True, "attempt": work.name,
++                       "archive_equivalence": equivalence, "symmetry": invariant, "symmetry_allmask": allmask_invariant,
++                       "matched_reveals_checked_at_64_and_256": True,
++                       "analysis": study, "measurements": measurements, "budget_lock": lock}
++            atomic_json(verified, payload, exclusive=True)
++            atomic_json(path, lock, exclusive=True)
++            event(root, "q0c_budget_locked", count_per_arm=lock["sample_count_per_arm"],
++                  projected=lock["predicted_seconds_by_count"])
++            return lock
++        except Exception as exc:
++            atomic_json(work / "failure.json", {"type": type(exc).__name__, "message": str(exc),
++                                               "traceback": traceback.format_exc()})
++            raise
++
++    def generate(self, name, seeds, completed):
++        count = len(seeds)
++        arm = self.cfg["arms"][name]
++        root = self.root / "generation" / name
++        samples = root / "samples"
++        identity = {**self.identity, "arm": name, **arm, "generation_count": count, "generation_seeds": seeds}
++        freeze_json(root / "identity.json", identity)
++        samples.mkdir(exist_ok=True)
++        paths = [samples / f"sample_{i:03}.npz" for i in range(count)]
++        cached = len([p for p in paths if p.exists()])
++        self.stage("generation", arm=name, arm_completed=cached, per_arm=count,
++                   completed_samples=completed + cached, target_samples=4 * count)
++        expected_names = {p.name for p in paths}
++        if set(p.name for p in samples.glob("sample_*.npz")) - expected_names:
++            raise ValueError(f"Extra unplanned sample in {name}")
++        identity_sha = canonical_hash(identity)
++        total_forwards, active_seconds, r64_archive_matches = 0, 0.0, 0
++        for i, path in enumerate(paths):
++            self.check_time()
++            if not path.exists():
++                (spins, trace), elapsed = with_time(lambda: self.sample(name, seeds[i]))
++                q0e._save_npz(path, spins=spins,
++                              generation_id=np.array(i, dtype=np.int64), arm=np.array(name),
++                              arm_identity_sha256=np.array(identity_sha), model_sha256=np.array(self.model_sha),
++                              elapsed_seconds=np.array(elapsed), **trace)
++            saved = q0e._load_npz(path)
++            expected = {"seed": seeds[i], "generation_id": i, "arm": name,
++                        "arm_identity_sha256": identity_sha, "model_sha256": self.model_sha,
++                        "steps": arm["steps"], "symmetrized": arm["symmetric"]}
++            if any(saved[field].item() != value for field, value in expected.items()):
++                raise ValueError(f"Saved sample identity differs: {path}")
++            sampler.validate_trajectory(saved["spins"], saved, steps=arm["steps"])
++            total_forwards += int(saved["actual_network_forwards"])
++            active_seconds += float(saved["elapsed_seconds"])
++            if name == "R64":
++                r64_archive_matches += int(np.array_equal(saved["spins"], self.bundle.generated_spins[i]))
++            if (i + 1) % 8 == 0 or i + 1 == count:
++                self.stage("generation", arm=name, arm_completed=i + 1, per_arm=count,
++                           completed_samples=completed + i + 1, target_samples=4 * count)
++        summary = {
++            "complete": True, "arm": name, "steps": arm["steps"], "symmetric": arm["symmetric"],
++            "generation_seeds": seeds, "count": count, "generation_count": count,
++            "total_network_forwards": total_forwards,
++            "network_forwards_upper_bound": count * arm["steps"] * (2 if arm["symmetric"] else 1),
++            "active_generation_seconds": active_seconds,
++            "old_q0a_fields_bitwise_equal": r64_archive_matches if name == "R64" else None,
++            "model_sha256": self.model_sha, "reference_split": "test",
++            "arm_identity_sha256": identity_sha,
++        }
++        freeze_json(root / "summary.json", summary)
++        event(self.root, "arm_complete", arm=name, sample_count=count, forwards=total_forwards,
++              active_seconds=active_seconds)
++        return summary
++
++    def audit_reveals(self, n):
++        root = self.root / "generation"
++        for steps in (64, 256):
++            for i in range(n):
++                files = [root / f"{raw}{steps}" / "samples" / f"sample_{i:03}.npz" for raw in ("R", "S")]
++                with np.load(files[0], allow_pickle=False) as a, np.load(files[1], allow_pickle=False) as b:
++                    if int(a["seed"]) != int(b["seed"]) or int(a["generation_id"]) != int(b["generation_id"]):
++                        raise ValueError(f"CRN identity mismatch for {steps}, sample {i}")
++                    compare_reveals(a, b)
++        return freeze_json(self.root / "manifests/common_random_numbers.json", {
++            "passed": True, "generation_seeds_aligned_across_four_arms": True,
++            "strict_same_step_reveal_pairs": {"R64_vs_S64": n, "R256_vs_S256": n},
++            "across_step_counts": "Same seed and sample identity; different schedule, reveal paths do not have to match.",
++        })
++
++    def execute(self, lock):
++        if not lock["feasible"]:
++            self.stage("budget_infeasible", complete=False, predicted=lock["predicted_seconds_by_count"])
++            return 3
++        n = lock["sample_count_per_arm"]
++        seeds = list(self.bundle.seed_prefix(n))
++        freeze_json(self.root / "manifests/locked_seeds.json", {
++            "sample_count_per_arm": n, "generation_seeds": seeds,
++            "rule": "Prefix of original Q0-A seeds, shared across four arms",
++        })
++        summaries = {}
++        for j, name in enumerate(self.cfg["arms"]):
++            summaries[name] = self.generate(name, seeds, j * n)
++        self.check_time()
++        crn = self.audit_reveals(n)
++        if q0e._model_hash(self.model) != self.model_sha or any(p.requires_grad or p.grad is not None for p in self.model.parameters()):
++            raise ValueError("Frozen parameters changed or received gradients")
++        self.stage("statistics", completed_samples=4*n, target_samples=4*n, per_arm=n)
++        del self.model
++        torch.cuda.empty_cache()
++
++        def progress(record):
++            self.check_time()
++            done = record.get("completed")
++            if isinstance(done, int) and (done % 200 == 0 or done == record.get("total")):
++                self.stage("statistics", completed_samples=4*n, target_samples=4*n, per_arm=n,
++                           stats_progress=record)
++
++        result = statistics.evaluate_four_arms(
++            {name: self.root / "generation" / name for name in self.cfg["arms"]},
++            self.source_run, self.a_config, output_dir=self.root / "statistics", generation_seeds=seeds,
++            seed=self.cfg["statistics"]["seed"], expected_count=n, deadline=self.deadline, progress=progress)
++        if not result["complete"]:
++            raise TimeoutError("Four-arm statistics did not complete by the original deadline")
++        atomic_json(self.root / "evaluation_status.json", {
++            "complete": True, "training_updates": 0, "sample_count_per_arm": n, "total_samples": 4*n,
++            "total_network_forwards": sum(r["total_network_forwards"] for r in summaries.values()),
++            "arm_summaries": summaries, "common_random_numbers": crn,
++            "wall_seconds_before_report": time.time()-self.clock["started_unix"],
++        })
++        report.build_report(self.root)
++        self.check_time()
++        self.stage("complete", complete=True, sample_count_per_arm=n, completed_samples=4*n,
++                   target_samples=4*n, report="REPORT_ZH.md")
++        return 0
++
++
++def compare_reveals(a, b):
++    for key in ("mask_sha256", "reveal_sha256", "reveal_step", "current_t", "model_called"):
++        if not np.array_equal(a[key], b[key]):
++            raise ValueError(f"Original and symmetric sampler reveal mismatch: {key}")
++
++
++def run(root: Path, source_run: Path, pinned_archive: Path, *, resume=False):
++    if root == source_run or root.is_relative_to(source_run) or source_run.is_relative_to(root):
++        raise ValueError("Cannot perform Q0-C within the frozen source run")
++    config = load_config()
++    clock = read_json(root / "manifests/runtime_budget.json")
++    if clock["total_seconds"] != config["budget"]["total_seconds"]:
++        raise ValueError("Invalid Q0-C wall-clock budget")
++    with stop_at_boundary() as stop:
++        try:
++            setup()
++            protocol = Protocol(root, source_run, pinned_archive, config, clock, stop)
++            protocol.prepare()
++            lock = protocol.preflight()
++            return protocol.execute(lock)
++        except Exception as exc:
++            path = root / "status.json"
++            old = read_json(path) if path.exists() else {}
++            state = "incomplete" if isinstance(exc, (InterruptedError, TimeoutError)) else "failed"
++            failure = {"type": type(exc).__name__, "message": str(exc), "last_status": old,
++                       "traceback": traceback.format_exc()}
++            atomic_json(root / "failure.json", failure)
++            status(root, state, parent_update=15000, training_updates=0, complete=False,
++                   completed_samples=old.get("completed_samples", 0), failure=failure["message"])
++            if state == "incomplete":
++                return 2
++            raise
+diff --git a/q0c/src/q0c/sampler.py b/q0c/src/q0c/sampler.py
+new file mode 100644
+index 0000000..3e03500
+--- /dev/null
++++ b/q0c/src/q0c/sampler.py
+@@ -0,0 +1,307 @@
++"""Frozen Q0-A sampler with optional probability-level Z2 symmetrization.
++
++The upstream sampler owns every random draw, reverse-time transition and reveal.
++The observer and symmetry wrapper do not draw randomness or change revealed spins.
++"""
++from __future__ import annotations
++
++from contextlib import contextmanager
++import hashlib
++import math
++import time
++from unittest.mock import patch
++
++import numpy as np
++import torch
++
++from critical_ising.masked_generation import absorbing_diffusion_sample
++from q0 import evaluation as q0e
++
++SYMMETRY_ATOL = 2e-7
++
++
++def _require(value,message):
++    if not value: raise ValueError(message)
++
++
++def _hash(mask):
++    return hashlib.sha256(np.ascontiguousarray(mask,dtype=np.uint8).tobytes()).hexdigest()
++
++
++def _state_hash(state):
++    return hashlib.sha256(state.cpu().numpy().tobytes()).hexdigest()
++
++
++def flip_tokens(tokens):
++    _require(bool(((tokens >= 0)&(tokens <= 2)).all()),"Invalid spin/MASK tokens")
++    return torch.where(tokens == 2,tokens,1-tokens)
++
++
++def _inputs(model,tokens,times):
++    device=q0e._device(model)
++    x=torch.as_tensor(tokens,dtype=torch.long,device=device)
++    if x.ndim == 2: x=x.unsqueeze(0)
++    _require(x.ndim == 3 and bool(((x >= 0)&(x <= 2)).all()),"Tokens must be binary spins or MASK in [B,H,W]")
++    t=torch.as_tensor(times,dtype=torch.float32,device=device).reshape(-1)
++    if t.numel() == 1: t=t.expand(x.shape[0])
++    _require(t.shape == (x.shape[0],) and bool(torch.isfinite(t).all()) and bool(((t > 0)&(t <= 1)).all()),
++             "Invalid sampled-time conditioning")
++    return x,t
++
++
++def _mixed_logits(logits,flipped_logits,*,allmask=False):
++    # log((q(x)+F q(Fx))/2), calculated before probability underflow.
++    # This retains finite log probabilities for finite model logits, even when
++    # FP32 softmax rounds an individual class to zero. No clipping or epsilon.
++    if allmask: return torch.zeros_like(logits,dtype=torch.float32)
++    logq=logits.double().log_softmax(-1)
++    logqf=flipped_logits.double().log_softmax(-1).flip(-1)
++    return (torch.logaddexp(logq,logqf)-math.log(2.)).float()
++
++
++class RawModel(torch.nn.Module):
++    """Original BF16-forward/FP32-logit model at fixed RoPE scale one."""
++    def __init__(self,model,deadline=None):
++        super().__init__()
++        self.inner=model; self.deadline=deadline
++        self.actual_network_forwards=0; self.last_network_forwards=0
++
++    def _network(self,tokens,times):
++        if self.deadline is not None and time.time() >= self.deadline:
++            raise TimeoutError("Q0-C deadline before network forward")
++        # Reuse the successful Q0-A inference precision and shape validation.
++        value=q0e._forward(self.inner,tokens,times)
++        self.actual_network_forwards+=1
++        return value
++
++    def forward(self,tokens,mask_ratio,rope_scale=1.0):
++        _require(rope_scale == 1.0,"Q0-C RoPE scale is frozen at one")
++        x,t=_inputs(self.inner,tokens,mask_ratio)
++        self.last_network_forwards=1
++        return self._network(x,t)
++
++
++class SymmetrizedModel(RawModel):
++    """Return log probabilities of (q(x)+F q(Fx))/2, without inference sampling."""
++    def forward(self,tokens,mask_ratio,rope_scale=1.0):
++        _require(rope_scale == 1.0,"Q0-C RoPE scale is frozen at one")
++        x,t=_inputs(self.inner,tokens,mask_ratio)
++        z=self._network(x,t)
++        if bool(x.eq(2).all()):
++            # F(x)=x: one real network call is counted, but no duplicate call.
++            z_flip=z; self.last_network_forwards=1
++        else:
++            z_flip=self._network(flip_tokens(x),t)
++            self.last_network_forwards=2
++        return _mixed_logits(z,z_flip,allmask=bool(x.eq(2).all()))
++
++
++def paired_probabilities(model,tokens,mask_ratio):
++    """Evaluate raw/symmetric B,D with at most two real model forwards.
++
++    B=(q(x)+q(Fx)-1)/2 is the spin-flip-even direction error;
++    D=q(x)-q(Fx) is preserved algebraically by this symmetrization.
++    Returned p values include the same FP32 logit/softmax roundtrip as sampling.
++    """
++    x,t=_inputs(model,tokens,mask_ratio)
++    wrapper=RawModel(model)
++    with q0e.evaluation_context(model):
++        z=wrapper(x,mask_ratio=t); allmask=bool(x.eq(2).all())
++        zf=z if allmask else wrapper(flip_tokens(x),mask_ratio=t)
++        q= z.softmax(-1)[...,1]; qf=zf.softmax(-1)[...,1]
++        p=_mixed_logits(z,zf,allmask=allmask).softmax(-1)[...,1]
++        pf=_mixed_logits(zf,z,allmask=allmask).softmax(-1)[...,1]
++        return dict(q_plus=q,q_flip_plus=qf,p_plus=p,p_flip_plus=pf,
++                    B_raw=(q+qf-1)/2,D_raw=q-qf,B_sym=(p+pf-1)/2,D_sym=p-pf,
++                    network_forwards=wrapper.actual_network_forwards)
++
++
++def validate_trajectory(spins,trace,steps=64):
++    """Rebuild each pre-reveal state, including upstream early-termination tails."""
++    x,reveal=np.asarray(spins),np.asarray(trace["reveal_step"])
++    _require(x.ndim == 2 and x.shape == reveal.shape and np.isin(x,[-1,1]).all(),"Invalid spins/reveal_step")
++    _require(np.issubdtype(reveal.dtype,np.integer) and np.all((reveal >= 0)&(reveal < steps)),
++             "Every position needs one valid first reveal")
++    keys=("current_t","visible_count","mask_count","visible_spin_sum","visible_magnetization",
++          "mask_mean_p_plus","mask_sha256","reveal_sha256","model_called","network_forwards")
++    for key in keys: _require(np.asarray(trace[key]).shape == (steps,),f"Wrong trajectory length: {key}")
++    symmetric=bool(np.asarray(trace["symmetrized"]).item())
++    for j in range(steps):
++        masked,newly=reveal >= j,reveal == j; visible=~masked
++        n,total=int(visible.sum()),int(x[visible].sum())
++        _require(str(trace["mask_sha256"][j]) == _hash(masked) and str(trace["reveal_sha256"][j]) == _hash(newly),
++                 f"MASK/reveal hash mismatch at step {j}")
++        _require(int(trace["visible_count"][j]) == n and int(trace["mask_count"][j]) == int(masked.sum()) and
++                 int(trace["visible_spin_sum"][j]) == total,f"Reconstructed counts differ at {j}")
++        _require(float(trace["current_t"][j]) == float(np.float32(math.cos(math.pi*j/(2*steps)))),
++                 "Prediction time differs from upstream cosine schedule")
++        m,p=float(trace["visible_magnetization"][j]),float(trace["mask_mean_p_plus"][j])
++        _require((n > 0 and math.isclose(m,total/n,rel_tol=0,abs_tol=1e-12)) or (n == 0 and math.isnan(m)),
++                 "Visible magnetization differs")
++        expected_calls=(1 if not symmetric or not visible.any() else 2) if masked.any() else 0
++        _require(int(trace["network_forwards"][j]) == expected_calls,"Actual network count differs from symmetry rule")
++        _require(bool(trace["model_called"][j]) == bool(masked.any()),"Sampler prediction/idle flag differs")
++        if masked.any():
++            _require(math.isfinite(p) and 0 <= p <= 1,"Invalid MASK probability trajectory")
++            if symmetric and not visible.any(): _require(p == .5,"Symmetric all-MASK probability must be exactly 0.5")
++        else: _require(math.isnan(p),"Idle tail must have undefined MASK probability")
++    total_forwards=int(np.asarray(trace["network_forwards"]).sum())
++    _require(int(trace["actual_network_forwards"]) == total_forwards,"Total network count differs")
++    if "steps" in trace: _require(int(trace["steps"]) == steps,"Step identity differs")
++    return dict(passed=True,steps=steps,reconstructable=True,sampler_prediction_steps=int(np.sum(trace["model_called"])),
++                actual_network_forwards=total_forwards,symmetrized=symmetric)
++
++
++def sample_with_trajectory(model,*,seed,steps=64,symmetrize=False,width=96,record=True,deadline=None,progress=None):
++    """Call the unchanged absorbing sampler, observing only its model calls."""
++    _require(type(seed) is int and 0 <= seed < 2**63,"Seed must be a nonnegative int64")
++    _require(steps in (64,256),"Q0-C permits only the frozen 64/256-step schedules")
++    _require(type(width) is int and width > 0,"Invalid width")
++    rows=[]; previous=[None]
++    reveal_step=np.full((width,width),-1,dtype=np.int16)
++    wrapper=(SymmetrizedModel if symmetrize else RawModel)(model,deadline)
++    def finish_previous(tokens):
++        before=previous[0]; visible=before != 2
++        _require(np.array_equal(tokens[visible],before[visible]),"Absorbing sampler changed a revealed spin")
++        newly=(before == 2)&(tokens != 2)
++        _require(np.all(reveal_step[newly] == -1),"A site was revealed twice")
++        reveal_step[newly]=len(rows)-1; rows[-1]["reveal_sha256"]=_hash(newly)
++    def observe(module,args,kwargs,logits):
++        tokens=args[0][0].detach().cpu().numpy().copy()
++        if rows: finish_previous(tokens)
++        masked=tokens == 2; visible=~masked; count=int(visible.sum())
++        spin_sum=int((2*tokens[visible]-1).sum())
++        probabilities=logits.float().softmax(-1)[0,...,1]
++        rows.append(dict(current_t=float(kwargs["mask_ratio"][0]),visible_count=count,mask_count=int(masked.sum()),
++                         visible_spin_sum=spin_sum,visible_magnetization=spin_sum/count if count else np.nan,
++                         mask_mean_p_plus=float(probabilities[torch.as_tensor(masked,device=probabilities.device)].mean()),
++                         mask_sha256=_hash(masked),model_called=True,network_forwards=module.last_network_forwards))
++        previous[0]=tokens
++        if progress is not None:
++            progress(dict(event="sampling_step",seed=seed,step=len(rows)-1,steps=steps,symmetrized=bool(symmetrize),
++                          actual_network_forwards=module.actual_network_forwards))
++    with q0e.evaluation_context(model):
++        wrapper.eval()
++        handle=wrapper.register_forward_hook(observe,with_kwargs=True) if record else None
++        try:
++            result=absorbing_diffusion_sample(wrapper,(1,width,width),steps=steps,temperature=1.,schedule="cosine",
++                                               seed=seed,device=q0e._device(model))
++        finally:
++            if handle is not None: handle.remove()
++        tokens=result[0].detach().cpu().numpy()
++        spins=tokens.astype(np.int8)*2-1
++    metadata=dict(seed=np.array(seed,dtype=np.int64),steps=np.array(steps),symmetrized=np.array(bool(symmetrize)),
++                  actual_network_forwards=np.array(wrapper.actual_network_forwards))
++    if not record: return spins,metadata
++    finish_previous(tokens)
++    while len(rows) < steps:
++        j=len(rows); empty=np.zeros((width,width),dtype=bool)
++        rows.append(dict(current_t=float(np.float32(math.cos(math.pi*j/(2*steps)))),visible_count=width*width,mask_count=0,
++                         visible_spin_sum=int(spins.sum()),visible_magnetization=float(spins.mean()),mask_mean_p_plus=np.nan,
++                         mask_sha256=_hash(empty),reveal_sha256=_hash(empty),model_called=False,network_forwards=0))
++    trace={key:np.asarray([row[key] for row in rows]) for key in rows[0]}
++    trace.update(metadata,reveal_step=reveal_step)
++    validate_trajectory(spins,trace,steps)
++    return spins,trace
++
++
++def audit_same_step_reveals(raw_spins,raw_trace,sym_spins,sym_trace):
++    """Strong R/S pairing audit at one step count; cross-schedule paths are distinct."""
++    _require(int(raw_trace["seed"]) == int(sym_trace["seed"]),"R/S seed identity/order mismatch")
++    steps=int(raw_trace["steps"])
++    _require(steps == int(sym_trace["steps"]),"Cannot assert common reveals across different step counts")
++    _require(not bool(raw_trace["symmetrized"]) and bool(sym_trace["symmetrized"]),"Expected R then S traces")
++    validate_trajectory(raw_spins,raw_trace,steps); validate_trajectory(sym_spins,sym_trace,steps)
++    for key in ("mask_sha256","reveal_sha256","reveal_step","current_t","model_called"):
++        _require(np.array_equal(raw_trace[key],sym_trace[key]),f"R/S reveal coupling mismatch: {key}")
++    return dict(passed=True,seed=int(raw_trace["seed"]),steps=steps,all_mask_hashes_equal=True,
++                all_reveal_hashes_equal=True,all_reveal_steps_equal=True,
++                raw_network_forwards=int(raw_trace["actual_network_forwards"]),
++                symmetric_network_forwards=int(sym_trace["actual_network_forwards"]))
++
++
++@contextmanager
++def _record_random_calls():
++    """Preflight-only observer: record calls and generator transitions, draw nothing."""
++    rows=[]; old_rand=torch.rand; old_multinomial=torch.multinomial
++    def wrapped(name,function,*args,**kwargs):
++        generator=kwargs.get("generator")
++        before=_state_hash(generator.get_state()) if generator is not None else None
++        result=function(*args,**kwargs)
++        after=_state_hash(generator.get_state()) if generator is not None else None
++        rows.append(dict(kind=name,shape=list(result.shape),generator_before=before,generator_after=after))
++        return result
++    with patch.object(torch,"rand",lambda *a,**kw:wrapped("rand",old_rand,*a,**kw)), \
++         patch.object(torch,"multinomial",lambda *a,**kw:wrapped("multinomial",old_multinomial,*a,**kw)):
++        yield rows
++
++
++def check_sampler_equivalence(model,*,seed,width=96,steps=64,archived_spins=None,
++                              paired_seed=None,paired_steps=(),deadline=None):
++    """Compare recorded/unrecorded R with Q0-A, including actual RNG transitions."""
++    calls=[0]; counts=[]; sequences=[]
++    hook=model.register_forward_hook(lambda *_:calls.__setitem__(0,calls[0]+1))
++    try:
++        with _record_random_calls() as draws:
++            a,trace=sample_with_trajectory(model,seed=seed,width=width,steps=steps,record=True,deadline=deadline)
++        sequences.append(draws); counts.append(calls[0]); calls[0]=0
++        with _record_random_calls() as draws:
++            b,_=sample_with_trajectory(model,seed=seed,width=width,steps=steps,record=False,deadline=deadline)
++        sequences.append(draws); counts.append(calls[0]); calls[0]=0
++        with _record_random_calls() as draws:
++            c,_=q0e.sample_with_trajectory(model,seed=seed,width=width,steps=steps,record=False,deadline=deadline)
++        sequences.append(draws); counts.append(calls[0])
++    finally: hook.remove()
++    _require(np.array_equal(a,b) and np.array_equal(a,c),"R sampler differs from original or recording changes output")
++    _require(len(set(counts)) == 1 and counts[0] == int(trace["actual_network_forwards"]),"Recording changes actual network calls")
++    _require(sequences[0] == sequences[1] == sequences[2],"Recording/wrapper changes sampler random draws")
++    archive_equal=None
++    if archived_spins is not None:
++        archive_equal=bool(np.array_equal(a,np.asarray(archived_spins)))
++        _require(archive_equal,"R sample differs from the supplied frozen Q0-A sample")
++    paired=[]
++    for n in paired_steps:
++        paired.append(check_common_reveals(model,seed=(seed ^ 0x515343) if paired_seed is None else paired_seed,
++                                          width=width,steps=n,deadline=deadline))
++    return dict(passed=True,seed=seed,steps=steps,forward_counts=counts,recorded_equals_unrecorded=True,
++                recorded_equals_original=True,archived_spins_equal=archive_equal,random_calls=len(sequences[0]),
++                random_call_and_state_transitions_identical=True,extra_random_draws=0,
++                trajectory=validate_trajectory(a,trace,steps),same_step_pair_audits=paired)
++
++
++def check_common_reveals(model,*,seed,width=96,steps=64,deadline=None):
++    with _record_random_calls() as raw_draws:
++        r,rt=sample_with_trajectory(model,seed=seed,width=width,steps=steps,deadline=deadline)
++    with _record_random_calls() as sym_draws:
++        s,st=sample_with_trajectory(model,seed=seed,width=width,steps=steps,symmetrize=True,deadline=deadline)
++    result=audit_same_step_reveals(r,rt,s,st)
++    _require(raw_draws == sym_draws,"Symmetrization changes sampler RNG calls/state transitions")
++    result.update(random_call_and_state_transitions_identical=True,extra_random_draws=0)
++    return result
++
++
++def check_symmetry_invariants(model,tokens,mask_ratio,*,atol=SYMMETRY_ATOL):
++    """Independent wrapper forwards certify equivariance and the D invariant."""
++    x,t=_inputs(model,tokens,mask_ratio)
++    with q0e.evaluation_context(model):
++        raw,sym=RawModel(model),SymmetrizedModel(model)
++        q=raw(x,mask_ratio=t).softmax(-1)[...,1]
++        qf=raw(flip_tokens(x),mask_ratio=t).softmax(-1)[...,1]
++        p=sym(x,mask_ratio=t).softmax(-1)[...,1]
++        pf=sym(flip_tokens(x),mask_ratio=t).softmax(-1)[...,1]
++        expected=.5+.5*(q.double()-qf.double())
++        formula_error=float((p.double()-expected).abs().max())
++        symmetry_error=float((p.double()+pf.double()-1.).abs().max())
++        d_error=float(((p.double()-pf.double())-(q.double()-qf.double())).abs().max())
++        allmask=bool(x.eq(2).all())
++        exact_half=bool(torch.equal(p,torch.full_like(p,.5))) if allmask else None
++        passed=formula_error <= atol and symmetry_error <= atol and d_error <= atol and (exact_half is not False)
++        result=dict(passed=passed,atol=atol,probability_formula_max_absolute_error=formula_error,
++                    symmetry_sum_max_absolute_error=symmetry_error,D_invariant_max_absolute_error=d_error,
++                    B_raw_max_absolute=float(((q.double()+qf.double()-1)/2).abs().max()),
++                    B_sym_max_absolute=float(((p.double()+pf.double()-1)/2).abs().max()),
++                    D_raw_max_absolute=float((q.double()-qf.double()).abs().max()),allmask=allmask,
++                    allmask_exact_half=exact_half,raw_network_forwards=raw.actual_network_forwards,
++                    symmetric_network_forwards=sym.actual_network_forwards)
++    _require(passed,f"Symmetry or D invariant gate failed: {result}")
++    return result
+diff --git a/q0c/src/q0c/source.py b/q0c/src/q0c/source.py
+new file mode 100644
+index 0000000..89ddad9
+--- /dev/null
++++ b/q0c/src/q0c/source.py
+@@ -0,0 +1,156 @@
++"""Read-only Q0-C lineage: original Q0-A 15k weights and frozen test reference.
++
++Q0-B supplies a verified reader only. Its trained C/P weights are never accepted
++as Q0-C source states. This module neither constructs an optimizer nor updates a
++model, and never regenerates parents, reference crops, probes, or seeds.
++"""
++from __future__ import annotations
++
++from copy import deepcopy
++from dataclasses import dataclass
++from pathlib import Path
++
++import numpy as np
++
++from q0.common import atomic_json, canonical_hash, read_json, sha256
++from q0b import source as q0a_reader
++
++ARMS = {'R64':{'steps':64,'symmetric':False},'R256':{'steps':256,'symmetric':False},
++        'S64':{'steps':64,'symmetric':True},'S256':{'steps':256,'symmetric':True}}
++SINGLE_SUMMARY = 'evaluation/final/conditional_test/summary.json'
++SINGLE_ARRAYS = 'evaluation/final/conditional_test/probes/probe_predictions.npz'
++
++
++@dataclass(frozen=True)
++class Q0CSourceBundle:
++    q0a: q0a_reader.SourceBundle
++    manifest: dict
++    single_spin_probe: dict
++
++    @property
++    def source_run(self): return self.q0a.source_run
++    @property
++    def checkpoint_path(self): return self.q0a.checkpoint_path
++    @property
++    def checkpoint(self): return self.q0a.checkpoint
++    @property
++    def sources(self): return self.q0a.sources
++    @property
++    def generation_seeds(self): return self.q0a.generation_seeds
++    @property
++    def generated_spins(self): return self.q0a.generated_spins
++    @property
++    def bank_paths(self): return self.q0a.bank_paths
++    @property
++    def identity_sha256(self): return self.manifest['identity_sha256']
++    @property
++    def single_spin_relative_errors(self):
++        return deepcopy(self.single_spin_probe['single_relative_errors'])
++
++    def seed_prefix(self,count):
++        if type(count) is not int or not 1<=count<=128:
++            raise ValueError('Q0-C uses only a prefix of the 128 original Q0-A generation seeds')
++        return tuple(self.generation_seeds[:count])
++
++
++def _freeze(path,record):
++    path=Path(path)
++    if path.exists():
++        if canonical_hash(read_json(path))!=canonical_hash(record):
++            raise ValueError(f'Frozen Q0-C manifest identity differs: {path}')
++    else:
++        atomic_json(path,record,exclusive=True)
++    return record
++
++
++def _verify_test_banks(bundle):
++    reference=bundle.bank_paths['reference_test']
++    conditional=bundle.bank_paths['conditional_test']
++    with np.load(reference,allow_pickle=False) as z:
++        if z['spins'].shape!=(2048,96,96) or not np.isin(z['spins'],[-1,1]).all():
++            raise ValueError('Q0-C requires the original 2048 W96 test-reference crops')
++        chains,counts=np.unique(z['chain_ids'],return_counts=True)
++        if not np.array_equal(chains,np.arange(4)) or not np.array_equal(counts,np.full(4,512)):
++            raise ValueError('Q0-C test-reference independent parent-chain composition changed')
++        if z['spin_flipped'].any() or z['d4_index'].any():
++            raise ValueError('Q0-C test reference must retain original unaugmented fixed crops')
++        if z['g_max'].shape!=(4,) or not np.isfinite(z['g_max']).all() or (z['g_max']<1).any():
++            raise ValueError('Missing valid parent-chain dependence evidence for test reference')
++        g_max=z['g_max'].tolist()
++    with np.load(conditional,allow_pickle=False) as z:
++        if z['clean_tokens'].shape!=(32,96,96) or z['masks'].shape!=(32,10,96,96):
++            raise ValueError('Q0-C final conditional reference is not the original test bank')
++    return dict(split='test',width=96,reference_count=2048,independent_parent_chains=4,
++                reference_test=dict(path='banks/reference_test.npz',sha256=sha256(reference)),
++                conditional_test=dict(path='banks/conditional_test.npz',sha256=sha256(conditional)),
++                g_max=g_max,definition='Original Q0-A fixed test crops; no resampling or augmentation')
++
++
++def verify_source(source_run,*,repo_root,pinned_archive):
++    """Run the already-validated full Q0-A audit and bind Q0-C-specific evidence."""
++    original=q0a_reader.verify_source(source_run,repo_root=repo_root,pinned_archive=pinned_archive)
++    if (original.manifest['checkpoint_sha256']!=q0a_reader.CHECKPOINT_SHA256
++            or original.manifest['publication_commit']!=q0a_reader.PUBLICATION_COMMIT
++            or original.checkpoint['update']!=15000):
++        raise ValueError('Q0-C must use the original published Q0-A 15k checkpoint, never Q0-B weights')
++    reference=_verify_test_banks(original)
++    pub=read_json(Path(pinned_archive)/'PUBLICATION_MANIFEST.json')
++    # The parent reader has already authenticated PUBLICATION_MANIFEST's bytes.
++    q0a_reader._verify_files(original.source_run,{SINGLE_SUMMARY:pub['files'][SINGLE_SUMMARY]})
++    summary=read_json(original.source_run/SINGLE_SUMMARY)
++    errors=summary['probes']['single_relative_errors']
++    if (summary['split'] not in ('test',) or summary.get('complete') is not True
++            or summary['n_crops']!=32 or len(errors)!=2
++            or not all(np.isfinite(float(row[k])) for row in errors for k in ('sampled_t','main','far'))):
++        raise ValueError('Pinned Q0-A final single-spin test summary has unexpected schema')
++    probe=dict(reference_split='test',width=96,summary_path=SINGLE_SUMMARY,
++               summary_sha256=pub['files'][SINGLE_SUMMARY]['sha256'],
++               single_relative_errors=deepcopy(errors),
++               interpretation='Original raw Q0-A single-spin response; mathematical symmetrization preserves D at fixed inputs')
++    arrays=original.source_run/SINGLE_ARRAYS
++    if arrays.is_file():
++        q0a_reader._verify_files(original.source_run,{SINGLE_ARRAYS:pub['files'][SINGLE_ARRAYS]})
++        probe['arrays']=dict(path=SINGLE_ARRAYS,sha256=pub['files'][SINGLE_ARRAYS]['sha256'],available=True)
++    else:
++        probe['arrays']=dict(path=SINGLE_ARRAYS,sha256=pub['files'][SINGLE_ARRAYS]['sha256'],available=False,
++                             note='Optional prediction arrays absent; pinned summary remains verified')
++    core=dict(schema='q0c-original-q0a-source-v1',publication_commit=q0a_reader.PUBLICATION_COMMIT,
++        publication_manifest_sha256=q0a_reader.PUBLICATION_SHA256,
++        q0a_source_identity_sha256=original.identity_sha256,
++        checkpoint_sha256=original.manifest['checkpoint_sha256'],model_sha256=original.manifest['model_sha256'],
++        config_sha256=original.manifest['config_sha256'],q0a_config=original.manifest['q0a_config'],
++        parent_update=15000,training_updates=0,model_frozen=True,q0b_weights_used=False,
++        original_q0a_manifest=original.manifest,final_reference=reference,single_spin_probe=probe,
++        generation_seeds=list(original.generation_seeds),generation_seed_sha256=canonical_hash(list(original.generation_seeds)),
++        seed_rule='Common original Q0-A ordered prefix; one sample per seed in each arm; no seed generation',
++        allowed_formal_counts=[128,64],arms=ARMS)
++    manifest=dict(core,identity_sha256=canonical_hash(core))
++    return Q0CSourceBundle(original,manifest,probe)
++
++
++def freeze_manifests(output_dir,bundle,*,config,code_manifest):
++    """Freeze provenance before preflight; runner separately locks 64 or 128 seeds."""
++    if (config.get('parent_update')!=15000 or config.get('training_updates')!=0
++            or config.get('arms')!=ARMS or config['sampling']['reference_split']!='test'
++            or config['sampling']['common_candidates']!=[128,64]):
++        raise ValueError('Q0-C source manifests require the fixed four-arm frozen-weight protocol')
++    directory=Path(output_dir)
++    records={
++        'q0a_source.json':bundle.manifest,
++        'source.json':code_manifest,
++        'seeds.json':dict(schema='q0c-original-generation-seeds-v1',generation_seeds=list(bundle.generation_seeds),
++            generation_seed_sha256=canonical_hash(list(bundle.generation_seeds)),
++            source_identity_sha256=bundle.identity_sha256,allowed_formal_counts=[128,64],
++            formal_rule='Use the first n seeds with the same order and IDs in R64/R256/S64/S256',
++            preflight='Separate timing-only seeds may be used; never extend the formal seed list'),
++        'reference.json':dict(schema='q0c-frozen-test-reference-v1',**bundle.manifest['final_reference'],
++            source_identity_sha256=bundle.identity_sha256),
++        'single_spin_probe.json':bundle.single_spin_probe,
++        'protocol_binding.json':dict(schema='q0c-protocol-source-binding-v1',
++            config_sha256=canonical_hash(config),source_sha256=code_manifest['aggregate_sha256'],
++            q0a_source_identity_sha256=bundle.q0a.identity_sha256,q0c_source_identity_sha256=bundle.identity_sha256,
++            checkpoint_sha256=bundle.manifest['checkpoint_sha256'],model_sha256=bundle.manifest['model_sha256'],
++            training_updates=0,final_reference_split='test'),
++    }
++    for name,record in records.items():_freeze(directory/name,record)
++    return {name:dict(path=name,sha256=sha256(directory/name)) for name in records}
+diff --git a/q0c/src/q0c/statistics.py b/q0c/src/q0c/statistics.py
+new file mode 100644
+index 0000000..e0a575e
+--- /dev/null
++++ b/q0c/src/q0c/statistics.py
+@@ -0,0 +1,356 @@
++"""Four-arm Q0-C statistics on one frozen test reference, with paired draws.
++
++No model is imported or called by this module's entry points. Q0-A numerical
++definitions are reused; ± post-processing is a CPU diagnostic, never an arm.
++"""
++from __future__ import annotations
++
++import time
++from pathlib import Path
++import numpy as np
++from q0 import evaluation as qa
++from q0.common import canonical_hash, json_safe, read_json, sha256
++
++
++ARMS = ('R64', 'R256', 'S64', 'S256')
++CONTRASTS = {'S64-R64': ('S64', 'R64'), 'R256-R64': ('R256', 'R64'),
++             'S256-S64': ('S256', 'S64'), 'S256-R256': ('S256', 'R256')}
++POSTHOC_ARMS = ('R64',)
++INTERACTION = '(S256-R256)-(S64-R64)'
++EVEN_KEYS = ('mean_abs_M', 'mean_M2', 'mean_M4', 'energy_mean', 'Binder',
++             'W1_abs_M', 'W1_energy', 'G_raw_main_relative_error', 'G_raw_far_relative_error')
++NOTE = ('Fixed-checkpoint generation and shared test-MC uncertainty only; no retraining uncertainty. '
++        'All arms use the same resampled seed identities and one shared MC draw. '
++        'The post-hoc ± pair has one effective original sample identity, not two.')
++
++
++def compare_statistics(generated, reference, source_config):
++    values = qa.compare_statistics(generated, reference, source_config)
++    values['abs_mean_M'] = abs(values['mean_M'])
++    for key in ('mean_abs_M', 'mean_M2', 'energy_mean', 'Binder'):
++        values['abs_delta_'+key] = abs(values['delta_'+key])
++    return values
++
++
++def _summary(stats, reference, cfg):
++    return dict(metrics=compare_statistics(stats, reference, cfg),
++                generated_ensemble=qa.ensemble_statistics(stats))
++
++
++def posthoc_sign_pair(stats, reference, source_config):
++    """Exactly weighted empirical mixture of each original field with its flip.
++
++    Keep the original n as effective n. Reuse even quantities identically rather
++    than re-averaging a doubled array with a different floating reduction order.
++    The signed-M Wasserstein uses the 2n-point representation of this mixture.
++    """
++    base = compare_statistics(stats, reference, source_config)
++    ge, re = qa.ensemble_statistics(stats), qa.ensemble_statistics(reference)
++    sym = {**ge, 'mean_M': 0., 'variance_M': ge['mean_M2'],
++           'positive_fraction': (1-ge['zero_fraction'])/2,
++           'negative_fraction': (1-ge['zero_fraction'])/2,
++           'G_connected': np.array(ge['G_raw'], copy=True)}
++    values = dict(base)
++    values.update({k: v for k, v in sym.items() if np.isscalar(v)})
++    values['abs_mean_M'] = 0.
++    values['delta_mean_M'] = -re['mean_M']
++    values['delta_variance_M'] = sym['variance_M']-re['variance_M']
++    values['W1_M'] = qa.empirical_wasserstein_1d(np.r_[stats['M'], -stats['M']], reference['M'])
++    for name, limits in (('main', source_config['statistics']['r_main']), ('far', source_config['statistics']['r_far'])):
++        select = (stats['r'] >= limits[0]) & (stats['r'] <= limits[1])
++        values[f'G_connected_{name}_relative_error'] = qa._relative(sym['G_connected'], re['G_connected'], select)
++    if any(values[k] != base[k] for k in EVEN_KEYS if np.isfinite(base[k])):
++        raise AssertionError('Global-sign mixing changed an even statistic')
++    return dict(metrics=values, generated_ensemble=sym,
++                effective_generation_count=len(stats['M']), represented_spin_fields=2*len(stats['M']),
++                new_GPU_samples=0, is_generation_arm=False,
++                even_invariance={k: (values[k]-base[k]) for k in EVEN_KEYS},
++                interpretation='Even observables are exactly invariant; zero signed mean and Gc change are imposed algebraically.')
++
++
++def validate_alignment(arm_statistics, seeds_by_arm, q0a_seeds, *, expected_count=None, preflight=False):
++    if set(arm_statistics) != set(ARMS) or set(seeds_by_arm) != set(ARMS):
++        raise ValueError('Exactly R64/R256/S64/S256 are required; post-hoc mixing is not a fifth arm')
++    n = len(arm_statistics['R64']['M'])
++    if expected_count is not None and n != expected_count:
++        raise ValueError('Sample count differs from the common frozen budget decision')
++    if n < 2 or (not preflight and n not in (64, 128)):
++        raise ValueError('Formal Q0-C requires 64 or 128 samples in every arm')
++    ordered = [int(v) for v in q0a_seeds]
++    if not preflight and (len(ordered) != 128 or len(set(ordered)) != 128):
++        raise ValueError('Original Q0-A 128-seed manifest required')
++    prefix = ordered[:n]
++    if len(prefix) != n or len(set(prefix)) != n:
++        raise ValueError('Original Q0-A ordered seed prefix is invalid')
++    for arm in ARMS:
++        if len(arm_statistics[arm]['M']) != n or [int(v) for v in seeds_by_arm[arm]] != prefix:
++            raise ValueError(f'Seed ordering/count mismatch: {arm}')
++    return prefix
++
++
++def _contrasts(arm_values):
++    result = {label: arm_values[a]-arm_values[b] for label, (a, b) in CONTRASTS.items()}
++    interaction = (arm_values['S256']-arm_values['R256'])-(arm_values['S64']-arm_values['R64'])
++    return result, interaction
++
++
++def four_arm_statistics(arm_statistics, reference, reference_bank, source_config, *,
++                        generation_seeds_by_arm, q0a_generation_seeds, output_dir, seed,
++                        repeats=2000, preflight=False, expected_count=None, deadline=None, progress=None):
++    if not isinstance(repeats, int) or repeats < 1 or (not preflight and repeats != 2000):
++        raise ValueError('Formal four-arm bootstrap requires exactly 2000 draws')
++    seeds = validate_alignment(arm_statistics, generation_seeds_by_arm, q0a_generation_seeds,
++                               expected_count=expected_count, preflight=preflight)
++    if len(reference['M']) != len(reference_bank['chain_ids']):
++        raise ValueError('Reference arrays and chain identities are not aligned')
++    if not preflight and len(reference['M']) != 2048:
++        raise ValueError('Formal comparison requires the complete 2048-field frozen test reference')
++    for stats in (*arm_statistics.values(), reference):
++        n = len(stats['M'])
++        if not np.array_equal(stats['r'], reference['r']):
++            raise ValueError('Physical radial bins differ')
++        for key in ('M', 'abs_M', 'M2', 'M4', 'energy', 'G_raw'):
++            if len(stats[key]) != n or not np.isfinite(stats[key]).all():
++                raise ValueError(f'Invalid per-field statistic {key}')
++    rule = qa.block_rule(reference_bank, source_config)
++    ident = dict(schema='q0c_four_arm_bootstrap_v1', reference_split='test',
++                 arm_statistics_sha256={a: qa._statistics_hash(arm_statistics[a]) for a in ARMS},
++                 reference_statistics_sha256=qa._statistics_hash(reference),
++                 reference_bank_sha256=qa._statistics_hash(reference_bank),
++                 source_config_sha256=canonical_hash(source_config), generation_seeds=seeds,
++                 seed=int(seed), repeats=repeats, preflight=bool(preflight),
++                 source_sha256=sha256(Path(__file__)))
++    out = qa._claim(output_dir, ident)
++    if (out/'summary.json').exists():
++        return read_json(out/'summary.json')
++    point = {a: _summary(arm_statistics[a], reference, source_config) for a in ARMS}
++    posthoc = {a: posthoc_sign_pair(arm_statistics[a], reference, source_config) for a in POSTHOC_ARMS}
++    keys = sorted(point['R64']['metrics'])
++    pa = {a: np.array([point[a]['metrics'][k] for k in keys]) for a in ARMS}
++    pc, pi = _contrasts(pa)
++    n = len(seeds)
++    started = time.perf_counter()
++    for start in range(0, repeats, 25):
++        path = out/f'draws_{start:05d}.npz'
++        if path.exists():
++            continue
++        if qa._expired(deadline):
++            return dict(complete=False, reason='deadline', completed=start, repeats=repeats)
++        rows = {k: [] for k in ('seed_indices', 'reference_indices', 'arm_metrics', 'contrast_metrics',
++                                'interaction_metrics', 'posthoc_metrics', 'arm_G_raw', 'arm_G_connected',
++                                'reference_G_raw', 'reference_G_connected')}
++        for draw in range(start, min(start+25, repeats)):
++            rng = np.random.default_rng(np.random.SeedSequence([int(seed), draw]))
++            gi = rng.integers(n, size=n)
++            ri = qa.chain_block_indices(reference_bank, rng, rule['block_length'])
++            rs = qa._subset(reference, ri)
++            subsets = {a: qa._subset(arm_statistics[a], gi) for a in ARMS}
++            values = {a: compare_statistics(subsets[a], rs, source_config) for a in ARMS}
++            vectors = {a: np.array([values[a][k] for k in keys]) for a in ARMS}
++            contrasts, interaction = _contrasts(vectors)
++            mixed = {a: posthoc_sign_pair(subsets[a], rs, source_config) for a in POSTHOC_ARMS}
++            ensembles = {a: qa.ensemble_statistics(subsets[a]) for a in ARMS}
++            ref_ensemble = qa.ensemble_statistics(rs)
++            rows['seed_indices'].append(gi)
++            rows['reference_indices'].append(ri)
++            rows['arm_metrics'].append([vectors[a] for a in ARMS])
++            rows['contrast_metrics'].append([contrasts[c] for c in CONTRASTS])
++            rows['interaction_metrics'].append(interaction)
++            rows['posthoc_metrics'].append([[mixed[a]['metrics'][k] for k in keys] for a in POSTHOC_ARMS])
++            for kind in ('G_raw', 'G_connected'):
++                rows['arm_'+kind].append([ensembles[a][kind] for a in ARMS])
++                rows['reference_'+kind].append(ref_ensemble[kind])
++        if len({len(v) for v in rows['reference_indices']}) != 1:
++            raise ValueError('Unequal chain lengths cannot be serialized as fixed reference index matrices')
++        qa._save_npz(path, keys=np.array(keys), arms=np.array(ARMS), contrasts=np.array(list(CONTRASTS)),
++                     posthoc_arms=np.array(POSTHOC_ARMS), draw_ids=np.arange(start, min(start+25, repeats)),
++                     **{k: np.asarray(v) for k, v in rows.items()})
++        qa._emit(progress, 'four_arm_bootstrap', completed=min(start+25, repeats), total=repeats)
++    chunks = [qa._load_npz(out/f'draws_{i:05d}.npz') for i in range(0, repeats, 25)]
++    for start, chunk in zip(range(0, repeats, 25), chunks):
++        if not np.array_equal(chunk['keys'], keys) or not np.array_equal(chunk['arms'], ARMS) or not np.array_equal(chunk['draw_ids'], np.arange(start, min(start+25, repeats))):
++            raise ValueError('Bootstrap cache ordering/identity mismatch')
++        vectors = {a: chunk['arm_metrics'][:, j] for j, a in enumerate(ARMS)}
++        cc, ii = _contrasts(vectors)
++        if any(not np.array_equal(chunk['contrast_metrics'][:, j], cc[c], equal_nan=True) for j, c in enumerate(CONTRASTS)) or not np.array_equal(chunk['interaction_metrics'], ii, equal_nan=True):
++            raise ValueError('Bootstrap contrasts disagree with their shared draws')
++    arrays = {key: np.concatenate([c[key] for c in chunks]) for key in
++              ('arm_metrics', 'contrast_metrics', 'interaction_metrics', 'posthoc_metrics',
++               'arm_G_raw', 'arm_G_connected', 'reference_G_raw', 'reference_G_connected')}
++    if any(len(v) != repeats or np.isinf(v).any() for v in arrays.values()):
++        raise ValueError('Invalid bootstrap count or infinite statistic')
++    def intervals(values):
++        return {key: qa._interval(values[:, i]) for i, key in enumerate(keys)}
++    uncertainty = dict(repeats=repeats, seed=int(seed), confidence_level=.95, block_rule=rule,
++                       generation_seed_pairing=True, shared_MC_draw=True, interval_note=NOTE,
++                       preflight=bool(preflight), arms={}, contrasts={}, posthoc={},
++                       interaction=intervals(arrays['interaction_metrics']))
++    for i, arm in enumerate(ARMS):
++        uncertainty['arms'][arm] = dict(scalar_intervals=intervals(arrays['arm_metrics'][:, i]),
++            curve_intervals={kind: np.quantile(arrays['arm_'+kind][:, i], [.025, .975], axis=0).tolist()
++                             for kind in ('G_raw', 'G_connected')})
++    for i, name in enumerate(CONTRASTS):
++        uncertainty['contrasts'][name] = intervals(arrays['contrast_metrics'][:, i])
++    for i, arm in enumerate(POSTHOC_ARMS):
++        uncertainty['posthoc'][arm] = intervals(arrays['posthoc_metrics'][:, i])
++    uncertainty['reference_curve_intervals'] = {kind: np.quantile(arrays['reference_'+kind], [.025, .975], axis=0).tolist()
++                                               for kind in ('G_raw', 'G_connected')}
++    result = json_safe(dict(schema='q0c_four_arm_results_v1', complete=True, reference_split='test',
++                           generation_count=n, sample_count_per_arm=n, generation_seeds=seeds,
++                           arm_order=list(ARMS), reference_count=len(reference['M']),
++                           arms=point, reference_ensemble=qa.ensemble_statistics(reference),
++                           contrasts={name: dict(zip(keys, values)) for name, values in pc.items()},
++                           interaction=dict(label=INTERACTION, descriptive_only=True, estimates=dict(zip(keys, pi))),
++                           posthoc=posthoc, uncertainty=uncertainty,
++                           elapsed_seconds=time.perf_counter()-started))
++    qa.atomic_json(out/'summary.json', result, exclusive=True)
++    return result
++
++
++def _source_seeds(q0a_run):
++    seeds = read_json(Path(q0a_run)/'manifests/seed_manifest.json')['generation_seeds']
++    if len(seeds) != 128 or len(set(seeds)) != 128:
++        raise ValueError('Original frozen Q0-A seed manifest is invalid')
++    return [int(s) for s in seeds]
++
++
++def read_frozen_single_response(q0a_run):
++    folder = Path(q0a_run)/'evaluation/final/conditional_test'
++    summary = read_json(folder/'summary.json')
++    if not summary.get('complete') or summary.get('split') != 'test':
++        raise ValueError('Original Q0-A complete final test conditional result is required')
++    path = folder/'probes/probe_predictions.npz'
++    arrays = qa._load_npz(path)
++    evidence = dict(source='Q0-A final / test / fixed weights', split='test', n_crops=summary['n_crops'],
++                    single_relative_errors=summary['probes']['single_relative_errors'],
++                    geometry=summary['probes']['curve_geometry'],
++                    summary_sha256=sha256(folder/'summary.json'), arrays_sha256=sha256(path),
++                    source_summary='evaluation/final/conditional_test/summary.json',
++                    source_arrays='evaluation/final/conditional_test/probes/probe_predictions.npz')
++    return evidence, {k: arrays[k] for k in ('r', 'single_curves', 'reference_curve', 'reference_curve_interval')}
++
++
++def _fields_from_directory(directory, seeds):
++    directory = Path(directory)
++    summary = read_json(directory/'summary.json')
++    if summary.get('complete') is not True:
++        raise ValueError(f'Generation incomplete: {directory}')
++    if 'generation_seeds' in summary and summary['generation_seeds'] != seeds:
++        raise ValueError('Generation summary seed order mismatch')
++    fields = []
++    hashes = {}
++    for i, seed in enumerate(seeds):
++        path = directory/'samples'/f'sample_{i:03d}.npz'
++        data = qa._load_npz(path)
++        if int(data['seed']) != seed or int(data['generation_id']) != i or data['spins'].shape != (96, 96) or not np.isin(data['spins'], [-1, 1]).all():
++            raise ValueError(f'Generated sample identity/content mismatch: {path}')
++        fields.append(data['spins'])
++        hashes[path.name] = sha256(path)
++    extra = list((directory/'samples').glob('sample_*.npz'))
++    if len(extra) != len(seeds):
++        raise ValueError('Sample directory contains a different count from the common budget lock')
++    return np.stack(fields), dict(summary_sha256=sha256(directory/'summary.json'), samples=hashes)
++
++
++def evaluate_four_arms(arm_dirs, q0a_run, source_config, *, output_dir, generation_seeds,
++                       seed=271832, expected_count=128, deadline=None, progress=None, preflight=False):
++    if expected_count not in (64, 128) or set(arm_dirs) != set(ARMS):
++        raise ValueError('Four fixed arms with one common 64/128 count required')
++    original = _source_seeds(q0a_run)
++    seeds = [int(s) for s in generation_seeds]
++    if seeds != original[:expected_count]:
++        raise ValueError('Generation IDs must be the original Q0-A ordered prefix')
++    fields, provenance = {}, {}
++    for arm in ARMS:
++        value = arm_dirs[arm]
++        if isinstance(value, (str, Path)):
++            fields[arm], provenance[arm] = _fields_from_directory(value, seeds)
++        else:
++            fields[arm] = np.asarray(value)
++            provenance[arm] = dict(spins_sha256=qa._statistics_hash({'spins': fields[arm]}))
++        if fields[arm].shape != (expected_count, 96, 96) or not np.isin(fields[arm], [-1, 1]).all():
++            raise ValueError(f'Invalid W96 arm fields: {arm}')
++    rp, bank = qa._bank(q0a_run, 'reference', 'test')
++    if len(bank['spins']) != 2048:
++        raise ValueError('Frozen test reference must retain all 2048 fields')
++    probe, probe_arrays = read_frozen_single_response(q0a_run)
++    identity = dict(schema='q0c_four_arm_evaluation_v1', reference_split='test',
++                    reference_bank_sha256=sha256(rp), source_config_sha256=canonical_hash(source_config),
++                    generation_seeds=seeds, arm_sources=provenance, seed=int(seed), preflight=bool(preflight),
++                    frozen_probe_summary_sha256=probe['summary_sha256'],
++                    frozen_probe_arrays_sha256=probe['arrays_sha256'], source_sha256=sha256(Path(__file__)))
++    out = qa._claim(output_dir, identity)
++    if (out/'summary.json').exists():
++        return read_json(out/'summary.json')
++    stats = {}
++    for arm in ARMS:
++        stats[arm] = qa._cached_statistics(out/'inputs'/arm, fields[arm], deadline=deadline, progress=progress)
++        if stats[arm] is None:
++            return dict(complete=False, reason='deadline', phase='field_statistics', arm=arm)
++    ref = qa._cached_statistics(out/'inputs'/'test_reference', bank['spins'], deadline=deadline, progress=progress)
++    if ref is None:
++        return dict(complete=False, reason='deadline', phase='reference_statistics')
++    invariance = {}
++    for arm in POSTHOC_ARMS:
++        flipped = qa._cached_statistics(out/'inputs'/f'{arm}_CPU_flipped', -fields[arm], deadline=deadline, progress=progress)
++        if flipped is None:
++            return dict(complete=False, reason='deadline', phase='CPU_sign_flip_diagnostic')
++        checks = {k: bool(np.array_equal(stats[arm][k], flipped[k])) for k in ('abs_M', 'M2', 'M4', 'energy', 'G_raw')}
++        checks['M_sign_reversed'] = bool(np.array_equal(stats[arm]['M'], -flipped['M']))
++        if not all(checks.values()):
++            raise ValueError(f'CPU global flip changed an even field statistic: {arm}')
++        invariance[arm] = dict(passed=True, field_level_checks=checks, effective_generation_count=expected_count,
++                               represented_spin_fields=2*expected_count, new_GPU_samples=0)
++    result = four_arm_statistics(stats, ref, bank, source_config, generation_seeds_by_arm={a: seeds for a in ARMS},
++                                q0a_generation_seeds=original, output_dir=out/'bootstrap', seed=seed,
++                                preflight=preflight, expected_count=expected_count, deadline=deadline, progress=progress)
++    if not result.get('complete'):
++        return result
++    result.update(reference_bank_sha256=sha256(rp), frozen_single_response=probe,
++                  CPU_even_invariance=invariance, input_provenance=provenance,
++                  source_base_commit=source_config.get('base_commit'), directory=str(out))
++    artifacts = {
++        'distributions.npz': {f'{name}_{k}': s[k] for name, s in (*stats.items(), ('reference', ref))
++                              for k in ('M', 'abs_M', 'M2', 'energy')},
++        'preview_fields.npz': {**{a: fields[a][:2] for a in ARMS}, 'reference': bank['spins'][:2]},
++        'frozen_single_response.npz': probe_arrays,
++        'reference_statistics.npz': ref,
++    }
++    for name, arrays in artifacts.items():
++        path = out/name
++        if path.exists():
++            saved = qa._load_npz(path)
++            if qa._statistics_hash(saved) != qa._statistics_hash(arrays):
++                raise ValueError(f'Derived artifact changed: {name}')
++        else:
++            qa._save_npz(path, **arrays)
++    qa.atomic_json(out/'summary.json', result, exclusive=True)
++    return result
++
++
++def benchmark_statistics(q0a_run, source_config, baseline_spins, generation_seeds, *,
++                         output_dir, seed, deadline=None, expected_count=128):
++    """Full-cost four-equal-arm fixture, including 2000 draws and CPU ± checks."""
++    out = Path(output_dir)
++    if (out/'timing.json').exists():
++        return read_json(out/'timing.json')
++    if out.exists() and any(out.iterdir()):
++        raise ValueError('Partial/cached benchmark needs a fresh directory to avoid understating full cost')
++    spins = np.asarray(baseline_spins)
++    if len(spins) < expected_count:
++        raise ValueError('Insufficient verified baseline fields for the timing fixture')
++    started = time.perf_counter()
++    result = evaluate_four_arms({a: spins[:expected_count] for a in ARMS}, q0a_run, source_config,
++                                output_dir=out, generation_seeds=generation_seeds, seed=seed,
++                                expected_count=expected_count, preflight=True, deadline=deadline)
++    if not result.get('complete'):
++        return dict(passed=False, complete=False, reason='deadline')
++    for contrast in result['contrasts'].values():
++        if any(v != 0 for v in contrast.values() if v is not None):
++            raise AssertionError('Equal-arm fixture has a nonzero contrast')
++    timing = dict(passed=True, complete=True, elapsed_seconds=time.perf_counter()-started,
++                   sample_count_per_arm=expected_count, reference_count=2048, repeats=2000,
++                   equal_arm_zero_contrasts=True, extrapolated=False,
++                   CPU_even_invariance=result['CPU_even_invariance'])
++    qa.atomic_json(out/'timing.json', timing, exclusive=True)
++    return timing
+diff --git a/q0c/tests/test_budget.py b/q0c/tests/test_budget.py
+new file mode 100644
+index 0000000..9961063
+--- /dev/null
++++ b/q0c/tests/test_budget.py
+@@ -0,0 +1,33 @@
++"""Exercise the fixed choice gate without starting CUDA or generating samples."""
++
++from q0c.config import load_config
++from q0c.runner import choose_count
++
++
++def gate(seconds_by_arm):
++    cfg = load_config()
++    measurements = {
++        "arms": {name: {"conservative_seconds_per_sample": duration}
++                 for name, duration in zip(cfg["arms"], seconds_by_arm, strict=True)},
++        "analysis_seconds": 30,
++    }
++    return choose_count(cfg, {"started_unix": 0}, measurements, now=30)
++
++
++def test_128_priority_and_compute_ceiling():
++    decision = gate([1, 4, 2, 8])
++    assert decision["sample_count_per_arm"] == 128
++    assert decision["predicted_seconds_by_count"]["128"]["maximum_network_forwards"] == 122880
++    assert decision["predicted_seconds_by_count"]["64"]["fits"]
++
++
++def test_64_applies_only_if_128_does_not_fit():
++    decision = gate([2, 10, 4, 20])
++    assert not decision["predicted_seconds_by_count"]["128"]["fits"]
++    assert decision["sample_count_per_arm"] == 64
++
++
++def test_infeasible_stops_without_unapproved_sample_count():
++    decision = gate([5, 24, 10, 48])
++    assert not decision["feasible"]
++    assert decision["sample_count_per_arm"] is None
+diff --git a/q0c/tests/test_sampler.py b/q0c/tests/test_sampler.py
+new file mode 100644
+index 0000000..84d9acc
+--- /dev/null
++++ b/q0c/tests/test_sampler.py
+@@ -0,0 +1,136 @@
++"""Small deterministic models exercise the unchanged stochastic sampler."""
++from copy import deepcopy
++from pathlib import Path
++import sys
++
++import numpy as np
++import pytest
++import torch
++
++REPO=Path(__file__).resolve().parents[2]
++for folder in (REPO/"src",REPO/"q0_w96_l1_medium_early20/src",REPO/"q0c/src"):
++    if str(folder) not in sys.path: sys.path.insert(0,str(folder))
++from q0c.sampler import (RawModel,SymmetrizedModel,flip_tokens,paired_probabilities,
++    sample_with_trajectory,validate_trajectory,audit_same_step_reveals,
++    check_sampler_equivalence,check_common_reveals,check_symmetry_invariants)
++
++
++class BiasedModel(torch.nn.Module):
++    def __init__(self,scale=1.):
++        super().__init__()
++        self.bias=torch.nn.Parameter(torch.tensor(.8),requires_grad=False)
++        self.scale=scale; self.calls=0
++    def forward(self,x,mask_ratio,rope_scale=1.):
++        assert rope_scale==1.
++        self.calls+=1
++        spins=torch.where(x==2,torch.zeros_like(x),2*x-1).float()
++        field=spins+spins.mean((1,2),keepdim=True)
++        value=self.scale*(self.bias+1.5*field)+.2*mask_ratio[:,None,None]
++        return torch.stack((torch.zeros_like(value),value),dim=-1)
++
++
++@pytest.fixture(autouse=True)
++def one_thread():
++    old=torch.get_num_threads(); torch.set_num_threads(1)
++    yield
++    torch.set_num_threads(old)
++
++
++def test_probability_projection_removes_B_and_preserves_nonzero_D():
++    model=BiasedModel()
++    x=np.full((1,4,4),2,dtype=np.int64); x[0,1,1]=1
++    before=torch.get_rng_state().clone()
++    values=paired_probabilities(model,x,[1-1/16])
++    assert values["network_forwards"]==2
++    assert torch.allclose(values["p_plus"].double(),.5+.5*values["D_raw"].double(),atol=2e-7,rtol=0)
++    assert float(values["B_raw"].abs().max())>.05 and float(values["D_raw"].abs().max())>.1
++    assert float(values["B_sym"].abs().max())<=2e-7
++    assert torch.allclose(values["D_sym"],values["D_raw"],atol=2e-7,rtol=0)
++    assert torch.equal(before,torch.get_rng_state())
++    assert check_symmetry_invariants(model,x,[1-1/16])["passed"]
++
++
++def test_allmask_is_exact_half_and_skips_second_network_forward():
++    model=BiasedModel(); wrapper=SymmetrizedModel(model)
++    x=torch.full((1,4,4),2)
++    out=wrapper(x,mask_ratio=1.).softmax(-1)
++    assert model.calls==wrapper.actual_network_forwards==wrapper.last_network_forwards==1
++    assert torch.equal(out,torch.full_like(out,.5))
++    values=paired_probabilities(model,x,1.)
++    assert values["network_forwards"]==1 and torch.equal(values["D_sym"],torch.zeros_like(values["D_sym"]))
++    assert check_symmetry_invariants(model,x,[1.])["allmask_exact_half"]
++
++
++def test_extreme_finite_logits_remain_finite_without_clipping():
++    model=BiasedModel(scale=10000.)
++    x=torch.tensor([[[1,0],[2,2]]])
++    wrapped=SymmetrizedModel(model)
++    logits=wrapped(x,mask_ratio=.5)
++    assert torch.isfinite(logits).all()
++    p=logits.softmax(-1)
++    assert torch.isfinite(p).all() and torch.allclose(p.sum(-1),torch.ones_like(p[...,0]))
++    assert check_symmetry_invariants(model,x,[.5])["passed"]
++
++
++def test_flip_preserves_mask_and_does_not_mutate_input():
++    x=torch.tensor([[[0,1,2]]]); before=x.clone()
++    assert torch.equal(flip_tokens(x),torch.tensor([[[1,0,2]]]))
++    assert torch.equal(flip_tokens(flip_tokens(x)),x) and torch.equal(x,before)
++    with pytest.raises(ValueError): flip_tokens(torch.tensor([[[-1]]]))
++
++
++def test_R64_is_identical_to_original_and_recording_draws_nothing():
++    model=BiasedModel()
++    result=check_sampler_equivalence(model,seed=721,width=4)
++    assert result["passed"] and result["recorded_equals_original"]
++    assert result["random_call_and_state_transitions_identical"] and result["extra_random_draws"]==0
++
++
++@pytest.mark.parametrize("steps",[64,256])
++def test_shared_seed_R_S_reveal_paths_and_rng_transitions(steps):
++    result=check_common_reveals(BiasedModel(),seed=923,width=4,steps=steps)
++    assert result["passed"] and result["all_reveal_steps_equal"]
++    assert result["symmetric_network_forwards"]>=result["raw_network_forwards"]
++    assert result["random_call_and_state_transitions_identical"]
++
++
++@pytest.mark.parametrize("steps",[64,256])
++def test_S_recording_is_inert_and_counts_real_forward_calls(steps):
++    model=BiasedModel()
++    spins,trace=sample_with_trajectory(model,seed=118,width=4,steps=steps,symmetrize=True)
++    first_calls=model.calls; model.calls=0
++    again,metadata=sample_with_trajectory(model,seed=118,width=4,steps=steps,symmetrize=True,record=False)
++    assert np.array_equal(spins,again)
++    assert first_calls==model.calls==int(trace["actual_network_forwards"])==int(metadata["actual_network_forwards"])
++    assert validate_trajectory(spins,trace,steps)["reconstructable"]
++
++
++def test_reconstructable_trace_rejects_tampered_hash_and_cross_schedule_pairing():
++    model=BiasedModel()
++    r,rt=sample_with_trajectory(model,seed=299,width=4)
++    broken=deepcopy(rt); broken["reveal_sha256"][0]="broken"
++    with pytest.raises(ValueError,match="hash"): validate_trajectory(r,broken,64)
++    s,st=sample_with_trajectory(model,seed=299,width=4,steps=256,symmetrize=True)
++    with pytest.raises(ValueError,match="different step counts"): audit_same_step_reveals(r,rt,s,st)
++    _r,changed=sample_with_trajectory(model,seed=300,width=4,symmetrize=True)
++    with pytest.raises(ValueError,match="seed identity"): audit_same_step_reveals(r,rt,_r,changed)
++
++
++def test_sampling_restores_model_modes_and_caller_rng():
++    model=BiasedModel(); model.train()
++    before=torch.get_rng_state().clone()
++    sample_with_trajectory(model,seed=123,width=4,symmetrize=True)
++    assert model.training and torch.equal(before,torch.get_rng_state())
++    model.eval()
++    sample_with_trajectory(model,seed=123,width=4)
++    assert not model.training
++
++
++def test_archive_reference_must_match_and_protocol_steps_are_fixed():
++    model=BiasedModel()
++    sample,_=sample_with_trajectory(model,seed=117,width=4)
++    assert check_sampler_equivalence(model,seed=117,width=4,archived_spins=sample)["archived_spins_equal"]
++    with pytest.raises(ValueError,match="supplied frozen"):
++        check_sampler_equivalence(model,seed=117,width=4,archived_spins=-sample)
++    with pytest.raises(ValueError,match="64/256"):
++        sample_with_trajectory(model,seed=117,width=4,steps=32)
+diff --git a/q0c/tests/test_source.py b/q0c/tests/test_source.py
+new file mode 100644
+index 0000000..df241be
+--- /dev/null
++++ b/q0c/tests/test_source.py
+@@ -0,0 +1,77 @@
++"""Read-only source interfaces and immutable manifest tests; no GPU or sampling."""
++from copy import deepcopy
++from pathlib import Path
++import sys
++from types import SimpleNamespace
++
++import numpy as np
++import pytest
++
++REPO=Path(__file__).resolve().parents[2]
++for directory in (REPO/'src',REPO/'q0_w96_l1_medium_early20/src',REPO/'q0b/src',REPO/'q0c/src'):
++    sys.path.insert(0,str(directory))
++
++from q0.common import read_json,sha256
++from q0c import source
++
++
++def _bundle():
++    original=SimpleNamespace(identity_sha256='a'*64,generation_seeds=tuple(range(1000,1128)),
++        source_run=Path('/synthetic/q0a'),checkpoint_path=Path('/synthetic/q0a/final.pt'),
++        checkpoint={'update':15000},sources={},generated_spins=np.empty((0,96,96),np.int8),bank_paths={})
++    manifest={'identity_sha256':'b'*64,'checkpoint_sha256':source.q0a_reader.CHECKPOINT_SHA256,
++              'model_sha256':'c'*64,'final_reference':{'split':'test','width':96,'reference_count':2048}}
++    probe={'single_relative_errors':[{'sampled_t':.999,'main':.45,'far':.63}]}
++    return source.Q0CSourceBundle(original,manifest,probe)
++
++
++def _config():
++    return {'parent_update':15000,'training_updates':0,'arms':deepcopy(source.ARMS),
++            'sampling':{'reference_split':'test','common_candidates':[128,64]}}
++
++
++def test_seed_prefix_never_regenerates_or_extends_source():
++    bundle=_bundle()
++    assert bundle.seed_prefix(64)==bundle.generation_seeds[:64]
++    assert bundle.seed_prefix(128)==bundle.generation_seeds
++    for n in (0,-1,129,True,64.):
++        with pytest.raises(ValueError,match='prefix'):bundle.seed_prefix(n)
++    copied=bundle.single_spin_relative_errors
++    copied[0]['far']=0.
++    assert bundle.single_spin_relative_errors[0]['far']==.63
++
++
++def test_manifests_bind_test_and_original_seeds_without_overwrite(tmp_path):
++    bundle=_bundle();code={'aggregate_sha256':'d'*64,'files':{}}
++    records=source.freeze_manifests(tmp_path,bundle,config=_config(),code_manifest=code)
++    assert set(records)=={'q0a_source.json','source.json','seeds.json','reference.json',
++                          'single_spin_probe.json','protocol_binding.json'}
++    before={name:sha256(tmp_path/name) for name in records}
++    assert read_json(tmp_path/'reference.json')['split']=='test'
++    assert read_json(tmp_path/'seeds.json')['generation_seeds']==list(range(1000,1128))
++    assert read_json(tmp_path/'protocol_binding.json')['training_updates']==0
++    source.freeze_manifests(tmp_path,bundle,config=_config(),code_manifest=code)
++    assert before=={name:sha256(tmp_path/name) for name in records}
++    with pytest.raises(ValueError,match='identity differs'):
++        source.freeze_manifests(tmp_path,bundle,config=_config(),
++                                code_manifest={'aggregate_sha256':'e'*64,'files':{}})
++    assert before=={name:sha256(tmp_path/name) for name in records}
++
++
++@pytest.mark.parametrize('change',['training','reference','arms'])
++def test_manifest_rejects_protocol_drift(tmp_path,change):
++    cfg=_config()
++    if change=='training':cfg['training_updates']=5000
++    elif change=='reference':cfg['sampling']['reference_split']='val'
++    else:cfg['arms']['S256']['steps']=128
++    with pytest.raises(ValueError,match='fixed four-arm'):
++        source.freeze_manifests(tmp_path,_bundle(),config=cfg,code_manifest={'aggregate_sha256':'d'*64})
++    assert not list(tmp_path.iterdir())
++
++
++def test_original_q0a_check_rejects_other_lineage_before_reference_access(tmp_path,monkeypatch):
++    wrong=SimpleNamespace(manifest={'checkpoint_sha256':'0'*64,'publication_commit':source.q0a_reader.PUBLICATION_COMMIT},
++                          checkpoint={'update':20000})
++    monkeypatch.setattr(source.q0a_reader,'verify_source',lambda *args,**kwargs:wrong)
++    with pytest.raises(ValueError,match='never Q0-B weights'):
++        source.verify_source(tmp_path,repo_root=tmp_path,pinned_archive=tmp_path)
+diff --git a/q0c/tests/test_statistics_report.py b/q0c/tests/test_statistics_report.py
+new file mode 100644
+index 0000000..4f68cd1
+--- /dev/null
++++ b/q0c/tests/test_statistics_report.py
+@@ -0,0 +1,148 @@
++"""Q0-C paired bootstrap, sign-invariant control, and report schema checks."""
++import copy
++import json
++from pathlib import Path
++import re
++import sys
++import numpy as np
++import pytest
++
++REPO = Path(__file__).resolve().parents[2]
++for path in (REPO/'src', REPO/'q0_w96_l1_medium_early20/src', REPO/'q0c/src'):
++    sys.path.insert(0, str(path))
++from q0 import evaluation as qa
++from q0.common import json_safe
++from q0c import statistics as st
++from q0c import report
++
++
++def fixture(n=8, reference_count=16):
++    rng = np.random.default_rng(621)
++    spins = 2*rng.integers(0, 2, (max(16, n), 8, 8), dtype=np.int8)-1
++    stats = qa.per_configuration_statistics(spins[:n])
++    reference = qa.per_configuration_statistics(spins[:16])
++    if reference_count != 16:
++        reference = {k: v if k in ('r', 'pair_count_per_configuration') else np.tile(v, (reference_count//16,)+(1,)*(v.ndim-1))
++                     for k, v in reference.items()}
++    bank = dict(chain_ids=np.repeat(np.arange(4), reference_count//4),
++                parent_ids=np.tile(np.arange(reference_count//4), 4), g_max=np.ones(4))
++    cfg = {'statistics': {'r_main': [1, 2], 'r_far': [3, 4], 'minimum_block_length': 4, 'minimum_effective_blocks': 2}}
++    return spins[:n], stats, reference, bank, cfg
++
++
++def test_sign_pair_is_exact_even_invariance_without_double_effective_count():
++    spins, stats, ref, _, cfg = fixture()
++    flipped = qa.per_configuration_statistics(-spins)
++    for k in ('abs_M', 'M2', 'M4', 'energy', 'G_raw'):
++        np.testing.assert_array_equal(stats[k], flipped[k])
++    mixture = st.posthoc_sign_pair(stats, ref, cfg)
++    baseline = st.compare_statistics(stats, ref, cfg)
++    assert mixture['effective_generation_count'] == len(spins)
++    assert mixture['represented_spin_fields'] == 2*len(spins)
++    assert mixture['is_generation_arm'] is False and mixture['new_GPU_samples'] == 0
++    assert mixture['metrics']['mean_M'] == mixture['metrics']['abs_mean_M'] == 0
++    for key in st.EVEN_KEYS:
++        assert mixture['metrics'][key] == baseline[key]
++    np.testing.assert_allclose(mixture['generated_ensemble']['G_connected'], baseline['mean_M']**2+qa.ensemble_statistics(stats)['G_connected'], rtol=0, atol=1e-15)
++
++
++def test_order_and_common_count_must_match_original_q0a_prefix():
++    _, stats, _, _, _ = fixture(n=64)
++    origin = list(range(128))
++    arms = {a: stats for a in st.ARMS}
++    seeds = {a: origin[:64] for a in st.ARMS}
++    assert st.validate_alignment(arms, seeds, origin, expected_count=64) == origin[:64]
++    with pytest.raises(ValueError, match='ordering'):
++        st.validate_alignment(arms, {**seeds, 'S256': origin[:64][::-1]}, origin)
++    with pytest.raises(ValueError, match='common frozen'):
++        st.validate_alignment(arms, seeds, origin, expected_count=128)
++    with pytest.raises(ValueError, match='Exactly'):
++        st.validate_alignment({**arms, 'posthoc': stats}, seeds, origin)
++
++
++def test_all_arm_draws_and_reference_are_shared_and_nonlinear_recomputed(tmp_path):
++    _, stats, ref, bank, cfg = fixture()
++    variants = {a: copy.deepcopy(stats) for a in st.ARMS}
++    variants['S64']['M'] *= -1
++    variants['S256']['M'] = np.roll(variants['S256']['M'], 1)
++    # Keep each member's moment identities aligned after the synthetic permutation.
++    for arm in variants:
++        m = variants[arm]['M']
++        variants[arm].update(abs_M=np.abs(m), M2=m*m, M4=m**4)
++    seeds = list(range(8))
++    result = st.four_arm_statistics(variants, ref, bank, cfg,
++              generation_seeds_by_arm={a: seeds for a in st.ARMS}, q0a_generation_seeds=seeds,
++              output_dir=tmp_path, seed=189, repeats=25, preflight=True)
++    assert result['complete'] and result['reference_split'] == 'test'
++    assert set(result['posthoc']) == {'R64'}
++    z = qa._load_npz(tmp_path/'draws_00000.npz')
++    gi, ri = z['seed_indices'][0], z['reference_indices'][0]
++    rs = qa._subset(ref, ri)
++    values = {}
++    for i, arm in enumerate(st.ARMS):
++        sample = qa._subset(variants[arm], gi)
++        metrics = st.compare_statistics(sample, rs, cfg)
++        values[arm] = np.array([metrics[k] for k in z['keys']])
++        np.testing.assert_array_equal(z['arm_metrics'][0, i], values[arm])
++        np.testing.assert_allclose(z['arm_G_connected'][0, i], z['arm_G_raw'][0, i]-sample['M'].mean()**2, rtol=0, atol=0)
++    for i, (name, (a, b)) in enumerate(st.CONTRASTS.items()):
++        np.testing.assert_array_equal(z['contrast_metrics'][0, i], values[a]-values[b])
++    np.testing.assert_array_equal(z['interaction_metrics'][0], (values['S256']-values['R256'])-(values['S64']-values['R64']))
++    assert z['posthoc_metrics'].shape[1] == 1
++
++
++def test_equal_arm_contrasts_are_zero_and_formal_repeats_cannot_shrink(tmp_path):
++    _, stats, ref, bank, cfg = fixture()
++    seeds = list(range(8))
++    args = dict(generation_seeds_by_arm={a: seeds for a in st.ARMS}, q0a_generation_seeds=seeds,
++                output_dir=tmp_path, seed=91, repeats=50, preflight=True)
++    result = st.four_arm_statistics({a: stats for a in st.ARMS}, ref, bank, cfg, **args)
++    for label in st.CONTRASTS:
++        assert all(v == 0 for v in result['contrasts'][label].values() if v is not None)
++        for ci in result['uncertainty']['contrasts'][label].values():
++            if ci['finite_replicates']:
++                assert ci['lower'] == ci['upper'] == 0
++    assert result == st.four_arm_statistics({a: stats for a in st.ARMS}, ref, bank, cfg, **args)
++    with pytest.raises(ValueError, match='2000'):
++        st.four_arm_statistics({a: stats for a in st.ARMS}, ref, bank, cfg, **{**args, 'preflight': False})
++
++
++def test_report_escapes_cells_and_uses_percentage_points():
++    rows = report.table(['metric', 'value'], [['|mean M|', 'a|b']])
++    assert r'\|mean M\|' in rows[2] and r'a\|b' in rows[2]
++    assert report.format_value(.15, 'G_raw_main_relative_error') == '15.00%'
++    assert report.format_value(-.05, 'G_raw_main_relative_error', difference=True) == '-5.00 个百分点'
++
++
++def test_report_and_figures_consume_actual_statistics_schema(tmp_path):
++    _, stats, ref, bank, cfg = fixture(n=64, reference_count=2048)
++    seeds = list(range(128))
++    sd = tmp_path/'statistics'
++    result = st.four_arm_statistics({a: stats for a in st.ARMS}, ref, bank, cfg,
++             generation_seeds_by_arm={a: seeds[:64] for a in st.ARMS}, q0a_generation_seeds=seeds,
++             output_dir=sd/'bootstrap', seed=29, repeats=2, preflight=True, expected_count=64)
++    result['CPU_even_invariance'] = {'R64': {'passed': True}}
++    result['frozen_single_response'] = {'single_relative_errors': [
++        {'sampled_t': .999, 'main': .4, 'far': .6, 'far_reference_uncertainty': {'lower': .5, 'upper': .7,
++         'finite_replicates': 2, 'total_replicates': 2}}]}
++    (sd/'summary.json').write_text(json.dumps(json_safe(result)), encoding='utf8')
++    qa._save_npz(sd/'distributions.npz', **{f'{name}_{k}': value[k] for name, value in
++                 [(a, stats) for a in st.ARMS]+[('reference', ref)] for k in ('M', 'abs_M', 'energy')})
++    curves = np.array([ref['G_raw'].mean(0)]*2)
++    qa._save_npz(sd/'frozen_single_response.npz', r=ref['r'], single_curves=curves,
++                  reference_curve=curves[0], reference_curve_interval=curves)
++    (tmp_path/'configs').mkdir()
++    config = {'arms': {a: {'steps': int(a[1:]), 'symmetric': a.startswith('S')} for a in st.ARMS},
++              'source': {'publication_commit': 'test-fixture', 'checkpoint_sha256': 'test-fixture'}}
++    (tmp_path/'configs/effective_config.json').write_text(json.dumps(config))
++    lock = {'sample_count_per_arm': 64, 'reserve_seconds': 600,
++            'predicted_seconds_by_count': {'64': {'total_projected_seconds': 2000.}, '128': {'total_projected_seconds': 5600.}}}
++    (tmp_path/'configs/budget_lock.json').write_text(json.dumps(lock))
++    path = report.build_report(tmp_path)
++    text = path.read_text(encoding='utf8')
++    assert '不是第五臂' in text and '不能据此证明机制可识别' in text
++    for relative in re.findall(r'!?\[[^\]]*\]\(([^)]+)\)', text):
++        assert (tmp_path/relative).is_file(), relative
++    for stem in ('raw_correlation', 'even_distributions', 'secondary_statistics', 'paired_effects', 'frozen_single_response'):
++        assert (tmp_path/f'figures/{stem}.png').stat().st_size > 1000
++        assert (tmp_path/f'figures/{stem}.pdf').stat().st_size > 1000
+diff --git a/q0c/tools/audit_completed.py b/q0c/tools/audit_completed.py
+new file mode 100644
+index 0000000..f6b5e5f
+--- /dev/null
++++ b/q0c/tools/audit_completed.py
+@@ -0,0 +1,189 @@
++"""Read-only persisted Q0-C audit. No model forward, optimizer, or sampling.
++
++Usage: python q0c/tools/audit_completed.py --run-dir /absolute/run
++Optionally provide --source-run and --pinned-archive for a fresh Q0-A file audit.
++Results go to stdout unless an explicit --output path is supplied.
++"""
++from __future__ import annotations
++
++import argparse
++import json
++from pathlib import Path
++import sys
++
++import numpy as np
++
++REPO=Path(__file__).resolve().parents[2]
++for directory in (REPO/'src',REPO/'q0_w96_l1_medium_early20/src',REPO/'q0b/src',REPO/'q0c/src'):
++    sys.path.insert(0,str(directory))
++
++from q0.common import atomic_json,canonical_hash,read_json,sha256
++from q0c.source import ARMS,verify_source
++from q0b.source import CHECKPOINT_SHA256,PUBLICATION_COMMIT,PUBLICATION_SHA256
++
++
++def require(condition,message):
++    if not condition:raise ValueError(message)
++
++
++def _bound(root,relative):
++    path=(root/relative).resolve()
++    require(path.is_relative_to(root.resolve()),f'Artifact path escapes root: {relative}')
++    return path
++
++
++def audit(root,*,source_run=None,pinned_archive=None):
++    from q0c.sampler import validate_trajectory
++    root=Path(root).resolve();files={}
++    def record(relative):
++        path=_bound(root,relative);files[relative]=sha256(path);return path
++    def document(relative):return read_json(record(relative))
++    status=document('status.json');end=document('evaluation_status.json')
++    identity=document('manifests/identity.json');lock=document('configs/budget_lock.json')
++    cfg=document('configs/effective_config.json');clock=document('manifests/runtime_budget.json')
++    preflight=document('preflight/result.json');locked=document('manifests/locked_seeds.json')
++    src=document('manifests/q0a_source.json');seeds=document('manifests/seeds.json')
++    reference=document('manifests/reference.json');code=document('manifests/source.json')
++    binding=document('manifests/protocol_binding.json');probe=document('manifests/single_spin_probe.json')
++    env=document('manifests/environment.json');crn=document('manifests/common_random_numbers.json')
++    n=lock['sample_count_per_arm'];chosen=locked['generation_seeds']
++    require(n in (64,128) and locked['sample_count_per_arm']==n,'Formal count must be a common 64 or 128')
++    require(status.get('complete') is True and status['state']=='complete' and end['complete'],
++            'Q0-C did not complete its locked protocol')
++    require(status['training_updates']==end['training_updates']==cfg['training_updates']==0,
++            'Q0-C must have zero optimization updates')
++    require(status['parent_update']==cfg['parent_update']==15000 and cfg['arms']==ARMS,'Wrong source endpoint/matrix')
++    require(end['sample_count_per_arm']==n and end['total_samples']==4*n,'Completed sample count differs')
++    require(preflight['passed'] and lock['feasible'] and lock['identity']==identity and lock['wall_clock']==clock,
++            'Preflight/budget/identity gate differs')
++    require(status['updated_unix']<=clock['deadline_unix'] and clock['total_seconds']==cfg['budget']['total_seconds'],
++            'Completed endpoint is outside its original runtime budget')
++    require(identity['clock_sha256']==files['manifests/runtime_budget.json'] and
++            identity['config_sha256']==canonical_hash(cfg),'Clock/config checksum differs')
++    require(src['publication_commit']==PUBLICATION_COMMIT and src['publication_manifest_sha256']==PUBLICATION_SHA256
++            and src['checkpoint_sha256']==CHECKPOINT_SHA256 and src['q0b_weights_used'] is False,
++            'Source is not pinned original Q0-A')
++    require(src['identity_sha256']==canonical_hash({k:v for k,v in src.items() if k!='identity_sha256'}),
++            'Source manifest hash differs')
++    model_hash=src['model_sha256']
++    require(identity['model_sha256']==model_hash and identity['q0a_checkpoint_sha256']==CHECKPOINT_SHA256,
++            'Formal model identity differs')
++    require(binding['model_sha256']==model_hash and binding['q0c_source_identity_sha256']==src['identity_sha256']
++            and binding['training_updates']==0,'Protocol/source binding differs')
++    require(env['model_frozen'] and env['optimizer_constructed'] is False,'Frozen-model execution evidence missing')
++    original=src['generation_seeds']
++    require(len(original)==len(set(original))==128 and seeds['generation_seeds']==original
++            and chosen==original[:n],'Final common seeds are not the exact original Q0-A prefix')
++    require(reference['split']=='test' and reference['reference_count']==2048
++            and reference['reference_test']==src['final_reference']['reference_test'],
++            'Final reference is not the frozen Q0-A test bank')
++    require(probe==src['single_spin_probe'],'Pinned original single-spin evidence differs')
++    aggregate=canonical_hash({'files':code['files'],'dependency_files':code['dependency_files']})
++    require(aggregate==code['aggregate_sha256']==identity['source_sha256'],'Executable source identity differs')
++    for relative,digest in code['files'].items():
++        require(sha256(_bound(REPO/'q0c',relative))==digest,f'Q0-C executable changed: {relative}')
++    for relative,digest in code['dependency_files'].items():
++        require(sha256(_bound(REPO,relative))==digest,f'Q0-C dependency changed: {relative}')
++    verified=None
++    require((source_run is None)==(pinned_archive is None),'Provide both source-run and pinned-archive, or neither')
++    if source_run is not None:
++        verified=verify_source(source_run,repo_root=REPO,pinned_archive=pinned_archive)
++        require(verified.manifest==src,'Fresh verified source disagrees with persisted source manifest')
++    all_traces={};total_forwards=0;arm_totals={}
++    for arm,settings in ARMS.items():
++        prefix=f'generation/{arm}'
++        arm_identity=document(prefix+'/identity.json');summary=document(prefix+'/summary.json')
++        arm_hash=canonical_hash(arm_identity)
++        require(arm_identity=={**identity,'arm':arm,**settings,'generation_count':n,'generation_seeds':chosen},
++                f'{arm} immutable generation identity differs')
++        require(summary['complete'] and summary['generation_seeds']==chosen and summary['count']==n
++                and summary['reference_split']=='test' and summary['model_sha256']==model_hash,
++                f'{arm} summary identity/count/reference differs')
++        expected={f'sample_{i:03d}.npz' for i in range(n)}
++        require({p.name for p in (root/prefix/'samples').glob('sample_*.npz')}==expected,
++                f'{arm} contains missing or extra generated samples')
++        traces=[];count_forwards=0
++        for i,seed in enumerate(chosen):
++            path=record(f'{prefix}/samples/sample_{i:03d}.npz')
++            with np.load(path,allow_pickle=False) as z:
++                sample={key:z[key] for key in z.files}
++            require(int(sample['seed'])==seed and int(sample['generation_id'])==i and str(sample['arm'])==arm,
++                    f'{arm}/{i} seed/ordinal/arm differs')
++            require(str(sample['model_sha256'])==model_hash and str(sample['arm_identity_sha256'])==arm_hash,
++                    f'{arm}/{i} model/config identity differs')
++            require(sample['spins'].shape==(96,96) and bool(sample['symmetrized'])==settings['symmetric'],
++                    f'{arm}/{i} width/predictor differs')
++            checked=validate_trajectory(sample['spins'],sample,steps=settings['steps'])
++            count_forwards+=checked['actual_network_forwards']
++            if arm=='R64' and verified is not None:
++                require(np.array_equal(sample['spins'],verified.generated_spins[i]),f'R64/{i} differs from archived Q0-A')
++            traces.append({key:sample[key] for key in ('mask_sha256','reveal_sha256','reveal_step','current_t')})
++        require(count_forwards==summary['total_network_forwards'] and count_forwards<=summary['network_forwards_upper_bound'],
++                f'{arm} recorded network-forward totals differ')
++        if arm=='R64':require(summary['old_q0a_fields_bitwise_equal']==n,'R64 archive reproduction incomplete')
++        all_traces[arm]=traces;arm_totals[arm]=count_forwards;total_forwards+=count_forwards
++    for steps in (64,256):
++        for i in range(n):
++            a,b=all_traces[f'R{steps}'][i],all_traces[f'S{steps}'][i]
++            require(all(np.array_equal(a[key],b[key]) for key in a),f'Same-schedule CRN reveal mismatch: {steps}/{i}')
++    require(crn['passed'] and crn['generation_seeds_aligned_across_four_arms']
++            and crn['strict_same_step_reveal_pairs']=={'R64_vs_S64':n,'R256_vs_S256':n},'CRN manifest differs')
++    require(total_forwards==end['total_network_forwards'],'Final network-forward total differs')
++    stats=document('statistics/summary.json')
++    require(stats['complete'] and stats['reference_split']=='test' and stats['reference_count']==2048
++            and stats['generation_count']==stats['sample_count_per_arm']==n and stats['generation_seeds']==chosen
++            and stats['arm_order']==list(ARMS) and set(stats['arms'])==set(ARMS),'Statistics input identity differs')
++    uncertainty=stats['uncertainty']
++    require(uncertainty['repeats']==2000 and uncertainty['generation_seed_pairing'] and uncertainty['shared_MC_draw']
++            and not uncertainty.get('preflight',False),'Formal paired bootstrap policy differs')
++    require(set(stats['posthoc'])==set(stats['CPU_even_invariance'])=={'R64'},
++            'Post-hoc diagnostic must use only R64, without an additional experiment arm')
++    for arm in ('R64',):
++        check=stats['CPU_even_invariance'][arm]
++        require(check['passed'] and check['effective_generation_count']==n and check['new_GPU_samples']==0,
++                f'{arm} post-hoc sign-pairing is not an n-unit CPU diagnostic')
++    contrasts={'S64-R64':('S64','R64'),'R256-R64':('R256','R64'),
++               'S256-S64':('S256','S64'),'S256-R256':('S256','R256')}
++    for start in range(0,2000,25):
++        path=record(f'statistics/bootstrap/draws_{start:05d}.npz')
++        with np.load(path,allow_pickle=False) as z:
++            require(np.array_equal(z['draw_ids'],np.arange(start,start+25)) and list(z['arms'])==list(ARMS),
++                    f'Bootstrap draw/arm identities differ: {start}')
++            require(z['seed_indices'].shape==(25,n) and np.all((z['seed_indices']>=0)&(z['seed_indices']<n))
++                    and z['reference_indices'].shape[0]==25
++                    and np.all((z['reference_indices']>=0)&(z['reference_indices']<2048)),
++                    f'Bootstrap sample index identities differ: {start}')
++            values={name:z['arm_metrics'][:,j] for j,name in enumerate(ARMS)}
++            require(list(z['contrasts'])==list(contrasts),'Bootstrap contrast order differs')
++            require(list(z['posthoc_arms'])==['R64'] and z['posthoc_metrics'].shape[1]==1,
++                    'Bootstrap post-hoc diagnostic must retain only the original R64 sample identities')
++            for j,(name,(left,right)) in enumerate(contrasts.items()):
++                require(np.array_equal(z['contrast_metrics'][:,j],values[left]-values[right],equal_nan=True),
++                        f'Bootstrap contrast is not a difference of shared draws: {start}/{name}')
++            interaction=(values['S256']-values['R256'])-(values['S64']-values['R64'])
++            require(np.array_equal(z['interaction_metrics'],interaction,equal_nan=True),
++                    f'Bootstrap interaction differs from shared four-arm draw: {start}')
++    record('REPORT_ZH.md')
++    return dict(schema='q0c-completed-artifact-audit-v1',passed=True,training_updates=0,
++        checkpoint_sha256=CHECKPOINT_SHA256,model_sha256=model_hash,sample_count_per_arm=n,total_samples=4*n,
++        reference_split='test',bootstrap_repeats=2000,network_forwards=arm_totals,total_network_forwards=total_forwards,
++        source_files_freshly_reverified=verified is not None,same_schedule_reveals_verified=True,
++        test_reference_interval_reliable=uncertainty['block_rule'].get('interval_reliable'),
++        artifact_sha256=files,auditor_sha256=sha256(Path(__file__)),
++        scope='Persisted artifacts and declared model identities; no additional model execution or optimization')
++
++
++def main():
++    parser=argparse.ArgumentParser(description=__doc__)
++    parser.add_argument('--run-dir',type=Path,required=True)
++    parser.add_argument('--source-run',type=Path)
++    parser.add_argument('--pinned-archive',type=Path)
++    parser.add_argument('--output',type=Path)
++    args=parser.parse_args()
++    result=audit(args.run_dir,source_run=args.source_run,pinned_archive=args.pinned_archive)
++    if args.output is not None:atomic_json(args.output,result,exclusive=True)
++    print(json.dumps(result,ensure_ascii=False,indent=2))
++    return 0
++
++
++if __name__=='__main__':raise SystemExit(main())

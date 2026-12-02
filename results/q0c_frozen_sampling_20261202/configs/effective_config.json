@@ -1,0 +1,58 @@
+{
+  "arms": {
+    "R256": {
+      "steps": 256,
+      "symmetric": false
+    },
+    "R64": {
+      "steps": 64,
+      "symmetric": false
+    },
+    "S256": {
+      "steps": 256,
+      "symmetric": true
+    },
+    "S64": {
+      "steps": 64,
+      "symmetric": true
+    }
+  },
+  "budget": {
+    "basis": "Q0-B's 90-minute single-4090 cap, used as the operational assumption because the final Q0-C approval did not specify a numeric cap",
+    "hard_stop_grace_seconds": 15,
+    "output_io_and_report_unscaled_seconds": 120,
+    "reserve_seconds": 600,
+    "timed_samples_per_arm": 3,
+    "timing_margin": 1.25,
+    "total_seconds": 5400
+  },
+  "name": "q0c_frozen_symmetry_schedule_2x2",
+  "parent_update": 15000,
+  "sampling": {
+    "batch_size": 1,
+    "common_candidates": [
+      128,
+      64
+    ],
+    "precision": "bf16",
+    "reference_split": "test",
+    "rope_scale": 1.0,
+    "schedule": "cosine",
+    "seed_source": "original Q0-A ordered generation seeds",
+    "temperature": 1.0,
+    "width": 96
+  },
+  "source": {
+    "checkpoint_sha256": "2c77fda2358c0e7558da97e584107adb09557f98e52a8efeb7c65d106240de2a",
+    "publication_commit": "c0693904a9859b072c4c4c7fdb07793abc0867bf",
+    "repository": "zxfly666/ISM",
+    "source_aggregate_sha256": "432b4128826814b459ae60cc536da540618091df3662efcbbb7b27ad0f358221"
+  },
+  "statistics": {
+    "paired_bootstrap_repeats": 2000,
+    "posthoc_source": "R64",
+    "reference_split": "test",
+    "seed": 271832
+  },
+  "training_updates": 0
+}
