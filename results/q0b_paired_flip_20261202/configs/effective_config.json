@@ -1,0 +1,147 @@
+{
+  "budget": {
+    "hard_stop_grace_seconds": 12,
+    "reserve_seconds": 600,
+    "timed_generation_samples": 3,
+    "timed_updates": 40,
+    "timing_margin": 1.35,
+    "total_seconds": 5400,
+    "warmup_updates": 8
+  },
+  "diagnostics": {
+    "allmask_interval": 250,
+    "checkpoint_interval": 1000,
+    "final_allmask_threshold": 0.005,
+    "late_absolute_threshold": 0.02,
+    "late_relative_threshold": 0.5,
+    "late_updates": [
+      3250,
+      3500,
+      3750,
+      4000,
+      4250,
+      4500,
+      4750,
+      5000
+    ],
+    "light_crops": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "light_double_geometry": [
+      [
+        48,
+        40
+      ],
+      [
+        48,
+        56
+      ]
+    ],
+    "light_times": [
+      0.025,
+      0.1,
+      0.5,
+      0.95,
+      0.99,
+      0.999
+    ],
+    "reference_split": "val",
+    "summary_interval": 100
+  },
+  "expected_parameters": 1603840,
+  "local_updates": 5000,
+  "model": {
+    "bias": true,
+    "dropout": 0.05,
+    "mlp_ratio": 4,
+    "n_embd": 128,
+    "n_head": 8,
+    "n_layer": 8,
+    "rope_base": 32.0,
+    "rope_coordinate_scale": 1.0
+  },
+  "name": "q0b_paired_global_spin_flip",
+  "parent_update": 15000,
+  "preflight": {
+    "bf16_gradient_max_absolute": 0.02,
+    "bf16_gradient_relative_l2": 0.03,
+    "fp32_atol": 1e-06,
+    "fp32_rtol": 1e-05,
+    "restore_requires_bitwise_identity": true
+  },
+  "sampling": {
+    "batch_size": 1,
+    "count_per_arm": 128,
+    "reference_split": "val",
+    "rope_scale": 1.0,
+    "schedule": "cosine",
+    "seed_source": "Q0-A frozen generation seeds in original order",
+    "steps": 64,
+    "temperature": 1.0,
+    "width": 96
+  },
+  "seed": 271830,
+  "source": {
+    "base_commit": "75294f8e5c29f882c718e4f6d2bb69db34c305cf",
+    "publication_commit": "c0693904a9859b072c4c4c7fdb07793abc0867bf",
+    "publication_repository": "zxfly666/ISM",
+    "q0a_checkpoint_sha256": "2c77fda2358c0e7558da97e584107adb09557f98e52a8efeb7c65d106240de2a",
+    "q0a_source_sha256": "432b4128826814b459ae60cc536da540618091df3662efcbbb7b27ad0f358221"
+  },
+  "statistics": {
+    "reference_split": "val",
+    "repeats": 2000,
+    "seed": 271831
+  },
+  "training": {
+    "arms": {
+      "C": [
+        "A",
+        "B"
+      ],
+      "P": [
+        "A",
+        "-A"
+      ]
+    },
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "early_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "early_per_block": 1,
+    "ema": false,
+    "ensure_at_least_one": false,
+    "eps": 1e-08,
+    "force_all_mask_probability": 0.0,
+    "gradient_accumulation_steps": 2,
+    "gradient_clip_norm": 1.0,
+    "learning_rate": 1e-05,
+    "mask_conditioning": "sampled_t",
+    "microbatch_size": 1,
+    "ordinary_per_block": 4,
+    "ordinary_time_max": 1.0,
+    "ordinary_time_min": 0.2,
+    "precision": "bf16",
+    "rope_scale": 1.0,
+    "weight_decay": 0.01,
+    "width": 96
+  }
+}

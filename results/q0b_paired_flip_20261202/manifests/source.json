@@ -1,0 +1,19 @@
+{
+  "aggregate_sha256": "4449d7caecc66beb3cef1a383521a5c617219b0480767de31b0c555f9fadf9ac",
+  "files": {
+    "configs/q0b.json": "686336ad4890fd4629d93642ac40f2d0af584e76c05553b882924f909511a112",
+    "scripts/run_q0b.py": "ca225ab2179156662d45a3595bb5b2d32820e89b7f6404bfac49d280d575bae3",
+    "scripts/supervise.py": "12ce068a350d6e98d9abc46d1bf8ddcaf80450b78f399dda79946ad8dda0cacf",
+    "src/q0b/__init__.py": "f8f138472899a16116e0727840bd5d02cfd436e0e2be0958baf8f52eb6326e97",
+    "src/q0b/checkpoint.py": "f33be551cf43e3f2521e62e6196bb7e97dfae2a0e08ddb306793a023e4004640",
+    "src/q0b/config.py": "7ba5c7d58edc7a8ad7f6a801b3ea041581c5763051b3e3282ef9ccb7fa058c5e",
+    "src/q0b/evaluation.py": "c34a2ffa7d1c01cf5c7faf89b22133b330075c57dc36bae44f918aaf3ca4c7fc",
+    "src/q0b/plan.py": "4e35b6d0fd855b4b3752b737dca3b057b0c653a8d29f29d559b644d979971ecc",
+    "src/q0b/preflight_training.py": "0526dabbcd1917e5a43506c877d2407a2ccf7c3e9e5c76e8570aba06a6c4f45a",
+    "src/q0b/report.py": "f0f5074d2b19acb57f659a1c90792690497229bcd49e93eab699ed9e35be3bb3",
+    "src/q0b/runner.py": "361ea0a822a241cd8fda7d555ce2c41a485a9ffdba48c802ccb755d7ecbfe675",
+    "src/q0b/source.py": "98c943b214cd5deb603cb9dc0c95e5ce06e2e42d71dfa13eefeef7f62cb2601d",
+    "src/q0b/statistics.py": "b49215e801914155add7fc111b27a4539381509d6c1f36f559713c11bfec333d",
+    "src/q0b/training.py": "b56ee8b1b8d81e3a0193e4e6f28fd1babab9593075460df5734fa3a309e97478"
+  }
+}

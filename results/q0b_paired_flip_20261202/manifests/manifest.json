@@ -1,0 +1,99 @@
+{
+  "conditional_bank_sha256": "2b7c84ef981388774e1d456c3f8147319852a908a715d232298111b83e4f511a",
+  "double_visible_geometries": [
+    [
+      [
+        48,
+        40
+      ],
+      [
+        48,
+        56
+      ]
+    ],
+    [
+      [
+        40,
+        48
+      ],
+      [
+        48,
+        56
+      ]
+    ]
+  ],
+  "full_crop_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "full_time_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "late_allmask_updates": [
+    3250,
+    3500,
+    3750,
+    4000,
+    4250,
+    4500,
+    4750,
+    5000
+  ],
+  "light_crop_indices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "light_double_geometry_indices": [
+    0
+  ],
+  "light_time_indices": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    9
+  ],
+  "light_times": [
+    0.025,
+    0.1,
+    0.5,
+    0.95,
+    0.99,
+    0.999
+  ],
+  "objective_bank_sha256": "23ec2071c81edf48f8a174702b92a9e3854644a4e4fec1747a04066e73d4ba45",
+  "reference_bank_sha256": "d25ad68534967c37e4f816e6760e50841ef942f57c7d4621840c406a0c145fe7",
+  "reference_split": "val",
+  "schema": "q0b_frozen_validation_v1",
+  "single_visible_position": [
+    48,
+    48
+  ],
+  "source_config_sha256": "a42b69f0cdabfa512f03ae39927a5ea69a7d9629af64a7fad522041bd7aed750"
+}

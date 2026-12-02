@@ -1,0 +1,34 @@
+{
+  "C": {
+    "A_late": 0.03670930862426758,
+    "final_absolute_bias": 0.023420333862304688,
+    "final_single_point_pass": false,
+    "max_abs": 0.09243077039718628,
+    "rms": 0.04649081511055505,
+    "signed_mean": 0.01854671537876129,
+    "space_absolute_mean": 0.03670928813517094
+  },
+  "P": {
+    "A_late": 0.02449677884578705,
+    "final_absolute_bias": 0.05169445276260376,
+    "final_single_point_pass": false,
+    "max_abs": 0.05302250385284424,
+    "rms": 0.03017280435975654,
+    "signed_mean": -0.005995213985443115,
+    "space_absolute_mean": 0.02449681330472231
+  },
+  "P_minus_C": -0.01221252977848053,
+  "available": true,
+  "late_updates": [
+    3250,
+    3500,
+    3750,
+    4000,
+    4250,
+    4500,
+    4750,
+    5000
+  ],
+  "rule": "fail",
+  "verdict": "P 未同时达到预先指定的两个方向稳定性门槛。"
+}

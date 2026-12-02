@@ -1,0 +1,44 @@
+{
+  "caller_rng_restored": true,
+  "evaluation_isolation_differences": {
+    "C": {
+      "bitwise_equal": true,
+      "difference_squared": 0.0,
+      "max_absolute": 0.0,
+      "reference_squared": 23409363658.081474,
+      "relative_l2": 0.0,
+      "tensor_elements": 4811624
+    },
+    "P": {
+      "bitwise_equal": true,
+      "difference_squared": 0.0,
+      "max_absolute": 0.0,
+      "reference_squared": 23409363658.0864,
+      "relative_l2": 0.0,
+      "tensor_elements": 4811624
+    }
+  },
+  "module_modes_restored": true,
+  "passed": true,
+  "restore_differences": {
+    "C": {
+      "bitwise_equal": true,
+      "difference_squared": 0.0,
+      "max_absolute": 0.0,
+      "reference_squared": 23406243138.089725,
+      "relative_l2": 0.0,
+      "tensor_elements": 4811624
+    },
+    "P": {
+      "bitwise_equal": true,
+      "difference_squared": 0.0,
+      "max_absolute": 0.0,
+      "reference_squared": 23406243138.095657,
+      "relative_l2": 0.0,
+      "tensor_elements": 4811624
+    }
+  },
+  "restore_requires_bitwise_identity": true,
+  "save_restore_pair_verified": true,
+  "task_loss_and_counter_records_identical": true
+}

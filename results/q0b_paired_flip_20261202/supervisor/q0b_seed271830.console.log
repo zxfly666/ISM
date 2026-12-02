@@ -1,0 +1,8 @@
+{"event": "source_and_plan_verified", "unix_time": 1796215250.886573, "utc": "2026-12-02T12:40:50.886575+00:00", "identity": {"config_sha256": "02d40fb39339c4f129c5c20523e7e6be40dd81eece150c6654aab3398f48876d", "source_sha256": "4449d7caecc66beb3cef1a383521a5c617219b0480767de31b0c555f9fadf9ac", "q0a_source_identity": "c59d43aedaeba92d9e03a7649499a2b792ce68f9fe6bc838c16792a0b83c0bd2", "q0a_checkpoint_sha256": "2c77fda2358c0e7558da97e584107adb09557f98e52a8efeb7c65d106240de2a", "plan_sha256": "81a2cc7748eb219bb04efb21f253a6553c73655b30c08d1abfa18e3053d41260", "seed_manifest_sha256": "e86275b665bfbe59776b6d0bec7935c748a308d7a1abb97585adebd72d380e86", "clock_sha256": "2203d5c75a34b35e636840176dc94316eb671e89232db608c97b0a4b036f01a0"}}
+{"event": "gpu_preflight_complete", "unix_time": 1796215319.9666123, "utc": "2026-12-02T12:41:59.966620+00:00", "projected_seconds": 2926.4263515574858, "feasible": true}
+{"event": "formal_training_started", "unix_time": 1796215341.1446497, "utc": "2026-12-02T12:42:21.144656+00:00", "local_update": 0}
+{"event": "pair_checkpoint_committed", "unix_time": 1796215566.9717972, "utc": "2026-12-02T12:46:06.971809+00:00", "local_update": 1000}
+{"event": "pair_checkpoint_committed", "unix_time": 1796215802.821514, "utc": "2026-12-02T12:50:02.821529+00:00", "local_update": 2000}
+{"event": "pair_checkpoint_committed", "unix_time": 1796216032.981336, "utc": "2026-12-02T12:53:52.981350+00:00", "local_update": 3000}
+{"event": "pair_checkpoint_committed", "unix_time": 1796216258.608848, "utc": "2026-12-02T12:57:38.608861+00:00", "local_update": 4000}
+{"event": "pair_checkpoint_committed", "unix_time": 1796216482.3762295, "utc": "2026-12-02T13:01:22.376243+00:00", "local_update": 5000}

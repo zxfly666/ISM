@@ -1,0 +1,21 @@
+{
+  "backwards": 3,
+  "forwards": 3,
+  "gradient": {
+    "bitwise_equal": false,
+    "difference_squared": 0.0003438151236883212,
+    "max_absolute": 0.005859375,
+    "reference_squared": 79.9494867751764,
+    "relative_l2": 0.0020737416394706935,
+    "tensor_elements": 1603840
+  },
+  "hard_loss": 0.7460271120071411,
+  "optimizer_steps": 0,
+  "passed": true,
+  "precision": "BF16 forward/FP32 parameter gradients",
+  "soft_loss": 0.7460271716117859,
+  "tolerance": {
+    "max_absolute": 0.02,
+    "relative_l2": 0.03
+  }
+}

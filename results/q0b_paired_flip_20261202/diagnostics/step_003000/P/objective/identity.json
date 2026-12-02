@@ -1,0 +1,20 @@
+{
+  "bank_sha256": "23ec2071c81edf48f8a174702b92a9e3854644a4e4fec1747a04066e73d4ba45",
+  "evaluation_source_sha256": "c34a2ffa7d1c01cf5c7faf89b22133b330075c57dc36bae44f918aaf3ca4c7fc",
+  "kind": "objective_validation",
+  "model_sha256": "0ebc176fe8f9acf34636ca68d831639f6c05e614c6cebec88431d361fb85cbbc",
+  "output_identity": {
+    "arm": "P",
+    "clock_sha256": "2203d5c75a34b35e636840176dc94316eb671e89232db608c97b0a4b036f01a0",
+    "config_sha256": "02d40fb39339c4f129c5c20523e7e6be40dd81eece150c6654aab3398f48876d",
+    "lineage_update": 18000,
+    "local_update": 3000,
+    "plan_sha256": "81a2cc7748eb219bb04efb21f253a6553c73655b30c08d1abfa18e3053d41260",
+    "q0a_checkpoint_sha256": "2c77fda2358c0e7558da97e584107adb09557f98e52a8efeb7c65d106240de2a",
+    "q0a_source_identity": "c59d43aedaeba92d9e03a7649499a2b792ce68f9fe6bc838c16792a0b83c0bd2",
+    "seed_manifest_sha256": "e86275b665bfbe59776b6d0bec7935c748a308d7a1abb97585adebd72d380e86",
+    "source_sha256": "4449d7caecc66beb3cef1a383521a5c617219b0480767de31b0c555f9fadf9ac"
+  },
+  "schema": "q0b_evaluation_v1",
+  "source_config_sha256": "a42b69f0cdabfa512f03ae39927a5ea69a7d9629af64a7fad522041bd7aed750"
+}

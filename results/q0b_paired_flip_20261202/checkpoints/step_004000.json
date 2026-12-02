@@ -1,0 +1,30 @@
+{
+  "arms": {
+    "C": {
+      "local_update": 4000,
+      "path": "commits/u004000_8a97e269768b4cb2b354b3af882bcdba/C.pt",
+      "sha256": "57c996ad69f984af0a1d9977665c0aa6dc5b2737bc0be622bcd727117b30ca3e"
+    },
+    "P": {
+      "local_update": 4000,
+      "path": "commits/u004000_8a97e269768b4cb2b354b3af882bcdba/P.pt",
+      "sha256": "21c907d44a446ed3b9be72beb8fbac59459f483940814a128c12c8d0d267b1c4"
+    }
+  },
+  "commit_id": "u004000_8a97e269768b4cb2b354b3af882bcdba",
+  "committed_unix": 1796216258.595912,
+  "identity": {
+    "clock_sha256": "2203d5c75a34b35e636840176dc94316eb671e89232db608c97b0a4b036f01a0",
+    "config_sha256": "02d40fb39339c4f129c5c20523e7e6be40dd81eece150c6654aab3398f48876d",
+    "plan_sha256": "81a2cc7748eb219bb04efb21f253a6553c73655b30c08d1abfa18e3053d41260",
+    "q0a_checkpoint_sha256": "2c77fda2358c0e7558da97e584107adb09557f98e52a8efeb7c65d106240de2a",
+    "q0a_source_identity": "c59d43aedaeba92d9e03a7649499a2b792ce68f9fe6bc838c16792a0b83c0bd2",
+    "seed_manifest_sha256": "e86275b665bfbe59776b6d0bec7935c748a308d7a1abb97585adebd72d380e86",
+    "source_sha256": "4449d7caecc66beb3cef1a383521a5c617219b0480767de31b0c555f9fadf9ac"
+  },
+  "lineage_update": 19000,
+  "local_update": 4000,
+  "parent_update": 15000,
+  "plan_sha256": "81a2cc7748eb219bb04efb21f253a6553c73655b30c08d1abfa18e3053d41260",
+  "schema": "q0b-paired-checkpoint-v1"
+}

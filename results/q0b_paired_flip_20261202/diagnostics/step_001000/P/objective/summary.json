@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "counts": {
+    "early": 13,
+    "ordinary": 52
+  },
+  "directory": "/root/q0_medium_20261202/q0b/runs/q0b_seed271830/diagnostics/step_001000/P/objective",
+  "early_loss": 0.5109004768041464,
+  "mixture_loss": 0.36698846817016606,
+  "ordinary_loss": 0.33101046601167095,
+  "split": "val",
+  "weighting": "0.8*ordinary task mean+0.2*early task mean; fixed-site 1/t NELBO",
+  "zero_mask_tasks": 0
+}

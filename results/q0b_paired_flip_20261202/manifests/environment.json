@@ -1,0 +1,21 @@
+{
+  "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+  "capability": [
+    8,
+    9
+  ],
+  "cuda_available": true,
+  "cuda_version": "12.8",
+  "deterministic_algorithms": true,
+  "flash_sdp_enabled": true,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "mem_efficient_sdp_enabled": true,
+  "numba": "0.59.1",
+  "numpy": "1.26.4",
+  "platform": "Linux-5.15.0-171-generic-x86_64-with-glibc2.39",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "scipy": "1.15.2",
+  "torch": "2.7.0a0+7c8ec84dab.nv25.03",
+  "total_memory": 25250627584,
+  "utc": "2026-12-02T12:40:50.872456+00:00"
+}

@@ -1,0 +1,56 @@
+{
+  "name": "q0b_paired_global_spin_flip",
+  "parent_update": 15000,
+  "local_updates": 5000,
+  "seed": 271830,
+  "expected_parameters": 1603840,
+  "source": {
+    "publication_repository": "zxfly666/ISM",
+    "publication_commit": "c0693904a9859b072c4c4c7fdb07793abc0867bf",
+    "base_commit": "75294f8e5c29f882c718e4f6d2bb69db34c305cf",
+    "q0a_source_sha256": "432b4128826814b459ae60cc536da540618091df3662efcbbb7b27ad0f358221",
+    "q0a_checkpoint_sha256": "2c77fda2358c0e7558da97e584107adb09557f98e52a8efeb7c65d106240de2a"
+  },
+  "model": {
+    "n_layer": 8, "n_embd": 128, "n_head": 8, "mlp_ratio": 4,
+    "bias": true, "dropout": 0.05, "rope_base": 32.0, "rope_coordinate_scale": 1.0
+  },
+  "training": {
+    "width": 96, "microbatch_size": 1, "gradient_accumulation_steps": 2,
+    "learning_rate": 0.00001, "betas": [0.9, 0.95], "eps": 1e-8,
+    "weight_decay": 0.01, "gradient_clip_norm": 1.0, "precision": "bf16", "rope_scale": 1.0,
+    "ordinary_per_block": 4, "early_per_block": 1,
+    "ordinary_time_min": 0.2, "ordinary_time_max": 1.0,
+    "early_indices": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "mask_conditioning": "sampled_t", "force_all_mask_probability": 0.0,
+    "ensure_at_least_one": false, "ema": false,
+    "arms": {"C": ["A", "B"], "P": ["A", "-A"]}
+  },
+  "diagnostics": {
+    "reference_split": "val", "summary_interval": 100,
+    "allmask_interval": 250, "checkpoint_interval": 1000,
+    "light_crops": [0, 1, 2, 3], "light_times": [0.025, 0.1, 0.5, 0.95, 0.99, 0.999],
+    "light_double_geometry": [[48, 40], [48, 56]],
+    "late_updates": [3250, 3500, 3750, 4000, 4250, 4500, 4750, 5000],
+    "late_absolute_threshold": 0.02, "late_relative_threshold": 0.5,
+    "final_allmask_threshold": 0.005
+  },
+  "sampling": {
+    "steps": 64, "schedule": "cosine", "temperature": 1.0, "width": 96,
+    "rope_scale": 1.0, "batch_size": 1, "count_per_arm": 128,
+    "seed_source": "Q0-A frozen generation seeds in original order",
+    "reference_split": "val"
+  },
+  "statistics": {"repeats": 2000, "seed": 271831, "reference_split": "val"},
+  "budget": {
+    "total_seconds": 5400, "reserve_seconds": 600, "timing_margin": 1.35,
+    "warmup_updates": 8, "timed_updates": 40, "timed_generation_samples": 3,
+    "hard_stop_grace_seconds": 12
+  },
+  "preflight": {
+    "fp32_rtol": 1e-5, "fp32_atol": 1e-6,
+    "bf16_gradient_max_absolute": 0.02,
+    "bf16_gradient_relative_l2": 0.03,
+    "restore_requires_bitwise_identity": true
+  }
+}

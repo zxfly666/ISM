@@ -1,0 +1,159 @@
+{
+  "attempt": "attempt_1796215250895973196",
+  "measurements": {
+    "allmask_seconds": 0.08064545691013336,
+    "checkpoint_restore_seconds": 0.1610778532922268,
+    "checkpoint_write_seconds": 1.5967192202806473,
+    "full_condition_seconds": 20.954379845410585,
+    "generation_sample_seconds": [
+      1.1003702320158482,
+      1.0934230834245682,
+      1.0993330590426922
+    ],
+    "generation_seconds": 1.1003702320158482,
+    "light_condition_seconds": 1.8838508799672127,
+    "objective_seconds": 1.8220438696444035,
+    "paired_update_p95_seconds": 0.2385933795943856,
+    "paired_update_seconds": 0.23216186575591563,
+    "peak_memory_allocated_bytes": 690896896,
+    "peak_memory_reserved_bytes": 799014912,
+    "statistics_seconds": 15.153523411601782,
+    "timed_paired_updates": 40
+  },
+  "passed": true,
+  "sampler": {
+    "extra_random_draws": 0,
+    "forward_counts": [
+      64,
+      64,
+      64
+    ],
+    "passed": true,
+    "recorded_equals_Q0A_sampler": true,
+    "recorded_equals_unrecorded": true,
+    "trajectory": {
+      "model_forwards": 64,
+      "passed": true,
+      "probability_trajectory_valid": true,
+      "reconstructable": true,
+      "steps": 64
+    }
+  },
+  "statistics": {
+    "complete": true,
+    "directory": "/root/q0_medium_20261202/q0b/runs/q0b_seed271830/preflight/attempt_1796215250895973196/statistics",
+    "elapsed_seconds": 15.133552517741919,
+    "extrapolated": false,
+    "generation_count": 128,
+    "passed": true,
+    "reference_count": 2048,
+    "repeats": 2000,
+    "zero_paired_difference": true
+  },
+  "training": {
+    "checks": {
+      "complete_restore_and_evaluation_isolation": {
+        "caller_rng_restored": true,
+        "evaluation_isolation_differences": {
+          "C": {
+            "bitwise_equal": true,
+            "difference_squared": 0.0,
+            "max_absolute": 0.0,
+            "reference_squared": 23409363658.081474,
+            "relative_l2": 0.0,
+            "tensor_elements": 4811624
+          },
+          "P": {
+            "bitwise_equal": true,
+            "difference_squared": 0.0,
+            "max_absolute": 0.0,
+            "reference_squared": 23409363658.0864,
+            "relative_l2": 0.0,
+            "tensor_elements": 4811624
+          }
+        },
+        "module_modes_restored": true,
+        "passed": true,
+        "restore_differences": {
+          "C": {
+            "bitwise_equal": true,
+            "difference_squared": 0.0,
+            "max_absolute": 0.0,
+            "reference_squared": 23406243138.089725,
+            "relative_l2": 0.0,
+            "tensor_elements": 4811624
+          },
+          "P": {
+            "bitwise_equal": true,
+            "difference_squared": 0.0,
+            "max_absolute": 0.0,
+            "reference_squared": 23406243138.095657,
+            "relative_l2": 0.0,
+            "tensor_elements": 4811624
+          }
+        },
+        "restore_requires_bitwise_identity": true,
+        "save_restore_pair_verified": true,
+        "task_loss_and_counter_records_identical": true
+      },
+      "fp32_allmask_mathematics": {
+        "atol": 1e-06,
+        "gradient": {
+          "bitwise_equal": false,
+          "difference_squared": 4.625646924955734e-18,
+          "max_absolute": 3.7834979593753815e-10,
+          "reference_squared": 6.775140624293195e-06,
+          "relative_l2": 8.262796999155597e-07,
+          "tensor_elements": 98
+        },
+        "hard_loss": 0.6934792995452881,
+        "loss_absolute_error": 5.960464477539063e-08,
+        "passed": true,
+        "rtol": 1e-05,
+        "soft_loss": 0.6934792399406433
+      },
+      "initialization_pairing_and_dropout": {
+        "dropout_repeat_bitwise_equal": true,
+        "exact_P_flip": true,
+        "initial_model_optimizer_bitwise_equal": true,
+        "next_update_dropout_state_differs": true,
+        "no_mutable_storage_sharing": true,
+        "passed": true,
+        "shared_mask": true,
+        "update_C_leaves_P_unchanged": true
+      },
+      "model_allmask_parameter_gradients": {
+        "backwards": 3,
+        "forwards": 3,
+        "gradient": {
+          "bitwise_equal": false,
+          "difference_squared": 0.0003438151236883212,
+          "max_absolute": 0.005859375,
+          "reference_squared": 79.9494867751764,
+          "relative_l2": 0.0020737416394706935,
+          "tensor_elements": 1603840
+        },
+        "hard_loss": 0.7460271120071411,
+        "optimizer_steps": 0,
+        "passed": true,
+        "precision": "BF16 forward/FP32 parameter gradients",
+        "soft_loss": 0.7460271716117859,
+        "tolerance": {
+          "max_absolute": 0.02,
+          "relative_l2": 0.03
+        }
+      }
+    },
+    "elapsed_seconds": 8.386189930140972,
+    "formal_initialization_required": "Create a fresh TrainingCoordinator from the verified Q0-A source after preflight.",
+    "formal_updates_consumed": 0,
+    "passed": true,
+    "tolerances": {
+      "bf16_gradient_max_absolute": 0.02,
+      "bf16_gradient_relative_l2": 0.03,
+      "fp32_atol": 1e-06,
+      "fp32_rtol": 1e-05,
+      "restore_requires_bitwise_identity": true
+    }
+  }
+}

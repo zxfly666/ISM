@@ -1,0 +1,10 @@
+{
+  "dropout_repeat_bitwise_equal": true,
+  "exact_P_flip": true,
+  "initial_model_optimizer_bitwise_equal": true,
+  "next_update_dropout_state_differs": true,
+  "no_mutable_storage_sharing": true,
+  "passed": true,
+  "shared_mask": true,
+  "update_C_leaves_P_unchanged": true
+}

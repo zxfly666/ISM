@@ -1,0 +1,55 @@
+{
+  "estimated_components_unscaled_seconds": {
+    "allmask": 3.387109190225601,
+    "checkpoint": 11.177034541964531,
+    "fixed_objective": 20.042482566088438,
+    "full_conditionals": 62.863139536231756,
+    "generation": 281.69477939605713,
+    "light_conditionals": 18.838508799672127,
+    "paired_training": 1160.8093287795782,
+    "plots_report_and_io": 90.0,
+    "statistics": 15.153523411601782
+  },
+  "evaluation_reservation_seconds": 709.2567952601239,
+  "feasible": true,
+  "fixed_local_updates": 5000,
+  "identity": {
+    "clock_sha256": "2203d5c75a34b35e636840176dc94316eb671e89232db608c97b0a4b036f01a0",
+    "config_sha256": "02d40fb39339c4f129c5c20523e7e6be40dd81eece150c6654aab3398f48876d",
+    "plan_sha256": "81a2cc7748eb219bb04efb21f253a6553c73655b30c08d1abfa18e3053d41260",
+    "q0a_checkpoint_sha256": "2c77fda2358c0e7558da97e584107adb09557f98e52a8efeb7c65d106240de2a",
+    "q0a_source_identity": "c59d43aedaeba92d9e03a7649499a2b792ce68f9fe6bc838c16792a0b83c0bd2",
+    "seed_manifest_sha256": "e86275b665bfbe59776b6d0bec7935c748a308d7a1abb97585adebd72d380e86",
+    "source_sha256": "4449d7caecc66beb3cef1a383521a5c617219b0480767de31b0c555f9fadf9ac"
+  },
+  "measurements": {
+    "allmask_seconds": 0.08064545691013336,
+    "checkpoint_restore_seconds": 0.1610778532922268,
+    "checkpoint_write_seconds": 1.5967192202806473,
+    "full_condition_seconds": 20.954379845410585,
+    "generation_sample_seconds": [
+      1.1003702320158482,
+      1.0934230834245682,
+      1.0993330590426922
+    ],
+    "generation_seconds": 1.1003702320158482,
+    "light_condition_seconds": 1.8838508799672127,
+    "objective_seconds": 1.8220438696444035,
+    "paired_update_p95_seconds": 0.2385933795943856,
+    "paired_update_seconds": 0.23216186575591563,
+    "peak_memory_allocated_bytes": 690896896,
+    "peak_memory_reserved_bytes": 799014912,
+    "statistics_seconds": 15.153523411601782,
+    "timed_paired_updates": 40
+  },
+  "projected_total_seconds": 2926.4263515574858,
+  "reserve_seconds": 600,
+  "seconds_spent_at_gate": 80.07237815856934,
+  "timing_margin": 1.35,
+  "wall_clock": {
+    "deadline_unix": 1796220639.8807569,
+    "scope": "source verification, preflight, both arms and final evaluation",
+    "started_unix": 1796215239.8807569,
+    "total_seconds": 5400
+  }
+}

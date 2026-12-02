@@ -1,0 +1,16 @@
+{
+  "atol": 1e-06,
+  "gradient": {
+    "bitwise_equal": false,
+    "difference_squared": 4.625646924955734e-18,
+    "max_absolute": 3.7834979593753815e-10,
+    "reference_squared": 6.775140624293195e-06,
+    "relative_l2": 8.262796999155597e-07,
+    "tensor_elements": 98
+  },
+  "hard_loss": 0.6934792995452881,
+  "loss_absolute_error": 5.960464477539063e-08,
+  "passed": true,
+  "rtol": 1e-05,
+  "soft_loss": 0.6934792399406433
+}
