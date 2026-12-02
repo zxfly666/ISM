@@ -1,0 +1,50 @@
+{
+  "allmask": {
+    "max_abs_p_minus_half": 0.009764373302459717,
+    "mean_abs_p_minus_half": 0.009764373302459717,
+    "mean_p_plus": 0.5097643733024597,
+    "rope_scale": 1.0,
+    "t": 1.0
+  },
+  "arrays": "diagnostics/final/best/W48/single_response.npz",
+  "center": [
+    24,
+    24
+  ],
+  "geometry": "Equal target pixels about fixed center; rint Euclidean shells, visible center excluded; exact-displacement matched MC, no radial interpolation.",
+  "reference_chains": [
+    0,
+    1
+  ],
+  "reference_count": 1024,
+  "single_relative_errors": [
+    {
+      "far": 0.5640160584449443,
+      "main": 0.367590084117741,
+      "sampled_t": 0.9995659722222222
+    },
+    {
+      "far": 0.5640160584449443,
+      "main": 0.367590084117741,
+      "sampled_t": 0.9996988186962042
+    }
+  ],
+  "single_times": [
+    0.9995659722222222,
+    0.9996988186962042
+  ],
+  "sum_minus_one": [
+    {
+      "max_abs": 0.03641688823699951,
+      "mean": -0.0230916365981102,
+      "mean_abs": 0.02310548536479473,
+      "sampled_t": 0.9995659722222222
+    },
+    {
+      "max_abs": 0.03641688823699951,
+      "mean": -0.0230916365981102,
+      "mean_abs": 0.02310548536479473,
+      "sampled_t": 0.9996988186962042
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "data": {
+    "batch_size_by_width": {
+      "32": 4,
+      "48": 2,
+      "64": 1
+    },
+    "minimum_train_slow_ess": 1000.0,
+    "parent_length": 512,
+    "sources": {
+      "test": [
+        {
+          "chains": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "source_run": "stage0_l512_test_expanded"
+        }
+      ],
+      "train": [
+        {
+          "chains": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "source_run": "stage0_l512_train_expanded"
+        }
+      ],
+      "val": [
+        {
+          "chains": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "source_run": "stage0_l512_val_expanded"
+        }
+      ]
+    },
+    "train_parent_limit": 4096,
+    "train_parent_subset_seed": 314159,
+    "train_widths": [
+      32,
+      48,
+      64
+    ]
+  },
+  "evaluation": {
+    "forward_probe_widths": [
+      96,
+      128
+    ],
+    "gate_thresholds": {
+      "max_abs_magnetization_wasserstein": 0.1,
+      "max_binder_absolute_error": 0.08,
+      "max_energy_wasserstein": 0.1,
+      "max_g_axis_relative_l2": 0.15,
+      "max_g_connected_relative_l2": 0.12,
+      "max_g_diagonal_relative_l2": 0.15,
+      "max_g_relative_l2": 0.1,
+      "max_magnetization_wasserstein": 0.1
+    },
+    "patch_shuffle_repeats": 8,
+    "patch_tile_by_width": {
+      "32": 8,
+      "48": 12,
+      "64": 16
+    },
+    "r_max_fraction": 0.25,
+    "r_min": 2,
+    "reference_parent_count": 1024
+  },
+  "model": {
+    "bias": true,
+    "dropout": 0.05,
+    "mlp_ratio": 4,
+    "n_embd": 64,
+    "n_head": 4,
+    "n_layer": 4,
+    "rope_base": 10000.0
+  },
+  "output_dir": "outputs/stage1_replication_20261203",
+  "sampling": {
+    "batch_size_by_width": {
+      "32": 8,
+      "48": 4,
+      "64": 2
+    },
+    "confidence_noise_scale": 1.0,
+    "method": "absorbing_diffusion",
+    "n_generated_by_width": {
+      "32": 1024,
+      "48": 1024,
+      "64": 1024
+    },
+    "seed_repeats": 4,
+    "seed_stride": 1000003,
+    "steps": 64,
+    "temperature": 1.0,
+    "time_schedule": "cosine"
+  },
+  "seed": 271829,
+  "training": {
+    "amp_dtype": "bfloat16",
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "device": "auto",
+    "ensure_at_least_one": false,
+    "evaluation_checkpoint": "best",
+    "force_all_mask_probability": 0.0,
+    "grad_clip": 1.0,
+    "gradient_accumulation_steps": 2,
+    "learning_rate": 0.0001,
+    "log_interval": 100,
+    "loss_objective": "nelbo",
+    "mask_conditioning": "sampled_t",
+    "mask_ratio_max": 1.0,
+    "mask_ratio_min": 0.2,
+    "max_updates": 50000,
+    "min_learning_rate": 1e-05,
+    "progress_bar": true,
+    "validation_interval": 500,
+    "validation_parent_count_by_width": {
+      "32": 128,
+      "48": 128,
+      "64": 128
+    },
+    "validation_t_grid": [
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "warmup_updates": 1000,
+    "weight_decay": 0.01
+  }
+}

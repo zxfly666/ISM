@@ -1,0 +1,17 @@
+S1R_RECOVERY_PROGRESS {'event': 's1r_independent_audit', 'width': 32}
+S1R_RECOVERY_PROGRESS {'event': 's1r_independent_audit', 'width': 48}
+S1R_RECOVERY_PROGRESS {'event': 's1r_independent_audit', 'width': 64}
+Traceback (most recent call last):
+  File "/root/q0_medium_20261202/s1r/scripts/recover_s1r_audit.py", line 128, in main
+    recover(run, args.source_run, args.pinned_archive)
+  File "/root/q0_medium_20261202/s1r/scripts/recover_s1r_audit.py", line 79, in recover
+    report_path = report.generate_report(run, repo_root=REPO)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/q0_medium_20261202/s1r/src/s1r/report.py", line 208, in generate_report
+    allmask, response_rows = _load_diagnostics(run, mechanism_arrays)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/q0_medium_20261202/s1r/src/s1r/report.py", line 116, in _load_diagnostics
+    allmask.append(dict(update=int(values["update"]), width=width, **values["widths"][str(width)]))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: dict() got multiple values for keyword argument 'width'
+S1R_AUDIT_RECOVERY_COMPLETE

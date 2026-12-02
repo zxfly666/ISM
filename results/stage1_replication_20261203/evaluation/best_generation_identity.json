@@ -1,0 +1,42 @@
+{
+  "checkpoint": {
+    "file": "training/checkpoint_best.pt",
+    "label": "Best",
+    "model_config": {
+      "bias": true,
+      "dropout": 0.05,
+      "mask_token": 2,
+      "mlp_ratio": 4,
+      "n_embd": 64,
+      "n_head": 4,
+      "n_layer": 4,
+      "rope_base": 10000.0,
+      "rope_coordinate_scale": 1.0,
+      "vocab_size": 3
+    },
+    "model_sha256": "9149cfa511e4758ea026e98d68b401994186e28bbabee5b15165a604a3ad12cc",
+    "selection": "minimum original lambda=1 validation NELBO",
+    "sha256": "6a5aca69c9fb7d949949edc474b376db8ddf7481e31a852f86bc6a495fa6c4e3",
+    "update": 46500,
+    "val_loss": 0.3179291844800381
+  },
+  "configuration_indices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "coordinate_scale": 1.0,
+  "implementation": "Pinned critical_ising.stage1_pipeline._evaluate_generation unmodified return values",
+  "native_independent_mc_chains": [
+    2,
+    3
+  ],
+  "native_reference_chains": [
+    0,
+    1
+  ],
+  "reference_count": 1024,
+  "repeat_seed_rule": "271829+10000+W+1000003*k; native batch seeds add within-repeat start",
+  "symmetrization": false
+}

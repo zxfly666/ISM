@@ -1,0 +1,175 @@
+{
+  "all_trained_size_gates_pass": true,
+  "audit_source_sha256": "27aa89e9f01b5f45a1d8983bd74b5648a6c1ac150d59f97288878fcc8d941088",
+  "checkpoint_comparisons_checked": 3,
+  "complete": true,
+  "elapsed_seconds": 16.255014684051275,
+  "official_checkpoint_update": 46500,
+  "passed": true,
+  "report_data_sha256": "9ab50a01a1cb0dc984d2d2902d072984e8195ea3ba9d45e045e4d2b913a88af7",
+  "schema": "s1r_independent_numerical_audit_v1",
+  "scope": "Raw-array metric, native seed/reference/patch-shuffle protocol, checkpoint identity and exact original gate audit; no inference replay and no training-seed uncertainty.",
+  "upstream_provenance": {
+    "CRLF_files": [
+      "configs/stage0_l512_test_expanded.json",
+      "configs/stage0_l512_train_expanded.json",
+      "configs/stage0_l512_val_expanded.json",
+      "results/stage1_baseline_64step/README.md",
+      "results/stage1_baseline_64step/baseline_summary.csv",
+      "results/stage1_baseline_64step/run_config.json",
+      "results/stage1_baseline_64step/sampling_seed_metrics.csv",
+      "scripts/run_stage1.py",
+      "src/critical_ising/__init__.py",
+      "src/critical_ising/crops.py",
+      "src/critical_ising/diagnostics.py",
+      "src/critical_ising/exact.py",
+      "src/critical_ising/masked_generation.py",
+      "src/critical_ising/masked_transformer.py",
+      "src/critical_ising/observables.py",
+      "src/critical_ising/pipeline.py",
+      "src/critical_ising/plotting.py",
+      "src/critical_ising/stage1_data.py",
+      "src/critical_ising/stage1_diagnostics.py",
+      "src/critical_ising/stage1_metrics.py",
+      "src/critical_ising/stage1_pipeline.py",
+      "src/critical_ising/stage2_metrics.py",
+      "src/critical_ising/stage2_pipeline.py",
+      "src/critical_ising/stage3_attention.py",
+      "src/critical_ising/stage3_pipeline.py",
+      "src/critical_ising/wolff.py"
+    ],
+    "LF_normalized_Git_sha256_verified": true,
+    "files_checked": 26,
+    "manifest_sha256": "ca24c0e9e66845c995ae2193436d101eb7893769ce96a1996fd4598d2c91d00d",
+    "normalization": "CRLF to LF only; no whitespace stripping or other content normalization",
+    "server_original_byte_sha256_verified": true
+  },
+  "widths": {
+    "32": {
+      "gate_pass": true,
+      "gates": {
+        "abs_magnetization_wasserstein": true,
+        "binder_u4_absolute_error": true,
+        "energy_wasserstein": true,
+        "g_axis_relative_l2": true,
+        "g_connected_relative_l2": true,
+        "g_diagonal_relative_l2": true,
+        "g_relative_l2": true,
+        "magnetization_wasserstein": true,
+        "patch_shuffle_worse_than_model_connected_g": true,
+        "patch_shuffle_worse_than_model_g": true
+      },
+      "independent_mc_chains": [
+        2,
+        3
+      ],
+      "independent_metrics": {
+        "abs_magnetization_wasserstein": 0.05405235290527344,
+        "binder_u4_absolute_error": 0.04778363237097949,
+        "energy_wasserstein": 0.01882048576108871,
+        "g_axis_relative_l2": 0.043390713651238304,
+        "g_connected_relative_l2": 0.046788393219301484,
+        "g_diagonal_relative_l2": 0.07198719345704503,
+        "g_relative_l2": 0.04632212262391621,
+        "magnetization_wasserstein": 0.05540657043457031
+      },
+      "mechanism": {
+        "center_excluded": true,
+        "exact_displacement_MC_checked": true,
+        "probabilities_checked": true
+      },
+      "native_crop_replay": true,
+      "passed": true,
+      "patch_shuffle_repeats_checked": 8,
+      "reference_count": 1024,
+      "test_reference_chains": [
+        0,
+        1
+      ]
+    },
+    "48": {
+      "gate_pass": true,
+      "gates": {
+        "abs_magnetization_wasserstein": true,
+        "binder_u4_absolute_error": true,
+        "energy_wasserstein": true,
+        "g_axis_relative_l2": true,
+        "g_connected_relative_l2": true,
+        "g_diagonal_relative_l2": true,
+        "g_relative_l2": true,
+        "magnetization_wasserstein": true,
+        "patch_shuffle_worse_than_model_connected_g": true,
+        "patch_shuffle_worse_than_model_g": true
+      },
+      "independent_mc_chains": [
+        2,
+        3
+      ],
+      "independent_metrics": {
+        "abs_magnetization_wasserstein": 0.04313151041666667,
+        "binder_u4_absolute_error": 0.036406014519889784,
+        "energy_wasserstein": 0.024298052415780147,
+        "g_axis_relative_l2": 0.06424638041621245,
+        "g_connected_relative_l2": 0.06500644532414729,
+        "g_diagonal_relative_l2": 0.08201107607317983,
+        "g_relative_l2": 0.06350761925198378,
+        "magnetization_wasserstein": 0.04875522189670139
+      },
+      "mechanism": {
+        "center_excluded": true,
+        "exact_displacement_MC_checked": true,
+        "probabilities_checked": true
+      },
+      "native_crop_replay": true,
+      "passed": true,
+      "patch_shuffle_repeats_checked": 8,
+      "reference_count": 1024,
+      "test_reference_chains": [
+        0,
+        1
+      ]
+    },
+    "64": {
+      "gate_pass": true,
+      "gates": {
+        "abs_magnetization_wasserstein": true,
+        "binder_u4_absolute_error": true,
+        "energy_wasserstein": true,
+        "g_axis_relative_l2": true,
+        "g_connected_relative_l2": true,
+        "g_diagonal_relative_l2": true,
+        "g_relative_l2": true,
+        "magnetization_wasserstein": true,
+        "patch_shuffle_worse_than_model_connected_g": true,
+        "patch_shuffle_worse_than_model_g": true
+      },
+      "independent_mc_chains": [
+        2,
+        3
+      ],
+      "independent_metrics": {
+        "abs_magnetization_wasserstein": 0.009188175201416016,
+        "binder_u4_absolute_error": 0.004964137666392476,
+        "energy_wasserstein": 0.03114875914558532,
+        "g_axis_relative_l2": 0.06264172229907146,
+        "g_connected_relative_l2": 0.07073284597266936,
+        "g_diagonal_relative_l2": 0.07035766491931505,
+        "g_relative_l2": 0.06501506932239746,
+        "magnetization_wasserstein": 0.030421733856201172
+      },
+      "mechanism": {
+        "center_excluded": true,
+        "exact_displacement_MC_checked": true,
+        "probabilities_checked": true
+      },
+      "native_crop_replay": true,
+      "passed": true,
+      "patch_shuffle_repeats_checked": 8,
+      "reference_count": 1024,
+      "test_reference_chains": [
+        0,
+        1
+      ]
+    }
+  }
+}

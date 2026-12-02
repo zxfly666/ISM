@@ -1,0 +1,9 @@
+{
+  "complete": false,
+  "elapsed_seconds": 3152.8364284038544,
+  "failed_phase": "audit",
+  "failure": "Independent Stage 1 audit did not pass: {'schema': 's1r_independent_numerical_audit_v1', 'complete': True, 'passed': False, 'error_type': 'ValueError', 'error': 'Pinned original file changed: configs/stage0_l512_test_expanded.json', 'report_data_sha256': '9ab50a01a1cb0dc984d2d2902d072984e8195ea3ba9d45e045e4d2b913a88af7', 'elapsed_seconds': 0.004864394664764404, 'audit_source_sha256': 'deb05afc45cc63f9b5ec8cf344ce0b2caa4ed273fffcf5d17e4c97dcce499938', 'path': '/root/q0_medium_20261202/s1r/runs/stage1_replication_20261203/audit/numerical_audit.json'}",
+  "remaining_seconds": 4047.16357088089,
+  "state": "failed",
+  "updated_unix": 1796239944.9192317
+}

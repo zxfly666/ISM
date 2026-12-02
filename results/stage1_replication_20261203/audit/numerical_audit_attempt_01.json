@@ -1,0 +1,10 @@
+{
+  "audit_source_sha256": "deb05afc45cc63f9b5ec8cf344ce0b2caa4ed273fffcf5d17e4c97dcce499938",
+  "complete": true,
+  "elapsed_seconds": 0.004864394664764404,
+  "error": "Pinned original file changed: configs/stage0_l512_test_expanded.json",
+  "error_type": "ValueError",
+  "passed": false,
+  "report_data_sha256": "9ab50a01a1cb0dc984d2d2902d072984e8195ea3ba9d45e045e4d2b913a88af7",
+  "schema": "s1r_independent_numerical_audit_v1"
+}

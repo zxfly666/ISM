@@ -1,0 +1,10 @@
+{
+  "audit_recovery": true,
+  "complete": false,
+  "elapsed_seconds": 4374.62110543251,
+  "failed_phase": "report",
+  "failure": "dict() got multiple values for keyword argument 'width'",
+  "remaining_seconds": 2825.3788936138153,
+  "state": "failed",
+  "updated_unix": 1796241166.7039082
+}
