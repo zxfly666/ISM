@@ -1,0 +1,250 @@
+{
+  "banks": {
+    "271830/best/E64/W96/medium": {
+      "path": "raw_samples/medium/271830/best/E64/W96.npz",
+      "sha256": "f329fe1a9a3f811bedce7b667eaa869d02eb72f5d28c88113b6793040c977247"
+    },
+    "271830/best/E64/W96/small": {
+      "path": "raw_samples/small/271830/best/E64/W96.npz",
+      "sha256": "450c812c6e2243be05a498dda31fe21c1e369090ac6a6cd441258d3137012304"
+    },
+    "271830/best/R64/W96/medium": {
+      "path": "raw_samples/medium/271830/best/R64/W96.npz",
+      "sha256": "dfa8c86e5a2e0fffd3f80b97a228a4b2ae517104eac659c604003af1bc2fb323"
+    },
+    "271830/best/R64/W96/small": {
+      "path": "raw_samples/small/271830/best/R64/W96.npz",
+      "sha256": "6500bba4f546fa81b8592cd329264bd527af42350749b8bfadbd20974c861f54"
+    },
+    "271830/final/E64/W96/medium": {
+      "path": "raw_samples/medium/271830/final/E64/W96.npz",
+      "sha256": "b82dbbbe59d0cc32ebd2c48aa9ced421ce2e1a2fe8f06d8c0220d1fecb278ea9"
+    },
+    "271830/final/E64/W96/small": {
+      "path": "raw_samples/small/271830/final/E64/W96.npz",
+      "sha256": "6579faec9a949b625e0d1ee5e95278ab3b3ae1cf624f284bbbc455a7d120e37f"
+    },
+    "271830/final/R64/W96/medium": {
+      "path": "raw_samples/medium/271830/final/R64/W96.npz",
+      "sha256": "c28af24139cefb2dd16ff309e8a50ddb84ab0d6b37cd4ef80775ea316c9d3714"
+    },
+    "271830/final/R64/W96/small": {
+      "path": "raw_samples/small/271830/final/R64/W96.npz",
+      "sha256": "e374be5a827279512a0196a3fcb050c4a1fa6a61fa9dba8f1ed7240873ba99f9"
+    },
+    "271831/best/E64/W96/medium": {
+      "path": "raw_samples/medium/271831/best/E64/W96.npz",
+      "sha256": "7c53a88c92365f2a5b45d874997fad080d2b8de9a1875144c0084048f001c583"
+    },
+    "271831/best/E64/W96/small": {
+      "path": "raw_samples/small/271831/final/E64/W96.npz",
+      "sha256": "d1e5ab3065847f8e337c9aacf3e6176e8e637a4d8b9a8f00570d66eab099854f"
+    },
+    "271831/best/R64/W96/medium": {
+      "path": "raw_samples/medium/271831/best/R64/W96.npz",
+      "sha256": "fddca90e7a7ebfc685d832ed7800eed44310d68276c1bcd7a634be19516427bc"
+    },
+    "271831/best/R64/W96/small": {
+      "path": "raw_samples/small/271831/final/R64/W96.npz",
+      "sha256": "61afb32371d8c0d67ab1e51a0af6a659cf4ac7d2c127906ed0810be9d5019cc7"
+    },
+    "271831/final/E64/W96/medium": {
+      "path": "raw_samples/medium/271831/final/E64/W96.npz",
+      "sha256": "ae1f96414172e02f01452fd68a05b4a698b260de492ad5436538de44fd4b02ef"
+    },
+    "271831/final/E64/W96/small": {
+      "path": "raw_samples/small/271831/final/E64/W96.npz",
+      "sha256": "d1e5ab3065847f8e337c9aacf3e6176e8e637a4d8b9a8f00570d66eab099854f"
+    },
+    "271831/final/R64/W96/medium": {
+      "path": "raw_samples/medium/271831/final/R64/W96.npz",
+      "sha256": "41157a594aa982ea9691102e5b5adc78457fbf317f48199b8813a5d439477d19"
+    },
+    "271831/final/R64/W96/small": {
+      "path": "raw_samples/small/271831/final/R64/W96.npz",
+      "sha256": "61afb32371d8c0d67ab1e51a0af6a659cf4ac7d2c127906ed0810be9d5019cc7"
+    }
+  },
+  "columns": [
+    "Binder",
+    "G_axis_connected_far_relative_error",
+    "G_axis_connected_main_relative_error",
+    "G_axis_connected_shared_relative_error",
+    "G_axis_far_relative_error",
+    "G_axis_main_relative_error",
+    "G_axis_r1",
+    "G_axis_r1_absolute_error",
+    "G_axis_r1_relative_error",
+    "G_axis_shared_relative_error",
+    "G_connected_far_relative_error",
+    "G_connected_main_relative_error",
+    "G_connected_shared_relative_error",
+    "G_diagonal_connected_far_relative_error",
+    "G_diagonal_connected_main_relative_error",
+    "G_diagonal_connected_shared_relative_error",
+    "G_diagonal_far_relative_error",
+    "G_diagonal_main_relative_error",
+    "G_diagonal_shared_relative_error",
+    "G_horizontal_connected_far_relative_error",
+    "G_horizontal_connected_main_relative_error",
+    "G_horizontal_connected_shared_relative_error",
+    "G_horizontal_far_relative_error",
+    "G_horizontal_main_relative_error",
+    "G_horizontal_r1",
+    "G_horizontal_r1_absolute_error",
+    "G_horizontal_r1_relative_error",
+    "G_horizontal_shared_relative_error",
+    "G_raw_far_absolute_rmse",
+    "G_raw_far_relative_error",
+    "G_raw_far_signed_mean_difference",
+    "G_raw_main_relative_error",
+    "G_raw_r1",
+    "G_raw_r1_absolute_error",
+    "G_raw_r1_relative_error",
+    "G_raw_shared_relative_error",
+    "G_vertical_connected_far_relative_error",
+    "G_vertical_connected_main_relative_error",
+    "G_vertical_connected_shared_relative_error",
+    "G_vertical_far_relative_error",
+    "G_vertical_main_relative_error",
+    "G_vertical_r1",
+    "G_vertical_r1_absolute_error",
+    "G_vertical_r1_relative_error",
+    "G_vertical_shared_relative_error",
+    "W1_M",
+    "W1_abs_M",
+    "W1_energy",
+    "abs_delta_Binder",
+    "abs_delta_energy_mean",
+    "abs_delta_mean_M",
+    "abs_delta_mean_M2",
+    "abs_delta_mean_M4",
+    "abs_delta_mean_abs_M",
+    "abs_delta_negative_fraction",
+    "abs_delta_positive_fraction",
+    "abs_delta_variance_M",
+    "abs_delta_zero_fraction",
+    "abs_mean_M",
+    "delta_Binder",
+    "delta_energy_mean",
+    "delta_mean_M",
+    "delta_mean_M2",
+    "delta_mean_M4",
+    "delta_mean_abs_M",
+    "delta_negative_fraction",
+    "delta_positive_fraction",
+    "delta_variance_M",
+    "delta_zero_fraction",
+    "energy_mean",
+    "energy_mean_relative_error",
+    "mean_M",
+    "mean_M2",
+    "mean_M4",
+    "mean_abs_M",
+    "negative_fraction",
+    "positive_fraction",
+    "variance_M",
+    "zero_fraction"
+  ],
+  "curves": [
+    "G_raw",
+    "G_connected",
+    "G_horizontal",
+    "G_vertical",
+    "G_axis",
+    "G_diagonal",
+    "G_horizontal_connected",
+    "G_vertical_connected",
+    "G_axis_connected",
+    "G_diagonal_connected"
+  ],
+  "order": [
+    [
+      "271831/final/R64/W96",
+      "small"
+    ],
+    [
+      "271831/final/R64/W96",
+      "medium"
+    ],
+    [
+      "271831/final/E64/W96",
+      "small"
+    ],
+    [
+      "271831/final/E64/W96",
+      "medium"
+    ],
+    [
+      "271831/best/R64/W96",
+      "small"
+    ],
+    [
+      "271831/best/R64/W96",
+      "medium"
+    ],
+    [
+      "271831/best/E64/W96",
+      "small"
+    ],
+    [
+      "271831/best/E64/W96",
+      "medium"
+    ],
+    [
+      "271830/final/R64/W96",
+      "small"
+    ],
+    [
+      "271830/final/R64/W96",
+      "medium"
+    ],
+    [
+      "271830/final/E64/W96",
+      "small"
+    ],
+    [
+      "271830/final/E64/W96",
+      "medium"
+    ],
+    [
+      "271830/best/R64/W96",
+      "small"
+    ],
+    [
+      "271830/best/R64/W96",
+      "medium"
+    ],
+    [
+      "271830/best/E64/W96",
+      "small"
+    ],
+    [
+      "271830/best/E64/W96",
+      "medium"
+    ]
+  ],
+  "protocol_sha256": "113de25fa8683d57a1f3342a9e7e2df3481aa45dca0ebcc9194d78c497e85fe2",
+  "reference_sha256": "8acabd84be0c5f0226cae4f3373f32aaabe34b88029988f909d3e65470df24cd",
+  "rule": {
+    "block_length": 10,
+    "chain_counts": [
+      512,
+      512
+    ],
+    "chain_ids": [
+      0,
+      1
+    ],
+    "effective_blocks": 102.4,
+    "g_max": [
+      4.874150780298871,
+      3.256670232592979
+    ],
+    "limitation": "Only within-chain block uncertainty; fixed two chain identities do not estimate between-chain population uncertainty.",
+    "method": "fixed-chain stratified circular moving blocks",
+    "minimum_effective_blocks": 20,
+    "rule": "max(4, ceil(2*max(g_max_chains)))",
+    "sufficient_effective_blocks": true
+  }
+}

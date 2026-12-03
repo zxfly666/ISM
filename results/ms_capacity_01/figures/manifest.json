@@ -1,0 +1,101 @@
+{
+  "complete": true,
+  "figures": [
+    {
+      "caption": "W96 主生成比较使用 Final 50k 和固定 E64。阴影是固定权重的逐半径 95% 配对重抽样区间。对数坐标将非正值留空，原始数据和有符号误差可从数值文件核验。",
+      "hashes": {
+        "json": "5e908ea86da0a798631d815d22715f287d4807644c67f7686a82a07fdded104f",
+        "pdf": "92169031f433572168c4bad3a8832cf2eb4c5e93d002ab4a831ffade2fb89d86",
+        "png": "a6022551fcfa64b0bb94891a1f7703e2963e7032869fec46c8955af665dfb282"
+      },
+      "name": "01_w96_generation_loglog",
+      "numerical": "figures/01_w96_generation_loglog.json",
+      "pdf": "figures/01_w96_generation_loglog.pdf",
+      "png": "figures/01_w96_generation_loglog.png"
+    },
+    {
+      "caption": "W64 保真与 W128 次要外推使用 Final 50k 和固定 E64。阴影是固定权重的逐半径 95% 配对重抽样区间。对数坐标将非正值留空，原始数据和有符号误差可从数值文件核验。",
+      "hashes": {
+        "json": "74319ae822b3900e9db75ae543c6d8910b94c05068b1ac5fb0917ec3b2f83c8b",
+        "pdf": "b1867d9e286059c05244207ffb7a525eb5506dbfdd24adc03b016cc5aa3a3172",
+        "png": "5a77a3f2c20fd31fcac89252722190e72ada4ed437e9e97bb5d45e1248b5031f"
+      },
+      "name": "02_w64_w128_generation_loglog",
+      "numerical": "figures/02_w64_w128_generation_loglog.json",
+      "pdf": "figures/02_w64_w128_generation_loglog.pdf",
+      "png": "figures/02_w64_w128_generation_loglog.png"
+    },
+    {
+      "caption": "单自旋响应 D 和直接匹配的 MC 点对期望。每个距离壳采用完全相同的观测—目标点对。参考值来自旧开发集独立链，固定几何确定性输出不使用格点级区间。",
+      "hashes": {
+        "json": "cba1798181afbe6af6ea88ec0549680fb8afe6c9d418e876bf3bbe46802f5076",
+        "pdf": "86769f6fefca157a0ba7d7894e744eddf4f559078c801dbc21071e6f1d3a4334",
+        "png": "ac9dd6515fa233dee288d4ef26e0630da72137d45cefcac01721df8f89ae3b67"
+      },
+      "name": "03_single_spin_loglog",
+      "numerical": "figures/03_single_spin_loglog.json",
+      "pdf": "figures/03_single_spin_loglog.pdf",
+      "png": "figures/03_single_spin_loglog.png"
+    },
+    {
+      "caption": "线性坐标展示带符号的响应残差和逐目标概率误差，保留近程偏差与残差方向。双自旋同向和冲突观测属于次要机制指标。",
+      "hashes": {
+        "json": "e15835dbb31aa1026ea12fd76d363748a20cf502199697045e489432d0ffe2e9",
+        "pdf": "223a2d79de5afe81ed41b174594b41d10ebd0b3569daf31a8a711cace418db33",
+        "png": "2b076875ba487b33710d87dfae905007e158f6dd1a4f3bb0eeb1cb15d73951f6"
+      },
+      "name": "04_conditional_residuals",
+      "numerical": "figures/04_conditional_residuals.json",
+      "pdf": "figures/04_conditional_residuals.pdf",
+      "png": "figures/04_conditional_residuals.png"
+    },
+    {
+      "caption": "同种子同身份配对差，区间为两侧 95% 百分位区间。271830 的竖线表示 3 个百分点非劣界限，正式判定另用单侧 95% 上界。Final E64 是预先确定的主比较。",
+      "hashes": {
+        "json": "df091e6a85b7f1a97c6f07c1c63f0f4fd896f8211d2c56ad597bb7af86da3ebd",
+        "pdf": "33a4ea0c24fb8f69854620b7267d0e752bce7c9e765a25b9456e9a3e7c45c78d",
+        "png": "e6aa6f8a9dcaade1ec43cff3f6c3404c00ac791288cd65e35f1890b97d5495b2"
+      },
+      "name": "05_checkpoint_sampler_contrasts",
+      "numerical": "figures/05_checkpoint_sampler_contrasts.json",
+      "pdf": "figures/05_checkpoint_sampler_contrasts.pdf",
+      "png": "figures/05_checkpoint_sampler_contrasts.png"
+    },
+    {
+      "caption": "用经验累积分布展示完整 E64 构型的有符号磁化、绝对磁化和能量。主指标与全部物理门槛的数值独立列在统计汇总中。",
+      "hashes": {
+        "json": "ab7f9bef1c02160958c7967ad821171aace182bf668037ccbae78cd686503d00",
+        "pdf": "f5336bb0bfc92a07352859e571b1f37a2e78021a470d8d09c51ee690d7bebf94",
+        "png": "0ca9a85ffe259a865bc4af17e543e1db8a592dd4debfc0382d11be5d79922f7e"
+      },
+      "name": "06_w96_physical_distributions",
+      "numerical": "figures/06_w96_physical_distributions.json",
+      "pdf": "figures/06_w96_physical_distributions.pdf",
+      "png": "figures/06_w96_physical_distributions.png"
+    }
+  ],
+  "report_sha256": "4528f7ba7ea31076c1d09cb0b10778d46ab94370979a831468d52ccb4dbdb4d4",
+  "research_decision": {
+    "conditional_831": true,
+    "generation_831": true,
+    "label": "preservation_incomplete",
+    "preservation": false,
+    "recommendation": "保留 Small。下一步仅用一颗独立训练种子核查本轮收益与保真的分歧。"
+  },
+  "schema": "ms-capacity-01-report-v1",
+  "scientific_source_preserved": true,
+  "source_hashes": {
+    "audit/physical_audit.json": "1e14fab3eb9238e9a5c7154feeb5e36ec16c16f31f2816693579d4e10a7aa71e",
+    "audit/probe_audit.json": "b0d4c72e700372045ea394debde3305ea0e7ff4fed68eecf5752fce038cc77b3",
+    "diagnostics/probes_summary.json": "25918431968f055e1f076de6e078ecfd81b8d67a42c7fc9f83d2e06be5780c12",
+    "evaluation/statistics_summary.json": "d44c37889862bdeb36d9f32e6a5c6907b202af75b8369febebc878409f6407b3",
+    "manifests/frozen_inputs.json": "294768c4cdc5eaae37fcfba51d12b597ac75daa8119df870d3a6bf24f9979800",
+    "manifests/generation_medium.json": "ba5cbbf29d642a578d7d373f9d0fd41a290cbe5d8454eeff4462e3b317b198b0",
+    "manifests/generation_small.json": "ac3b0517dbf0c40179245bf39a9c73f51e5302accc7c92fe5855d07af2190444",
+    "manifests/training_complete.json": "1ab48dd1c8a216ac084a60cca3f8b6ac5d73f3851f6ff7d548bcd9d05fd109bc",
+    "preflight/timing.json": "c4d6509cf31392e3a1ea9578f2b4386faf7661b287464b2b123cde878e50f62a",
+    "training/medium/271830/final_provenance.json": "8b30994a76200bd2d20f248547b646ab9f174165adaa94585cd3a0e19a8c78d5",
+    "training/medium/271831/final_provenance.json": "1c46605a6d47c2ebb65b61df92d69d31705fe9811df2c19c2cfb3d4ab5c602ac"
+  },
+  "synthetic_fixture": false
+}

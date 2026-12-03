@@ -1,0 +1,146 @@
+{
+  "decisions": {
+    "271830": {
+      "abs_magnetization_w1_increase_max": 0.02,
+      "condition_far_error_increase_max": 0.05,
+      "generation_far_error_increase_max": 0.03,
+      "generation_far_one_sided_95_upper_max_exclusive": 0.03,
+      "generation_near_error_increase_max": 0.02
+    },
+    "271831": {
+      "condition_abs_signed_tail_reduction_min": 0.05,
+      "condition_far_relative_reduction_min": 0.2,
+      "generation_far_absolute_reduction_min": 0.05,
+      "generation_far_relative_reduction_min": 0.2,
+      "generation_far_two_sided_95_upper_max_exclusive": 0.0,
+      "generation_near_error_increase_max": 0.02
+    },
+    "W64_absolute": {
+      "G_raw_main_relative_error": 0.1,
+      "W1_abs_M": 0.1,
+      "W1_energy": 0.1,
+      "abs_delta_Binder": 0.08
+    },
+    "W64_relative_guard": {
+      "G_raw_main_relative_error_increase_max": 0.02,
+      "W1_abs_M_increase_max": 0.02
+    },
+    "W96_accuracy_report_separately": 0.1,
+    "point_and_interval": "Minimum improvement and deterioration margins on point estimates, directional interval support for 271831, and a separate one-sided 95% noninferiority upper bound for 271830. Preserve all original physical metrics/gates."
+  },
+  "evaluation": {
+    "checkpoint_roles": [
+      "final",
+      "best"
+    ],
+    "condition_MC_chains": [
+      2,
+      3
+    ],
+    "conditional_probe_source": "MS-Mechanism-01 frozen exact one/two-spin geometries, cases, clocks, and finite-MC formula reference",
+    "early_symmetry_threshold": 0.95,
+    "far_radius": [
+      25,
+      48
+    ],
+    "generation_MC_chains": [
+      0,
+      1
+    ],
+    "generation_batch_size": {
+      "128": 1,
+      "64": 2,
+      "96": 1
+    },
+    "generation_fields_per_model_checkpoint_protocol": {
+      "128": 256,
+      "64": 512,
+      "96": 512
+    },
+    "generation_primary_protocol": "E64",
+    "generation_protocols": [
+      "E64",
+      "R64"
+    ],
+    "inference_rope_scale": 1.0,
+    "near_radius_W96": [
+      2,
+      24
+    ],
+    "primary_endpoints": [
+      "W96 single-spin E_D on r25..48",
+      "W96 E64 raw G E_G on r25..48"
+    ],
+    "primary_role": "final",
+    "primary_width": 96,
+    "reference_confidence_data": "old MS-RoPE-01 development MC only",
+    "sampling_repeats": 4,
+    "sampling_schedule": "native cosine",
+    "sampling_steps": 64,
+    "scope": "Targeted fixed-exposure comparison on two historically selected Small training instances; equal inputs and optimizer updates with different compute, width and head count. Fixed-weight sampling intervals do not quantify effects across training seeds.",
+    "secondary": [
+      "signed conditional tail B_D",
+      "pointwise and near conditional errors",
+      "historical distance bins",
+      "two-spin same/opposite conditional errors",
+      "R64",
+      "Best",
+      "W64 physics",
+      "W128 extrapolation"
+    ],
+    "temperature": 1.0
+  },
+  "inputs": {
+    "ms_mechanism_01": {
+      "commit": "cf9b5e7a45ee0b8a28eb756c11d8d5317f497e2a",
+      "publication_sha256": "af69465eaabafe9b2d183969382165e76eec629af1b0664a05dff14018a6b549",
+      "schema": "ms-mechanism-01-publication-v1"
+    },
+    "ms_rope_01": {
+      "commit": "78ae6aa5b8fdb3c7b04443707878fadc145767ca",
+      "publication_sha256": "fe12334ef2f6c9aba261b782138a6f728435320c6326f16b589dbece482b15d0",
+      "schema": "ms-rope-01-publication-v1"
+    },
+    "ms_rope_02": {
+      "commit": "22229394ed0bc68155fbe1afdebcf2f45493a2f1",
+      "publication_sha256": "2c93d29a16fc5d58cb602bd905a83499e5dcfd0bab2af7320f31cca68b4786b7",
+      "schema": "ms-rope-02-publication-v1"
+    }
+  },
+  "schema": "ms-capacity-01-v1",
+  "training": {
+    "architecture_delta": {
+      "n_embd": [
+        64,
+        128
+      ],
+      "n_head": [
+        4,
+        8
+      ]
+    },
+    "best_selection": "Fixed lambda=1 validation NELBO, original fixed validation tasks and cadence every 500 updates.",
+    "formal_optimizer_updates": 100000,
+    "fresh_model_initialization": true,
+    "head_dim": 16,
+    "matching": "Verify every training microbatch against the archived Small record, including parent/crop/D4/spin-flip provenance, clean tokens, actual noise time, MASK/corrupted tensors, and RoPE multiplier. Model initialization, dropout and SDPA random state are recorded by architecture.",
+    "microbatches_per_seed": 100000,
+    "parameters": {
+      "medium": 810752,
+      "small": 204672
+    },
+    "preflight": [
+      "verify both full Small training input streams",
+      "verify W64 BF16 training memory",
+      "verify W128 inference memory",
+      "complete matched Small Final evaluation before formal Medium training"
+    ],
+    "primary_checkpoint": "final",
+    "secondary_checkpoint": "best",
+    "train_seeds_order": [
+      271831,
+      271830
+    ],
+    "updates_per_seed": 50000
+  }
+}

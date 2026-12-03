@@ -1,0 +1,51 @@
+{
+  "W64_absolute_maxima": {
+    "G_raw_main_relative_error": 0.1,
+    "W1_abs_M": 0.1,
+    "W1_energy": 0.1,
+    "abs_delta_Binder": 0.08
+  },
+  "W64_medium_minus_small_maxima": {
+    "G_raw_main_relative_error": 0.02,
+    "W1_abs_M": 0.02
+  },
+  "W96_accuracy_far_error_maximum": 0.1,
+  "draw_count": 2000,
+  "draw_seed": 682340,
+  "inferential_scope": "Pointwise percentile intervals conditional on fixed weights and chain identities. One-sided U95 is the empirical 95th percentile; ordinary two-sided intervals are 2.5th/97.5th percentile.",
+  "original_all_thresholds": {
+    "max_abs_magnetization_wasserstein": 0.1,
+    "max_binder_absolute_error": 0.08,
+    "max_energy_wasserstein": 0.1,
+    "max_g_axis_relative_l2": 0.15,
+    "max_g_connected_relative_l2": 0.12,
+    "max_g_diagonal_relative_l2": 0.15,
+    "max_g_relative_l2": 0.1,
+    "max_magnetization_wasserstein": 0.1
+  },
+  "primary": "Raw spatial correlation, Final 50k, E64, W96, r=25..48; signed contrast Medium minus Small.",
+  "reference_rule": "Circular blocks within physical chain sorted by parent identity, length max(4,ceil(2*max(g_max))).",
+  "reference_source": "MS-RoPE-01 old development MC. Two primary chains, 512 distinct parents per chain.",
+  "references": {
+    "128": "1157e42f7367ddbf3aa6740717304fcb1d91f80536b7c718512fc6b1bcfc1582",
+    "64": "495e472c0aa135b014c6b415ae1f0cefefbd3463eab06502305239ffd5b8562f",
+    "96": "8acabd84be0c5f0226cae4f3373f32aaabe34b88029988f909d3e65470df24cd"
+  },
+  "resampling": "Share the same reference row draw across all comparisons and widths. Within training seed and width resample pairs jointly by complete native batches, independently across four sampling repeats.",
+  "schema": "mscapacity01_physical_protocol_v1",
+  "secondary": "Best and R64 sensitivity, W64 training-in, W128 auxiliary; no broader training-population inference.",
+  "spatial_estimator": "Native open-boundary displacement-weighted radial bins rounded by Euclidean distance.",
+  "training_seed_271830": {
+    "D_limit": "See fixed-input conditional response evaluation.",
+    "abs_M_wasserstein_delta_maximum": 0.02,
+    "far_one_sided_95pct_upper_strictly_below": 0.03,
+    "far_point_error_delta_maximum": 0.03,
+    "main_error_delta_maximum": 0.02
+  },
+  "training_seed_271831": {
+    "far_absolute_error_reduction_minimum": 0.05,
+    "far_paired_two_sided_95pct_upper_strictly_below": 0.0,
+    "far_relative_error_reduction_minimum": 0.2,
+    "main_error_delta_maximum": 0.02
+  }
+}

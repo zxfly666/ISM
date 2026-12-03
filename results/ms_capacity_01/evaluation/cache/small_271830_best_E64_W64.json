@@ -1,0 +1,7 @@
+{
+  "array": "spins",
+  "estimator": "pair-weighted open-window fft2 padding 2W; ensemble-mean-square connected offset",
+  "raw_path": "raw_samples/small/271830/best/E64/W64.npz",
+  "raw_sha256": "d915ffa7f22aaccdc6fad528f89b03fd1eaac91d2a385fdfc6b798dc13954440",
+  "schema": "msrope01_per_configuration_v1"
+}

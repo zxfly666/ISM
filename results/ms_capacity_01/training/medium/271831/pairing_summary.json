@@ -1,0 +1,56 @@
+{
+  "all_actual_training_inputs_match": true,
+  "capacity": "Medium",
+  "complete": true,
+  "data_stream_sha256": "3ad8a14cb3c90ec8f39c9dcc09749f8cb2efa27ff74b429180ea9064c9c04471",
+  "frozen_validation_arrays": {
+    "32": {
+      "clean": "6f6f88fb781fdcbe7a5689d8f348e6b6ccd1b0905cdf1e579ddb54e5a3514add",
+      "corrupted": "dae61a2b6bb87681717a52e6cc72458f33a25bfe1ce77ec330ca95bfc0433edc",
+      "mask": "5e60c3996fe759ff1e38758f9f375f2fb102f68a400cf6b74e2a33e69426dc8d",
+      "realized_mask_ratio": "7ed331549441acc98b830c585646ecd35a17e70aa151f765a18302f7b4b5e3fd",
+      "sampled_t": "363897f964145fe1e5d9dcc251c7dfcb1347692b19d048d977bf37ee5519bf67"
+    },
+    "48": {
+      "clean": "e08815213d2aec07175f973b389da26e7579257c8517f5e32d81de98b2d71967",
+      "corrupted": "2ede7b5374111c4b3ff764bb57ebc9efc15d04d8be4b152b50a74c5ad92f6655",
+      "mask": "3b82c4c735dfd5b4c00f826d78ef9f0791cc3c1e718fea88801dda8eff3a08be",
+      "realized_mask_ratio": "91d3008cf806c57c59c6dece37b153c56fe5db0f7742138521986a62b7dad9dd",
+      "sampled_t": "363897f964145fe1e5d9dcc251c7dfcb1347692b19d048d977bf37ee5519bf67"
+    },
+    "64": {
+      "clean": "24fd995c8a3798266f07343b9174e7a2c66ceb0298ddf6993bf7de59f342af77",
+      "corrupted": "d0c9cbd7fe201e2c71e6d4401de3703ee7ad72b58c23b8a8ff8f537b836f0231",
+      "mask": "91a1a40deba190f64cd95bc365bf70230b57184b868ff8708685b96ef0618a72",
+      "realized_mask_ratio": "33c60924f1fea594671eb2fc2453c3d0b73565c1a3335ef221c63377b0605db1",
+      "sampled_t": "363897f964145fe1e5d9dcc251c7dfcb1347692b19d048d977bf37ee5519bf67"
+    }
+  },
+  "matched_columns": [
+    "microstep",
+    "update",
+    "micro",
+    "width",
+    "batch_size",
+    "provenance_sha256",
+    "clean_sha256",
+    "pool_before_sha256",
+    "pool_after_sha256",
+    "sampled_t_sha256",
+    "corruption_rng_sha256",
+    "mask_sha256",
+    "corrupted_sha256",
+    "rope_scale"
+  ],
+  "medium_pairing_sha256": "c93f65699e480a1dfa6ca3ba4af26fc9511e923515ac13e1734565e8868cfd29",
+  "model_randomness_columns_recorded_separately": [
+    "dropout_before_sha256",
+    "dropout_after_sha256",
+    "pair_sha256"
+  ],
+  "preflight": false,
+  "seed": 271831,
+  "small_pairing_sha256": "60e4820f9c809229f418d48437c4377a969fb81160774a6aa4d5f7c78596739f",
+  "verified_microbatches": 100000,
+  "verified_nelbo_inputs": 100000
+}

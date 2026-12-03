@@ -1,0 +1,65 @@
+{
+  "cases": 25,
+  "decision_thresholds": {
+    "271830": {
+      "E_D_maximum_increase": 0.05
+    },
+    "271831": {
+      "E_D_relative_reduction": 0.2,
+      "absolute_B_D_reduction": 0.05
+    }
+  },
+  "far_range": "r=W/4+1..W/2; r=25..48 at W96",
+  "files": {
+    "128": {
+      "exact": "exact_W128.npz",
+      "exact_sha256": "ef42a9a6d9098d7997cb615205312ae5e3b4b8911bfdbc432c2af72a868ee45a",
+      "geometry": "W128.npz",
+      "geometry_sha256": "bc554fd135244dd914023a13f47f24e274a75f8a3af8e75c777d61311b50a6fb",
+      "mc": "raw_samples/mc/W128.npz",
+      "mc_sha256": "1157e42f7367ddbf3aa6740717304fcb1d91f80536b7c718512fc6b1bcfc1582"
+    },
+    "64": {
+      "exact": "exact_W64.npz",
+      "exact_sha256": "96f11e6448e824a9c4416818ba5a6e628ec25df93e7467be2b599ffda5a411f3",
+      "geometry": "W64.npz",
+      "geometry_sha256": "de9af94de66ae7486f2fed314c5744b18f60433bb22c995c9a5cb7246710ec4d",
+      "mc": "raw_samples/mc/W64.npz",
+      "mc_sha256": "495e472c0aa135b014c6b415ae1f0cefefbd3463eab06502305239ffd5b8562f"
+    },
+    "96": {
+      "exact": "exact_W96.npz",
+      "exact_sha256": "727f633b260190980a07a61cede7a2eb538874f9474863125575e937b75c15dd",
+      "geometry": "W96.npz",
+      "geometry_sha256": "79e62d73ce446f313220ef0092462dffd18702ccb124985204287c944ac5fbe5",
+      "mc": "raw_samples/mc/W96.npz",
+      "mc_sha256": "8acabd84be0c5f0226cae4f3373f32aaabe34b88029988f909d3e65470df24cd"
+    }
+  },
+  "main_range": "r=2..W/4",
+  "positive_observation_mass_required": true,
+  "prior_commit": "cf9b5e7a45ee0b8a28eb756c11d8d5317f497e2a",
+  "prior_manifest_sha256": "af69465eaabafe9b2d183969382165e76eec629af1b0664a05dff14018a6b549",
+  "prior_summary_sha256": "a41601b71bb043486e7c501df11e832aa7017372fdc286c3e520cc370b3c6f57",
+  "reference_chains": [
+    2,
+    3
+  ],
+  "reference_fields": 1024,
+  "role_primary": "final",
+  "rope_scale": 1.0,
+  "schema": "ms-capacity-01-probe-plan-v1",
+  "seeds": [
+    271831,
+    271830
+  ],
+  "shell_rule": "round Euclidean distance; no wrap",
+  "t": "1 - visible_count / W**2",
+  "uncertainty": "Fixed geometry point metrics; omit-one-geometry sensitivity is descriptive.",
+  "weights_per_shell": "equal over same open-window target/observation pairs",
+  "widths": [
+    64,
+    96,
+    128
+  ]
+}

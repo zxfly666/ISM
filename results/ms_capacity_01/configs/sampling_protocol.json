@@ -1,0 +1,25 @@
+{
+  "archived_manifests": {
+    "MS-Mechanism-01": "af69465eaabafe9b2d183969382165e76eec629af1b0664a05dff14018a6b549",
+    "MS-RoPE-02": "2c93d29a16fc5d58cb602bd905a83499e5dcfd0bab2af7320f31cca68b4786b7"
+  },
+  "batch_sizes": {
+    "128": 1,
+    "64": 2,
+    "96": 1
+  },
+  "coordinate_scale": 1.0,
+  "counts": {
+    "128": 256,
+    "64": 512,
+    "96": 512
+  },
+  "early_symmetry": "Online spin-flip projection of the binary probability for t>=.95 (first 13 slots).",
+  "repeats": 4,
+  "schedule": "cosine",
+  "schema": "mscapacity01_sampling_protocol_v1",
+  "seed_formula": "MS-RoPE-02 published native namespace; first 128/128/64 rows per repeat at W64/W96/W128.",
+  "steps": 64,
+  "temperature": 1.0,
+  "within_seed": "R64/E64, Final/Best and Small/Medium share ordered native batch identities."
+}

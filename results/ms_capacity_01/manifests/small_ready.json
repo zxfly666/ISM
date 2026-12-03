@@ -1,0 +1,10 @@
+{
+  "artifacts": {
+    "audit/small_probe_audit.json": "7f623c8f148f05b60275a95a24b3a1ee92fb92928a9c9e4722b22fd2d61fbbb5",
+    "diagnostics/small_summary.json": "0d7e9f27df01f1d678ea2f02bdf1ad9ac41153d84ec27216f689af608ae3a2a9",
+    "evaluation/small_baseline_summary.json": "d02f602e20d5ed07650ce2369b264a4f101f207ece5065b1acbb6cb200a55fe1",
+    "manifests/generation_small.json": "ac3b0517dbf0c40179245bf39a9c73f51e5302accc7c92fe5855d07af2190444"
+  },
+  "before_formal_medium_training": true,
+  "complete": true
+}

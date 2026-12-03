@@ -1,0 +1,98 @@
+{
+  "caption": "同种子同身份配对差，区间为两侧 95% 百分位区间。271830 的竖线表示 3 个百分点非劣界限，正式判定另用单侧 95% 上界。Final E64 是预先确定的主比较。",
+  "data": {
+    "271830": {
+      "comparisons": [
+        {
+          "estimate": -0.0021533338616159386,
+          "finite_repeats": 2000,
+          "high": 0.08826614402503984,
+          "low": -0.09938528659061299,
+          "lower_one_sided_95": -0.08839260369953689,
+          "total_repeats": 2000,
+          "upper_one_sided_95": 0.07781628058524699
+        },
+        {
+          "estimate": 0.01639763389002466,
+          "finite_repeats": 2000,
+          "high": 0.050966090479919325,
+          "low": -0.025255473330074038,
+          "lower_one_sided_95": -0.01807669052877092,
+          "total_repeats": 2000,
+          "upper_one_sided_95": 0.04505687255550383
+        },
+        {
+          "estimate": 0.044264082443223475,
+          "finite_repeats": 2000,
+          "high": 0.08235910397198462,
+          "low": -0.04239393994808744,
+          "lower_one_sided_95": -0.02747883831271363,
+          "total_repeats": 2000,
+          "upper_one_sided_95": 0.07616215620192889
+        },
+        {
+          "estimate": -0.08459552629673145,
+          "finite_repeats": 2000,
+          "high": -0.04002083448429579,
+          "low": -0.12565651256090743,
+          "lower_one_sided_95": -0.12088551988864565,
+          "total_repeats": 2000,
+          "upper_one_sided_95": -0.0465023447469067
+        }
+      ],
+      "roles": [
+        "Final E64",
+        "Best E64",
+        "Final R64",
+        "Best R64"
+      ]
+    },
+    "271831": {
+      "comparisons": [
+        {
+          "estimate": -0.3507271147724301,
+          "finite_repeats": 2000,
+          "high": -0.3116413191832182,
+          "low": -0.3919302187255838,
+          "lower_one_sided_95": -0.38501350459436223,
+          "total_repeats": 2000,
+          "upper_one_sided_95": -0.31791974411548185
+        },
+        {
+          "estimate": -0.33761591882088116,
+          "finite_repeats": 2000,
+          "high": -0.29850583396916214,
+          "low": -0.3793151882087108,
+          "lower_one_sided_95": -0.37341002535180856,
+          "total_repeats": 2000,
+          "upper_one_sided_95": -0.30423671052474727
+        },
+        {
+          "estimate": -0.5708999701419922,
+          "finite_repeats": 2000,
+          "high": -0.502368881711227,
+          "low": -0.6450609633097848,
+          "lower_one_sided_95": -0.6324549707628433,
+          "total_repeats": 2000,
+          "upper_one_sided_95": -0.5123713390755348
+        },
+        {
+          "estimate": -0.5345556171502892,
+          "finite_repeats": 2000,
+          "high": -0.46421659092508505,
+          "low": -0.6077989645338835,
+          "lower_one_sided_95": -0.5952664879466638,
+          "total_repeats": 2000,
+          "upper_one_sided_95": -0.4730843896025368
+        }
+      ],
+      "roles": [
+        "Final E64",
+        "Best E64",
+        "Final R64",
+        "Best R64"
+      ]
+    }
+  },
+  "synthetic_fixture": false
+}

@@ -1,0 +1,16 @@
+{
+  "complete": true,
+  "empirical_case_maps_checked": 75,
+  "independent_fields_per_width": 1024,
+  "method": "Direct empirical spin-flip mixture, loop-formed shell means, and separate metric replay",
+  "models_checked": 24,
+  "passed": true,
+  "plan_sha256": "0b360fa60cbcea11eca2fa83ce9f04cd8b87b23075b8305e3b764ec43b9fee84",
+  "schema": "ms-capacity-01-probe-audit-v1",
+  "size": null,
+  "sources": {
+    "diagnostics/medium_summary.json": "ee259d22576425f925ee77dc8dbd29f7c92919d66992e896c7c80788d22996b4",
+    "diagnostics/probes_summary.json": "25918431968f055e1f076de6e078ecfd81b8d67a42c7fc9f83d2e06be5780c12",
+    "diagnostics/small_summary.json": "0d7e9f27df01f1d678ea2f02bdf1ad9ac41153d84ec27216f689af608ae3a2a9"
+  }
+}

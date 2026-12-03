@@ -1,0 +1,25 @@
+{
+  "complete": true,
+  "data_stream_sha256": "937c0db1ccbcd2c1aab011bc90aea41e6781b4c3705c6f622c28ea04cc10f8a3",
+  "historical_pairing_sha256": "23ca5d35b7322d51fb8fc90f7f6c2f20f71bab09cdb283ada0e95a9884e3892b",
+  "matched_columns": [
+    "microstep",
+    "update",
+    "micro",
+    "width",
+    "batch_size",
+    "provenance_sha256",
+    "clean_sha256",
+    "pool_before_sha256",
+    "pool_after_sha256",
+    "sampled_t_sha256",
+    "corruption_rng_sha256",
+    "mask_sha256",
+    "corrupted_sha256",
+    "rope_scale"
+  ],
+  "replay_seconds": 89.47681184788235,
+  "seed": 271830,
+  "training_updates": 0,
+  "verified_microbatches": 100000
+}

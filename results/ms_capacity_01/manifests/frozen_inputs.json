@@ -1,0 +1,179 @@
+{
+  "configs": {
+    "medium": {
+      "271830": "590c1528c753bd40d3533c9e2568ad923399327e4a19d9b55acf0b53ff07947b",
+      "271831": "20596bbabc1a8d400bf5717a9bb4f445efc5619df7b5b2ffbfd06e434181f23b"
+    },
+    "small": {
+      "271830": "84607837e597e51f8781d65837e5be1e9e564df6ec28f56a7c40370b0429af5e",
+      "271831": "5d03bab35de6848a2c252077568a0c77141290fa369a7b9b3ddf25490c48a644"
+    }
+  },
+  "mc": {
+    "128": {
+      "bytes": 3477226,
+      "independent_chains": [
+        2,
+        3
+      ],
+      "path": "raw_samples/mc/W128.npz",
+      "primary_chains": [
+        0,
+        1
+      ],
+      "sha256": "1157e42f7367ddbf3aa6740717304fcb1d91f80536b7c718512fc6b1bcfc1582"
+    },
+    "64": {
+      "bytes": 888968,
+      "independent_chains": [
+        2,
+        3
+      ],
+      "path": "raw_samples/mc/W64.npz",
+      "primary_chains": [
+        0,
+        1
+      ],
+      "sha256": "495e472c0aa135b014c6b415ae1f0cefefbd3463eab06502305239ffd5b8562f"
+    },
+    "96": {
+      "bytes": 1967850,
+      "independent_chains": [
+        2,
+        3
+      ],
+      "path": "raw_samples/mc/W96.npz",
+      "primary_chains": [
+        0,
+        1
+      ],
+      "sha256": "8acabd84be0c5f0226cae4f3373f32aaabe34b88029988f909d3e65470df24cd"
+    }
+  },
+  "prior_publications": {
+    "ms_mechanism_01": {
+      "commit": "cf9b5e7a45ee0b8a28eb756c11d8d5317f497e2a",
+      "publication_sha256": "af69465eaabafe9b2d183969382165e76eec629af1b0664a05dff14018a6b549",
+      "schema": "ms-mechanism-01-publication-v1"
+    },
+    "ms_rope_01": {
+      "commit": "78ae6aa5b8fdb3c7b04443707878fadc145767ca",
+      "publication_sha256": "fe12334ef2f6c9aba261b782138a6f728435320c6326f16b589dbece482b15d0",
+      "schema": "ms-rope-01-publication-v1"
+    },
+    "ms_rope_02": {
+      "commit": "22229394ed0bc68155fbe1afdebcf2f45493a2f1",
+      "publication_sha256": "2c93d29a16fc5d58cb602bd905a83499e5dcfd0bab2af7320f31cca68b4786b7",
+      "schema": "ms-rope-02-publication-v1"
+    }
+  },
+  "protocol_sha256": "2a3d18c332e5fc272ecf30cbcef0c8b5c071e25a9215fe3d62b37806b9c93794",
+  "schema": "ms-capacity-01-frozen-v1",
+  "small": {
+    "271830": {
+      "archived": {
+        "checkpoint_best.pt": {
+          "bytes": 854570,
+          "sha256": "4e761bc4531939075a099d7349fbd3b03e8ff2084f7c1973c8272d0bfc76bcc0"
+        },
+        "checkpoint_final.pt": {
+          "bytes": 2543321,
+          "sha256": "91ef18a5140b71e890765753b91799939fdb22378016f35dfa80fe447c7c26a4"
+        },
+        "final_provenance.json": {
+          "bytes": 4957,
+          "sha256": "59739e72089265e5456051bdc1b21fda871d1b97af51766afecf0a7f6c458b05"
+        },
+        "native_validation_identity.json": {
+          "bytes": 135,
+          "sha256": "1c3a72c0d31e658e750f72d5f238e1b848aed6ad5a82820450f4b8c380cb8a21"
+        },
+        "pairing_stream.csv.gz": {
+          "bytes": 36950911,
+          "sha256": "23ca5d35b7322d51fb8fc90f7f6c2f20f71bab09cdb283ada0e95a9884e3892b"
+        },
+        "pairing_summary.json": {
+          "bytes": 1904,
+          "sha256": "72fee76cd20faf5864a02dbab3440ee04b6f5d5b3453392f1e7eaf725f06dc12"
+        },
+        "rope_scale_schedule.npz": {
+          "bytes": 120757,
+          "sha256": "a829305be844eb24533ee59e0a46ca29b5f95db9e1ce57d312377628e39c0ec7"
+        },
+        "run_config.json": {
+          "bytes": 3031,
+          "sha256": "7aff73601789a45988b3781ecb8542becfc15fd960443e37abacf00266b33737"
+        }
+      },
+      "checkpoints": {
+        "best": {
+          "model_sha256": "59a053b7b73287bb2df9b6a31bcbb96fa5a8b117d86b8d5f131e7dd55d5bde2e",
+          "path": "weights/small/271830/checkpoint_best.pt",
+          "sha256": "4e761bc4531939075a099d7349fbd3b03e8ff2084f7c1973c8272d0bfc76bcc0",
+          "update": 26000
+        },
+        "final": {
+          "model_sha256": "3b2a524026d2d63dae70c5ded8899723668b80c8429ff1f8bbedbad70a5bad70",
+          "path": "weights/small/271830/checkpoint_final.pt",
+          "sha256": "91ef18a5140b71e890765753b91799939fdb22378016f35dfa80fe447c7c26a4",
+          "update": 50000
+        }
+      }
+    },
+    "271831": {
+      "archived": {
+        "checkpoint_best.pt": {
+          "bytes": 854570,
+          "sha256": "47f52101480b5b46b718d16dfa7247b166c031d690f9a8c5080cedc919310114"
+        },
+        "checkpoint_final.pt": {
+          "bytes": 2543321,
+          "sha256": "56a46c7b9697f0fb286544e60034ed4cefa79af6c9b0fca91cffa0b36ddb82c5"
+        },
+        "final_provenance.json": {
+          "bytes": 4962,
+          "sha256": "7a90a36a64cb6669b24f04e7c6ba3f47b319a00f6838c289afe50dc5827115e0"
+        },
+        "native_validation_identity.json": {
+          "bytes": 135,
+          "sha256": "1c3a72c0d31e658e750f72d5f238e1b848aed6ad5a82820450f4b8c380cb8a21"
+        },
+        "pairing_stream.csv.gz": {
+          "bytes": 36952798,
+          "sha256": "60e4820f9c809229f418d48437c4377a969fb81160774a6aa4d5f7c78596739f"
+        },
+        "pairing_summary.json": {
+          "bytes": 1904,
+          "sha256": "e7a6bfd3f28a16030394f1aea63d2f8a6cf749cf28035b0c57b08fd08b2b5c29"
+        },
+        "rope_scale_schedule.npz": {
+          "bytes": 120599,
+          "sha256": "b383549b565b5ebfc271b6a6c94ba608f9d4da3bd1975e38e2c5aeb1c996f8c7"
+        },
+        "run_config.json": {
+          "bytes": 3031,
+          "sha256": "bc1c059fb22ab351b464c1539d4684ba271829c6c287640e40ddf1973500b9d3"
+        }
+      },
+      "checkpoints": {
+        "best": {
+          "model_sha256": "6e7d5ba5840e4d97494dd54540805039ca16ee363518deae110b06637b7ae18e",
+          "path": "weights/small/271831/checkpoint_best.pt",
+          "sha256": "47f52101480b5b46b718d16dfa7247b166c031d690f9a8c5080cedc919310114",
+          "update": 50000
+        },
+        "final": {
+          "model_sha256": "6e7d5ba5840e4d97494dd54540805039ca16ee363518deae110b06637b7ae18e",
+          "path": "weights/small/271831/checkpoint_final.pt",
+          "sha256": "56a46c7b9697f0fb286544e60034ed4cefa79af6c9b0fca91cffa0b36ddb82c5",
+          "update": 50000
+        }
+      }
+    }
+  },
+  "spec_sha256": "bbc0d219dfa7c711ed3a1b1befe830ea688e41dd6336775bbc3de272a0a853af",
+  "training_order": [
+    271831,
+    271830
+  ]
+}

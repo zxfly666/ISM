@@ -1,0 +1,56 @@
+{
+  "complete": true,
+  "formal_updates": 100000,
+  "seeds": {
+    "271830": {
+      "checkpoints": {
+        "best": {
+          "model_sha256": "fee2839f5bec6c356b70cc6c4f1a466e54026cdf91a13c1adf12c120a6199f5a",
+          "path": "training/medium/271830/checkpoint_best.pt",
+          "sha256": "700ae6732ef5b8c671b897cf4b6feb748a7beb4a9a331a6367230ea6f30d128b",
+          "update": 47500
+        },
+        "final": {
+          "model_sha256": "eba186d7120eadcfe9c80dba82b44f5cbb88863d6f68b4836c8b22c5e705e088",
+          "path": "training/medium/271830/checkpoint_final.pt",
+          "sha256": "36ba6e812651df8c85e92fc7cb9eb3f18cad70f17f3ee3657f72ca17dcb22d1e",
+          "update": 50000
+        }
+      },
+      "final_provenance_path": "training/medium/271830/final_provenance.json",
+      "final_provenance_sha256": "8b30994a76200bd2d20f248547b646ab9f174165adaa94585cd3a0e19a8c78d5",
+      "microbatches": 100000,
+      "pairing_summary_path": "training/medium/271830/pairing_summary.json",
+      "pairing_summary_sha256": "52b1b025aa85dc6b39bac8123a3c2a2a55e720e834ca6484f18e99a9ca95f482",
+      "parameter_count": 810752,
+      "updates": 50000
+    },
+    "271831": {
+      "checkpoints": {
+        "best": {
+          "model_sha256": "675ee5c6056e08ad5e8f9e91a6f755cf8c98b5400bfddf4837820ed9eb680aaa",
+          "path": "training/medium/271831/checkpoint_best.pt",
+          "sha256": "dd2c3fd76dbe3b762b154e291e5ecf28cc86963f126521966ffbbb9f7eed6551",
+          "update": 49000
+        },
+        "final": {
+          "model_sha256": "1ffede1ded4363de2d36dad45b850a77725fa2f1e24027d97d0906a19afd842a",
+          "path": "training/medium/271831/checkpoint_final.pt",
+          "sha256": "bceb4fc39daaf2469c0df923252f4c9317e630fd28b7101fcb08fd8aa56596a9",
+          "update": 50000
+        }
+      },
+      "final_provenance_path": "training/medium/271831/final_provenance.json",
+      "final_provenance_sha256": "1c46605a6d47c2ebb65b61df92d69d31705fe9811df2c19c2cfb3d4ab5c602ac",
+      "microbatches": 100000,
+      "pairing_summary_path": "training/medium/271831/pairing_summary.json",
+      "pairing_summary_sha256": "959e13bb143f9e9df68ccf6f3ba124e6ea9c851140d0fbeff0e9530ab204056b",
+      "parameter_count": 810752,
+      "updates": 50000
+    }
+  },
+  "training_order": [
+    271831,
+    271830
+  ]
+}
