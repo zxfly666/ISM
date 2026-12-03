@@ -1,0 +1,40 @@
+{
+  "actual_forward_calls": 26112,
+  "arm": "MC13-Sym",
+  "checkpoint": {
+    "checkpoint_sha256": "47f52101480b5b46b718d16dfa7247b166c031d690f9a8c5080cedc919310114",
+    "model_config": {
+      "bias": true,
+      "dropout": 0.05,
+      "mask_token": 2,
+      "mlp_ratio": 4,
+      "n_embd": 64,
+      "n_head": 4,
+      "n_layer": 4,
+      "rope_base": 10000.0,
+      "rope_coordinate_scale": 1.0,
+      "vocab_size": 3
+    },
+    "model_sha256": "6e7d5ba5840e4d97494dd54540805039ca16ee363518deae110b06637b7ae18e",
+    "update": 50000
+  },
+  "complete": true,
+  "donors_sha256": "923e976bc94002621a2f097d2e02a275aabeedfb95a70fda2c595173004d45a7",
+  "elapsed_seconds": 162.35994982393458,
+  "final_rng_exact": true,
+  "generation_sha256": "598744234c5302230fda48ada79683d530bf5a3959ff571916079b17263a54fd",
+  "new_samples": 256,
+  "path": "raw_samples/271831/MC13-Sym/W96.npz",
+  "prefix_locked": true,
+  "prefix_step": 13,
+  "reveal_map_exact": true,
+  "rng_advance_seconds": 0.8382339158561081,
+  "sampler_source_sha256": "80a3a18f8c328bcbb39e21e079fc90b4d34885d4e0b44a2fd44cb01ad2d6b3c0",
+  "samples": 256,
+  "sampling_elapsed_seconds": 157.27063433639705,
+  "schema": "msmechanism2-generation-part-v1",
+  "seed": 271831,
+  "source_raw_sha256": "47d0c05ca8074a7153581053c57eaae5ff97abb922709f9f079b5ea9a6e6dd96",
+  "suffix": "Sym",
+  "training_updates": 0
+}

@@ -1,0 +1,172 @@
+{
+  "contrasts": {
+    "control830": [
+      {
+        "271830/13/E64": -1,
+        "271830/13/MC13-Raw": 1
+      },
+      "Frozen M-271830 control, MC versus model prefix with the same raw suffix."
+    ],
+    "dose04_descriptive": [
+      {
+        "271831/04/E64": -1,
+        "271831/04/MC04-Raw": 1
+      },
+      "Descriptive only. The E64 suffix still symmetrizes after step 4 through step 13."
+    ],
+    "dose04_vs13": [
+      {
+        "271831/04/MC04-Raw": 1,
+        "271831/13/MC13-Raw": -1
+      },
+      "Raw MC completions at different takeover times and pair masks."
+    ],
+    "dose26": [
+      {
+        "271831/26/E64": -1,
+        "271831/26/MC26-Raw": 1
+      },
+      "MC versus model prefix with the same raw suffix at j=26."
+    ],
+    "dose26_vs13": [
+      {
+        "271831/13/MC13-Raw": -1,
+        "271831/26/MC26-Raw": 1
+      },
+      "Raw MC completions at different takeover times and pair masks."
+    ],
+    "interaction": [
+      {
+        "271831/13/E64": 1,
+        "271831/13/MC13-Raw": -1,
+        "271831/13/MC13-Sym": 1,
+        "271831/13/O64": -1
+      },
+      "Difference of suffix effects at j=13"
+    ],
+    "prefix_average": [
+      {
+        "271831/13/E64": -0.5,
+        "271831/13/MC13-Raw": 0.5,
+        "271831/13/MC13-Sym": 0.5,
+        "271831/13/O64": -0.5
+      },
+      "Average prefix effect over the two suffix rules"
+    ],
+    "prefix_raw": [
+      {
+        "271831/13/E64": -1,
+        "271831/13/MC13-Raw": 1
+      },
+      "MC versus model prefix with the same raw suffix at j=13"
+    ],
+    "prefix_sym": [
+      {
+        "271831/13/MC13-Sym": 1,
+        "271831/13/O64": -1
+      },
+      "MC versus model prefix with the same symmetric suffix at j=13"
+    ],
+    "suffix_average": [
+      {
+        "271831/13/E64": -0.5,
+        "271831/13/MC13-Raw": -0.5,
+        "271831/13/MC13-Sym": 0.5,
+        "271831/13/O64": 0.5
+      },
+      "Average suffix effect over the two prefix sources"
+    ],
+    "suffix_mc": [
+      {
+        "271831/13/MC13-Raw": -1,
+        "271831/13/MC13-Sym": 1
+      },
+      "Symmetric versus raw suffix with the same MC prefix"
+    ],
+    "suffix_model": [
+      {
+        "271831/13/E64": -1,
+        "271831/13/O64": 1
+      },
+      "Symmetric versus raw suffix with the same model prefix"
+    ]
+  },
+  "groups": {
+    "271830/13": [
+      "E64",
+      "MC13-Raw"
+    ],
+    "271831/04": [
+      "E64",
+      "MC04-Raw"
+    ],
+    "271831/13": [
+      "E64",
+      "O64",
+      "MC13-Raw",
+      "MC13-Sym"
+    ],
+    "271831/26": [
+      "E64",
+      "MC26-Raw"
+    ]
+  },
+  "metrics": [
+    "G_full_main_relative_error",
+    "G_full_far_relative_error",
+    "G_VV_main_relative_error",
+    "G_VV_far_relative_error",
+    "G_VU_main_relative_error",
+    "G_VU_far_relative_error",
+    "G_UU_main_relative_error",
+    "G_UU_far_relative_error",
+    "G_UU_far_absolute_rmse",
+    "G_UU_far_mean_difference",
+    "G_UU_r48",
+    "G_full_r48",
+    "mean_M",
+    "mean_abs_M",
+    "mean_M2",
+    "mean_M4",
+    "Binder",
+    "G_axis_r1",
+    "energy_mean",
+    "mean_M2_U",
+    "W1_M",
+    "W1_abs_M",
+    "W1_energy"
+  ],
+  "pair_categories": [
+    "full",
+    "VV",
+    "VU",
+    "UU"
+  ],
+  "pairs": "Ordered open-boundary displacements, including self at r=0, rounded Euclidean distance. VU pools both orientations.",
+  "pooling": "Sum pair products and counts over configurations before dividing. Reference uses each native reveal map and its actual independent-chain MC donor completion.",
+  "primary": {
+    "absolute_tail_guard": "G_UU_far_absolute_rmse",
+    "far": [
+      25,
+      48
+    ],
+    "group": "271831/13",
+    "main": [
+      2,
+      24
+    ],
+    "metric": "G_UU_far_relative_error",
+    "signed_tail_context": "G_UU_far_mean_difference"
+  },
+  "resampling": {
+    "confidence": 0.95,
+    "intervals": "Pointwise percentile intervals conditional on frozen weights and donor chains, with no multiplicity adjustment",
+    "primary": "IID paired configuration draws stratified by four native repeats and two independent MC donor chains",
+    "repeats": 2000,
+    "seed": 621236,
+    "sensitivity": "Paired circular blocks of length 4 within repeat/donor-chain strata sorted by parent index"
+  },
+  "samples_per_arm": 256,
+  "schema": "msmechanism02_analysis_protocol_v1",
+  "width": 96
+}

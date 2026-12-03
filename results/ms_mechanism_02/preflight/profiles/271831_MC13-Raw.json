@@ -1,0 +1,32 @@
+{
+  "actual_forward_calls": 3,
+  "arm": "MC13-Raw",
+  "checkpoint": {
+    "checkpoint_sha256": "47f52101480b5b46b718d16dfa7247b166c031d690f9a8c5080cedc919310114",
+    "model_config": {
+      "bias": true,
+      "dropout": 0.05,
+      "mask_token": 2,
+      "mlp_ratio": 4,
+      "n_embd": 64,
+      "n_head": 4,
+      "n_layer": 4,
+      "rope_base": 10000.0,
+      "rope_coordinate_scale": 1.0,
+      "vocab_size": 3
+    },
+    "model_sha256": "6e7d5ba5840e4d97494dd54540805039ca16ee363518deae110b06637b7ae18e",
+    "update": 50000
+  },
+  "complete": true,
+  "completed_new_fields": 0,
+  "model_forward": 3,
+  "partial_steps": 3,
+  "prefix_step": 13,
+  "projected_seconds": 85.33363199234009,
+  "rng_advance_seconds": 0.003201351035386324,
+  "seconds_per_field": 0.33333449997007847,
+  "seed": 271831,
+  "source_sha256": "80a3a18f8c328bcbb39e21e079fc90b4d34885d4e0b44a2fd44cb01ad2d6b3c0",
+  "suffix_seconds": 0.01941959699615836
+}

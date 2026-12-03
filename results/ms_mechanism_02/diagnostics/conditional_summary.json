@@ -1,0 +1,899 @@
+{
+  "accuracy_ties": 0.5,
+  "actual_forward_calls": 512,
+  "bank_associated_forward_calls": 512,
+  "calibration_bins": 10,
+  "complete": true,
+  "cross_entropy_clip": 1e-12,
+  "diagnostics_source_sha256": "3ef2bd39ee486885ac820f7a511d46d0b92f04a115979f512752d1a508895530",
+  "forward_ledger": "diagnostics/conditional_forward_calls.jsonl",
+  "forward_ledger_sha256": "1609db91a3ddc01d1f65073182a89c4319e08e24e18ea637ebfd8c6e96f543f1",
+  "groups": {
+    "271830/j13": {
+      "actual_forward_calls": 128,
+      "checkpoint": {
+        "checkpoint_sha256": "4e761bc4531939075a099d7349fbd3b03e8ff2084f7c1973c8272d0bfc76bcc0",
+        "model_config": {
+          "bias": true,
+          "dropout": 0.05,
+          "mask_token": 2,
+          "mlp_ratio": 4,
+          "n_embd": 64,
+          "n_head": 4,
+          "n_layer": 4,
+          "rope_base": 10000.0,
+          "rope_coordinate_scale": 1.0,
+          "vocab_size": 3
+        },
+        "model_sha256": "59a053b7b73287bb2df9b6a31bcbb96fa5a8b117d86b8d5f131e7dd55d5bde2e",
+        "update": 26000
+      },
+      "complete": true,
+      "elapsed_seconds": 2.324474064866081,
+      "fields": 32,
+      "lock": {
+        "config_sha256": "26b24836999b80bfffa50a83fc4231815f76f4a39fa9544371c373565dff5a13",
+        "diagnostics_source_sha256": "3ef2bd39ee486885ac820f7a511d46d0b92f04a115979f512752d1a508895530",
+        "donors_sha256": "923e976bc94002621a2f097d2e02a275aabeedfb95a70fda2c595173004d45a7",
+        "native_t": 0.9495281805930367,
+        "sampler_source_sha256": "80a3a18f8c328bcbb39e21e079fc90b4d34885d4e0b44a2fd44cb01ad2d6b3c0",
+        "source_raw_sha256": "225b57c3edfe62da617cc2ce29c5f45b16824b48f2fff55dcf096319677f6fe3",
+        "step": 13
+      },
+      "native_t": 0.9495281805930367,
+      "raw_path": "diagnostics/conditional/271830/j13.npz",
+      "raw_sha256": "f4385036c16c8d759c05a8943394ad1b4375280ed92fa579f55a4971c32f781a",
+      "seed": 271830,
+      "sources": {
+        "MC": {
+          "flip_defect_abs": 0.02133429729673093,
+          "raw": {
+            "accuracy": 0.8281621760658479,
+            "brier": 0.13001200723915385,
+            "calibration": [
+              {
+                "count": 58460,
+                "lower": 0.0,
+                "mean_probability": 0.08273039243655267,
+                "observed_frequency": 0.09199452617174136,
+                "upper": 0.1
+              },
+              {
+                "count": 48543,
+                "lower": 0.1,
+                "mean_probability": 0.13646628696136012,
+                "observed_frequency": 0.14337803596811075,
+                "upper": 0.2
+              },
+              {
+                "count": 18164,
+                "lower": 0.2,
+                "mean_probability": 0.24573250198841384,
+                "observed_frequency": 0.2522572120678265,
+                "upper": 0.3
+              },
+              {
+                "count": 11992,
+                "lower": 0.3,
+                "mean_probability": 0.347338582450565,
+                "observed_frequency": 0.36257505003335555,
+                "upper": 0.4
+              },
+              {
+                "count": 9545,
+                "lower": 0.4,
+                "mean_probability": 0.4492593091716936,
+                "observed_frequency": 0.465165007857517,
+                "upper": 0.5
+              },
+              {
+                "count": 9290,
+                "lower": 0.5,
+                "mean_probability": 0.5498287738845218,
+                "observed_frequency": 0.5536060279870829,
+                "upper": 0.6
+              },
+              {
+                "count": 10295,
+                "lower": 0.6,
+                "mean_probability": 0.6518075382668975,
+                "observed_frequency": 0.6474016512870325,
+                "upper": 0.7
+              },
+              {
+                "count": 14504,
+                "lower": 0.7,
+                "mean_probability": 0.7539921720885665,
+                "observed_frequency": 0.7544125758411473,
+                "upper": 0.8
+              },
+              {
+                "count": 45190,
+                "lower": 0.8,
+                "mean_probability": 0.8652672843836556,
+                "observed_frequency": 0.8610090728037176,
+                "upper": 0.9
+              },
+              {
+                "count": 53935,
+                "lower": 0.9,
+                "mean_probability": 0.9166725674362479,
+                "observed_frequency": 0.9115416705293409,
+                "upper": 1.0
+              }
+            ],
+            "confidence": 0.834610430994342,
+            "cross_entropy": 0.4206249476894979,
+            "entropy": 0.4087813247644092,
+            "predicted_magnetization": -0.03061478612662543,
+            "sites": 279918
+          },
+          "sym": {
+            "accuracy": 0.8289088232982517,
+            "brier": 0.12967943277441554,
+            "calibration": [
+              {
+                "count": 56485,
+                "lower": 0.0,
+                "mean_probability": 0.0834205094109233,
+                "observed_frequency": 0.09198902363459326,
+                "upper": 0.1
+              },
+              {
+                "count": 49539,
+                "lower": 0.1,
+                "mean_probability": 0.1356268924226499,
+                "observed_frequency": 0.1390217808191526,
+                "upper": 0.2
+              },
+              {
+                "count": 17247,
+                "lower": 0.2,
+                "mean_probability": 0.24554103823280296,
+                "observed_frequency": 0.24120136835391662,
+                "upper": 0.3
+              },
+              {
+                "count": 11619,
+                "lower": 0.3,
+                "mean_probability": 0.34740944952734554,
+                "observed_frequency": 0.3439194422927963,
+                "upper": 0.4
+              },
+              {
+                "count": 9570,
+                "lower": 0.4,
+                "mean_probability": 0.4494626797042795,
+                "observed_frequency": 0.44346917450365725,
+                "upper": 0.5
+              },
+              {
+                "count": 9527,
+                "lower": 0.5,
+                "mean_probability": 0.5504445996629337,
+                "observed_frequency": 0.5334313005143277,
+                "upper": 0.6
+              },
+              {
+                "count": 10849,
+                "lower": 0.6,
+                "mean_probability": 0.6521806710875521,
+                "observed_frequency": 0.6356346207023689,
+                "upper": 0.7
+              },
+              {
+                "count": 15231,
+                "lower": 0.7,
+                "mean_probability": 0.7543151739523217,
+                "observed_frequency": 0.7476856411266496,
+                "upper": 0.8
+              },
+              {
+                "count": 43602,
+                "lower": 0.8,
+                "mean_probability": 0.8645102517450957,
+                "observed_frequency": 0.8601669648181276,
+                "upper": 0.9
+              },
+              {
+                "count": 56249,
+                "lower": 0.9,
+                "mean_probability": 0.9170939270442394,
+                "observed_frequency": 0.9098295080801436,
+                "upper": 1.0
+              }
+            ],
+            "confidence": 0.834333547295835,
+            "cross_entropy": 0.41984351889698274,
+            "entropy": 0.40904269263617693,
+            "predicted_magnetization": -0.020483547767435425,
+            "sites": 279918
+          }
+        },
+        "ModelE": {
+          "flip_defect_abs": 0.02130285027624369,
+          "raw": {
+            "confidence": 0.8227305323310746,
+            "entropy": 0.4251612247188347,
+            "predicted_magnetization": 0.11941845965512006,
+            "sites": 279918
+          },
+          "sym": {
+            "confidence": 0.8224368672589305,
+            "entropy": 0.42534439686216524,
+            "predicted_magnetization": 0.12313096302751793,
+            "sites": 279918
+          }
+        }
+      },
+      "step": 13
+    },
+    "271831/j04": {
+      "actual_forward_calls": 128,
+      "checkpoint": {
+        "checkpoint_sha256": "47f52101480b5b46b718d16dfa7247b166c031d690f9a8c5080cedc919310114",
+        "model_config": {
+          "bias": true,
+          "dropout": 0.05,
+          "mask_token": 2,
+          "mlp_ratio": 4,
+          "n_embd": 64,
+          "n_head": 4,
+          "n_layer": 4,
+          "rope_base": 10000.0,
+          "rope_coordinate_scale": 1.0,
+          "vocab_size": 3
+        },
+        "model_sha256": "6e7d5ba5840e4d97494dd54540805039ca16ee363518deae110b06637b7ae18e",
+        "update": 50000
+      },
+      "complete": true,
+      "elapsed_seconds": 2.289656226988882,
+      "fields": 32,
+      "lock": {
+        "config_sha256": "26b24836999b80bfffa50a83fc4231815f76f4a39fa9544371c373565dff5a13",
+        "diagnostics_source_sha256": "3ef2bd39ee486885ac820f7a511d46d0b92f04a115979f512752d1a508895530",
+        "donors_sha256": "923e976bc94002621a2f097d2e02a275aabeedfb95a70fda2c595173004d45a7",
+        "native_t": 0.9951847266721969,
+        "sampler_source_sha256": "80a3a18f8c328bcbb39e21e079fc90b4d34885d4e0b44a2fd44cb01ad2d6b3c0",
+        "source_raw_sha256": "47d0c05ca8074a7153581053c57eaae5ff97abb922709f9f079b5ea9a6e6dd96",
+        "step": 4
+      },
+      "native_t": 0.9951847266721969,
+      "raw_path": "diagnostics/conditional/271831/j04.npz",
+      "raw_sha256": "85a961c2291e224edef249e50161a3d0ea832a3b1b64c20ec5306e5f3bd4e86d",
+      "seed": 271831,
+      "sources": {
+        "MC": {
+          "flip_defect_abs": 0.02087873446452784,
+          "raw": {
+            "accuracy": 0.7678444290770599,
+            "brier": 0.1711627907623374,
+            "calibration": [
+              {
+                "count": 1813,
+                "lower": 0.0,
+                "mean_probability": 0.09008433596039436,
+                "observed_frequency": 0.08108108108108109,
+                "upper": 0.1
+              },
+              {
+                "count": 89939,
+                "lower": 0.1,
+                "mean_probability": 0.15757112434910578,
+                "observed_frequency": 0.1748963186159508,
+                "upper": 0.2
+              },
+              {
+                "count": 35867,
+                "lower": 0.2,
+                "mean_probability": 0.23791432308428467,
+                "observed_frequency": 0.2860289402514847,
+                "upper": 0.3
+              },
+              {
+                "count": 16524,
+                "lower": 0.3,
+                "mean_probability": 0.345479571202121,
+                "observed_frequency": 0.3339385136770758,
+                "upper": 0.4
+              },
+              {
+                "count": 9031,
+                "lower": 0.4,
+                "mean_probability": 0.4474005321802431,
+                "observed_frequency": 0.4261986490975529,
+                "upper": 0.5
+              },
+              {
+                "count": 8026,
+                "lower": 0.5,
+                "mean_probability": 0.5505555601985027,
+                "observed_frequency": 0.5613007724894095,
+                "upper": 0.6
+              },
+              {
+                "count": 11461,
+                "lower": 0.6,
+                "mean_probability": 0.6558209319054774,
+                "observed_frequency": 0.6264723846086729,
+                "upper": 0.7
+              },
+              {
+                "count": 33736,
+                "lower": 0.7,
+                "mean_probability": 0.7610545596516413,
+                "observed_frequency": 0.6795115010671093,
+                "upper": 0.8
+              },
+              {
+                "count": 86475,
+                "lower": 0.8,
+                "mean_probability": 0.8420595085679468,
+                "observed_frequency": 0.8383232148019659,
+                "upper": 0.9
+              },
+              {
+                "count": 679,
+                "lower": 0.9,
+                "mean_probability": 0.9048137483961979,
+                "observed_frequency": 0.9219440353460973,
+                "upper": 1.0
+              }
+            ],
+            "confidence": 0.7889530605211557,
+            "cross_entropy": 0.5223097855438046,
+            "entropy": 0.4943055373856223,
+            "predicted_magnetization": -0.021232510123542908,
+            "sites": 293551
+          },
+          "sym": {
+            "accuracy": 0.768140800065406,
+            "brier": 0.17093969455831012,
+            "calibration": [
+              {
+                "count": 1252,
+                "lower": 0.0,
+                "mean_probability": 0.09261283849160702,
+                "observed_frequency": 0.07667731629392971,
+                "upper": 0.1
+              },
+              {
+                "count": 87370,
+                "lower": 0.1,
+                "mean_probability": 0.16114365199052716,
+                "observed_frequency": 0.16966922284537025,
+                "upper": 0.2
+              },
+              {
+                "count": 40496,
+                "lower": 0.2,
+                "mean_probability": 0.23793414714611869,
+                "observed_frequency": 0.2826698933227973,
+                "upper": 0.3
+              },
+              {
+                "count": 16499,
+                "lower": 0.3,
+                "mean_probability": 0.34366313853663555,
+                "observed_frequency": 0.3474149948481726,
+                "upper": 0.4
+              },
+              {
+                "count": 9061,
+                "lower": 0.4,
+                "mean_probability": 0.44881566661028605,
+                "observed_frequency": 0.4538130449177795,
+                "upper": 0.5
+              },
+              {
+                "count": 8243,
+                "lower": 0.5,
+                "mean_probability": 0.5513931022864095,
+                "observed_frequency": 0.5914108940919568,
+                "upper": 0.6
+              },
+              {
+                "count": 11918,
+                "lower": 0.6,
+                "mean_probability": 0.6555921203549185,
+                "observed_frequency": 0.6464171840912905,
+                "upper": 0.7
+              },
+              {
+                "count": 30302,
+                "lower": 0.7,
+                "mean_probability": 0.7602915126992864,
+                "observed_frequency": 0.6828592172133853,
+                "upper": 0.8
+              },
+              {
+                "count": 86902,
+                "lower": 0.8,
+                "mean_probability": 0.8462772007245155,
+                "observed_frequency": 0.8326160502635153,
+                "upper": 0.9
+              },
+              {
+                "count": 1508,
+                "lower": 0.9,
+                "mean_probability": 0.9070253656381637,
+                "observed_frequency": 0.9244031830238727,
+                "upper": 1.0
+              }
+            ],
+            "confidence": 0.7883418518424054,
+            "cross_entropy": 0.5217342485111311,
+            "entropy": 0.49488480621768643,
+            "predicted_magnetization": -0.0197609311635825,
+            "sites": 293551
+          }
+        },
+        "ModelE": {
+          "flip_defect_abs": 0.021355365313519444,
+          "raw": {
+            "confidence": 0.7841430611063862,
+            "entropy": 0.49819202022462555,
+            "predicted_magnetization": 0.1392014935504759,
+            "sites": 293551
+          },
+          "sym": {
+            "confidence": 0.7845798287707033,
+            "entropy": 0.49726360886076837,
+            "predicted_magnetization": 0.1388797790209451,
+            "sites": 293551
+          }
+        }
+      },
+      "step": 4
+    },
+    "271831/j13": {
+      "actual_forward_calls": 128,
+      "checkpoint": {
+        "checkpoint_sha256": "47f52101480b5b46b718d16dfa7247b166c031d690f9a8c5080cedc919310114",
+        "model_config": {
+          "bias": true,
+          "dropout": 0.05,
+          "mask_token": 2,
+          "mlp_ratio": 4,
+          "n_embd": 64,
+          "n_head": 4,
+          "n_layer": 4,
+          "rope_base": 10000.0,
+          "rope_coordinate_scale": 1.0,
+          "vocab_size": 3
+        },
+        "model_sha256": "6e7d5ba5840e4d97494dd54540805039ca16ee363518deae110b06637b7ae18e",
+        "update": 50000
+      },
+      "complete": true,
+      "elapsed_seconds": 2.3814990809187293,
+      "fields": 32,
+      "lock": {
+        "config_sha256": "26b24836999b80bfffa50a83fc4231815f76f4a39fa9544371c373565dff5a13",
+        "diagnostics_source_sha256": "3ef2bd39ee486885ac820f7a511d46d0b92f04a115979f512752d1a508895530",
+        "donors_sha256": "923e976bc94002621a2f097d2e02a275aabeedfb95a70fda2c595173004d45a7",
+        "native_t": 0.9495281805930367,
+        "sampler_source_sha256": "80a3a18f8c328bcbb39e21e079fc90b4d34885d4e0b44a2fd44cb01ad2d6b3c0",
+        "source_raw_sha256": "47d0c05ca8074a7153581053c57eaae5ff97abb922709f9f079b5ea9a6e6dd96",
+        "step": 13
+      },
+      "native_t": 0.9495281805930367,
+      "raw_path": "diagnostics/conditional/271831/j13.npz",
+      "raw_sha256": "10cd28496bf3d8d7c5c1c41247dd628fc8beb2f665ef6c88238d02ea61573b04",
+      "seed": 271831,
+      "sources": {
+        "MC": {
+          "flip_defect_abs": 0.016622303897148197,
+          "raw": {
+            "accuracy": 0.8278950450225291,
+            "brier": 0.13119629373013997,
+            "calibration": [
+              {
+                "count": 50740,
+                "lower": 0.0,
+                "mean_probability": 0.08067580577100608,
+                "observed_frequency": 0.08756405202995664,
+                "upper": 0.1
+              },
+              {
+                "count": 57539,
+                "lower": 0.1,
+                "mean_probability": 0.1352345791445565,
+                "observed_frequency": 0.1448582700429274,
+                "upper": 0.2
+              },
+              {
+                "count": 16513,
+                "lower": 0.2,
+                "mean_probability": 0.24483971006088584,
+                "observed_frequency": 0.24792587658208684,
+                "upper": 0.3
+              },
+              {
+                "count": 10153,
+                "lower": 0.3,
+                "mean_probability": 0.3475259995532132,
+                "observed_frequency": 0.34403624544469613,
+                "upper": 0.4
+              },
+              {
+                "count": 8354,
+                "lower": 0.4,
+                "mean_probability": 0.4486580810386769,
+                "observed_frequency": 0.4361982283935839,
+                "upper": 0.5
+              },
+              {
+                "count": 8203,
+                "lower": 0.5,
+                "mean_probability": 0.5509875553505574,
+                "observed_frequency": 0.5304157015725954,
+                "upper": 0.6
+              },
+              {
+                "count": 10061,
+                "lower": 0.6,
+                "mean_probability": 0.6521773512967004,
+                "observed_frequency": 0.6308518039956267,
+                "upper": 0.7
+              },
+              {
+                "count": 15554,
+                "lower": 0.7,
+                "mean_probability": 0.7543927716905359,
+                "observed_frequency": 0.7275298958467276,
+                "upper": 0.8
+              },
+              {
+                "count": 53460,
+                "lower": 0.8,
+                "mean_probability": 0.8659201968710742,
+                "observed_frequency": 0.8505424616535727,
+                "upper": 0.9
+              },
+              {
+                "count": 49505,
+                "lower": 0.9,
+                "mean_probability": 0.9180031587976167,
+                "observed_frequency": 0.9110392889607111,
+                "upper": 1.0
+              }
+            ],
+            "confidence": 0.8378177122089216,
+            "cross_entropy": 0.42367457929838526,
+            "entropy": 0.40661788772932206,
+            "predicted_magnetization": -0.016378884978465295,
+            "sites": 280082
+          },
+          "sym": {
+            "accuracy": 0.8282681500417735,
+            "brier": 0.13101351164002112,
+            "calibration": [
+              {
+                "count": 50005,
+                "lower": 0.0,
+                "mean_probability": 0.08148517741480597,
+                "observed_frequency": 0.08745125487451255,
+                "upper": 0.1
+              },
+              {
+                "count": 59300,
+                "lower": 0.1,
+                "mean_probability": 0.13510391599487695,
+                "observed_frequency": 0.14468802698145025,
+                "upper": 0.2
+              },
+              {
+                "count": 17130,
+                "lower": 0.2,
+                "mean_probability": 0.24426582260954402,
+                "observed_frequency": 0.2551079976649154,
+                "upper": 0.3
+              },
+              {
+                "count": 10545,
+                "lower": 0.3,
+                "mean_probability": 0.34721244049614897,
+                "observed_frequency": 0.3638691322901849,
+                "upper": 0.4
+              },
+              {
+                "count": 8392,
+                "lower": 0.4,
+                "mean_probability": 0.4489135811401902,
+                "observed_frequency": 0.45662535748331745,
+                "upper": 0.5
+              },
+              {
+                "count": 8250,
+                "lower": 0.5,
+                "mean_probability": 0.5508536483807998,
+                "observed_frequency": 0.5614545454545454,
+                "upper": 0.6
+              },
+              {
+                "count": 9930,
+                "lower": 0.6,
+                "mean_probability": 0.6521652182063308,
+                "observed_frequency": 0.648036253776435,
+                "upper": 0.7
+              },
+              {
+                "count": 14990,
+                "lower": 0.7,
+                "mean_probability": 0.7544953622207234,
+                "observed_frequency": 0.7367578385590393,
+                "upper": 0.8
+              },
+              {
+                "count": 51383,
+                "lower": 0.8,
+                "mean_probability": 0.8659899943907269,
+                "observed_frequency": 0.8523830838993441,
+                "upper": 0.9
+              },
+              {
+                "count": 50157,
+                "lower": 0.9,
+                "mean_probability": 0.918726692911393,
+                "observed_frequency": 0.9109994616902924,
+                "upper": 1.0
+              }
+            ],
+            "confidence": 0.8375437454008795,
+            "cross_entropy": 0.4231838831219996,
+            "entropy": 0.40694439459178494,
+            "predicted_magnetization": -0.024518481529409313,
+            "sites": 280082
+          }
+        },
+        "ModelE": {
+          "flip_defect_abs": 0.014251924228629715,
+          "raw": {
+            "confidence": 0.8497249068502033,
+            "entropy": 0.38990556807995425,
+            "predicted_magnetization": 0.1596919146810149,
+            "sites": 280082
+          },
+          "sym": {
+            "confidence": 0.8493383505138793,
+            "entropy": 0.39039509340655454,
+            "predicted_magnetization": 0.15236403448350042,
+            "sites": 280082
+          }
+        }
+      },
+      "step": 13
+    },
+    "271831/j26": {
+      "actual_forward_calls": 128,
+      "checkpoint": {
+        "checkpoint_sha256": "47f52101480b5b46b718d16dfa7247b166c031d690f9a8c5080cedc919310114",
+        "model_config": {
+          "bias": true,
+          "dropout": 0.05,
+          "mask_token": 2,
+          "mlp_ratio": 4,
+          "n_embd": 64,
+          "n_head": 4,
+          "n_layer": 4,
+          "rope_base": 10000.0,
+          "rope_coordinate_scale": 1.0,
+          "vocab_size": 3
+        },
+        "model_sha256": "6e7d5ba5840e4d97494dd54540805039ca16ee363518deae110b06637b7ae18e",
+        "update": 50000
+      },
+      "complete": true,
+      "elapsed_seconds": 2.4611646360717714,
+      "fields": 32,
+      "lock": {
+        "config_sha256": "26b24836999b80bfffa50a83fc4231815f76f4a39fa9544371c373565dff5a13",
+        "diagnostics_source_sha256": "3ef2bd39ee486885ac820f7a511d46d0b92f04a115979f512752d1a508895530",
+        "donors_sha256": "923e976bc94002621a2f097d2e02a275aabeedfb95a70fda2c595173004d45a7",
+        "native_t": 0.8032075314806449,
+        "sampler_source_sha256": "80a3a18f8c328bcbb39e21e079fc90b4d34885d4e0b44a2fd44cb01ad2d6b3c0",
+        "source_raw_sha256": "47d0c05ca8074a7153581053c57eaae5ff97abb922709f9f079b5ea9a6e6dd96",
+        "step": 26
+      },
+      "native_t": 0.8032075314806449,
+      "raw_path": "diagnostics/conditional/271831/j26.npz",
+      "raw_sha256": "246e4f03571815933406209a198d6fa74599981edf5abf622712ee2ce030be87",
+      "seed": 271831,
+      "sources": {
+        "MC": {
+          "flip_defect_abs": 0.017960808797341854,
+          "raw": {
+            "accuracy": 0.8605150395778364,
+            "brier": 0.10681323994113134,
+            "calibration": [
+              {
+                "count": 76039,
+                "lower": 0.0,
+                "mean_probability": 0.06270078518860812,
+                "observed_frequency": 0.06742592616946567,
+                "upper": 0.1
+              },
+              {
+                "count": 22296,
+                "lower": 0.1,
+                "mean_probability": 0.1409590212056152,
+                "observed_frequency": 0.1620470039468963,
+                "upper": 0.2
+              },
+              {
+                "count": 10830,
+                "lower": 0.2,
+                "mean_probability": 0.24647303447058547,
+                "observed_frequency": 0.2674976915974146,
+                "upper": 0.3
+              },
+              {
+                "count": 7797,
+                "lower": 0.3,
+                "mean_probability": 0.34807614334060455,
+                "observed_frequency": 0.36578171091445427,
+                "upper": 0.4
+              },
+              {
+                "count": 6557,
+                "lower": 0.4,
+                "mean_probability": 0.4496809630854311,
+                "observed_frequency": 0.46850693914900104,
+                "upper": 0.5
+              },
+              {
+                "count": 6476,
+                "lower": 0.5,
+                "mean_probability": 0.5515384269467543,
+                "observed_frequency": 0.5585237801111798,
+                "upper": 0.6
+              },
+              {
+                "count": 7397,
+                "lower": 0.6,
+                "mean_probability": 0.6523647864992689,
+                "observed_frequency": 0.6595917263755576,
+                "upper": 0.7
+              },
+              {
+                "count": 10699,
+                "lower": 0.7,
+                "mean_probability": 0.753732362660596,
+                "observed_frequency": 0.754930367324049,
+                "upper": 0.8
+              },
+              {
+                "count": 23031,
+                "lower": 0.8,
+                "mean_probability": 0.8590462114314976,
+                "observed_frequency": 0.8657895879466806,
+                "upper": 0.9
+              },
+              {
+                "count": 65753,
+                "lower": 0.9,
+                "mean_probability": 0.9361677517720944,
+                "observed_frequency": 0.9332349854759479,
+                "upper": 1.0
+              }
+            ],
+            "confidence": 0.8657675193027802,
+            "cross_entropy": 0.35700607745756463,
+            "entropy": 0.3470090966967476,
+            "predicted_magnetization": -0.037092497949141,
+            "sites": 236875
+          },
+          "sym": {
+            "accuracy": 0.8606332453825858,
+            "brier": 0.10660305641891482,
+            "calibration": [
+              {
+                "count": 72672,
+                "lower": 0.0,
+                "mean_probability": 0.0634522077982006,
+                "observed_frequency": 0.065554821664465,
+                "upper": 0.1
+              },
+              {
+                "count": 23515,
+                "lower": 0.1,
+                "mean_probability": 0.14061156772734534,
+                "observed_frequency": 0.1474378056559643,
+                "upper": 0.2
+              },
+              {
+                "count": 11189,
+                "lower": 0.2,
+                "mean_probability": 0.24578934896593174,
+                "observed_frequency": 0.2539100902672267,
+                "upper": 0.3
+              },
+              {
+                "count": 7993,
+                "lower": 0.3,
+                "mean_probability": 0.34797127135671246,
+                "observed_frequency": 0.3436757162517203,
+                "upper": 0.4
+              },
+              {
+                "count": 6611,
+                "lower": 0.4,
+                "mean_probability": 0.44929241516950397,
+                "observed_frequency": 0.44743609136288004,
+                "upper": 0.5
+              },
+              {
+                "count": 6430,
+                "lower": 0.5,
+                "mean_probability": 0.5501791116609173,
+                "observed_frequency": 0.5331259720062208,
+                "upper": 0.6
+              },
+              {
+                "count": 7412,
+                "lower": 0.6,
+                "mean_probability": 0.651155573110354,
+                "observed_frequency": 0.6436859147328656,
+                "upper": 0.7
+              },
+              {
+                "count": 10493,
+                "lower": 0.7,
+                "mean_probability": 0.753563463744701,
+                "observed_frequency": 0.7390641379967597,
+                "upper": 0.8
+              },
+              {
+                "count": 22183,
+                "lower": 0.8,
+                "mean_probability": 0.8588194963075759,
+                "observed_frequency": 0.8555650723527025,
+                "upper": 0.9
+              },
+              {
+                "count": 68377,
+                "lower": 0.9,
+                "mean_probability": 0.9366096089209385,
+                "observed_frequency": 0.9319946765725317,
+                "upper": 1.0
+              }
+            ],
+            "confidence": 0.8651207722312857,
+            "cross_entropy": 0.3563471602030112,
+            "entropy": 0.3481553620105323,
+            "predicted_magnetization": -0.022401437457192856,
+            "sites": 236875
+          }
+        },
+        "ModelE": {
+          "flip_defect_abs": 0.01670683047582732,
+          "raw": {
+            "confidence": 0.8742248828501217,
+            "entropy": 0.33442213204089993,
+            "predicted_magnetization": 0.14538551770700314,
+            "sites": 236875
+          },
+          "sym": {
+            "confidence": 0.8749818705366438,
+            "entropy": 0.3333463666992831,
+            "predicted_magnetization": 0.15871160541798005,
+            "sites": 236875
+          }
+        }
+      },
+      "step": 26
+    }
+  },
+  "new_fields": 0,
+  "planned_forward_calls": 512,
+  "reduction": "pool every hidden site across 32 fixed fields; float64 from saved float32 maps",
+  "schema": "msmechanism2-conditional-v1",
+  "source_names": [
+    "MC",
+    "ModelE"
+  ],
+  "training_updates": 0,
+  "truth_scope": "Only MC source inputs are scored against their own hidden donor spins; ModelE has no truth scores."
+}

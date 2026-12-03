@@ -1,0 +1,15 @@
+{
+  "supervisor_pid": 7117,
+  "child_pid": 7181,
+  "started_unix": 1796293998.2514982,
+  "command": [
+    "/usr/bin/python",
+    "/root/q0_medium_20261202/msmechanism02/scripts/run_experiment.py",
+    "infer",
+    "--run-dir",
+    "/root/q0_medium_20261202/msmechanism02/runs/ms_mechanism_02",
+    "--prior-release",
+    "/root/q0_medium_20261202/msmechanism01/releases/ms_mechanism_01_loglog"
+  ],
+  "log": "/root/q0_medium_20261202/msmechanism02/runs/ms_mechanism_02/logs/infer_1796293998247129970.log"
+}

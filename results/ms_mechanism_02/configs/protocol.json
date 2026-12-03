@@ -1,0 +1,86 @@
+{
+  "diagnostics": {
+    "checkpoint_step_pairs": [
+      [
+        271831,
+        4
+      ],
+      [
+        271831,
+        13
+      ],
+      [
+        271831,
+        26
+      ],
+      [
+        271830,
+        13
+      ]
+    ],
+    "fields_per_repeat_and_chain": 4,
+    "planned_forwards": 512,
+    "prediction_time": "native archived cosine time of the first continued slot",
+    "score_scope": "proper scores only with hidden labels from the same MC donor",
+    "selection_seed": 642733
+  },
+  "donors": {
+    "assignment": "Sort selected independent crops by native parent id in each chain, align 32 consecutive ranks per chain to each original sampling repeat, then interleave the two chains. Same MC field identities across seeds and arms, same native geometry within each seed.",
+    "chains": [
+      2,
+      3
+    ],
+    "fields_per_chain": 128,
+    "matched_reference": "Original complete MC donor on each corresponding reveal map",
+    "selection_seed": 642731,
+    "split": "old_development_independent"
+  },
+  "fields_per_repeat": 64,
+  "formal_fields": 1280,
+  "interpretation": "Exploratory fixed-weight conditional generation. Compare MC04, MC13 and MC26 dose at identical Raw suffix rule with separately defined U. E64 at step 4 still applies symmetry up to step 13 and is descriptive only as a comparator. An improvement in full G can reflect observed-spin dilution; assess G_UU and its signed tail before any research decision.",
+  "matrix": [
+    {
+      "arm": "MC04-Raw",
+      "seed": 271831,
+      "suffix": "raw",
+      "takeover_after_step": 4
+    },
+    {
+      "arm": "MC13-Raw",
+      "seed": 271831,
+      "suffix": "raw",
+      "takeover_after_step": 13
+    },
+    {
+      "arm": "MC13-Sym",
+      "seed": 271831,
+      "suffix": "sym",
+      "takeover_after_step": 13
+    },
+    {
+      "arm": "MC26-Raw",
+      "seed": 271831,
+      "suffix": "raw",
+      "takeover_after_step": 26
+    },
+    {
+      "arm": "MC13-Raw",
+      "seed": 271830,
+      "suffix": "raw",
+      "takeover_after_step": 13
+    }
+  ],
+  "pair_classes": "ordered open-window displacement rounding; pool numerator and exact count per category; VU combines both orientations",
+  "primary_mechanism_endpoint": "271831 after step 13, G_UU r=25..48 relative L2 against geometry-matched donor completions; 2x2 paired contrasts",
+  "prior_commit": "cf9b5e7a45ee0b8a28eb756c11d8d5317f497e2a",
+  "prior_manifest_sha256": "af69465eaabafe9b2d183969382165e76eec629af1b0664a05dff14018a6b549",
+  "repeats": 4,
+  "rope_scale": 1.0,
+  "schedule": "native cosine",
+  "scheduled_formal_forwards": 77312,
+  "schema": "ms-mechanism-02-v1",
+  "steps": 64,
+  "temperature": 1.0,
+  "training_updates": 0,
+  "width": 96
+}

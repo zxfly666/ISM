@@ -1,0 +1,54 @@
+MSMECH02 verifying_inputs {'progress': {}}
+MSMECH02 preflight_replay {'progress': {}}
+MSMECH02 sampling {'progress': {}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC04-Raw', 'completed': 1, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC04-Raw', 'completed': 32, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC04-Raw', 'completed': 64, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC04-Raw', 'completed': 96, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC04-Raw', 'completed': 128, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC04-Raw', 'completed': 160, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC04-Raw', 'completed': 192, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC04-Raw', 'completed': 224, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC04-Raw', 'completed': 256, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC13-Raw', 'completed': 1, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC13-Raw', 'completed': 32, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC13-Raw', 'completed': 64, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC13-Raw', 'completed': 96, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC13-Raw', 'completed': 128, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC13-Raw', 'completed': 160, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC13-Raw', 'completed': 192, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC13-Raw', 'completed': 224, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC13-Raw', 'completed': 256, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC13-Sym', 'completed': 1, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC13-Sym', 'completed': 32, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC13-Sym', 'completed': 64, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC13-Sym', 'completed': 96, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC13-Sym', 'completed': 128, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC13-Sym', 'completed': 160, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC13-Sym', 'completed': 192, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC13-Sym', 'completed': 224, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC13-Sym', 'completed': 256, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC26-Raw', 'completed': 1, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC26-Raw', 'completed': 32, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC26-Raw', 'completed': 64, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC26-Raw', 'completed': 96, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC26-Raw', 'completed': 128, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC26-Raw', 'completed': 160, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC26-Raw', 'completed': 192, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC26-Raw', 'completed': 224, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271831, 'arm': 'MC26-Raw', 'completed': 256, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271830, 'arm': 'MC13-Raw', 'completed': 1, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271830, 'arm': 'MC13-Raw', 'completed': 32, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271830, 'arm': 'MC13-Raw', 'completed': 64, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271830, 'arm': 'MC13-Raw', 'completed': 96, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271830, 'arm': 'MC13-Raw', 'completed': 128, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271830, 'arm': 'MC13-Raw', 'completed': 160, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271830, 'arm': 'MC13-Raw', 'completed': 192, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271830, 'arm': 'MC13-Raw', 'completed': 224, 'total': 256}}
+MSMECH02 sampling {'progress': {'event': 'mc_prefix_sampling', 'seed': 271830, 'arm': 'MC13-Raw', 'completed': 256, 'total': 256}}
+MSMECH02 conditional_diagnostics {'progress': {}}
+MSMECH02 conditional_diagnostics {'progress': {'event': 'matched_conditional_diagnostic', 'seed': 271831, 'step': 4, 'fields': 32}}
+MSMECH02 conditional_diagnostics {'progress': {'event': 'matched_conditional_diagnostic', 'seed': 271831, 'step': 13, 'fields': 32}}
+MSMECH02 conditional_diagnostics {'progress': {'event': 'matched_conditional_diagnostic', 'seed': 271831, 'step': 26, 'fields': 32}}
+MSMECH02 conditional_diagnostics {'progress': {'event': 'matched_conditional_diagnostic', 'seed': 271830, 'step': 13, 'fields': 32}}
+MSMECH02 inference_complete {'complete': True, 'new_fields': 1280, 'formal_generation_forwards': 77312}

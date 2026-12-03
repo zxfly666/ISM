@@ -1,0 +1,201 @@
+{
+  "complete": true,
+  "figures": [
+    {
+      "caption": "主要2×2实验的原始相关函数，横纵轴均为对数。U是接管时刻尚未揭示、以后由模型生成的位置；UU为主要机制终点。MC参考使用相同供体、相同空间掩码与相同点对归一化。r=0及非正值省略并断开曲线，不取绝对值或平移；只有正上下界绘制逐点95%区间，省略掩码存入数值JSON。旧实验完整构型百分数不替代本轮匹配参照。",
+      "hashes": {
+        "json": "f58e73d58f4140dce2a4159200242115585c44e32ff3c02c8bd3614bf0cc3114",
+        "pdf": "a9bc68fb1ec2958377d59b98e7e6404c8769c007dfd5c922280f4d5b180c910d",
+        "png": "a277e42f94f50a0fa3abf976bf5d25f51466b78d91a5982b0a3c77e1d992a796"
+      },
+      "name": "01_primary_loglog",
+      "numerical": "figures/01_primary_loglog.json",
+      "pdf": "figures/01_primary_loglog.pdf",
+      "png": "figures/01_primary_loglog.png"
+    },
+    {
+      "caption": "第13步的四格因子设计。线段只连接同一种后续规则下的两种前缀来源；点/竖线为原始估计及IID配对95%区间。上左为主要终点，上右为完整构型补充；下排的绝对RMSE与有符号尾部差值防止只看相对误差。尚未预设“恢复”或等价界限。",
+      "hashes": {
+        "json": "6613d66e755d7a75d7e00d7742d1ac9f5bc6f480b49d6b6c413483724a3c6fdd",
+        "pdf": "64fe90bdc4c26c19a8137428d4e9c1f368a28679b6f735b79aa24bb4db1246c3",
+        "png": "987205d1e414225ef3cd50f9a69695f0d3df9da2c9ea41a9aff877db290eaa6a"
+      },
+      "name": "02_primary_factorial",
+      "numerical": "figures/02_primary_factorial.json",
+      "pdf": "figures/02_primary_factorial.pdf",
+      "png": "figures/02_primary_factorial.png"
+    },
+    {
+      "caption": "预先锁定的因子差值：蓝色为2000次IID配对重抽区间，灰色为2000次循环block长度4敏感性区间。误差指标负值表示改善；有符号尾差的负变化不自动表示更接近零。interaction=(MC-Sym−MC-Raw)−(O64−E64)。均为固定权重探索性区间，未作多重比较校正。",
+      "hashes": {
+        "json": "0631bd1aac20301a9c5cd4ab9418b6741273e12a97da618aef55f35d0a11f871",
+        "pdf": "dd9ccc300aa7b217a4c4636c9ce7e7a0a47d84c1c5fee48f7e01d579c43da910",
+        "png": "1e66d829dc3e54934f6394d892d725636fe5887d52e9248d91c88863f2ba51ca"
+      },
+      "name": "03_paired_factorial_effects",
+      "numerical": "figures/03_paired_factorial_effects.json",
+      "pdf": "figures/03_paired_factorial_effects.pdf",
+      "png": "figures/03_paired_factorial_effects.png"
+    },
+    {
+      "caption": "供体剂量j=4/13/26各自定义U，三组MC前缀均接原始后续预测。横纵轴均为对数，使用各自几何匹配MC。不同j的UU目标集合不同，剂量变化不只是重复同一目标。j=4的E64在步骤5–13仍有对称化，故与MC04-Raw的对照只作描述，不能归为纯前缀效应。",
+      "hashes": {
+        "json": "08cadbdba35d483a9414e2b2c34cae94cf105de5c007465a448c1cac57ebf6b9",
+        "pdf": "9136d4130a7787202e9a59250e94cc79a9cb3f7a0889adfc097a8d134618d99d",
+        "png": "e575c43832debc6006d9ef41725309066432546f25f1a7915a546b82df0864b0"
+      },
+      "name": "04_dose_UU_loglog",
+      "numerical": "figures/04_dose_UU_loglog.json",
+      "pdf": "figures/04_dose_UU_loglog.pdf",
+      "png": "figures/04_dose_UU_loglog.png"
+    },
+    {
+      "caption": "剂量的连续读数：横轴使用真实逐张掩码的平均可见比例，非余弦日程期望值。误差、绝对量及磁化幅度共同展示。线段表示三个离散设置的顺序，不是拟合的剂量反应曲线；没有据此创建恢复阈值。",
+      "hashes": {
+        "json": "43d2a31a16700e152ec1f55de0b34c1655eed8e2e831d8cd9cb1b467424e0ae1",
+        "pdf": "d341a78b6f268e15a3f526ca563c27faf1ce14a0d2e3ffbe0b118d8cb96b801b",
+        "png": "9b486ee3d1e1dcb9ec733cb4a047a0088bdeac98f971d9d5b27b8917811c2cbe"
+      },
+      "name": "05_dose_endpoints",
+      "numerical": "figures/05_dose_endpoints.json",
+      "pdf": "figures/05_dose_endpoints.pdf",
+      "png": "figures/05_dose_endpoints.png"
+    },
+    {
+      "caption": "固定对照M-271830在第13步的UU与完整构型双对数相关。比较同一模型的E64与MC13-Raw及其匹配供体参考；两训练实例的差异不能外推为训练seed总体规律。",
+      "hashes": {
+        "json": "7e48d9db5b2494415f8ef37aa5bbec35c2b2e93cd835accf3fb2cbb9a16a23d2",
+        "pdf": "33dc7950c508ee8032d063093a884ae79575a750b812df0eebbf2bdb28158107",
+        "png": "cf92846cd6164939d9f682c12c8c3c4860845fdccfad8979bc6a439822fe2b23"
+      },
+      "name": "06_control830_loglog",
+      "numerical": "figures/06_control830_loglog.json",
+      "pdf": "figures/06_control830_loglog.pdf",
+      "png": "figures/06_control830_loglog.png"
+    },
+    {
+      "caption": "完整构型误差的精确点对分解，使用线性纵轴保留符号：ΔG_full=w_VVΔG_VV+w_VUΔG_VU+w_UUΔG_UU。w由真实点对计数得到，图中程序再次核验相加恒等式。VV改善可直接来自真实前缀，VU混合真实与生成点，均不能代替UU的条件生成能力证据。",
+      "hashes": {
+        "json": "df001c689ed72552f929ff41d4cde54e25d32dc00e4e9f2cc596426b29b9b21e",
+        "pdf": "72e38f255312d7584739feea17a0f12eb7b56999d1a5ad438e892a12f0d4100f",
+        "png": "4921dd12385acf574eba7aa3034332d190eb51785f6ec11e964dc31ff4e0aed7"
+      },
+      "name": "07_pair_contributions",
+      "numerical": "figures/07_pair_contributions.json",
+      "pdf": "figures/07_pair_contributions.pdf",
+      "png": "figures/07_pair_contributions.png"
+    },
+    {
+      "caption": "方向、幅度、Binder、绝对磁化分布W1、真正最近邻及旧口径能量代理分开展示。能量代理e=−2G_axis(1)，等于开放总键能量除以W(W−1)；若要单位格点开放能量，应再乘(W−1)/W。虚线是本轮匹配MC，不是历史旧主链汇总。",
+      "hashes": {
+        "json": "5a055bf447044065284dcd25926424b702b187c7da59ddc74a3255daa88938f4",
+        "pdf": "f94b932fb8a50cf880fc76b19a18800239bb63ab6eb92f044cce7dd09e0040a2",
+        "png": "a56628beb8ac074b9d23d5ccb9058fb180f0fae935ce18b855b99daae0e54baf"
+      },
+      "name": "08_physical_diagnostics",
+      "numerical": "figures/08_physical_diagnostics.json",
+      "pdf": "figures/08_physical_diagnostics.pdf",
+      "png": "figures/08_physical_diagnostics.png"
+    },
+    {
+      "caption": "主要四臂的经验分布：完整场有符号/绝对磁化、仅模型生成U区域的磁化，以及能量代理。MC使用同一U掩码，未把真实前缀磁化混入M_U。ECDF使用全部原始场，不依赖直方图分桶；分布差异和方向偏置应分别检查。",
+      "hashes": {
+        "json": "b9843a3dd9ddee8ae3fbd57748f098fb142dd58a5251814909ac3a94ce38f07f",
+        "pdf": "6144b4e2f7b81b5242a8e68312eba0e98c3aaf71a79c4f32f29aa71c3cd64dec",
+        "png": "d7f86808d5459da248352ff8fc82483b3c4b3bad0529dd66739012510fd589b0"
+      },
+      "name": "08b_magnetic_distributions",
+      "numerical": "figures/08b_magnetic_distributions.json",
+      "pdf": "figures/08b_magnetic_distributions.pdf",
+      "png": "figures/08b_magnetic_distributions.png"
+    },
+    {
+      "caption": "在每个接管时刻使用存档余弦日程的同一实际t、同一可见位置、同一冻结权重，比较MC前缀与EarlySym模型前缀的隐藏位置预测行为。Sym由原输入与整体翻转输入的概率构造，不另作训练。图中各点是不同条件，连接线不表示时间连续轨迹；ModelE不使用无关MC隐藏自旋作真值。",
+      "hashes": {
+        "json": "5fb00d00e094a3068f8eff32e7706f5ca8747bc0c61e6bd0b1a4dbbce57ad2ca",
+        "pdf": "a79e63b42b44165c7a5bb17c5ab4c55b5260baad7d9689994d656f8872dd35eb",
+        "png": "a2fc675dc8e7e2fbff96a8eaaf3da4dfad0b21518888d8d2c2270dcb696deebd"
+      },
+      "name": "09_actual_time_behavior",
+      "numerical": "figures/09_actual_time_behavior.json",
+      "pdf": "figures/09_actual_time_behavior.pdf",
+      "png": "figures/09_actual_time_behavior.png"
+    },
+    {
+      "caption": "只有MC前缀使用同一供体对应隐藏自旋计算交叉熵与Brier。虚线为公平概率基准，较低只表示对该目标更好的概率评分，不能单独证明后续多步联合生成正确。每个设置为32个固定事件；相关格点不是独立重复，本图不虚构格点级置信区间。",
+      "hashes": {
+        "json": "f33aaffbd1dfb017ef77e437bb879a24318afca8cabea7fca95a51486c046a66",
+        "pdf": "99a63f01846e985e4f1601dfb7894da189248cb472a0471f208c7ffe3ac01ee2",
+        "png": "c0a6da92bdfbcdaf1a35379d9353ebf46fb51ebf062a783fc480894c60f28844"
+      },
+      "name": "10_MC_conditional_scores",
+      "numerical": "figures/10_MC_conditional_scores.json",
+      "pdf": "figures/10_MC_conditional_scores.pdf",
+      "png": "figures/10_MC_conditional_scores.png"
+    },
+    {
+      "caption": "真实MC条件的10桶校准图；空桶不连成伪观测。横轴为该桶实际平均预测概率，纵轴为同一供体隐藏位置的正自旋频率。空间与事件相关性保留，因此校准仅为固定事件描述。",
+      "hashes": {
+        "json": "c093b7e3bbd211ac58513b6ad58e8907aa4fe4e1a27bc86f145976a6db41f187",
+        "pdf": "f7940af551a25c282a6af79596d1ebe7655b8d742bfe50f8e2ee0379752f2664",
+        "png": "0374fd04d332806d102d1a31b0dd3e91b2e09e7125b9a93a66b15a2b820aa0db"
+      },
+      "name": "11_MC_calibration",
+      "numerical": "figures/11_MC_calibration.json",
+      "pdf": "figures/11_MC_calibration.pdf",
+      "png": "figures/11_MC_calibration.png"
+    },
+    {
+      "caption": "五组新增条件生成的实际前向次数及采样实测秒数。77,312只是按计划剩余槽位计算的预算；实际跳过或额外调用必须以台账为准。预检、匹配条件诊断及额外核验另行分账，不能把此图之和当作整个任务所有计算。",
+      "hashes": {
+        "json": "d5193f0188f6eb4dcb43520f7bb47a9195a0d7e9a23405b105ecaff1569269aa",
+        "pdf": "27a7a8581d78f276e310d7ffb578caffe67e49e716dce1d3d5fb25a2b0812da9",
+        "png": "eb8ed8eb92342e7b041a6434fc6ec338fbd89b57f94f5f7004880470468d1b24"
+      },
+      "name": "12_actual_cost",
+      "numerical": "figures/12_actual_cost.json",
+      "pdf": "figures/12_actual_cost.pdf",
+      "png": "figures/12_actual_cost.png"
+    }
+  ],
+  "log_nonpositive_policy": "Omit with gaps; no absolute value, clipping, offset or hidden extrapolation",
+  "report_sha256": "a6cbf8986907818a019570ee685c0fa22ce7f7a3ce800ce652ffb86d32e07518",
+  "reporting_source_sha256": "864b449f06a23b5ce6780a72344b9b2d7b73af5a215390c4d2bf8e444d8f0951",
+  "research_advice": {
+    "interpretation": "Post-experiment research advice; no restoration/equivalence margin or new scientific acceptance threshold is introduced.",
+    "j13_sym_signed_tail_interval": {
+      "estimate": 0.06983054268604023,
+      "finite_repeats": 2000,
+      "high": 0.07656061465373938,
+      "low": 0.06306017706457744,
+      "total_repeats": 2000
+    },
+    "j26_signed_tail_interval": {
+      "estimate": 0.039225979891105774,
+      "finite_repeats": 2000,
+      "high": 0.0443813756703308,
+      "low": 0.034008302188266316,
+      "total_repeats": 2000
+    },
+    "reason": "因为真实MC前缀后仍能观察到正向UU尾部残差，当前证据不能把误差全部归给早期输入。容量不足只是待检验解释；Attention距离传播与训练目标同样可能影响结果，不能由本轮把容量确定为唯一原因。 第13步MC前缀诊断中，两模型共用供体与原生时间，但揭示图分别来自各自存档。831的Raw/Sym交叉熵为0.4237/0.4232，830为0.4206/0.4198；831的Raw/Sym Brier为0.1312/0.131，830为0.13/0.1297。这些固定32事件的评分不设“已经足够准确”阈值，不能代替UU的相对误差、绝对RMSE与有符号残差共同判断。",
+    "recommendation": "下一轮优先候选：一次 Small/Medium 容量消融，固定单头维度16、多尺度RoPE与EarlySym协议，重点评估长程条件响应。",
+    "robust_negative_prefix_effect": {
+      "prefix_raw": true,
+      "prefix_sym": true
+    }
+  },
+  "schema": "msmechanism02_figures_v1",
+  "source_hashes": {
+    "audit/diagnostic_audit.json": "80905f4e8169d9ec6ccf21068c03a020cdca536f962f702b410a7a88f2988c42",
+    "audit/numerical_audit.json": "3ec76ac4948ba1df40fcd9724dce82c355d5d65d1fba43398e60a767b3ae398c",
+    "configs/analysis_protocol.json": "4ee7fb09894e8b4eca42e955f315530513a7a9c943bc79022a8cf299b88208bd",
+    "configs/protocol.json": "39d80bf734c669ed0ce8209b71480f1571d0faedf998bbe262baf7b9a1d547f9",
+    "diagnostics/conditional_summary.json": "8f2ce89f447374e9e84601779511eb281fe272fe81a8ad5e77e70ac0b1e37386",
+    "evaluation/statistics_summary.json": "fe4e75a028cf2a4e0b6d3036255b9b1a0753029590fff873af432256d516a109",
+    "manifests/frozen_inputs.json": "d046fbf198cf5d53f7ec8c9417c417e2bc176bc62a9f9df5630680636132bae2",
+    "manifests/generation.json": "8752dc8a409b2435dd196f173eabf10fae096af49601477204b987765e44f36a",
+    "preflight/replay.json": "8581a24a8affb537d21da6614e7d2edc7521d6cd056dc65572513b7abcdc258a"
+  },
+  "statistics_preserved": true,
+  "synthetic_fixture": false
+}

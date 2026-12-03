@@ -1,0 +1,40 @@
+{
+  "actual_forward_calls": 13056,
+  "arm": "MC13-Raw",
+  "checkpoint": {
+    "checkpoint_sha256": "4e761bc4531939075a099d7349fbd3b03e8ff2084f7c1973c8272d0bfc76bcc0",
+    "model_config": {
+      "bias": true,
+      "dropout": 0.05,
+      "mask_token": 2,
+      "mlp_ratio": 4,
+      "n_embd": 64,
+      "n_head": 4,
+      "n_layer": 4,
+      "rope_base": 10000.0,
+      "rope_coordinate_scale": 1.0,
+      "vocab_size": 3
+    },
+    "model_sha256": "59a053b7b73287bb2df9b6a31bcbb96fa5a8b117d86b8d5f131e7dd55d5bde2e",
+    "update": 26000
+  },
+  "complete": true,
+  "donors_sha256": "923e976bc94002621a2f097d2e02a275aabeedfb95a70fda2c595173004d45a7",
+  "elapsed_seconds": 87.62957606418058,
+  "final_rng_exact": true,
+  "generation_sha256": "4c0b76721bf20ebf21d54321a498e956e1f111d4fe0fc329901cb966af7d825c",
+  "new_samples": 256,
+  "path": "raw_samples/271830/MC13-Raw/W96.npz",
+  "prefix_locked": true,
+  "prefix_step": 13,
+  "reveal_map_exact": true,
+  "rng_advance_seconds": 0.8361813293304294,
+  "sampler_source_sha256": "80a3a18f8c328bcbb39e21e079fc90b4d34885d4e0b44a2fd44cb01ad2d6b3c0",
+  "samples": 256,
+  "sampling_elapsed_seconds": 82.51346933282912,
+  "schema": "msmechanism2-generation-part-v1",
+  "seed": 271830,
+  "source_raw_sha256": "225b57c3edfe62da617cc2ce29c5f45b16824b48f2fff55dcf096319677f6fe3",
+  "suffix": "Raw",
+  "training_updates": 0
+}

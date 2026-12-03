@@ -1,0 +1,29 @@
+{
+  "protocol_sha256": "4ee7fb09894e8b4eca42e955f315530513a7a9c943bc79022a8cf299b88208bd",
+  "source_hashes": {
+    "prior:raw_samples/271830/E64/W96.npz": "225b57c3edfe62da617cc2ce29c5f45b16824b48f2fff55dcf096319677f6fe3",
+    "prior:raw_samples/271831/E64/W96.npz": "47d0c05ca8074a7153581053c57eaae5ff97abb922709f9f079b5ea9a6e6dd96",
+    "prior:raw_samples/271831/O64/W96.npz": "fd2e2ed50c91e2439a99d18846121cee65e940f689cf8c66b5326e75dda547d7",
+    "run:evaluation/pairs/271830/13/E64.npz": "3b1f53bb93c5557f185c1f2fff4a2df0e15954006e263c80294dad0afee4040f",
+    "run:evaluation/pairs/271830/13/MC.npz": "d03eb85a913fde05dbce1ed324e457a02b40eb73800f49a7aab47f21f98f2355",
+    "run:evaluation/pairs/271830/13/MC13-Raw.npz": "81f35995782933d27be5d207fe9ccd81e756ff12491303993e4b62fcf47ad703",
+    "run:evaluation/pairs/271831/04/E64.npz": "c5cb1acedbae8851f289dce411df191fe6084ac9797472fcb1bab86dad80755f",
+    "run:evaluation/pairs/271831/04/MC.npz": "409eeccf8e67cfac6acfa89c7a3813dc4b4f78943d36a87282c6f05129f6fdd0",
+    "run:evaluation/pairs/271831/04/MC04-Raw.npz": "7de2815922c95215411fa43c2bd33bc35d841639aabb77c7321f190bfecc78d9",
+    "run:evaluation/pairs/271831/13/E64.npz": "7100b3bef934d33ef0bbf6cf0b9c57f34d695c87dca51f03b3c6f1fbe462349b",
+    "run:evaluation/pairs/271831/13/MC.npz": "7984fac38f76d3910546da8eeecda8421625d32e947c7fdfbf8730e595769b42",
+    "run:evaluation/pairs/271831/13/MC13-Raw.npz": "c4650517869c7a3e087f1855d770c48ac200db07004e029d50f905923cf99867",
+    "run:evaluation/pairs/271831/13/MC13-Sym.npz": "e02793245f7afbdcf6b11ace5de8073399928fafbfc76ef9c49ac7ea336c2ad5",
+    "run:evaluation/pairs/271831/13/O64.npz": "7132835e70ed7ee6d6e74988b7d71ce76df3b40ac1533786a3a11e6ebcb0558f",
+    "run:evaluation/pairs/271831/26/E64.npz": "d7d2a6301e62db91cc6f30b5829990b0a0f29f2d7567064be73f86039b184986",
+    "run:evaluation/pairs/271831/26/MC.npz": "c5a60b466f2b70d95823aeab475faca1ec5f01f762d4dc8b8de2d6c6d9540392",
+    "run:evaluation/pairs/271831/26/MC26-Raw.npz": "03027b538f47da034d206fd57e8b962cb0f910c07900522c20938d44f8904428",
+    "run:manifests/donors.npz": "923e976bc94002621a2f097d2e02a275aabeedfb95a70fda2c595173004d45a7",
+    "run:raw_samples/271830/MC13-Raw/W96.npz": "4c0b76721bf20ebf21d54321a498e956e1f111d4fe0fc329901cb966af7d825c",
+    "run:raw_samples/271831/MC04-Raw/W96.npz": "a5a0fa9ac93cf08940e6964e1814b8611cc535745fbd84f88db4a2d7134e3c12",
+    "run:raw_samples/271831/MC13-Raw/W96.npz": "b45d7caff9c34940a1ea78fd4ceb07b717dd6a217354d12f2a1115a549745ac2",
+    "run:raw_samples/271831/MC13-Sym/W96.npz": "598744234c5302230fda48ada79683d530bf5a3959ff571916079b17263a54fd",
+    "run:raw_samples/271831/MC26-Raw/W96.npz": "c602bd98d5c28bdab60241bd2528a4d57ed9d3a988362b6405f10dd2ef1b8c63",
+    "run:raw_samples/mc/W96.npz": "8acabd84be0c5f0226cae4f3373f32aaabe34b88029988f909d3e65470df24cd"
+  }
+}

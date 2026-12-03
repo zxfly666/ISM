@@ -1,0 +1,15 @@
+{
+  "supervisor_pid": 7356,
+  "child_pid": 7420,
+  "started_unix": 1796294519.0406256,
+  "command": [
+    "/usr/bin/python",
+    "/root/q0_medium_20261202/msmechanism02/scripts/run_experiment.py",
+    "analyze",
+    "--run-dir",
+    "/root/q0_medium_20261202/msmechanism02/runs/ms_mechanism_02",
+    "--prior-release",
+    "/root/q0_medium_20261202/msmechanism01/releases/ms_mechanism_01_loglog"
+  ],
+  "log": "/root/q0_medium_20261202/msmechanism02/runs/ms_mechanism_02/logs/analyze_1796294519036799898.log"
+}

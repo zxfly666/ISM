@@ -1,0 +1,21 @@
+{
+  "actual_forward_calls": 512,
+  "additional_model_forwards": 0,
+  "artifact_sha256": {
+    "diagnostics/conditional/271830/j13.npz": "f4385036c16c8d759c05a8943394ad1b4375280ed92fa579f55a4971c32f781a",
+    "diagnostics/conditional/271831/j04.npz": "85a961c2291e224edef249e50161a3d0ea832a3b1b64c20ec5306e5f3bd4e86d",
+    "diagnostics/conditional/271831/j13.npz": "10cd28496bf3d8d7c5c1c41247dd628fc8beb2f665ef6c88238d02ea61573b04",
+    "diagnostics/conditional/271831/j26.npz": "246e4f03571815933406209a198d6fa74599981edf5abf622712ee2ce030be87",
+    "diagnostics/conditional_forward_calls.jsonl": "1609db91a3ddc01d1f65073182a89c4319e08e24e18ea637ebfd8c6e96f543f1"
+  },
+  "bank_associated_forward_calls": 512,
+  "complete": true,
+  "conditional_summary_sha256": "8f2ce89f447374e9e84601779511eb281fe272fe81a8ad5e77e70ac0b1e37386",
+  "distinct_contexts_checked": 128,
+  "groups_checked": 4,
+  "labeled_hidden_sites_scored": 1090426,
+  "method": "Reconstruct both inputs from archived native prefixes and frozen donor fields. Independently replay hidden-site scores, calibration bins, prediction behavior, and forward identities.",
+  "native_time_groups_checked": 4,
+  "passed": true,
+  "schema": "msmechanism02_conditional_audit_v1"
+}

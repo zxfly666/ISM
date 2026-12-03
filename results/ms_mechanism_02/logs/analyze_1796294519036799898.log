@@ -1,0 +1,62 @@
+MSMECH02 verifying_inputs {'progress': {}}
+MSMECH02 physical_statistics {'progress': {}}
+MSMECH02 physical_statistics {'progress': {'event': 'prefix_pair_statistics', 'group': '271830/13', 'arms': 2}}
+MSMECH02 physical_statistics {'progress': {'event': 'prefix_pair_statistics', 'group': '271831/04', 'arms': 2}}
+MSMECH02 physical_statistics {'progress': {'event': 'prefix_pair_statistics', 'group': '271831/13', 'arms': 4}}
+MSMECH02 physical_statistics {'progress': {'event': 'prefix_pair_statistics', 'group': '271831/26', 'arms': 2}}
+MSMECH02 physical_statistics {'progress': {'event': 'prefix_bootstrap', 'completed': 100, 'total': 2000}}
+MSMECH02 physical_statistics {'progress': {'event': 'prefix_bootstrap', 'completed': 200, 'total': 2000}}
+MSMECH02 physical_statistics {'progress': {'event': 'prefix_bootstrap', 'completed': 300, 'total': 2000}}
+MSMECH02 physical_statistics {'progress': {'event': 'prefix_bootstrap', 'completed': 400, 'total': 2000}}
+MSMECH02 physical_statistics {'progress': {'event': 'prefix_bootstrap', 'completed': 500, 'total': 2000}}
+MSMECH02 physical_statistics {'progress': {'event': 'prefix_bootstrap', 'completed': 600, 'total': 2000}}
+MSMECH02 physical_statistics {'progress': {'event': 'prefix_bootstrap', 'completed': 700, 'total': 2000}}
+MSMECH02 physical_statistics {'progress': {'event': 'prefix_bootstrap', 'completed': 800, 'total': 2000}}
+MSMECH02 physical_statistics {'progress': {'event': 'prefix_bootstrap', 'completed': 900, 'total': 2000}}
+MSMECH02 physical_statistics {'progress': {'event': 'prefix_bootstrap', 'completed': 1000, 'total': 2000}}
+MSMECH02 physical_statistics {'progress': {'event': 'prefix_bootstrap', 'completed': 1100, 'total': 2000}}
+MSMECH02 physical_statistics {'progress': {'event': 'prefix_bootstrap', 'completed': 1200, 'total': 2000}}
+MSMECH02 physical_statistics {'progress': {'event': 'prefix_bootstrap', 'completed': 1300, 'total': 2000}}
+MSMECH02 physical_statistics {'progress': {'event': 'prefix_bootstrap', 'completed': 1400, 'total': 2000}}
+MSMECH02 physical_statistics {'progress': {'event': 'prefix_bootstrap', 'completed': 1500, 'total': 2000}}
+MSMECH02 physical_statistics {'progress': {'event': 'prefix_bootstrap', 'completed': 1600, 'total': 2000}}
+MSMECH02 physical_statistics {'progress': {'event': 'prefix_bootstrap', 'completed': 1700, 'total': 2000}}
+MSMECH02 physical_statistics {'progress': {'event': 'prefix_bootstrap', 'completed': 1800, 'total': 2000}}
+MSMECH02 physical_statistics {'progress': {'event': 'prefix_bootstrap', 'completed': 1900, 'total': 2000}}
+MSMECH02 physical_statistics {'progress': {'event': 'prefix_bootstrap', 'completed': 2000, 'total': 2000}}
+MSMECH02 independent_audit {'progress': {}}
+MSMECH02 independent_audit {'progress': {'event': 'prefix_independent_pairs', 'group': '271830/13', 'arms': 2}}
+MSMECH02 independent_audit {'progress': {'event': 'prefix_independent_pairs', 'group': '271831/04', 'arms': 2}}
+MSMECH02 independent_audit {'progress': {'event': 'prefix_independent_pairs', 'group': '271831/13', 'arms': 4}}
+MSMECH02 independent_audit {'progress': {'event': 'prefix_independent_pairs', 'group': '271831/26', 'arms': 2}}
+MSMECH02 independent_audit {'progress': {'event': 'prefix_independent_bootstrap', 'completed': 100, 'total': 2000}}
+MSMECH02 independent_audit {'progress': {'event': 'prefix_independent_bootstrap', 'completed': 200, 'total': 2000}}
+MSMECH02 independent_audit {'progress': {'event': 'prefix_independent_bootstrap', 'completed': 300, 'total': 2000}}
+MSMECH02 independent_audit {'progress': {'event': 'prefix_independent_bootstrap', 'completed': 400, 'total': 2000}}
+MSMECH02 independent_audit {'progress': {'event': 'prefix_independent_bootstrap', 'completed': 500, 'total': 2000}}
+MSMECH02 independent_audit {'progress': {'event': 'prefix_independent_bootstrap', 'completed': 600, 'total': 2000}}
+MSMECH02 independent_audit {'progress': {'event': 'prefix_independent_bootstrap', 'completed': 700, 'total': 2000}}
+MSMECH02 independent_audit {'progress': {'event': 'prefix_independent_bootstrap', 'completed': 800, 'total': 2000}}
+MSMECH02 independent_audit {'progress': {'event': 'prefix_independent_bootstrap', 'completed': 900, 'total': 2000}}
+MSMECH02 independent_audit {'progress': {'event': 'prefix_independent_bootstrap', 'completed': 1000, 'total': 2000}}
+MSMECH02 independent_audit {'progress': {'event': 'prefix_independent_bootstrap', 'completed': 1100, 'total': 2000}}
+MSMECH02 independent_audit {'progress': {'event': 'prefix_independent_bootstrap', 'completed': 1200, 'total': 2000}}
+MSMECH02 independent_audit {'progress': {'event': 'prefix_independent_bootstrap', 'completed': 1300, 'total': 2000}}
+MSMECH02 independent_audit {'progress': {'event': 'prefix_independent_bootstrap', 'completed': 1400, 'total': 2000}}
+MSMECH02 independent_audit {'progress': {'event': 'prefix_independent_bootstrap', 'completed': 1500, 'total': 2000}}
+MSMECH02 independent_audit {'progress': {'event': 'prefix_independent_bootstrap', 'completed': 1600, 'total': 2000}}
+MSMECH02 independent_audit {'progress': {'event': 'prefix_independent_bootstrap', 'completed': 1700, 'total': 2000}}
+MSMECH02 independent_audit {'progress': {'event': 'prefix_independent_bootstrap', 'completed': 1800, 'total': 2000}}
+MSMECH02 independent_audit {'progress': {'event': 'prefix_independent_bootstrap', 'completed': 1900, 'total': 2000}}
+MSMECH02 independent_audit {'progress': {'event': 'prefix_independent_bootstrap', 'completed': 2000, 'total': 2000}}
+MSMECH02 independent_audit {'progress': {'event': 'prefix_independent_conditional', 'group': '271830/j13', 'fields': 32}}
+MSMECH02 independent_audit {'progress': {'event': 'prefix_independent_conditional', 'group': '271831/j04', 'fields': 32}}
+MSMECH02 independent_audit {'progress': {'event': 'prefix_independent_conditional', 'group': '271831/j13', 'fields': 32}}
+MSMECH02 independent_audit {'progress': {'event': 'prefix_independent_conditional', 'group': '271831/j26', 'fields': 32}}
+MSMECH02 report {'progress': {}}
+MSMECH02 report {'progress': {'event': 'prefix_report_figures', 'completed': 3}}
+MSMECH02 report {'progress': {'event': 'prefix_report_figures', 'completed': 6}}
+MSMECH02 report {'progress': {'event': 'prefix_report_figures', 'completed': 9}}
+MSMECH02 report {'progress': {'event': 'prefix_report_figures', 'completed': 12}}
+MSMECH02 report {'progress': {'event': 'prefix_report_figures', 'completed': 13}}
+MSMECH02 complete {'complete': True, 'new_fields': 1280, 'formal_generation_forwards': 77312}

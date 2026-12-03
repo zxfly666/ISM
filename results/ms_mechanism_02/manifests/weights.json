@@ -1,0 +1,16 @@
+{
+  "271830": {
+    "path": "weights/271830/checkpoint_best.pt",
+    "publication": "22229394ed0bc68155fbe1afdebcf2f45493a2f1",
+    "sha256": "4e761bc4531939075a099d7349fbd3b03e8ff2084f7c1973c8272d0bfc76bcc0",
+    "source_path": "weights/271830/M/checkpoint_best.pt",
+    "update": 26000
+  },
+  "271831": {
+    "path": "weights/271831/checkpoint_best.pt",
+    "publication": "22229394ed0bc68155fbe1afdebcf2f45493a2f1",
+    "sha256": "47f52101480b5b46b718d16dfa7247b166c031d690f9a8c5080cedc919310114",
+    "source_path": "weights/271831/M/checkpoint_best.pt",
+    "update": 50000
+  }
+}

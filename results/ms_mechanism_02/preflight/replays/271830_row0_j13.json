@@ -1,0 +1,46 @@
+{
+  "actual_forward_calls": 178,
+  "actual_prefix_exact": true,
+  "archive_sha256": "225b57c3edfe62da617cc2ce29c5f45b16824b48f2fff55dcf096319677f6fe3",
+  "checkpoint": {
+    "checkpoint_sha256": "4e761bc4531939075a099d7349fbd3b03e8ff2084f7c1973c8272d0bfc76bcc0",
+    "model_config": {
+      "bias": true,
+      "dropout": 0.05,
+      "mask_token": 2,
+      "mlp_ratio": 4,
+      "n_embd": 64,
+      "n_head": 4,
+      "n_layer": 4,
+      "rope_base": 10000.0,
+      "rope_coordinate_scale": 1.0,
+      "vocab_size": 3
+    },
+    "model_sha256": "59a053b7b73287bb2df9b6a31bcbb96fa5a8b117d86b8d5f131e7dd55d5bde2e",
+    "update": 26000
+  },
+  "complete": true,
+  "elapsed_seconds": 1.681051884079352,
+  "prefix_rng_exact": true,
+  "prefix_rng_sha256": "4bcab01565e2cb5d5fdc05d88fac67eb1760406cc17b73293aa4c32e2c3cc980",
+  "prefix_step": 13,
+  "sample_index": 0,
+  "seed": 271830,
+  "source_sha256": "80a3a18f8c328bcbb39e21e079fc90b4d34885d4e0b44a2fd44cb01ad2d6b3c0",
+  "suffixes": [
+    {
+      "actual_forward_calls": 51,
+      "arm": "E64",
+      "exact": true,
+      "rng_advance_seconds": 0.0031630308367311954,
+      "suffix_seconds": 0.33790174196474254
+    },
+    {
+      "actual_forward_calls": 102,
+      "arm": "O64",
+      "exact": true,
+      "rng_advance_seconds": 0.0034475710708647966,
+      "suffix_seconds": 0.6553705858532339
+    }
+  ]
+}
