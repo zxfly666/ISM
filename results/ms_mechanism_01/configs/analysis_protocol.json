@@ -1,0 +1,25 @@
+{
+  "arms": [
+    "R64",
+    "A64",
+    "E64",
+    "L64",
+    "O64"
+  ],
+  "confidence_level": 0.95,
+  "config_sha256": "26b24836999b80bfffa50a83fc4231815f76f4a39fa9544371c373565dff5a13",
+  "contrasts": "A-R,E-R,L-R,O-R,E-L,E-O separately for each seed; pointwise percentile95% intervals, exploratory and not multiplicity-adjusted.",
+  "count_per_arm": 256,
+  "generation": "Fixed four repeats of64, native batch1; identical draw indices within each trained seed across all five arms. Different seed pairs independently resampled.",
+  "primary": "Raw G relative L2 at r25..48; mainr2..24. Signed/absolute M W1, meanM², Binder and open energy accompany all arm and contrast estimates.",
+  "protocol_sha256": "849e79a4427fc841dbbc2466366ec3d84021598329430beed4055e9d7aba92a9",
+  "reference": "Old development MC main1024, fixed chains0/1, preserve512perchain; circular blocks max(4,ceil(2max(gmax))). Same MC draw across all seeds and arms.",
+  "repeats": 2000,
+  "schema": "msmechanism01_analysis_protocol_v1",
+  "scope": "Frozen weights and saved generation/within-chain MC uncertainty only. Intervention effects are evidence about this sampler; they do not uniquely identify the causal source of training failure.",
+  "seeds": [
+    271830,
+    271831
+  ],
+  "width": 96
+}

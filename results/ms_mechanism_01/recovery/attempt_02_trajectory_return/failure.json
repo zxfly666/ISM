@@ -1,0 +1,17 @@
+{
+  "error": "name 'read_json' is not defined",
+  "phase": "trajectories",
+  "previous_status": {
+    "elapsed_seconds": 1617.0264811515808,
+    "progress": {
+      "arm": "O64",
+      "event": "trajectory_bank",
+      "seed": 271831,
+      "steps": 64
+    },
+    "remaining_seconds": 7202.973518610001,
+    "state": "trajectories",
+    "updated_unix": 1796289223.034961
+  },
+  "type": "NameError"
+}

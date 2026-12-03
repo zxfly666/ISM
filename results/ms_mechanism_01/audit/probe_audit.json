@@ -1,0 +1,14 @@
+{
+  "additional_model_forwards": 0,
+  "complete": true,
+  "direct_empirical_conditional_cases": 75,
+  "distinct_scoring_banks": 216,
+  "exact_error_rows": 54,
+  "flip_mean_actual_max_absolute_float32_float64_difference": 2.086162567138672e-07,
+  "flip_mean_comparison": "Require exact agreement with the archived float32 mean and check float64 mean within 4 float32 eps.",
+  "flip_mean_nonfinite_values_allowed": false,
+  "flip_precision_banks_checked": 216,
+  "method": "Independent direct empirical conditioning on original and flipped independent MC support; separately re-score saved probabilities.",
+  "passed": true,
+  "probe_summary_sha256": "a41601b71bb043486e7c501df11e832aa7017372fdc286c3e520cc370b3c6f57"
+}

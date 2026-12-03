@@ -1,0 +1,23 @@
+{
+  "complete": true,
+  "display_only": true,
+  "nonpositive_policy": "omit with gaps; no abs, offset, clipping, or hidden extrapolation",
+  "original_figure_manifest_sha256": "bad88cfd4dee3b19636c0d0e0b06057a916c7864ba31ff24feaf83045731665a",
+  "original_report_sha256": "3b03c912857fc8056f17b4ff117a9c7eab80a76f15aee928f33a84abd36f32f2",
+  "outputs": {
+    "REPORT_ZH.md": "96d97f3e61ab98c3f0872cee8e7826e7c44ab710ee20a076c2f0def9fa9d0d3b",
+    "figures/01b_final_correlations_loglog.json": "7af54f25c51dda4c9931f68f5df217ee1abc2829b5ccd2cacfed82863cb14220",
+    "figures/01b_final_correlations_loglog.pdf": "38313b1945fc88e0854416b38935cbf51f4433a30bb95ec0c4e9bf947f3ee4b9",
+    "figures/01b_final_correlations_loglog.png": "9a9613f619b859773eceeac9152b2b10a010897bf2bf3bc11ff428c426db3a4b",
+    "figures/manifest.json": "6d91e0fa7bac53bf0e31fce681986fa12bb8fc9daddb2a702e7cae3438d2584f"
+  },
+  "preserved_linear_artifacts": {
+    "figures/01_final_correlations.json": "31050d81c8e48d13347fb6c4b50c03852ef08876fd107b72454d43dd4402bdde",
+    "figures/01_final_correlations.pdf": "b4c11d4b945048f8a5106d31436ca8e2bcc91643678a9daf4cfceb7d083a56be",
+    "figures/01_final_correlations.png": "752f5b3673a8b00944ce5f1a78727199065bc05cdac87d7c71e6f0032f5dacf5"
+  },
+  "schema": "msmechanism01_loglog_display_v1",
+  "script_sha256": "b8c89981e1a4d1f8175ee7214fa299416278150b2ae2cccb13e4accf53c93137",
+  "source_statistics_sha256": "ed34b70d2a2e6e5ae14491ee16223d6c43fa5b5d5ae6e489cb6920ad53ebb9a6",
+  "synthetic_fixture": false
+}

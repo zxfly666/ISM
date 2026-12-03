@@ -1,0 +1,114 @@
+{
+  "conditional_reference_fields": 1024,
+  "config_sha256": "26b24836999b80bfffa50a83fc4231815f76f4a39fa9544371c373565dff5a13",
+  "exact_formula_validation": {
+    "configurations": 512,
+    "identity_requires": "Three distinct sites, global spin-flip symmetry, positive-probability observations",
+    "lattice": "open 3x3 zero-field Ising",
+    "maximum_expectation_error": 1.3877787807814457e-15,
+    "passed": true,
+    "target_conditions_checked": 176
+  },
+  "field_selection": "16 distinct fields per primary chain; four per chain per geometry",
+  "fields_per_geometry": 8,
+  "fractional_count_rounding": "floor(n*W^2/4096 + 1/2); exact integer arithmetic",
+  "geometry_roles": 4,
+  "mc": {
+    "128": {
+      "count_each": 1024,
+      "independent_chains": [
+        2,
+        3
+      ],
+      "main_chains": [
+        0,
+        1
+      ],
+      "path": "raw_samples/mc/W128.npz",
+      "sha256": "1157e42f7367ddbf3aa6740717304fcb1d91f80536b7c718512fc6b1bcfc1582"
+    },
+    "64": {
+      "count_each": 1024,
+      "independent_chains": [
+        2,
+        3
+      ],
+      "main_chains": [
+        0,
+        1
+      ],
+      "path": "raw_samples/mc/W64.npz",
+      "sha256": "495e472c0aa135b014c6b415ae1f0cefefbd3463eab06502305239ffd5b8562f"
+    },
+    "96": {
+      "count_each": 1024,
+      "independent_chains": [
+        2,
+        3
+      ],
+      "main_chains": [
+        0,
+        1
+      ],
+      "path": "raw_samples/mc/W96.npz",
+      "sha256": "8acabd84be0c5f0226cae4f3373f32aaabe34b88029988f909d3e65470df24cd"
+    }
+  },
+  "ordinary_events_each_bank": 32,
+  "population_claim": false,
+  "probability_log_clip": 1e-07,
+  "probes": {
+    "counts": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "fields_per_geometry": 8,
+    "geometries": 4,
+    "groups": "Score on primary MC; estimate exact one-/two-spin reference correlations on independent MC",
+    "positions": "fixed nested geometry and common MC field IDs across six models",
+    "prediction_t": "native 1-k/W^2",
+    "reference_fraction_width": 64,
+    "site_seed": 619711,
+    "widths": [
+      64,
+      96,
+      128
+    ]
+  },
+  "schema": "msmechanism_conditional_probes_v1",
+  "score_scope": "Fixed-event diagnostic, all initially hidden sites; no population risk CI",
+  "source_sha256": "3d4f2f3a6c33ae59aecfa9bd7432b76f77a79fea476059c08ef00288f6b518ce",
+  "weights": {
+    "271829/F": {
+      "sha256": "6a5aca69c9fb7d949949edc474b376db8ddf7481e31a852f86bc6a495fa6c4e3",
+      "update": 46500
+    },
+    "271829/M": {
+      "sha256": "748c25ee97c53e3198e3d580df2d45e04964312610df363b954049fcbcd42903",
+      "update": 49500
+    },
+    "271830/F": {
+      "sha256": "efd05c4b7a32ddcb7d1a53dd784c9f954dcbec7badcc1d569e117d677c3936a1",
+      "update": 44000
+    },
+    "271830/M": {
+      "sha256": "4e761bc4531939075a099d7349fbd3b03e8ff2084f7c1973c8272d0bfc76bcc0",
+      "update": 26000
+    },
+    "271831/F": {
+      "sha256": "a9053ea49716ccecacc1e636c6083e08c8dbd9bed80762921f1cd6ba67f58c52",
+      "update": 49000
+    },
+    "271831/M": {
+      "sha256": "47f52101480b5b46b718d16dfa7247b166c031d690f9a8c5080cedc919310114",
+      "update": 50000
+    }
+  }
+}

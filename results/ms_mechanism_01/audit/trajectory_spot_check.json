@@ -1,0 +1,1188 @@
+{
+  "aggregated_products_are_integer": true,
+  "checked_positions_directly": true,
+  "comparisons": {
+    "271830": {
+      "A64": [
+        {
+          "denominator": 7,
+          "numerator": 7,
+          "radius": 0,
+          "step": 1
+        },
+        {
+          "denominator": 0,
+          "numerator": 0,
+          "radius": 2,
+          "step": 1
+        },
+        {
+          "denominator": 0,
+          "numerator": 0,
+          "radius": 25,
+          "step": 1
+        },
+        {
+          "denominator": 2,
+          "numerator": 2,
+          "radius": 48,
+          "step": 1
+        },
+        {
+          "denominator": 360,
+          "numerator": 360,
+          "radius": 0,
+          "step": 8
+        },
+        {
+          "denominator": 100,
+          "numerator": 24,
+          "radius": 2,
+          "step": 8
+        },
+        {
+          "denominator": 858,
+          "numerator": 106,
+          "radius": 25,
+          "step": 8
+        },
+        {
+          "denominator": 952,
+          "numerator": 164,
+          "radius": 48,
+          "step": 8
+        },
+        {
+          "denominator": 5243,
+          "numerator": 5243,
+          "radius": 0,
+          "step": 32
+        },
+        {
+          "denominator": 17472,
+          "numerator": 9396,
+          "radius": 2,
+          "step": 32
+        },
+        {
+          "denominator": 172510,
+          "numerator": 30470,
+          "radius": 25,
+          "step": 32
+        },
+        {
+          "denominator": 200858,
+          "numerator": 31634,
+          "radius": 48,
+          "step": 32
+        },
+        {
+          "denominator": 18432,
+          "numerator": 18432,
+          "radius": 0,
+          "step": 64
+        },
+        {
+          "denominator": 215072,
+          "numerator": 113440,
+          "radius": 2,
+          "step": 64
+        },
+        {
+          "denominator": 2136272,
+          "numerator": 417564,
+          "radius": 25,
+          "step": 64
+        },
+        {
+          "denominator": 2480928,
+          "numerator": 433988,
+          "radius": 48,
+          "step": 64
+        }
+      ],
+      "E64": [
+        {
+          "denominator": 7,
+          "numerator": 7,
+          "radius": 0,
+          "step": 1
+        },
+        {
+          "denominator": 0,
+          "numerator": 0,
+          "radius": 2,
+          "step": 1
+        },
+        {
+          "denominator": 0,
+          "numerator": 0,
+          "radius": 25,
+          "step": 1
+        },
+        {
+          "denominator": 2,
+          "numerator": 2,
+          "radius": 48,
+          "step": 1
+        },
+        {
+          "denominator": 360,
+          "numerator": 360,
+          "radius": 0,
+          "step": 8
+        },
+        {
+          "denominator": 100,
+          "numerator": 28,
+          "radius": 2,
+          "step": 8
+        },
+        {
+          "denominator": 858,
+          "numerator": 234,
+          "radius": 25,
+          "step": 8
+        },
+        {
+          "denominator": 952,
+          "numerator": 148,
+          "radius": 48,
+          "step": 8
+        },
+        {
+          "denominator": 5243,
+          "numerator": 5243,
+          "radius": 0,
+          "step": 32
+        },
+        {
+          "denominator": 17472,
+          "numerator": 10460,
+          "radius": 2,
+          "step": 32
+        },
+        {
+          "denominator": 172510,
+          "numerator": 57570,
+          "radius": 25,
+          "step": 32
+        },
+        {
+          "denominator": 200858,
+          "numerator": 61450,
+          "radius": 48,
+          "step": 32
+        },
+        {
+          "denominator": 18432,
+          "numerator": 18432,
+          "radius": 0,
+          "step": 64
+        },
+        {
+          "denominator": 215072,
+          "numerator": 127336,
+          "radius": 2,
+          "step": 64
+        },
+        {
+          "denominator": 2136272,
+          "numerator": 739972,
+          "radius": 25,
+          "step": 64
+        },
+        {
+          "denominator": 2480928,
+          "numerator": 798536,
+          "radius": 48,
+          "step": 64
+        }
+      ],
+      "L64": [
+        {
+          "denominator": 7,
+          "numerator": 7,
+          "radius": 0,
+          "step": 1
+        },
+        {
+          "denominator": 0,
+          "numerator": 0,
+          "radius": 2,
+          "step": 1
+        },
+        {
+          "denominator": 0,
+          "numerator": 0,
+          "radius": 25,
+          "step": 1
+        },
+        {
+          "denominator": 2,
+          "numerator": 2,
+          "radius": 48,
+          "step": 1
+        },
+        {
+          "denominator": 360,
+          "numerator": 360,
+          "radius": 0,
+          "step": 8
+        },
+        {
+          "denominator": 100,
+          "numerator": 56,
+          "radius": 2,
+          "step": 8
+        },
+        {
+          "denominator": 858,
+          "numerator": 206,
+          "radius": 25,
+          "step": 8
+        },
+        {
+          "denominator": 952,
+          "numerator": 224,
+          "radius": 48,
+          "step": 8
+        },
+        {
+          "denominator": 5243,
+          "numerator": 5243,
+          "radius": 0,
+          "step": 32
+        },
+        {
+          "denominator": 17472,
+          "numerator": 9612,
+          "radius": 2,
+          "step": 32
+        },
+        {
+          "denominator": 172510,
+          "numerator": 48294,
+          "radius": 25,
+          "step": 32
+        },
+        {
+          "denominator": 200858,
+          "numerator": 50934,
+          "radius": 48,
+          "step": 32
+        },
+        {
+          "denominator": 18432,
+          "numerator": 18432,
+          "radius": 0,
+          "step": 64
+        },
+        {
+          "denominator": 215072,
+          "numerator": 123728,
+          "radius": 2,
+          "step": 64
+        },
+        {
+          "denominator": 2136272,
+          "numerator": 679520,
+          "radius": 25,
+          "step": 64
+        },
+        {
+          "denominator": 2480928,
+          "numerator": 735696,
+          "radius": 48,
+          "step": 64
+        }
+      ],
+      "MC": [
+        {
+          "denominator": 7,
+          "numerator": 7,
+          "radius": 0,
+          "step": 1
+        },
+        {
+          "denominator": 0,
+          "numerator": 0,
+          "radius": 2,
+          "step": 1
+        },
+        {
+          "denominator": 0,
+          "numerator": 0,
+          "radius": 25,
+          "step": 1
+        },
+        {
+          "denominator": 2,
+          "numerator": -2,
+          "radius": 48,
+          "step": 1
+        },
+        {
+          "denominator": 360,
+          "numerator": 360,
+          "radius": 0,
+          "step": 8
+        },
+        {
+          "denominator": 100,
+          "numerator": 88,
+          "radius": 2,
+          "step": 8
+        },
+        {
+          "denominator": 858,
+          "numerator": 378,
+          "radius": 25,
+          "step": 8
+        },
+        {
+          "denominator": 952,
+          "numerator": 416,
+          "radius": 48,
+          "step": 8
+        },
+        {
+          "denominator": 5243,
+          "numerator": 5243,
+          "radius": 0,
+          "step": 32
+        },
+        {
+          "denominator": 17472,
+          "numerator": 10768,
+          "radius": 2,
+          "step": 32
+        },
+        {
+          "denominator": 172510,
+          "numerator": 67314,
+          "radius": 25,
+          "step": 32
+        },
+        {
+          "denominator": 200858,
+          "numerator": 72078,
+          "radius": 48,
+          "step": 32
+        },
+        {
+          "denominator": 18432,
+          "numerator": 18432,
+          "radius": 0,
+          "step": 64
+        },
+        {
+          "denominator": 215072,
+          "numerator": 128964,
+          "radius": 2,
+          "step": 64
+        },
+        {
+          "denominator": 2136272,
+          "numerator": 847000,
+          "radius": 25,
+          "step": 64
+        },
+        {
+          "denominator": 2480928,
+          "numerator": 898768,
+          "radius": 48,
+          "step": 64
+        }
+      ],
+      "O64": [
+        {
+          "denominator": 7,
+          "numerator": 7,
+          "radius": 0,
+          "step": 1
+        },
+        {
+          "denominator": 0,
+          "numerator": 0,
+          "radius": 2,
+          "step": 1
+        },
+        {
+          "denominator": 0,
+          "numerator": 0,
+          "radius": 25,
+          "step": 1
+        },
+        {
+          "denominator": 2,
+          "numerator": 2,
+          "radius": 48,
+          "step": 1
+        },
+        {
+          "denominator": 360,
+          "numerator": 360,
+          "radius": 0,
+          "step": 8
+        },
+        {
+          "denominator": 100,
+          "numerator": 28,
+          "radius": 2,
+          "step": 8
+        },
+        {
+          "denominator": 858,
+          "numerator": 234,
+          "radius": 25,
+          "step": 8
+        },
+        {
+          "denominator": 952,
+          "numerator": 148,
+          "radius": 48,
+          "step": 8
+        },
+        {
+          "denominator": 5243,
+          "numerator": 5243,
+          "radius": 0,
+          "step": 32
+        },
+        {
+          "denominator": 17472,
+          "numerator": 10312,
+          "radius": 2,
+          "step": 32
+        },
+        {
+          "denominator": 172510,
+          "numerator": 58110,
+          "radius": 25,
+          "step": 32
+        },
+        {
+          "denominator": 200858,
+          "numerator": 60118,
+          "radius": 48,
+          "step": 32
+        },
+        {
+          "denominator": 18432,
+          "numerator": 18432,
+          "radius": 0,
+          "step": 64
+        },
+        {
+          "denominator": 215072,
+          "numerator": 127600,
+          "radius": 2,
+          "step": 64
+        },
+        {
+          "denominator": 2136272,
+          "numerator": 732692,
+          "radius": 25,
+          "step": 64
+        },
+        {
+          "denominator": 2480928,
+          "numerator": 772960,
+          "radius": 48,
+          "step": 64
+        }
+      ],
+      "R64": [
+        {
+          "denominator": 7,
+          "numerator": 7,
+          "radius": 0,
+          "step": 1
+        },
+        {
+          "denominator": 0,
+          "numerator": 0,
+          "radius": 2,
+          "step": 1
+        },
+        {
+          "denominator": 0,
+          "numerator": 0,
+          "radius": 25,
+          "step": 1
+        },
+        {
+          "denominator": 2,
+          "numerator": 2,
+          "radius": 48,
+          "step": 1
+        },
+        {
+          "denominator": 360,
+          "numerator": 360,
+          "radius": 0,
+          "step": 8
+        },
+        {
+          "denominator": 100,
+          "numerator": 56,
+          "radius": 2,
+          "step": 8
+        },
+        {
+          "denominator": 858,
+          "numerator": 206,
+          "radius": 25,
+          "step": 8
+        },
+        {
+          "denominator": 952,
+          "numerator": 224,
+          "radius": 48,
+          "step": 8
+        },
+        {
+          "denominator": 5243,
+          "numerator": 5243,
+          "radius": 0,
+          "step": 32
+        },
+        {
+          "denominator": 17472,
+          "numerator": 9612,
+          "radius": 2,
+          "step": 32
+        },
+        {
+          "denominator": 172510,
+          "numerator": 48294,
+          "radius": 25,
+          "step": 32
+        },
+        {
+          "denominator": 200858,
+          "numerator": 50934,
+          "radius": 48,
+          "step": 32
+        },
+        {
+          "denominator": 18432,
+          "numerator": 18432,
+          "radius": 0,
+          "step": 64
+        },
+        {
+          "denominator": 215072,
+          "numerator": 124016,
+          "radius": 2,
+          "step": 64
+        },
+        {
+          "denominator": 2136272,
+          "numerator": 679468,
+          "radius": 25,
+          "step": 64
+        },
+        {
+          "denominator": 2480928,
+          "numerator": 734276,
+          "radius": 48,
+          "step": 64
+        }
+      ]
+    },
+    "271831": {
+      "A64": [
+        {
+          "denominator": 6,
+          "numerator": 6,
+          "radius": 0,
+          "step": 1
+        },
+        {
+          "denominator": 0,
+          "numerator": 0,
+          "radius": 2,
+          "step": 1
+        },
+        {
+          "denominator": 0,
+          "numerator": 0,
+          "radius": 25,
+          "step": 1
+        },
+        {
+          "denominator": 0,
+          "numerator": 0,
+          "radius": 48,
+          "step": 1
+        },
+        {
+          "denominator": 352,
+          "numerator": 352,
+          "radius": 0,
+          "step": 8
+        },
+        {
+          "denominator": 84,
+          "numerator": 28,
+          "radius": 2,
+          "step": 8
+        },
+        {
+          "denominator": 760,
+          "numerator": 168,
+          "radius": 25,
+          "step": 8
+        },
+        {
+          "denominator": 966,
+          "numerator": 226,
+          "radius": 48,
+          "step": 8
+        },
+        {
+          "denominator": 5397,
+          "numerator": 5397,
+          "radius": 0,
+          "step": 32
+        },
+        {
+          "denominator": 18794,
+          "numerator": 9746,
+          "radius": 2,
+          "step": 32
+        },
+        {
+          "denominator": 184070,
+          "numerator": 45622,
+          "radius": 25,
+          "step": 32
+        },
+        {
+          "denominator": 213150,
+          "numerator": 47194,
+          "radius": 48,
+          "step": 32
+        },
+        {
+          "denominator": 18432,
+          "numerator": 18432,
+          "radius": 0,
+          "step": 64
+        },
+        {
+          "denominator": 215072,
+          "numerator": 121708,
+          "radius": 2,
+          "step": 64
+        },
+        {
+          "denominator": 2136272,
+          "numerator": 600048,
+          "radius": 25,
+          "step": 64
+        },
+        {
+          "denominator": 2480928,
+          "numerator": 612140,
+          "radius": 48,
+          "step": 64
+        }
+      ],
+      "E64": [
+        {
+          "denominator": 6,
+          "numerator": 6,
+          "radius": 0,
+          "step": 1
+        },
+        {
+          "denominator": 0,
+          "numerator": 0,
+          "radius": 2,
+          "step": 1
+        },
+        {
+          "denominator": 0,
+          "numerator": 0,
+          "radius": 25,
+          "step": 1
+        },
+        {
+          "denominator": 0,
+          "numerator": 0,
+          "radius": 48,
+          "step": 1
+        },
+        {
+          "denominator": 352,
+          "numerator": 352,
+          "radius": 0,
+          "step": 8
+        },
+        {
+          "denominator": 84,
+          "numerator": 36,
+          "radius": 2,
+          "step": 8
+        },
+        {
+          "denominator": 760,
+          "numerator": 272,
+          "radius": 25,
+          "step": 8
+        },
+        {
+          "denominator": 966,
+          "numerator": 334,
+          "radius": 48,
+          "step": 8
+        },
+        {
+          "denominator": 5397,
+          "numerator": 5397,
+          "radius": 0,
+          "step": 32
+        },
+        {
+          "denominator": 18794,
+          "numerator": 11218,
+          "radius": 2,
+          "step": 32
+        },
+        {
+          "denominator": 184070,
+          "numerator": 78082,
+          "radius": 25,
+          "step": 32
+        },
+        {
+          "denominator": 213150,
+          "numerator": 92122,
+          "radius": 48,
+          "step": 32
+        },
+        {
+          "denominator": 18432,
+          "numerator": 18432,
+          "radius": 0,
+          "step": 64
+        },
+        {
+          "denominator": 215072,
+          "numerator": 132112,
+          "radius": 2,
+          "step": 64
+        },
+        {
+          "denominator": 2136272,
+          "numerator": 960604,
+          "radius": 25,
+          "step": 64
+        },
+        {
+          "denominator": 2480928,
+          "numerator": 1103696,
+          "radius": 48,
+          "step": 64
+        }
+      ],
+      "L64": [
+        {
+          "denominator": 6,
+          "numerator": 6,
+          "radius": 0,
+          "step": 1
+        },
+        {
+          "denominator": 0,
+          "numerator": 0,
+          "radius": 2,
+          "step": 1
+        },
+        {
+          "denominator": 0,
+          "numerator": 0,
+          "radius": 25,
+          "step": 1
+        },
+        {
+          "denominator": 0,
+          "numerator": 0,
+          "radius": 48,
+          "step": 1
+        },
+        {
+          "denominator": 352,
+          "numerator": 352,
+          "radius": 0,
+          "step": 8
+        },
+        {
+          "denominator": 84,
+          "numerator": 40,
+          "radius": 2,
+          "step": 8
+        },
+        {
+          "denominator": 760,
+          "numerator": 296,
+          "radius": 25,
+          "step": 8
+        },
+        {
+          "denominator": 966,
+          "numerator": 410,
+          "radius": 48,
+          "step": 8
+        },
+        {
+          "denominator": 5397,
+          "numerator": 5397,
+          "radius": 0,
+          "step": 32
+        },
+        {
+          "denominator": 18794,
+          "numerator": 10586,
+          "radius": 2,
+          "step": 32
+        },
+        {
+          "denominator": 184070,
+          "numerator": 82758,
+          "radius": 25,
+          "step": 32
+        },
+        {
+          "denominator": 213150,
+          "numerator": 92678,
+          "radius": 48,
+          "step": 32
+        },
+        {
+          "denominator": 18432,
+          "numerator": 18432,
+          "radius": 0,
+          "step": 64
+        },
+        {
+          "denominator": 215072,
+          "numerator": 132988,
+          "radius": 2,
+          "step": 64
+        },
+        {
+          "denominator": 2136272,
+          "numerator": 1074848,
+          "radius": 25,
+          "step": 64
+        },
+        {
+          "denominator": 2480928,
+          "numerator": 1221820,
+          "radius": 48,
+          "step": 64
+        }
+      ],
+      "MC": [
+        {
+          "denominator": 6,
+          "numerator": 6,
+          "radius": 0,
+          "step": 1
+        },
+        {
+          "denominator": 0,
+          "numerator": 0,
+          "radius": 2,
+          "step": 1
+        },
+        {
+          "denominator": 0,
+          "numerator": 0,
+          "radius": 25,
+          "step": 1
+        },
+        {
+          "denominator": 0,
+          "numerator": 0,
+          "radius": 48,
+          "step": 1
+        },
+        {
+          "denominator": 352,
+          "numerator": 352,
+          "radius": 0,
+          "step": 8
+        },
+        {
+          "denominator": 84,
+          "numerator": 32,
+          "radius": 2,
+          "step": 8
+        },
+        {
+          "denominator": 760,
+          "numerator": 276,
+          "radius": 25,
+          "step": 8
+        },
+        {
+          "denominator": 966,
+          "numerator": 410,
+          "radius": 48,
+          "step": 8
+        },
+        {
+          "denominator": 5397,
+          "numerator": 5397,
+          "radius": 0,
+          "step": 32
+        },
+        {
+          "denominator": 18794,
+          "numerator": 10886,
+          "radius": 2,
+          "step": 32
+        },
+        {
+          "denominator": 184070,
+          "numerator": 69786,
+          "radius": 25,
+          "step": 32
+        },
+        {
+          "denominator": 213150,
+          "numerator": 76338,
+          "radius": 48,
+          "step": 32
+        },
+        {
+          "denominator": 18432,
+          "numerator": 18432,
+          "radius": 0,
+          "step": 64
+        },
+        {
+          "denominator": 215072,
+          "numerator": 128964,
+          "radius": 2,
+          "step": 64
+        },
+        {
+          "denominator": 2136272,
+          "numerator": 847000,
+          "radius": 25,
+          "step": 64
+        },
+        {
+          "denominator": 2480928,
+          "numerator": 898768,
+          "radius": 48,
+          "step": 64
+        }
+      ],
+      "O64": [
+        {
+          "denominator": 6,
+          "numerator": 6,
+          "radius": 0,
+          "step": 1
+        },
+        {
+          "denominator": 0,
+          "numerator": 0,
+          "radius": 2,
+          "step": 1
+        },
+        {
+          "denominator": 0,
+          "numerator": 0,
+          "radius": 25,
+          "step": 1
+        },
+        {
+          "denominator": 0,
+          "numerator": 0,
+          "radius": 48,
+          "step": 1
+        },
+        {
+          "denominator": 352,
+          "numerator": 352,
+          "radius": 0,
+          "step": 8
+        },
+        {
+          "denominator": 84,
+          "numerator": 36,
+          "radius": 2,
+          "step": 8
+        },
+        {
+          "denominator": 760,
+          "numerator": 272,
+          "radius": 25,
+          "step": 8
+        },
+        {
+          "denominator": 966,
+          "numerator": 334,
+          "radius": 48,
+          "step": 8
+        },
+        {
+          "denominator": 5397,
+          "numerator": 5397,
+          "radius": 0,
+          "step": 32
+        },
+        {
+          "denominator": 18794,
+          "numerator": 11202,
+          "radius": 2,
+          "step": 32
+        },
+        {
+          "denominator": 184070,
+          "numerator": 82154,
+          "radius": 25,
+          "step": 32
+        },
+        {
+          "denominator": 213150,
+          "numerator": 97642,
+          "radius": 48,
+          "step": 32
+        },
+        {
+          "denominator": 18432,
+          "numerator": 18432,
+          "radius": 0,
+          "step": 64
+        },
+        {
+          "denominator": 215072,
+          "numerator": 133412,
+          "radius": 2,
+          "step": 64
+        },
+        {
+          "denominator": 2136272,
+          "numerator": 1017560,
+          "radius": 25,
+          "step": 64
+        },
+        {
+          "denominator": 2480928,
+          "numerator": 1184036,
+          "radius": 48,
+          "step": 64
+        }
+      ],
+      "R64": [
+        {
+          "denominator": 6,
+          "numerator": 6,
+          "radius": 0,
+          "step": 1
+        },
+        {
+          "denominator": 0,
+          "numerator": 0,
+          "radius": 2,
+          "step": 1
+        },
+        {
+          "denominator": 0,
+          "numerator": 0,
+          "radius": 25,
+          "step": 1
+        },
+        {
+          "denominator": 0,
+          "numerator": 0,
+          "radius": 48,
+          "step": 1
+        },
+        {
+          "denominator": 352,
+          "numerator": 352,
+          "radius": 0,
+          "step": 8
+        },
+        {
+          "denominator": 84,
+          "numerator": 40,
+          "radius": 2,
+          "step": 8
+        },
+        {
+          "denominator": 760,
+          "numerator": 296,
+          "radius": 25,
+          "step": 8
+        },
+        {
+          "denominator": 966,
+          "numerator": 410,
+          "radius": 48,
+          "step": 8
+        },
+        {
+          "denominator": 5397,
+          "numerator": 5397,
+          "radius": 0,
+          "step": 32
+        },
+        {
+          "denominator": 18794,
+          "numerator": 10586,
+          "radius": 2,
+          "step": 32
+        },
+        {
+          "denominator": 184070,
+          "numerator": 82758,
+          "radius": 25,
+          "step": 32
+        },
+        {
+          "denominator": 213150,
+          "numerator": 92678,
+          "radius": 48,
+          "step": 32
+        },
+        {
+          "denominator": 18432,
+          "numerator": 18432,
+          "radius": 0,
+          "step": 64
+        },
+        {
+          "denominator": 215072,
+          "numerator": 133720,
+          "radius": 2,
+          "step": 64
+        },
+        {
+          "denominator": 2136272,
+          "numerator": 1081172,
+          "radius": 25,
+          "step": 64
+        },
+        {
+          "denominator": 2480928,
+          "numerator": 1230712,
+          "radius": 48,
+          "step": 64
+        }
+      ]
+    }
+  },
+  "passed": true,
+  "samples": "first and last field of each arm and matched reference"
+}

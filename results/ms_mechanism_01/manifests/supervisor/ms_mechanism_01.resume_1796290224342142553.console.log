@@ -1,0 +1,26 @@
+MSMECH_STAGE verifying {}
+MSMECH_STAGE preflight {}
+MSMECH_STAGE generation {'training_updates': 0}
+MSMECH_STAGE trajectories {}
+MSMECH_PROGRESS {'event': 'trajectory_bank', 'seed': 271830, 'arm': 'R64', 'steps': 64}
+MSMECH_PROGRESS {'event': 'trajectory_bank', 'seed': 271830, 'arm': 'A64', 'steps': 64}
+MSMECH_PROGRESS {'event': 'trajectory_bank', 'seed': 271830, 'arm': 'E64', 'steps': 64}
+MSMECH_PROGRESS {'event': 'trajectory_bank', 'seed': 271830, 'arm': 'L64', 'steps': 64}
+MSMECH_PROGRESS {'event': 'trajectory_bank', 'seed': 271830, 'arm': 'O64', 'steps': 64}
+MSMECH_PROGRESS {'event': 'trajectory_bank', 'seed': 271831, 'arm': 'R64', 'steps': 64}
+MSMECH_PROGRESS {'event': 'trajectory_bank', 'seed': 271831, 'arm': 'A64', 'steps': 64}
+MSMECH_PROGRESS {'event': 'trajectory_bank', 'seed': 271831, 'arm': 'E64', 'steps': 64}
+MSMECH_PROGRESS {'event': 'trajectory_bank', 'seed': 271831, 'arm': 'L64', 'steps': 64}
+MSMECH_PROGRESS {'event': 'trajectory_bank', 'seed': 271831, 'arm': 'O64', 'steps': 64}
+Traceback (most recent call last):
+  File "/root/q0_medium_20261202/msmechanism01/src/msmechanism/runner.py", line 114, in run
+    traced = trajectory.run(root, protocol=protocol, device=device, deadline=deadline, progress=progress)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/q0_medium_20261202/msmechanism01/src/msmechanism/trajectory.py", line 245, in run
+    retain_json(root / "diagnostics/trajectory_summary.json", json_safe(result))
+  File "/root/q0_medium_20261202/msrope02/src/msrope2/inputs.py", line 24, in retain_json
+    require(read_json(path) == value, f"Frozen record differs: {path}")
+  File "/root/q0_medium_20261202/msrope02/src/msrope2/inputs.py", line 19, in require
+    raise ValueError(message)
+ValueError: Frozen record differs: /root/q0_medium_20261202/msmechanism01/runs/ms_mechanism_01/diagnostics/trajectory_summary.json
+MSMECH_STAGE failed {'failed_phase': 'trajectories', 'failure': 'Frozen record differs: /root/q0_medium_20261202/msmechanism01/runs/ms_mechanism_01/diagnostics/trajectory_summary.json', 'complete': False}

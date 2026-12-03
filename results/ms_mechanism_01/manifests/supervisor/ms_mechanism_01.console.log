@@ -1,0 +1,14 @@
+MSMECH_STAGE verifying {}
+MSMECH_STAGE preflight {}
+Traceback (most recent call last):
+  File "/root/q0_medium_20261202/msmechanism01/src/msmechanism/runner.py", line 90, in run
+    measured = probes.benchmark(root, config=config, protocol=protocol, weights=weights,
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/q0_medium_20261202/msmechanism01/src/msmechanism/probes.py", line 350, in benchmark
+    before = predictor.seconds; predictor(128, observed, values); timings.append(predictor.seconds-before)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/q0_medium_20261202/msmechanism01/src/msmechanism/probes.py", line 255, in __call__
+    x.view(-1)[torch.as_tensor(observed, device=self.device)] = torch.as_tensor((np.asarray(values)+1)//2, device=self.device)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Index put requires the source and destination dtypes match, got Long for the destination and Char for the source.
+MSMECH_STAGE failed {'failed_phase': 'preflight', 'failure': 'Index put requires the source and destination dtypes match, got Long for the destination and Char for the source.', 'complete': False}

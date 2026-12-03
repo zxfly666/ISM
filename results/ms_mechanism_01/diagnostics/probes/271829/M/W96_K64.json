@@ -1,0 +1,23 @@
+{
+  "actual_forward_calls": 64,
+  "checkpoint": {
+    "checkpoint_sha256": "748c25ee97c53e3198e3d580df2d45e04964312610df363b954049fcbcd42903",
+    "model_config": {
+      "bias": true,
+      "dropout": 0.05,
+      "mask_token": 2,
+      "mlp_ratio": 4,
+      "n_embd": 64,
+      "n_head": 4,
+      "n_layer": 4,
+      "rope_base": 10000.0,
+      "rope_coordinate_scale": 1.0,
+      "vocab_size": 3
+    },
+    "model_sha256": "6ba2ff997a4e560f8fdc4cb5db21608cb7c4831ccdd726d6a6ea11c70a91f149",
+    "update": 49500
+  },
+  "prediction_t": 0.9930555555555556,
+  "raw_sha256": "ca3c4ce871354c0b6fc164263764b63756f32d2f8f053eff40a0a9842c0e3013",
+  "visible_count": 64
+}

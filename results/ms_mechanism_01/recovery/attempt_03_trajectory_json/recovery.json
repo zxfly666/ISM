@@ -1,0 +1,12 @@
+{
+  "change": "Supply missing JSON reader and normalize NumPy NaN to JSON null before immutable comparison; retain exact trajectory values and all ten sealed banks.",
+  "entrypoint": "msmechanism01/scripts/recover_trajectory_json.py",
+  "entrypoint_sha256": "4203d1eeae013887ef04310eb6d77110e5e1bf92e906effd42381f4734d486ee",
+  "prior_artifact_sha256": {
+    "audit/trajectory_spot_check.json": "f460879422f0cb5821461cd23dd36e0d064daca2e4348145b950e0dfddfb90d3",
+    "diagnostics/trajectory_summary.json": "22b5f3aa3c78d922c86f8e2a275f0cd4d662ae902956c298e62c10533b3c7d25",
+    "manifests/generation.json": "e1f847858b36b200b90cc2284200aba8aaf830d831185ad82010328cba63f9a5",
+    "manifests/inference_source.json": "6db19f5c02690750c1c0efb85ea7345ac466d16e997f2e3d45f85c9ab0544b8b"
+  },
+  "recomputation": "654 entries differed only by JSON null versus NumPy NaN; no finite numerical difference."
+}

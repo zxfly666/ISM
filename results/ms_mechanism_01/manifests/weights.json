@@ -1,0 +1,38 @@
+{
+  "271829/F": {
+    "path": "weights/271829/F/checkpoint_best.pt",
+    "publication": "fb55b85fa413128c401941871c68a70706a24722",
+    "sha256": "6a5aca69c9fb7d949949edc474b376db8ddf7481e31a852f86bc6a495fa6c4e3",
+    "update": 46500
+  },
+  "271829/M": {
+    "path": "weights/271829/M/checkpoint_best.pt",
+    "publication": "78ae6aa5b8fdb3c7b04443707878fadc145767ca",
+    "sha256": "748c25ee97c53e3198e3d580df2d45e04964312610df363b954049fcbcd42903",
+    "update": 49500
+  },
+  "271830/F": {
+    "path": "weights/271830/F/checkpoint_best.pt",
+    "publication": "22229394ed0bc68155fbe1afdebcf2f45493a2f1",
+    "sha256": "efd05c4b7a32ddcb7d1a53dd784c9f954dcbec7badcc1d569e117d677c3936a1",
+    "update": 44000
+  },
+  "271830/M": {
+    "path": "weights/271830/M/checkpoint_best.pt",
+    "publication": "22229394ed0bc68155fbe1afdebcf2f45493a2f1",
+    "sha256": "4e761bc4531939075a099d7349fbd3b03e8ff2084f7c1973c8272d0bfc76bcc0",
+    "update": 26000
+  },
+  "271831/F": {
+    "path": "weights/271831/F/checkpoint_best.pt",
+    "publication": "22229394ed0bc68155fbe1afdebcf2f45493a2f1",
+    "sha256": "a9053ea49716ccecacc1e636c6083e08c8dbd9bed80762921f1cd6ba67f58c52",
+    "update": 49000
+  },
+  "271831/M": {
+    "path": "weights/271831/M/checkpoint_best.pt",
+    "publication": "22229394ed0bc68155fbe1afdebcf2f45493a2f1",
+    "sha256": "47f52101480b5b46b718d16dfa7247b166c031d690f9a8c5080cedc919310114",
+    "update": 50000
+  }
+}

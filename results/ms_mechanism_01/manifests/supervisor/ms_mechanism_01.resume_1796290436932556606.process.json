@@ -1,0 +1,20 @@
+{
+  "supervisor_pid": 6116,
+  "child_pid": 6180,
+  "started_unix": 1796290436.9369035,
+  "command": [
+    "/usr/bin/python",
+    "/root/q0_medium_20261202/msmechanism01/scripts/recover_trajectory_json.py",
+    "worker",
+    "run",
+    "--run-dir",
+    "/root/q0_medium_20261202/msmechanism01/runs/ms_mechanism_01",
+    "--prior-release",
+    "/root/q0_medium_20261202/msrope02/releases/ms_rope_02",
+    "--development-release",
+    "/root/q0_medium_20261202/msrope01/releases/ms_rope_01",
+    "--fixed-run",
+    "/root/q0_medium_20261202/s1r/runs/stage1_replication_20261203"
+  ],
+  "log": "/root/q0_medium_20261202/msmechanism01/runs/ms_mechanism_01.resume_1796290436932556606.console.log"
+}

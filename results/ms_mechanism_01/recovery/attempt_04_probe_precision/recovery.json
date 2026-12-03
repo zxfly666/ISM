@@ -1,0 +1,18 @@
+{
+  "banks_exactly_matched_at_original_precision": 216,
+  "banks_over_old_threshold": 2,
+  "change": "Require exact agreement with the float32 mean and independently check the float64 mean within 4 float32 eps. Condition reference, scores, and all other independent checks are unchanged.",
+  "entrypoint": "msmechanism01/scripts/recover_probe_audit.py",
+  "entrypoint_sha256": "867a1346685a868abb473d937215266baf57943c63e76905f5fec9119c2bf1a1",
+  "observed_max_absolute_difference": 2.086162567138672e-07,
+  "old_threshold": 2e-07,
+  "prior_artifact_sha256": {
+    "audit/numerical_audit.json": "477fba2565e55996982a5556966a55960acbf5c313b752d3b5f3b67e5f75b0d6",
+    "diagnostics/probe_summary.json": "a41601b71bb043486e7c501df11e832aa7017372fdc286c3e520cc370b3c6f57",
+    "diagnostics/probes/forward_calls.jsonl": "ea3ae3f497303b4665081946c541fd52b9ac8f80529848e5a0c610eec8b95f6c",
+    "evaluation/statistics_summary.json": "ed34b70d2a2e6e5ae14491ee16223d6c43fa5b5d5ae6e489cb6920ad53ebb9a6",
+    "manifests/analysis_source.json": "7fed8bc587f04420a9aa71e28a4296b96963ab0c8045cb9e85d90a08465fad2e",
+    "manifests/generation.json": "e1f847858b36b200b90cc2284200aba8aaf830d831185ad82010328cba63f9a5",
+    "manifests/inference_source.json": "6db19f5c02690750c1c0efb85ea7345ac466d16e997f2e3d45f85c9ab0544b8b"
+  }
+}

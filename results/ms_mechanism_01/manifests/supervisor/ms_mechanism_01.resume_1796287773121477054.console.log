@@ -1,0 +1,73 @@
+MSMECH_STAGE verifying {}
+MSMECH_STAGE preflight {}
+MSMECH_STAGE generation {'training_updates': 0}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271830, 'arm': 'R64', 'width': 96, 'completed': 1, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271830, 'arm': 'R64', 'width': 96, 'completed': 64, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271830, 'arm': 'R64', 'width': 96, 'completed': 128, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271830, 'arm': 'R64', 'width': 96, 'completed': 192, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271830, 'arm': 'R64', 'width': 96, 'completed': 256, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271830, 'arm': 'A64', 'width': 96, 'completed': 1, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271830, 'arm': 'A64', 'width': 96, 'completed': 64, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271830, 'arm': 'A64', 'width': 96, 'completed': 128, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271830, 'arm': 'A64', 'width': 96, 'completed': 192, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271830, 'arm': 'A64', 'width': 96, 'completed': 256, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271830, 'arm': 'E64', 'width': 96, 'completed': 1, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271830, 'arm': 'E64', 'width': 96, 'completed': 64, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271830, 'arm': 'E64', 'width': 96, 'completed': 128, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271830, 'arm': 'E64', 'width': 96, 'completed': 192, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271830, 'arm': 'E64', 'width': 96, 'completed': 256, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271830, 'arm': 'L64', 'width': 96, 'completed': 1, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271830, 'arm': 'L64', 'width': 96, 'completed': 64, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271830, 'arm': 'L64', 'width': 96, 'completed': 128, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271830, 'arm': 'L64', 'width': 96, 'completed': 192, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271830, 'arm': 'L64', 'width': 96, 'completed': 256, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271830, 'arm': 'O64', 'width': 96, 'completed': 1, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271830, 'arm': 'O64', 'width': 96, 'completed': 64, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271830, 'arm': 'O64', 'width': 96, 'completed': 128, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271830, 'arm': 'O64', 'width': 96, 'completed': 192, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271830, 'arm': 'O64', 'width': 96, 'completed': 256, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271831, 'arm': 'R64', 'width': 96, 'completed': 1, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271831, 'arm': 'R64', 'width': 96, 'completed': 64, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271831, 'arm': 'R64', 'width': 96, 'completed': 128, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271831, 'arm': 'R64', 'width': 96, 'completed': 192, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271831, 'arm': 'R64', 'width': 96, 'completed': 256, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271831, 'arm': 'A64', 'width': 96, 'completed': 1, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271831, 'arm': 'A64', 'width': 96, 'completed': 64, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271831, 'arm': 'A64', 'width': 96, 'completed': 128, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271831, 'arm': 'A64', 'width': 96, 'completed': 192, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271831, 'arm': 'A64', 'width': 96, 'completed': 256, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271831, 'arm': 'E64', 'width': 96, 'completed': 1, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271831, 'arm': 'E64', 'width': 96, 'completed': 64, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271831, 'arm': 'E64', 'width': 96, 'completed': 128, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271831, 'arm': 'E64', 'width': 96, 'completed': 192, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271831, 'arm': 'E64', 'width': 96, 'completed': 256, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271831, 'arm': 'L64', 'width': 96, 'completed': 1, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271831, 'arm': 'L64', 'width': 96, 'completed': 64, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271831, 'arm': 'L64', 'width': 96, 'completed': 128, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271831, 'arm': 'L64', 'width': 96, 'completed': 192, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271831, 'arm': 'L64', 'width': 96, 'completed': 256, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271831, 'arm': 'O64', 'width': 96, 'completed': 1, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271831, 'arm': 'O64', 'width': 96, 'completed': 64, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271831, 'arm': 'O64', 'width': 96, 'completed': 128, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271831, 'arm': 'O64', 'width': 96, 'completed': 192, 'total': 256}
+MSMECH_PROGRESS {'event': 'mechanism_sampling', 'seed': 271831, 'arm': 'O64', 'width': 96, 'completed': 256, 'total': 256}
+MSMECH_STAGE trajectories {}
+MSMECH_PROGRESS {'event': 'trajectory_bank', 'seed': 271830, 'arm': 'R64', 'steps': 64}
+MSMECH_PROGRESS {'event': 'trajectory_bank', 'seed': 271830, 'arm': 'A64', 'steps': 64}
+MSMECH_PROGRESS {'event': 'trajectory_bank', 'seed': 271830, 'arm': 'E64', 'steps': 64}
+MSMECH_PROGRESS {'event': 'trajectory_bank', 'seed': 271830, 'arm': 'L64', 'steps': 64}
+MSMECH_PROGRESS {'event': 'trajectory_bank', 'seed': 271830, 'arm': 'O64', 'steps': 64}
+MSMECH_PROGRESS {'event': 'trajectory_bank', 'seed': 271831, 'arm': 'R64', 'steps': 64}
+MSMECH_PROGRESS {'event': 'trajectory_bank', 'seed': 271831, 'arm': 'A64', 'steps': 64}
+MSMECH_PROGRESS {'event': 'trajectory_bank', 'seed': 271831, 'arm': 'E64', 'steps': 64}
+MSMECH_PROGRESS {'event': 'trajectory_bank', 'seed': 271831, 'arm': 'L64', 'steps': 64}
+MSMECH_PROGRESS {'event': 'trajectory_bank', 'seed': 271831, 'arm': 'O64', 'steps': 64}
+Traceback (most recent call last):
+  File "/root/q0_medium_20261202/msmechanism01/src/msmechanism/runner.py", line 114, in run
+    traced = trajectory.run(root, protocol=protocol, device=device, deadline=deadline, progress=progress)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/q0_medium_20261202/msmechanism01/src/msmechanism/trajectory.py", line 246, in run
+    return read_json(root / "diagnostics/trajectory_summary.json")
+           ^^^^^^^^^
+NameError: name 'read_json' is not defined. Did you mean: 'retain_json'?
+MSMECH_STAGE failed {'failed_phase': 'trajectories', 'failure': "name 'read_json' is not defined", 'complete': False}

@@ -1,0 +1,172 @@
+{
+  "conditional_preflight": {
+    "checkpoint": {
+      "checkpoint_sha256": "4e761bc4531939075a099d7349fbd3b03e8ff2084f7c1973c8272d0bfc76bcc0",
+      "model_config": {
+        "bias": true,
+        "dropout": 0.05,
+        "mask_token": 2,
+        "mlp_ratio": 4,
+        "n_embd": 64,
+        "n_head": 4,
+        "n_layer": 4,
+        "rope_base": 10000.0,
+        "rope_coordinate_scale": 1.0,
+        "vocab_size": 3
+      },
+      "model_sha256": "59a053b7b73287bb2df9b6a31bcbb96fa5a8b117d86b8d5f131e7dd55d5bde2e",
+      "update": 26000
+    },
+    "complete": true,
+    "estimated_seconds": 4054.8104954031296,
+    "fixed_events_each_bank": 32,
+    "generated_fields": 0,
+    "maximum_forwards_per_model_by_width": {
+      "128": 537,
+      "64": 409,
+      "96": 857
+    },
+    "measured_forward_seconds": [
+      0.3748207150492817,
+      0.008735575014725327,
+      0.00774593697860837,
+      0.008449445944279432,
+      0.008433516137301922
+    ],
+    "measured_forwards": 5,
+    "predicted_maximum_formal_forwards": 10818,
+    "projection": "All widths charged at slowest measured W128 forward; excludes CPU scoring/compression",
+    "representative_width": 128,
+    "training_updates": 0
+  },
+  "estimated_probe_seconds": 4054.8104954031296,
+  "estimated_sampling_seconds": 1458.078256873414,
+  "instrumented_replay": {
+    "checks": [
+      {
+        "forward_calls": 64,
+        "repeat": 0,
+        "seconds": 1.0036031818017364,
+        "seed": 271830
+      },
+      {
+        "forward_calls": 64,
+        "repeat": 1,
+        "seconds": 0.44195346999913454,
+        "seed": 271830
+      },
+      {
+        "forward_calls": 64,
+        "repeat": 0,
+        "seconds": 0.43943426199257374,
+        "seed": 271831
+      },
+      {
+        "forward_calls": 64,
+        "repeat": 1,
+        "seconds": 0.4471186378505081,
+        "seed": 271831
+      }
+    ],
+    "native_seconds_per_64_steps": 0.4445360539248213,
+    "new_intervention_fields": 0,
+    "passed": true,
+    "timing_only": true
+  },
+  "max_new_fields": 2048,
+  "native_replay": {
+    "measurements": {
+      "271830": {
+        "checkpoint": {
+          "checkpoint_sha256": "4e761bc4531939075a099d7349fbd3b03e8ff2084f7c1973c8272d0bfc76bcc0",
+          "model_config": {
+            "bias": true,
+            "dropout": 0.05,
+            "mask_token": 2,
+            "mlp_ratio": 4,
+            "n_embd": 64,
+            "n_head": 4,
+            "n_layer": 4,
+            "rope_base": 10000.0,
+            "rope_coordinate_scale": 1.0,
+            "vocab_size": 3
+          },
+          "model_sha256": "59a053b7b73287bb2df9b6a31bcbb96fa5a8b117d86b8d5f131e7dd55d5bde2e",
+          "update": 26000
+        },
+        "native_samples": [
+          {
+            "exact_replay": true,
+            "repeat": 0,
+            "seconds": 0.8834781339392066
+          },
+          {
+            "exact_replay": true,
+            "repeat": 1,
+            "seconds": 0.3778870247770101
+          },
+          {
+            "exact_replay": true,
+            "repeat": 2,
+            "seconds": 0.3833815979305655
+          },
+          {
+            "exact_replay": true,
+            "repeat": 3,
+            "seconds": 0.3774204950314015
+          }
+        ]
+      },
+      "271831": {
+        "checkpoint": {
+          "checkpoint_sha256": "47f52101480b5b46b718d16dfa7247b166c031d690f9a8c5080cedc919310114",
+          "model_config": {
+            "bias": true,
+            "dropout": 0.05,
+            "mask_token": 2,
+            "mlp_ratio": 4,
+            "n_embd": 64,
+            "n_head": 4,
+            "n_layer": 4,
+            "rope_base": 10000.0,
+            "rope_coordinate_scale": 1.0,
+            "vocab_size": 3
+          },
+          "model_sha256": "6e7d5ba5840e4d97494dd54540805039ca16ee363518deae110b06637b7ae18e",
+          "update": 50000
+        },
+        "native_samples": [
+          {
+            "exact_replay": true,
+            "repeat": 0,
+            "seconds": 0.38444977696053684
+          },
+          {
+            "exact_replay": true,
+            "repeat": 1,
+            "seconds": 0.37882264517247677
+          },
+          {
+            "exact_replay": true,
+            "repeat": 2,
+            "seconds": 0.3816081709228456
+          },
+          {
+            "exact_replay": true,
+            "repeat": 3,
+            "seconds": 0.38170541101135314
+          }
+        ]
+      }
+    },
+    "native_seconds_per_64_steps": 0.38165679096709937,
+    "new_intervention_fields": 0,
+    "old_native_first_batch_per_repeat_exact": true,
+    "timing_only": true
+  },
+  "r64_replay_fields": 512,
+  "runtime_budget_seconds": 8820,
+  "safety_factor": 1.4,
+  "training_updates": 0,
+  "trajectory_statistics_report_reserve_seconds": 900.0
+}

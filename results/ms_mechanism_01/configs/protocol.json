@@ -1,0 +1,101 @@
+{
+  "bootstrap": {
+    "confidence_level": 0.95,
+    "generation_unit": "whole matched native W96 batches, within four sampling repeats",
+    "mc_block_rule": "max(4,ceil(2*max(g_max_chains)))",
+    "mc_draw": "same primary MC block draw for all seeds and arms per replicate",
+    "repeats": 2000,
+    "seed": 619912
+  },
+  "interpretation": {
+    "comparisons": "A/E/L/O versus R; E-L and E-O. Assess G, magnetization magnitude, direction and energy separately.",
+    "far": "W96 r=25..48",
+    "intervals": "pointwise 95% fixed-weight/fixed-MC-chain sampling intervals",
+    "main": "W96 r=2..24"
+  },
+  "probes": {
+    "counts": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "fields_per_geometry": 8,
+    "geometries": 4,
+    "groups": "Score on primary MC; estimate exact one-/two-spin reference correlations on independent MC",
+    "positions": "fixed nested geometry and common MC field IDs across six models",
+    "prediction_t": "native 1-k/W^2",
+    "reference_fraction_width": 64,
+    "site_seed": 619711,
+    "widths": [
+      64,
+      96,
+      128
+    ]
+  },
+  "provenance": {
+    "msrope01_commit": "78ae6aa5b8fdb3c7b04443707878fadc145767ca",
+    "msrope01_manifest_sha256": "fe12334ef2f6c9aba261b782138a6f728435320c6326f16b589dbece482b15d0",
+    "msrope02_commit": "22229394ed0bc68155fbe1afdebcf2f45493a2f1",
+    "msrope02_manifest_sha256": "2c93d29a16fc5d58cb602bd905a83499e5dcfd0bab2af7320f31cca68b4786b7",
+    "s1r_commit": "fb55b85fa413128c401941871c68a70706a24722",
+    "s1r_manifest_sha256": "67dcc53104a6f4922de6e253e84d60114ef74c4705da19f1ef6dc7172b47eca2"
+  },
+  "reference": {
+    "count_each": 1024,
+    "independent_chains": [
+      2,
+      3
+    ],
+    "old_development": true,
+    "primary_chains": [
+      0,
+      1
+    ],
+    "widths": [
+      64,
+      96,
+      128
+    ]
+  },
+  "sampling": {
+    "arms": [
+      "R64",
+      "A64",
+      "E64",
+      "L64",
+      "O64"
+    ],
+    "baseline_prefix": "MS-RoPE-02 Best W96, first64 native samples per repeat; exact spin replay",
+    "early_t_min": 0.95,
+    "late_strategy": "match_early_step_count",
+    "max_new_fields": 2048,
+    "repeats": 4,
+    "replayed_R64_fields": 512,
+    "rope_scale": 1.0,
+    "samples_per_repeat": 64,
+    "seeds": [
+      271830,
+      271831
+    ],
+    "steps": 64,
+    "symmetry": "q_sym=(p(x)+1-p(flip(x)))/2; A only all-MASK; E on t>=.95; L final schedule slots matched in number; O every active step",
+    "temperature": 1.0,
+    "width": 96
+  },
+  "schema": "ms-mechanism-01-v1",
+  "scope": "P0 A-D only; zero optimization updates; existing Best weights. MS-RoPE-01 development MC only.",
+  "training_updates": 0,
+  "trajectory": {
+    "mc_fields": 256,
+    "pair_geometry": "ordered open-window displacements rounded by Euclidean distance; pooled over visible pair counts",
+    "reference_draw": "128 unique per main chain; one fixed MC field per shared reveal map",
+    "reference_seed": 619713,
+    "states": "0 empty through 64 complete; model probability and entropy recorded at the 64 input states"
+  }
+}

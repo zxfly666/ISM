@@ -1,0 +1,19 @@
+{
+  "supervisor_pid": 4735,
+  "child_pid": 4736,
+  "started_unix": 1796287606.0174723,
+  "command": [
+    "/usr/bin/python",
+    "/root/q0_medium_20261202/msmechanism01/scripts/run_experiment.py",
+    "run",
+    "--run-dir",
+    "/root/q0_medium_20261202/msmechanism01/runs/ms_mechanism_01",
+    "--prior-release",
+    "/root/q0_medium_20261202/msrope02/releases/ms_rope_02",
+    "--development-release",
+    "/root/q0_medium_20261202/msrope01/releases/ms_rope_01",
+    "--fixed-run",
+    "/root/q0_medium_20261202/s1r/runs/stage1_replication_20261203"
+  ],
+  "log": "/root/q0_medium_20261202/msmechanism01/runs/ms_mechanism_01.console.log"
+}

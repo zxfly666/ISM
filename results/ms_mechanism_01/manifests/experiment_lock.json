@@ -1,0 +1,15 @@
+{
+  "config_sha256": "26b24836999b80bfffa50a83fc4231815f76f4a39fa9544371c373565dff5a13",
+  "protocol_sha256": "849e79a4427fc841dbbc2466366ec3d84021598329430beed4055e9d7aba92a9",
+  "schema": "ms-mechanism-01-v1",
+  "source_publications": {
+    "msrope01_commit": "78ae6aa5b8fdb3c7b04443707878fadc145767ca",
+    "msrope01_manifest_sha256": "fe12334ef2f6c9aba261b782138a6f728435320c6326f16b589dbece482b15d0",
+    "msrope02_commit": "22229394ed0bc68155fbe1afdebcf2f45493a2f1",
+    "msrope02_manifest_sha256": "2c93d29a16fc5d58cb602bd905a83499e5dcfd0bab2af7320f31cca68b4786b7",
+    "s1r_commit": "fb55b85fa413128c401941871c68a70706a24722",
+    "s1r_manifest_sha256": "67dcc53104a6f4922de6e253e84d60114ef74c4705da19f1ef6dc7172b47eca2"
+  },
+  "test_reference": "old_development_only",
+  "training_updates": 0
+}

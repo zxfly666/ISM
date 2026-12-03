@@ -1,0 +1,41 @@
+{
+  "128": {
+    "count_each": 1024,
+    "independent_chains": [
+      2,
+      3
+    ],
+    "main_chains": [
+      0,
+      1
+    ],
+    "path": "raw_samples/mc/W128.npz",
+    "sha256": "1157e42f7367ddbf3aa6740717304fcb1d91f80536b7c718512fc6b1bcfc1582"
+  },
+  "64": {
+    "count_each": 1024,
+    "independent_chains": [
+      2,
+      3
+    ],
+    "main_chains": [
+      0,
+      1
+    ],
+    "path": "raw_samples/mc/W64.npz",
+    "sha256": "495e472c0aa135b014c6b415ae1f0cefefbd3463eab06502305239ffd5b8562f"
+  },
+  "96": {
+    "count_each": 1024,
+    "independent_chains": [
+      2,
+      3
+    ],
+    "main_chains": [
+      0,
+      1
+    ],
+    "path": "raw_samples/mc/W96.npz",
+    "sha256": "8acabd84be0c5f0226cae4f3373f32aaabe34b88029988f909d3e65470df24cd"
+  }
+}

@@ -1,0 +1,256 @@
+MSMECH_STAGE verifying {}
+MSMECH_STAGE preflight {}
+MSMECH_STAGE generation {'training_updates': 0}
+MSMECH_STAGE trajectories {}
+MSMECH_PROGRESS {'event': 'trajectory_bank', 'seed': 271830, 'arm': 'R64', 'steps': 64}
+MSMECH_PROGRESS {'event': 'trajectory_bank', 'seed': 271830, 'arm': 'A64', 'steps': 64}
+MSMECH_PROGRESS {'event': 'trajectory_bank', 'seed': 271830, 'arm': 'E64', 'steps': 64}
+MSMECH_PROGRESS {'event': 'trajectory_bank', 'seed': 271830, 'arm': 'L64', 'steps': 64}
+MSMECH_PROGRESS {'event': 'trajectory_bank', 'seed': 271830, 'arm': 'O64', 'steps': 64}
+MSMECH_PROGRESS {'event': 'trajectory_bank', 'seed': 271831, 'arm': 'R64', 'steps': 64}
+MSMECH_PROGRESS {'event': 'trajectory_bank', 'seed': 271831, 'arm': 'A64', 'steps': 64}
+MSMECH_PROGRESS {'event': 'trajectory_bank', 'seed': 271831, 'arm': 'E64', 'steps': 64}
+MSMECH_PROGRESS {'event': 'trajectory_bank', 'seed': 271831, 'arm': 'L64', 'steps': 64}
+MSMECH_PROGRESS {'event': 'trajectory_bank', 'seed': 271831, 'arm': 'O64', 'steps': 64}
+MSMECH_STAGE conditional_probes {}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 64, 'visible_count': 0}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 64, 'visible_count': 1}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 64, 'visible_count': 2}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 64, 'visible_count': 4}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 64, 'visible_count': 8}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 64, 'visible_count': 16}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 64, 'visible_count': 32}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 64, 'visible_count': 64}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 64, 'visible_count': 128}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 96, 'visible_count': 0}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 96, 'visible_count': 1}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 96, 'visible_count': 2}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 96, 'visible_count': 4}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 96, 'visible_count': 5}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 96, 'visible_count': 8}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 96, 'visible_count': 9}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 96, 'visible_count': 16}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 96, 'visible_count': 18}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 96, 'visible_count': 32}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 96, 'visible_count': 36}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 96, 'visible_count': 64}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 96, 'visible_count': 72}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 96, 'visible_count': 128}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 96, 'visible_count': 144}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 96, 'visible_count': 288}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 128, 'visible_count': 0}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 128, 'visible_count': 1}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 128, 'visible_count': 2}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 128, 'visible_count': 4}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 128, 'visible_count': 8}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 128, 'visible_count': 16}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 128, 'visible_count': 32}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 128, 'visible_count': 64}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 128, 'visible_count': 128}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 128, 'visible_count': 256}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'F', 'width': 128, 'visible_count': 512}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 64, 'visible_count': 0}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 64, 'visible_count': 1}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 64, 'visible_count': 2}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 64, 'visible_count': 4}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 64, 'visible_count': 8}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 64, 'visible_count': 16}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 64, 'visible_count': 32}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 64, 'visible_count': 64}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 64, 'visible_count': 128}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 96, 'visible_count': 0}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 96, 'visible_count': 1}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 96, 'visible_count': 2}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 96, 'visible_count': 4}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 96, 'visible_count': 5}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 96, 'visible_count': 8}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 96, 'visible_count': 9}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 96, 'visible_count': 16}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 96, 'visible_count': 18}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 96, 'visible_count': 32}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 96, 'visible_count': 36}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 96, 'visible_count': 64}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 96, 'visible_count': 72}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 96, 'visible_count': 128}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 96, 'visible_count': 144}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 96, 'visible_count': 288}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 128, 'visible_count': 0}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 128, 'visible_count': 1}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 128, 'visible_count': 2}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 128, 'visible_count': 4}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 128, 'visible_count': 8}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 128, 'visible_count': 16}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 128, 'visible_count': 32}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 128, 'visible_count': 64}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 128, 'visible_count': 128}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 128, 'visible_count': 256}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271829, 'arm': 'M', 'width': 128, 'visible_count': 512}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 64, 'visible_count': 0}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 64, 'visible_count': 1}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 64, 'visible_count': 2}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 64, 'visible_count': 4}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 64, 'visible_count': 8}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 64, 'visible_count': 16}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 64, 'visible_count': 32}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 64, 'visible_count': 64}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 64, 'visible_count': 128}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 96, 'visible_count': 0}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 96, 'visible_count': 1}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 96, 'visible_count': 2}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 96, 'visible_count': 4}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 96, 'visible_count': 5}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 96, 'visible_count': 8}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 96, 'visible_count': 9}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 96, 'visible_count': 16}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 96, 'visible_count': 18}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 96, 'visible_count': 32}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 96, 'visible_count': 36}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 96, 'visible_count': 64}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 96, 'visible_count': 72}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 96, 'visible_count': 128}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 96, 'visible_count': 144}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 96, 'visible_count': 288}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 128, 'visible_count': 0}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 128, 'visible_count': 1}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 128, 'visible_count': 2}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 128, 'visible_count': 4}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 128, 'visible_count': 8}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 128, 'visible_count': 16}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 128, 'visible_count': 32}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 128, 'visible_count': 64}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 128, 'visible_count': 128}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 128, 'visible_count': 256}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'F', 'width': 128, 'visible_count': 512}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 64, 'visible_count': 0}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 64, 'visible_count': 1}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 64, 'visible_count': 2}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 64, 'visible_count': 4}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 64, 'visible_count': 8}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 64, 'visible_count': 16}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 64, 'visible_count': 32}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 64, 'visible_count': 64}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 64, 'visible_count': 128}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 96, 'visible_count': 0}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 96, 'visible_count': 1}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 96, 'visible_count': 2}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 96, 'visible_count': 4}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 96, 'visible_count': 5}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 96, 'visible_count': 8}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 96, 'visible_count': 9}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 96, 'visible_count': 16}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 96, 'visible_count': 18}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 96, 'visible_count': 32}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 96, 'visible_count': 36}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 96, 'visible_count': 64}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 96, 'visible_count': 72}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 96, 'visible_count': 128}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 96, 'visible_count': 144}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 96, 'visible_count': 288}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 128, 'visible_count': 0}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 128, 'visible_count': 1}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 128, 'visible_count': 2}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 128, 'visible_count': 4}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 128, 'visible_count': 8}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 128, 'visible_count': 16}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 128, 'visible_count': 32}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 128, 'visible_count': 64}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 128, 'visible_count': 128}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 128, 'visible_count': 256}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271830, 'arm': 'M', 'width': 128, 'visible_count': 512}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 64, 'visible_count': 0}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 64, 'visible_count': 1}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 64, 'visible_count': 2}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 64, 'visible_count': 4}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 64, 'visible_count': 8}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 64, 'visible_count': 16}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 64, 'visible_count': 32}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 64, 'visible_count': 64}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 64, 'visible_count': 128}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 96, 'visible_count': 0}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 96, 'visible_count': 1}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 96, 'visible_count': 2}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 96, 'visible_count': 4}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 96, 'visible_count': 5}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 96, 'visible_count': 8}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 96, 'visible_count': 9}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 96, 'visible_count': 16}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 96, 'visible_count': 18}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 96, 'visible_count': 32}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 96, 'visible_count': 36}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 96, 'visible_count': 64}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 96, 'visible_count': 72}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 96, 'visible_count': 128}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 96, 'visible_count': 144}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 96, 'visible_count': 288}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 128, 'visible_count': 0}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 128, 'visible_count': 1}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 128, 'visible_count': 2}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 128, 'visible_count': 4}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 128, 'visible_count': 8}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 128, 'visible_count': 16}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 128, 'visible_count': 32}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 128, 'visible_count': 64}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 128, 'visible_count': 128}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 128, 'visible_count': 256}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'F', 'width': 128, 'visible_count': 512}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 64, 'visible_count': 0}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 64, 'visible_count': 1}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 64, 'visible_count': 2}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 64, 'visible_count': 4}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 64, 'visible_count': 8}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 64, 'visible_count': 16}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 64, 'visible_count': 32}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 64, 'visible_count': 64}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 64, 'visible_count': 128}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 96, 'visible_count': 0}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 96, 'visible_count': 1}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 96, 'visible_count': 2}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 96, 'visible_count': 4}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 96, 'visible_count': 5}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 96, 'visible_count': 8}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 96, 'visible_count': 9}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 96, 'visible_count': 16}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 96, 'visible_count': 18}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 96, 'visible_count': 32}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 96, 'visible_count': 36}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 96, 'visible_count': 64}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 96, 'visible_count': 72}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 96, 'visible_count': 128}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 96, 'visible_count': 144}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 96, 'visible_count': 288}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 128, 'visible_count': 0}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 128, 'visible_count': 1}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 128, 'visible_count': 2}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 128, 'visible_count': 4}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 128, 'visible_count': 8}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 128, 'visible_count': 16}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 128, 'visible_count': 32}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 128, 'visible_count': 64}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 128, 'visible_count': 128}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 128, 'visible_count': 256}
+MSMECH_PROGRESS {'event': 'conditional_probe_bank', 'seed': 271831, 'arm': 'M', 'width': 128, 'visible_count': 512}
+MSMECH_STAGE statistics {}
+MSMECH_STAGE independent_audit {}
+MSMECH_PROGRESS {'event': 'mechanism_numerical_audit', 'completed': 250, 'total': 2000}
+MSMECH_PROGRESS {'event': 'mechanism_numerical_audit', 'completed': 500, 'total': 2000}
+MSMECH_PROGRESS {'event': 'mechanism_numerical_audit', 'completed': 750, 'total': 2000}
+MSMECH_PROGRESS {'event': 'mechanism_numerical_audit', 'completed': 1000, 'total': 2000}
+MSMECH_PROGRESS {'event': 'mechanism_numerical_audit', 'completed': 1250, 'total': 2000}
+MSMECH_PROGRESS {'event': 'mechanism_numerical_audit', 'completed': 1500, 'total': 2000}
+MSMECH_PROGRESS {'event': 'mechanism_numerical_audit', 'completed': 1750, 'total': 2000}
+MSMECH_PROGRESS {'event': 'mechanism_numerical_audit', 'completed': 2000, 'total': 2000}
+MSMECH_PROGRESS {'event': 'probe_scores_rechecked', 'completed': 24}
+MSMECH_PROGRESS {'event': 'probe_scores_rechecked', 'completed': 48}
+MSMECH_PROGRESS {'event': 'probe_scores_rechecked', 'completed': 72}
+MSMECH_PROGRESS {'event': 'probe_scores_rechecked', 'completed': 96}
+MSMECH_PROGRESS {'event': 'probe_scores_rechecked', 'completed': 120}
+MSMECH_PROGRESS {'event': 'probe_scores_rechecked', 'completed': 144}
+MSMECH_PROGRESS {'event': 'probe_scores_rechecked', 'completed': 168}
+MSMECH_PROGRESS {'event': 'probe_scores_rechecked', 'completed': 192}
+MSMECH_PROGRESS {'event': 'probe_scores_rechecked', 'completed': 216}
+MSMECH_STAGE report {}
+MSMECH_PROGRESS {'event': 'mechanism_report_figures', 'completed': 4}
+MSMECH_PROGRESS {'event': 'mechanism_report_figures', 'completed': 7}
+MSMECH_PROGRESS {'event': 'mechanism_report_figures', 'completed': 12}
+MSMECH_PROGRESS {'event': 'mechanism_report_figures', 'completed': 13}
+MSMECH_STAGE complete {'complete': True, 'training_updates': 0, 'new_fields': 2048, 'r64_replayed': 512, 'report': 'REPORT_ZH.md'}

@@ -1,0 +1,32 @@
+{
+  "checks": [
+    {
+      "forward_calls": 64,
+      "repeat": 0,
+      "seconds": 1.0036031818017364,
+      "seed": 271830
+    },
+    {
+      "forward_calls": 64,
+      "repeat": 1,
+      "seconds": 0.44195346999913454,
+      "seed": 271830
+    },
+    {
+      "forward_calls": 64,
+      "repeat": 0,
+      "seconds": 0.43943426199257374,
+      "seed": 271831
+    },
+    {
+      "forward_calls": 64,
+      "repeat": 1,
+      "seconds": 0.4471186378505081,
+      "seed": 271831
+    }
+  ],
+  "native_seconds_per_64_steps": 0.4445360539248213,
+  "new_intervention_fields": 0,
+  "passed": true,
+  "timing_only": true
+}

@@ -1,0 +1,15 @@
+{
+  "error": "Independent flip discrepancy differs",
+  "phase": "independent_audit",
+  "previous_status": {
+    "elapsed_seconds": 3124.2307047843933,
+    "progress": {
+      "completed": 144,
+      "event": "probe_scores_rechecked"
+    },
+    "remaining_seconds": 5695.769294500351,
+    "state": "independent_audit",
+    "updated_unix": 1796290730.2391849
+  },
+  "type": "ValueError"
+}

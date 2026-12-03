@@ -1,0 +1,17 @@
+{
+  "error": "Frozen record differs: /root/q0_medium_20261202/msmechanism01/runs/ms_mechanism_01/diagnostics/trajectory_summary.json",
+  "phase": "trajectories",
+  "previous_status": {
+    "elapsed_seconds": 2654.961254119873,
+    "progress": {
+      "arm": "O64",
+      "event": "trajectory_bank",
+      "seed": 271831,
+      "steps": 64
+    },
+    "remaining_seconds": 6165.038744211197,
+    "state": "trajectories",
+    "updated_unix": 1796290260.969734
+  },
+  "type": "ValueError"
+}
