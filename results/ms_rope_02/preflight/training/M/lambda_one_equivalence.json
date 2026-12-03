@@ -1,0 +1,50 @@
+{
+  "amp_dtype": "torch.bfloat16",
+  "complete": true,
+  "default_model_rope_scale": 1.0,
+  "dropout": 0.05,
+  "formal_model_unchanged": true,
+  "guard": "original-msrope01-guard",
+  "initial_model_sha256": "274c14da12422dffeb2b756f5b51d3867174977eff20a74aa0d9a7548d5cb359",
+  "interpretation": "Verifies code-path equivalence at initialization, not historical F/M bitwise trajectory pairing",
+  "production_gradients_never_replaced": true,
+  "production_training_backend_unchanged": true,
+  "same_input_and_rng": true,
+  "source": "Frozen F validation bank, first native batch at t=0.3 for each width",
+  "training_mode": true,
+  "widths": [
+    {
+      "batch_size": 4,
+      "forward_bitwise_equal": true,
+      "gradient_atol": 1e-06,
+      "gradient_rtol": 1e-05,
+      "gradients_bitwise_equal": false,
+      "loss": 0.6589230298995972,
+      "loss_bitwise_equal": true,
+      "maximum_gradient_absolute_difference": 2.384185791015625e-07,
+      "width": 32
+    },
+    {
+      "batch_size": 2,
+      "forward_bitwise_equal": true,
+      "gradient_atol": 1e-06,
+      "gradient_rtol": 1e-05,
+      "gradients_bitwise_equal": false,
+      "loss": 0.8724485635757446,
+      "loss_bitwise_equal": true,
+      "maximum_gradient_absolute_difference": 1.1920928955078125e-07,
+      "width": 48
+    },
+    {
+      "batch_size": 1,
+      "forward_bitwise_equal": true,
+      "gradient_atol": 1e-06,
+      "gradient_rtol": 1e-05,
+      "gradients_bitwise_equal": false,
+      "loss": 0.6999102830886841,
+      "loss_bitwise_equal": true,
+      "maximum_gradient_absolute_difference": 5.960464477539063e-08,
+      "width": 64
+    }
+  ]
+}

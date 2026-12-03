@@ -1,0 +1,17 @@
+{
+  "chain": 5,
+  "config_sha256": "f3d74ca179adfcbebd09a9390d8d5a95715db5d545081af9bc90cf447acac380",
+  "files": {
+    "local_gibbs.json": "2cdc507106709dbd226ff6de3e7126b35ef63a3c35b0d61e75c9db2aaa23a78a",
+    "metrics.json": "f667bd4e66c32335988457576f5f121754be85595cd34a0bd9d14071d361d310",
+    "observables.npz": "d1825ac0c5c795e0fb47e2a0d792b8bf1cb2c2ba0e35440dce917ee99c435520",
+    "parents.npz": "da30a17af4da845d6732c710f2708f76889a37525dc9dbc107f6527a3c1bc788",
+    "sampler.json": "eddddea7e9542e7d4f8e85530662f0b0923b327265d432b0a7980ff415a06029",
+    "series.csv": "031b81140168ee41d54fe8c74851739d43b8e7b16570fc15121266ac19f621c7",
+    "series.npz": "1eb5ea3e30723e9842e657edbed5f490cde757de035948d23315233ab41f54c1"
+  },
+  "seed": 3491517445,
+  "spins_sha256": "0cd13ee31fda71d39f3637a6eb26ffea593a229fee50f364f99798989f42186a",
+  "split": "independent",
+  "status": "complete"
+}

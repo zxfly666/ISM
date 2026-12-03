@@ -1,0 +1,71 @@
+{
+  "checkpoint_selection_uses_diagnostics": false,
+  "comparison": "Fixed predictions only; matched MC comparison is post-training",
+  "rope_scale": 1.0,
+  "update": 50000,
+  "widths": {
+    "32": {
+      "arrays_sha256": "3d45d350625e070e5f7fe860bbe82bbfb59caf4c1e2883a845e2edc7ec503b62",
+      "center": [
+        16,
+        16
+      ],
+      "geometry": "Exact integer displacement, round(hypot) bins, equal target weights, center excluded",
+      "mean_absolute_sum_minus_one": [
+        0.016777701675891876,
+        0.016777701675891876
+      ],
+      "sign_order": [
+        -1,
+        1
+      ],
+      "times": [
+        0.9990234375,
+        0.9996988186962042
+      ],
+      "width": 32
+    },
+    "48": {
+      "arrays_sha256": "b9f883d940d301a756dce31bb6b3123210c018569adcd813e39fac4d3c85fb5c",
+      "center": [
+        24,
+        24
+      ],
+      "geometry": "Exact integer displacement, round(hypot) bins, equal target weights, center excluded",
+      "mean_absolute_sum_minus_one": [
+        0.01209819782525301,
+        0.01209819782525301
+      ],
+      "sign_order": [
+        -1,
+        1
+      ],
+      "times": [
+        0.9995659722222222,
+        0.9996988186962042
+      ],
+      "width": 48
+    },
+    "64": {
+      "arrays_sha256": "0a4c69fed70b548f105b41b7c19f85cf04dfb180bd5fe2b267730102a84c122b",
+      "center": [
+        32,
+        32
+      ],
+      "geometry": "Exact integer displacement, round(hypot) bins, equal target weights, center excluded",
+      "mean_absolute_sum_minus_one": [
+        0.06802041083574295,
+        0.06802041083574295
+      ],
+      "sign_order": [
+        -1,
+        1
+      ],
+      "times": [
+        0.999755859375,
+        0.9996988186962042
+      ],
+      "width": 64
+    }
+  }
+}

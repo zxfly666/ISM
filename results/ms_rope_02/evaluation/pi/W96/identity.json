@@ -1,0 +1,29 @@
+{
+  "arm_order": [
+    "271829/F_best_prefix/Raw",
+    "271829/F_best_prefix/Sym",
+    "271829/F_pi/Raw",
+    "271829/F_pi/Sym",
+    "271829/M_best_prefix/Raw",
+    "271829/M_best_prefix/Sym",
+    "271829/M_pi/Raw",
+    "271829/M_pi/Sym"
+  ],
+  "kind": "pi",
+  "physical_order": [
+    "271829/F_best_prefix",
+    "271829/F_pi",
+    "271829/M_best_prefix",
+    "271829/M_pi"
+  ],
+  "protocol_sha256": "8a17494c8a700b606e195be777991964c808db445f47703bb6b14735f979993d",
+  "raw_hashes": {
+    "raw_samples/271829/F/best/W96.npz": "949b60e5f54b847104096f51fd5979789123acfe0395b15039db8310e321d898",
+    "raw_samples/271829/F/pi/W96.npz": "4260568832e40c639e60795260f278931f2668c616431cf87e9f0a5c45fe9b19",
+    "raw_samples/271829/M/best/W96.npz": "2d196fd3dc478a2f0af5f7c96c94ac18570b0b877639209584a342fdb5afff06",
+    "raw_samples/271829/M/pi/W96.npz": "86d9a6a3732e741923a5eaa6034f0fe505ebcb1a9f1816b0eadcc5f5aca6186f",
+    "raw_samples/mc/W96.npz": "7c5f508d050b8413bc5a3673ebc3ff284dd9ebf35da9ec3844e523aa841d57fc"
+  },
+  "schema": "msrope02_comparison_v1",
+  "width": 96
+}

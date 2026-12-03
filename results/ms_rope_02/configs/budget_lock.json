@@ -1,0 +1,145 @@
+{
+  "analysis_reserve_seconds": 1800,
+  "estimated_four_training_seconds": 11144.181595675025,
+  "estimated_generation_seconds": 4379.599869608879,
+  "estimated_seconds_per_arm": 2786.0453989187563,
+  "fixed_io_and_mc_tail_reserve_seconds": 900,
+  "maximum_new_configurations": 20480,
+  "preflight_elapsed_seconds": 516.4141037464142,
+  "runtime_budget_seconds": 23400,
+  "sampling_preflight": {
+    "estimated_seconds": 4379.599869608879,
+    "maximum_new_samples": 20480,
+    "widths": {
+      "128": {
+        "batch_seconds": [
+          0.4083338249474764,
+          0.4053718079812825,
+          0.40671975701116025,
+          0.40566419693641365
+        ],
+        "estimated_seconds": 1463.4684286117554,
+        "max_configurations": 3584,
+        "old_first_batch_exact": true
+      },
+      "32": {
+        "batch_seconds": [
+          0.3883047280833125,
+          0.38792156893759966,
+          0.37557286908850074,
+          0.37543314904905856
+        ],
+        "estimated_seconds": 198.812020778656,
+        "max_configurations": 4096,
+        "old_first_batch_exact": true
+      },
+      "48": {
+        "batch_seconds": [
+          0.3752017898950726,
+          0.37359175994060934,
+          0.37072362401522696,
+          0.3717268218751997
+        ],
+        "estimated_seconds": 384.2066328525543,
+        "max_configurations": 4096,
+        "old_first_batch_exact": true
+      },
+      "64": {
+        "batch_seconds": [
+          0.38330177403986454,
+          0.3776507980655879,
+          0.3751388811506331,
+          0.37608404899947345
+        ],
+        "estimated_seconds": 981.2525415420532,
+        "max_configurations": 5120,
+        "old_first_batch_exact": true
+      },
+      "96": {
+        "batch_seconds": [
+          0.3758733400609344,
+          0.37719314894638956,
+          0.37361647211946547,
+          0.37320221308618784
+        ],
+        "estimated_seconds": 1351.8602458238602,
+        "max_configurations": 3584,
+        "old_first_batch_exact": true
+      }
+    }
+  },
+  "throughput_multiplier": 1.3,
+  "training_preflight": {
+    "arms": {
+      "F": {
+        "complete": true,
+        "diagnostic_measurements_seconds": {
+          "allmask": 0.12488821195438504,
+          "checkpoint": 0.028951568994671106,
+          "single_response": 0.08861758606508374
+        },
+        "estimated_extra_seconds": 21.907283049309626,
+        "estimated_training_seconds_per_model": 2786.0453989187563,
+        "fixed_validation_arrays_match": true,
+        "formal_updates_consumed": 0,
+        "initial_warmup_and_scale_prefix_identical_to_formal": true,
+        "measured_updates": 30,
+        "peak_cuda_memory_mb": 2813.86572265625,
+        "preflight_endpoint_is_not_formal": true,
+        "preparation_seconds": 5.276982913957909,
+        "pure_update_mean_seconds": 0.04051732171792537,
+        "seconds_per_update": 0.04093946760209898,
+        "seconds_per_validation": 7.1006409481633455,
+        "update_p95_seconds": 0.042674774909392,
+        "validation_preparation_seconds": 0.7163794031366706,
+        "warmup_updates": 60
+      },
+      "M": {
+        "complete": true,
+        "diagnostic_measurements_seconds": {
+          "allmask": 0.03092621802352369,
+          "checkpoint": 0.028609079075977206,
+          "single_response": 0.09430341399274766
+        },
+        "estimated_extra_seconds": 10.819495595060289,
+        "estimated_training_seconds_per_model": 2573.4707399933445,
+        "fixed_validation_arrays_match": true,
+        "formal_updates_consumed": 0,
+        "initial_warmup_and_scale_prefix_identical_to_formal": true,
+        "measured_updates": 30,
+        "peak_cuda_memory_mb": 81.07763671875,
+        "preflight_endpoint_is_not_formal": true,
+        "preparation_seconds": 3.5885439040139318,
+        "pure_update_mean_seconds": 0.03694479686673731,
+        "seconds_per_update": 0.03723891947108011,
+        "seconds_per_validation": 6.937675948953256,
+        "update_p95_seconds": 0.03736113458871841,
+        "validation_preparation_seconds": 0.7200776739045978,
+        "warmup_updates": 60
+      }
+    },
+    "complete": true,
+    "estimated_extra_seconds": 21.907283049309626,
+    "estimated_four_model_training_seconds": 10719.0322778242,
+    "formal_updates_consumed": 0,
+    "pairing": {
+      "complete": true,
+      "exact_initialization_and_observed_data_corruption_dropout_metadata": true,
+      "explicit_frozen_validation_same": true,
+      "initial_model_sha256": "274c14da12422dffeb2b756f5b51d3867174977eff20a74aa0d9a7548d5cb359",
+      "input_sha256": {
+        "/root/q0_medium_20261202/msrope02/runs/ms_rope_02/preflight/training/F/pairing_summary.json": "b1caa319b1d3f0b7e5c6fd2b6cd2723e198d001d29e27664872fcfec3fc1a973",
+        "/root/q0_medium_20261202/msrope02/runs/ms_rope_02/preflight/training/M/pairing_summary.json": "072ca4ab1bf2c924274f74749c2b5001c405c564d388ff9ec8592b97eac39c3e"
+      },
+      "limitations": "Recorded RNG/input pairing does not claim equal F/M gradients, weights, or saved individual dropout masks",
+      "microbatches": 180,
+      "preflight": true,
+      "scientific_config_same_except_arm_schedule": true,
+      "seed": 271830,
+      "stream_sha256": "5f116fb5ddf1d05d4620833af098eddda2f9b2345c17581c35d0e0aa00008bd6"
+    },
+    "seconds_per_update": 0.04093946760209898,
+    "seconds_per_validation": 7.1006409481633455
+  },
+  "training_updates": 200000
+}

@@ -1,0 +1,37 @@
+{
+  "arm_order": [
+    "271829/F/Raw",
+    "271829/F/Sym",
+    "271829/M/Raw",
+    "271829/M/Sym",
+    "271830/F/Raw",
+    "271830/F/Sym",
+    "271830/M/Raw",
+    "271830/M/Sym",
+    "271831/F/Raw",
+    "271831/F/Sym",
+    "271831/M/Raw",
+    "271831/M/Sym"
+  ],
+  "kind": "best",
+  "physical_order": [
+    "271829/F",
+    "271829/M",
+    "271830/F",
+    "271830/M",
+    "271831/F",
+    "271831/M"
+  ],
+  "protocol_sha256": "8a17494c8a700b606e195be777991964c808db445f47703bb6b14735f979993d",
+  "raw_hashes": {
+    "raw_samples/271829/F/best/W128.npz": "9a97ee4eadd5c031b6f84a8a8542c7b4aed67a8c6d2fdcefa586a07a1b0c3341",
+    "raw_samples/271829/M/best/W128.npz": "20eca2a48c06e1eea4745d4f208036bf4df7bc111a8b650f974e8ad74741e063",
+    "raw_samples/271830/F/best/W128.npz": "1e2051bf56d0cdeb3b0a8eaf9f912777aee5b6c040cdbacbd0b3d385731ee621",
+    "raw_samples/271830/M/best/W128.npz": "23cd81f22f917d523930780ee40c421c1eac5d253315755ce206d93e0303f494",
+    "raw_samples/271831/F/best/W128.npz": "95631d9ce39c711c1e9905178fc05e24b0540cb84932fbeb4e208ed46b7bf439",
+    "raw_samples/271831/M/best/W128.npz": "8bcc7dbce134f08075e160b21644f2241aec3d59dbd9f56ea0e9ea9c500c9519",
+    "raw_samples/mc/W128.npz": "052347b2a5f1068ea3bf536df43545162cacce8a3af017081ccc69c32c75752d"
+  },
+  "schema": "msrope02_comparison_v1",
+  "width": 128
+}

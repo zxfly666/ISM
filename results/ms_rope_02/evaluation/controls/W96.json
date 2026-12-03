@@ -1,0 +1,110 @@
+{
+  "modes": {
+    "Raw": {
+      "median_errors": {
+        "G_connected_main_relative_error": 0.09837792621177838,
+        "G_raw_main_relative_error": 0.09783670520744364
+      }
+    },
+    "Sym": {
+      "median_errors": {
+        "G_connected_main_relative_error": 0.09783670520744364,
+        "G_raw_main_relative_error": 0.09783670520744364
+      }
+    }
+  },
+  "raw_sha256": "7c5f508d050b8413bc5a3673ebc3ff284dd9ebf35da9ec3844e523aa841d57fc",
+  "repeats": 8,
+  "rows": [
+    {
+      "Raw": {
+        "G_connected_main_relative_error": 0.09906732891969883,
+        "G_raw_main_relative_error": 0.0985260170589714
+      },
+      "Sym": {
+        "G_connected_main_relative_error": 0.0985260170589714,
+        "G_raw_main_relative_error": 0.0985260170589714
+      },
+      "seed": 4957919
+    },
+    {
+      "Raw": {
+        "G_connected_main_relative_error": 0.09813979109887333,
+        "G_raw_main_relative_error": 0.09759864298367757
+      },
+      "Sym": {
+        "G_connected_main_relative_error": 0.09759864298367757,
+        "G_raw_main_relative_error": 0.09759864298367757
+      },
+      "seed": 4957920
+    },
+    {
+      "Raw": {
+        "G_connected_main_relative_error": 0.09715491454811223,
+        "G_raw_main_relative_error": 0.09661375031181804
+      },
+      "Sym": {
+        "G_connected_main_relative_error": 0.09661375031181804,
+        "G_raw_main_relative_error": 0.09661375031181804
+      },
+      "seed": 4957921
+    },
+    {
+      "Raw": {
+        "G_connected_main_relative_error": 0.09787690173803255,
+        "G_raw_main_relative_error": 0.09733566058642315
+      },
+      "Sym": {
+        "G_connected_main_relative_error": 0.09733566058642315,
+        "G_raw_main_relative_error": 0.09733566058642315
+      },
+      "seed": 4957922
+    },
+    {
+      "Raw": {
+        "G_connected_main_relative_error": 0.0964799029868981,
+        "G_raw_main_relative_error": 0.09593867300402062
+      },
+      "Sym": {
+        "G_connected_main_relative_error": 0.09593867300402062,
+        "G_raw_main_relative_error": 0.09593867300402062
+      },
+      "seed": 4957923
+    },
+    {
+      "Raw": {
+        "G_connected_main_relative_error": 0.0994894871004083,
+        "G_raw_main_relative_error": 0.09894810243472502
+      },
+      "Sym": {
+        "G_connected_main_relative_error": 0.09894810243472502,
+        "G_raw_main_relative_error": 0.09894810243472502
+      },
+      "seed": 4957924
+    },
+    {
+      "Raw": {
+        "G_connected_main_relative_error": 0.09950067720142622,
+        "G_raw_main_relative_error": 0.09895946121700067
+      },
+      "Sym": {
+        "G_connected_main_relative_error": 0.09895946121700067,
+        "G_raw_main_relative_error": 0.09895946121700067
+      },
+      "seed": 4957925
+    },
+    {
+      "Raw": {
+        "G_connected_main_relative_error": 0.09861606132468344,
+        "G_raw_main_relative_error": 0.09807476743120973
+      },
+      "Sym": {
+        "G_connected_main_relative_error": 0.09807476743120973,
+        "G_raw_main_relative_error": 0.09807476743120973
+      },
+      "seed": 4957926
+    }
+  ],
+  "source": "new independentMC chains4..7",
+  "tile_size": 24
+}

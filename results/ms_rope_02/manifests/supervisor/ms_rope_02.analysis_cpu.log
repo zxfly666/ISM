@@ -1,0 +1,14 @@
+test_decisions_are_separate_conjunctions_and_strict_ci (test_analysis.AnalysisTests.test_decisions_are_separate_conjunctions_and_strict_ci) ... ok
+test_exact_sym_uses_both_sides_and_retains_effective_count (test_analysis.AnalysisTests.test_exact_sym_uses_both_sides_and_retains_effective_count) ... ok
+test_final_and_pi_prefix_counts_identity (test_analysis.AnalysisTests.test_final_and_pi_prefix_counts_identity) ... ok
+test_lock_allows_discovery_rejects_new_data (test_analysis.AnalysisTests.test_lock_allows_discovery_rejects_new_data) ... ok
+test_patch_sym_reference_and_control_reconstruction (test_analysis.AnalysisTests.test_patch_sym_reference_and_control_reconstruction) ... ok
+test_shared_mc_draws_and_independent_generation_seed_draws (test_analysis.AnalysisTests.test_shared_mc_draws_and_independent_generation_seed_draws) ... ok
+test_shared_mc_full_2000_three_pair_replay (test_analysis.AnalysisTests.test_shared_mc_full_2000_three_pair_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 28.757s
+
+OK
+SYNTHETIC RENDER FIXTURE ONLY 11 .q0_transfer/ms2_synthetic_OQpHBR/REPORT_ZH.md
+MS2_ANALYSIS_TEST_EXIT=0

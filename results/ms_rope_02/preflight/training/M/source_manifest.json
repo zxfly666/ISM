@@ -1,0 +1,184 @@
+{
+  "test": [
+    {
+      "chain": 0,
+      "length": 512,
+      "n_samples": 512,
+      "path": "outputs/stage0_l512_test_expanded/samples/chain_000/parents.npz",
+      "seed": 3092884908,
+      "sha256": "1e10f595d5f75e28a7ccbe4eb2641d1cdeeedcd895b19f915a7d23635cfd6988",
+      "source_key": "stage0_l512_test_expanded:chain=0:seed=3092884908",
+      "source_run": "stage0_l512_test_expanded",
+      "split": "test"
+    },
+    {
+      "chain": 1,
+      "length": 512,
+      "n_samples": 512,
+      "path": "outputs/stage0_l512_test_expanded/samples/chain_001/parents.npz",
+      "seed": 2241103308,
+      "sha256": "833637aa295bbbf0c3092e0de4219c45188242809e70973a4abf9b9dd5aface4",
+      "source_key": "stage0_l512_test_expanded:chain=1:seed=2241103308",
+      "source_run": "stage0_l512_test_expanded",
+      "split": "test"
+    },
+    {
+      "chain": 2,
+      "length": 512,
+      "n_samples": 512,
+      "path": "outputs/stage0_l512_test_expanded/samples/chain_002/parents.npz",
+      "seed": 3172832918,
+      "sha256": "c896e3a7c14a6e5b0b91d7467a17bb744f3fa0d166b12215dbca2139d972b11c",
+      "source_key": "stage0_l512_test_expanded:chain=2:seed=3172832918",
+      "source_run": "stage0_l512_test_expanded",
+      "split": "test"
+    },
+    {
+      "chain": 3,
+      "length": 512,
+      "n_samples": 512,
+      "path": "outputs/stage0_l512_test_expanded/samples/chain_003/parents.npz",
+      "seed": 1233941090,
+      "sha256": "99ef8bf8503ee769ab9791c9eac6eaba5c0004bfb7c1ceff38126ef9d42aa13e",
+      "source_key": "stage0_l512_test_expanded:chain=3:seed=1233941090",
+      "source_run": "stage0_l512_test_expanded",
+      "split": "test"
+    }
+  ],
+  "train": [
+    {
+      "chain": 0,
+      "length": 512,
+      "n_samples": 512,
+      "path": "outputs/stage0_l512_train_expanded/samples/chain_000/parents.npz",
+      "seed": 4288713801,
+      "sha256": "db9469021c6ed9fdc4c901f4ebde6b2ad3d97266a4f1bd629450c291b9a5e424",
+      "source_key": "stage0_l512_train_expanded:chain=0:seed=4288713801",
+      "source_run": "stage0_l512_train_expanded",
+      "split": "train"
+    },
+    {
+      "chain": 1,
+      "length": 512,
+      "n_samples": 512,
+      "path": "outputs/stage0_l512_train_expanded/samples/chain_001/parents.npz",
+      "seed": 2949879325,
+      "sha256": "a5bad4b6b584a5f7db7546e0d5774150096e739431f3a433e607330acbd1249f",
+      "source_key": "stage0_l512_train_expanded:chain=1:seed=2949879325",
+      "source_run": "stage0_l512_train_expanded",
+      "split": "train"
+    },
+    {
+      "chain": 2,
+      "length": 512,
+      "n_samples": 512,
+      "path": "outputs/stage0_l512_train_expanded/samples/chain_002/parents.npz",
+      "seed": 2582635493,
+      "sha256": "7328d0486c8f2e805b954d111e924b53c3f8e146720016b4b1f9dabfc03aedf6",
+      "source_key": "stage0_l512_train_expanded:chain=2:seed=2582635493",
+      "source_run": "stage0_l512_train_expanded",
+      "split": "train"
+    },
+    {
+      "chain": 3,
+      "length": 512,
+      "n_samples": 512,
+      "path": "outputs/stage0_l512_train_expanded/samples/chain_003/parents.npz",
+      "seed": 1258447296,
+      "sha256": "ed2d3d2e752a3d05467df020c30f74e4610c1ac3379b953d03f99b845ec4d791",
+      "source_key": "stage0_l512_train_expanded:chain=3:seed=1258447296",
+      "source_run": "stage0_l512_train_expanded",
+      "split": "train"
+    },
+    {
+      "chain": 4,
+      "length": 512,
+      "n_samples": 512,
+      "path": "outputs/stage0_l512_train_expanded/samples/chain_004/parents.npz",
+      "seed": 2254776275,
+      "sha256": "64fa72fbf39182691175ccaf28dc823b9755b258a6e3f353502e4fb1659a6dbc",
+      "source_key": "stage0_l512_train_expanded:chain=4:seed=2254776275",
+      "source_run": "stage0_l512_train_expanded",
+      "split": "train"
+    },
+    {
+      "chain": 5,
+      "length": 512,
+      "n_samples": 512,
+      "path": "outputs/stage0_l512_train_expanded/samples/chain_005/parents.npz",
+      "seed": 1051093273,
+      "sha256": "04a34d25568547f1e70dc0a34dc3526d495bd0dc67a3b3a158908e9d9dafb929",
+      "source_key": "stage0_l512_train_expanded:chain=5:seed=1051093273",
+      "source_run": "stage0_l512_train_expanded",
+      "split": "train"
+    },
+    {
+      "chain": 6,
+      "length": 512,
+      "n_samples": 512,
+      "path": "outputs/stage0_l512_train_expanded/samples/chain_006/parents.npz",
+      "seed": 1317352101,
+      "sha256": "638745a8e49d4b40b9f08c33e2f3126fb0b7c59005fc600d01cddd1fc67cc713",
+      "source_key": "stage0_l512_train_expanded:chain=6:seed=1317352101",
+      "source_run": "stage0_l512_train_expanded",
+      "split": "train"
+    },
+    {
+      "chain": 7,
+      "length": 512,
+      "n_samples": 512,
+      "path": "outputs/stage0_l512_train_expanded/samples/chain_007/parents.npz",
+      "seed": 1782937030,
+      "sha256": "bae8b7c264df7e2fc240642e310000d0d4fb7a84b42f9b4bebe3aea13612dd07",
+      "source_key": "stage0_l512_train_expanded:chain=7:seed=1782937030",
+      "source_run": "stage0_l512_train_expanded",
+      "split": "train"
+    }
+  ],
+  "val": [
+    {
+      "chain": 0,
+      "length": 512,
+      "n_samples": 512,
+      "path": "outputs/stage0_l512_val_expanded/samples/chain_000/parents.npz",
+      "seed": 2213118228,
+      "sha256": "a8ff5ecdc46bb97b3085496ca86f034abe9e478d04e6ba5f39fa3c581b3b1f69",
+      "source_key": "stage0_l512_val_expanded:chain=0:seed=2213118228",
+      "source_run": "stage0_l512_val_expanded",
+      "split": "val"
+    },
+    {
+      "chain": 1,
+      "length": 512,
+      "n_samples": 512,
+      "path": "outputs/stage0_l512_val_expanded/samples/chain_001/parents.npz",
+      "seed": 2754532598,
+      "sha256": "a6ce096f445eb7f9af6d6cdf08d7e36914696568124f564e71b6410f249701cb",
+      "source_key": "stage0_l512_val_expanded:chain=1:seed=2754532598",
+      "source_run": "stage0_l512_val_expanded",
+      "split": "val"
+    },
+    {
+      "chain": 2,
+      "length": 512,
+      "n_samples": 512,
+      "path": "outputs/stage0_l512_val_expanded/samples/chain_002/parents.npz",
+      "seed": 1504345159,
+      "sha256": "91cde06cd831e5dcf3a4779dc40529e1a26a1e530c9e05fcfa5e84488e368b15",
+      "source_key": "stage0_l512_val_expanded:chain=2:seed=1504345159",
+      "source_run": "stage0_l512_val_expanded",
+      "split": "val"
+    },
+    {
+      "chain": 3,
+      "length": 512,
+      "n_samples": 512,
+      "path": "outputs/stage0_l512_val_expanded/samples/chain_003/parents.npz",
+      "seed": 1654153269,
+      "sha256": "41d630e45be696dfaf9540f4d2b43cb0e53a7f60abeda60627b5f9316a9a6b38",
+      "source_key": "stage0_l512_val_expanded:chain=3:seed=1654153269",
+      "source_run": "stage0_l512_val_expanded",
+      "split": "val"
+    }
+  ]
+}

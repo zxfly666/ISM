@@ -1,0 +1,99 @@
+{
+  "identity_sha256": "d2d9fd4dea1b44398ec318f46705472e49b6bb5b68e05456ceb2933cfa85b994",
+  "matched_parent_identities_across_widths": true,
+  "previous_parent_sources_verified": true,
+  "sources": {
+    "independent": [
+      {
+        "chain": 4,
+        "length": 512,
+        "n_samples": 512,
+        "path": "mc_state/groups/independent/samples/chain_004/parents.npz",
+        "seed": 1145470530,
+        "sha256": "3b2337d14d975865b5bebdbadc7b5f4aead3bf2a654e6b74f3ab5e855bec7822",
+        "source_key": "msrope02_l512_independent:chain=4:seed=1145470530",
+        "source_run": "msrope02_l512_independent",
+        "spins_sha256": "4e03e8cf3956d4a850dbae5ebf041268f93aafb6919ec7d8c6cea8c4319dc5fa"
+      },
+      {
+        "chain": 5,
+        "length": 512,
+        "n_samples": 512,
+        "path": "mc_state/groups/independent/samples/chain_005/parents.npz",
+        "seed": 3491517445,
+        "sha256": "da30a17af4da845d6732c710f2708f76889a37525dc9dbc107f6527a3c1bc788",
+        "source_key": "msrope02_l512_independent:chain=5:seed=3491517445",
+        "source_run": "msrope02_l512_independent",
+        "spins_sha256": "0cd13ee31fda71d39f3637a6eb26ffea593a229fee50f364f99798989f42186a"
+      },
+      {
+        "chain": 6,
+        "length": 512,
+        "n_samples": 512,
+        "path": "mc_state/groups/independent/samples/chain_006/parents.npz",
+        "seed": 4263977194,
+        "sha256": "41505bf13f42a502183974374090917ff793bb1c23dc122106a2b4e219c9f02f",
+        "source_key": "msrope02_l512_independent:chain=6:seed=4263977194",
+        "source_run": "msrope02_l512_independent",
+        "spins_sha256": "1cd5c8ca347a93d2cdda626a9e15542132136d33f343669e567dbe6b1a3b9aa6"
+      },
+      {
+        "chain": 7,
+        "length": 512,
+        "n_samples": 512,
+        "path": "mc_state/groups/independent/samples/chain_007/parents.npz",
+        "seed": 577678239,
+        "sha256": "5b30701dfbf95d5ea7c173eec08627e1c249b18162ea0acc86dd83f99252b982",
+        "source_key": "msrope02_l512_independent:chain=7:seed=577678239",
+        "source_run": "msrope02_l512_independent",
+        "spins_sha256": "001edf3dd5e55fc122e5ae3ac6b459d11c3b77a6d138323e792028b2b6ab3af0"
+      }
+    ],
+    "main": [
+      {
+        "chain": 0,
+        "length": 512,
+        "n_samples": 512,
+        "path": "mc_state/groups/main/samples/chain_000/parents.npz",
+        "seed": 1301447088,
+        "sha256": "18ac2b435ea205bb38fb0818bd8752b743a935cf24210ae0c482e5d1698e9815",
+        "source_key": "msrope02_l512_main:chain=0:seed=1301447088",
+        "source_run": "msrope02_l512_main",
+        "spins_sha256": "03494ebdd27694f1636893eed5f041194f232aa3e55a6b24893bd69a3dbcee6c"
+      },
+      {
+        "chain": 1,
+        "length": 512,
+        "n_samples": 512,
+        "path": "mc_state/groups/main/samples/chain_001/parents.npz",
+        "seed": 4171942037,
+        "sha256": "f3bbdf8dafaf7f955fc0018d33bf92dff0b45b4bb6624e3d77a54af01d1a49b2",
+        "source_key": "msrope02_l512_main:chain=1:seed=4171942037",
+        "source_run": "msrope02_l512_main",
+        "spins_sha256": "6e39076393a35827a7912e6dc95bedbb999ec563ad40d0f4cf9825d272020920"
+      },
+      {
+        "chain": 2,
+        "length": 512,
+        "n_samples": 512,
+        "path": "mc_state/groups/main/samples/chain_002/parents.npz",
+        "seed": 1187319397,
+        "sha256": "c110cf8b244cbf1d3a4a9c1d4a4149b517eb951b70fce738cb627fcac412fbf9",
+        "source_key": "msrope02_l512_main:chain=2:seed=1187319397",
+        "source_run": "msrope02_l512_main",
+        "spins_sha256": "73582ee54f2c7301b54936cf5885dad2d522071757fc827664824681bad80a75"
+      },
+      {
+        "chain": 3,
+        "length": 512,
+        "n_samples": 512,
+        "path": "mc_state/groups/main/samples/chain_003/parents.npz",
+        "seed": 1931991052,
+        "sha256": "9dd84852d772354ddd030cc2ab716ab0be5a5a794ecc00f951112d504680fa74",
+        "source_key": "msrope02_l512_main:chain=3:seed=1931991052",
+        "source_run": "msrope02_l512_main",
+        "spins_sha256": "3c072c854ad668fc7b8acdbd191918ba999f625f4e465b69a3ecdddad31deeea"
+      }
+    ]
+  }
+}

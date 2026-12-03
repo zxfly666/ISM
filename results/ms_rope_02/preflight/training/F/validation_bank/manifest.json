@@ -1,0 +1,47 @@
+{
+  "batches": 896,
+  "rope_scale": 1.0,
+  "schema": "s1r-native-frozen-validation-v1",
+  "seed": 274829,
+  "source": "Explicit frozen S1-R tensors injected into unchanged native validation path",
+  "split": "val",
+  "training_seed": 271830,
+  "widths": {
+    "32": {
+      "batches": 128,
+      "clean_parent_crops": 128,
+      "mask_probabilities": [
+        0.3,
+        0.5,
+        0.7,
+        0.9
+      ],
+      "path": "W32.npz",
+      "sha256": "121d7fa4e153f69a997ec5e56746b3f9b6654c3c2d5aea0a14c93ff9e4407f7f"
+    },
+    "48": {
+      "batches": 256,
+      "clean_parent_crops": 128,
+      "mask_probabilities": [
+        0.3,
+        0.5,
+        0.7,
+        0.9
+      ],
+      "path": "W48.npz",
+      "sha256": "e405ef564c531febef9eeaee87fe11e7b5853c2887534864cdd26a5a7b5a3555"
+    },
+    "64": {
+      "batches": 512,
+      "clean_parent_crops": 128,
+      "mask_probabilities": [
+        0.3,
+        0.5,
+        0.7,
+        0.9
+      ],
+      "path": "W64.npz",
+      "sha256": "353a99c84cb9a8040be74b6afdc604b2a4399f054389d97dd24447042f5358a5"
+    }
+  }
+}

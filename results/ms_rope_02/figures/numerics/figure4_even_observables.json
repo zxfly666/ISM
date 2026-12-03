@@ -1,0 +1,808 @@
+{
+  "panels": [
+    {
+      "metric": "mean_M2",
+      "reference": 0.31906473194248974,
+      "rows": [
+        {
+          "arm": "F",
+          "estimate": 0.3083182140253484,
+          "finite_repeats": 2000,
+          "high": 0.3189771155826747,
+          "low": 0.2982964320690371,
+          "metric": "mean_M2",
+          "seed": 271829,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "F",
+          "estimate": 0.27352528157643974,
+          "finite_repeats": 2000,
+          "high": 0.28350435226457193,
+          "low": 0.26348964077769776,
+          "metric": "mean_M2",
+          "seed": 271830,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "F",
+          "estimate": 0.34915003227069974,
+          "finite_repeats": 2000,
+          "high": 0.36029370723408644,
+          "low": 0.3379132148809731,
+          "metric": "mean_M2",
+          "seed": 271831,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": 0.30914152786135674,
+          "finite_repeats": 2000,
+          "high": 0.3205683761800174,
+          "low": 0.29817973607569004,
+          "metric": "mean_M2",
+          "seed": 271829,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": 0.32410008599981666,
+          "finite_repeats": 2000,
+          "high": 0.33740893478970974,
+          "low": 0.3114978802506812,
+          "metric": "mean_M2",
+          "seed": 271830,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": 0.40250172605738044,
+          "finite_repeats": 2000,
+          "high": 0.41263754526153207,
+          "low": 0.3919963412568904,
+          "metric": "mean_M2",
+          "seed": 271831,
+          "total_repeats": 2000
+        }
+      ],
+      "width": 64
+    },
+    {
+      "metric": "Binder",
+      "reference": 0.5708979682913589,
+      "rows": [
+        {
+          "arm": "F",
+          "estimate": 0.5600036850989194,
+          "finite_repeats": 2000,
+          "high": 0.5701974884200546,
+          "low": 0.5501211957645754,
+          "metric": "Binder",
+          "seed": 271829,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "F",
+          "estimate": 0.5357458625661934,
+          "finite_repeats": 2000,
+          "high": 0.5475649855538406,
+          "low": 0.5230942277108833,
+          "metric": "Binder",
+          "seed": 271830,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "F",
+          "estimate": 0.5818705816627776,
+          "finite_repeats": 2000,
+          "high": 0.5904818764233505,
+          "low": 0.5729921457204222,
+          "metric": "Binder",
+          "seed": 271831,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": 0.5510341656925541,
+          "finite_repeats": 2000,
+          "high": 0.5624069233129794,
+          "low": 0.5392671572199561,
+          "metric": "Binder",
+          "seed": 271829,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": 0.529843042130257,
+          "finite_repeats": 2000,
+          "high": 0.5434775817571837,
+          "low": 0.5167171820135756,
+          "metric": "Binder",
+          "seed": 271830,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": 0.6089585337183023,
+          "finite_repeats": 2000,
+          "high": 0.6156591625256881,
+          "low": 0.6017503221068281,
+          "metric": "Binder",
+          "seed": 271831,
+          "total_repeats": 2000
+        }
+      ],
+      "width": 64
+    },
+    {
+      "metric": "energy_mean",
+      "reference": -1.4168243408203118,
+      "rows": [
+        {
+          "arm": "F",
+          "estimate": -1.3827340262276795,
+          "finite_repeats": 2000,
+          "high": -1.3792162335108216,
+          "low": -1.3866270761641244,
+          "metric": "energy_mean",
+          "seed": 271829,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "F",
+          "estimate": -1.3732299804687504,
+          "finite_repeats": 2000,
+          "high": -1.369786277649896,
+          "low": -1.3767235044449113,
+          "metric": "energy_mean",
+          "seed": 271830,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "F",
+          "estimate": -1.408192468067957,
+          "finite_repeats": 2000,
+          "high": -1.4044149126325347,
+          "low": -1.4119946313282807,
+          "metric": "energy_mean",
+          "seed": 271831,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": -1.3886219811817933,
+          "finite_repeats": 2000,
+          "high": -1.3849461510067889,
+          "low": -1.3926118275475867,
+          "metric": "energy_mean",
+          "seed": 271829,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": -1.3887798975384409,
+          "finite_repeats": 2000,
+          "high": -1.3843198019360716,
+          "low": -1.393302856929717,
+          "metric": "energy_mean",
+          "seed": 271830,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": -1.3972778320312498,
+          "finite_repeats": 2000,
+          "high": -1.3928995647127673,
+          "low": -1.4013469998798682,
+          "metric": "energy_mean",
+          "seed": 271831,
+          "total_repeats": 2000
+        }
+      ],
+      "width": 64
+    },
+    {
+      "metric": "W1_energy",
+      "reference": 0,
+      "rows": [
+        {
+          "arm": "F",
+          "estimate": 0.0340941898406498,
+          "finite_repeats": 2000,
+          "high": 0.038272918216765865,
+          "low": 0.029709485977415052,
+          "metric": "W1_energy",
+          "seed": 271829,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "F",
+          "estimate": 0.04359436035156249,
+          "finite_repeats": 2000,
+          "high": 0.04776327950613838,
+          "low": 0.039642909216502355,
+          "metric": "W1_energy",
+          "seed": 271830,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "F",
+          "estimate": 0.010388328915550596,
+          "finite_repeats": 2000,
+          "high": 0.013928701007176957,
+          "low": 0.00825040908086867,
+          "metric": "W1_energy",
+          "seed": 271831,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": 0.02836705767919146,
+          "finite_repeats": 2000,
+          "high": 0.032480548676990316,
+          "low": 0.024318307543557786,
+          "metric": "W1_energy",
+          "seed": 271829,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": 0.0319148472377232,
+          "finite_repeats": 2000,
+          "high": 0.036180665757921004,
+          "low": 0.028183298262338792,
+          "metric": "W1_energy",
+          "seed": 271830,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": 0.019941784086681544,
+          "finite_repeats": 2000,
+          "high": 0.024604863969106515,
+          "low": 0.01592957632882254,
+          "metric": "W1_energy",
+          "seed": 271831,
+          "total_repeats": 2000
+        }
+      ],
+      "width": 64
+    },
+    {
+      "metric": "mean_M2",
+      "reference": 0.29046986169285305,
+      "rows": [
+        {
+          "arm": "F",
+          "estimate": 0.4574288384597983,
+          "finite_repeats": 2000,
+          "high": 0.4731276738675841,
+          "low": 0.44242522357100683,
+          "metric": "mean_M2",
+          "seed": 271829,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "F",
+          "estimate": 0.4632046905196748,
+          "finite_repeats": 2000,
+          "high": 0.4787741487063928,
+          "low": 0.447286760924315,
+          "metric": "mean_M2",
+          "seed": 271830,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "F",
+          "estimate": 0.5590211080364244,
+          "finite_repeats": 2000,
+          "high": 0.571867233413605,
+          "low": 0.5455395792484471,
+          "metric": "mean_M2",
+          "seed": 271831,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": 0.28658210771319276,
+          "finite_repeats": 2000,
+          "high": 0.3019449160146859,
+          "low": 0.2715726117706958,
+          "metric": "mean_M2",
+          "seed": 271829,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": 0.33362413335729524,
+          "finite_repeats": 2000,
+          "high": 0.3499313273432629,
+          "low": 0.3170765391815408,
+          "metric": "mean_M2",
+          "seed": 271830,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": 0.49279503220761317,
+          "finite_repeats": 2000,
+          "high": 0.5073923932503407,
+          "low": 0.47717052054258047,
+          "metric": "mean_M2",
+          "seed": 271831,
+          "total_repeats": 2000
+        }
+      ],
+      "width": 96
+    },
+    {
+      "metric": "Binder",
+      "reference": 0.5711181385164203,
+      "rows": [
+        {
+          "arm": "F",
+          "estimate": 0.612635318241975,
+          "finite_repeats": 2000,
+          "high": 0.6225486177850381,
+          "low": 0.6021422117204194,
+          "metric": "Binder",
+          "seed": 271829,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "F",
+          "estimate": 0.6166795530561119,
+          "finite_repeats": 2000,
+          "high": 0.6258122136388037,
+          "low": 0.6067561242838062,
+          "metric": "Binder",
+          "seed": 271830,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "F",
+          "estimate": 0.6421029199054814,
+          "finite_repeats": 2000,
+          "high": 0.6482800192415837,
+          "low": 0.6353387626297485,
+          "metric": "Binder",
+          "seed": 271831,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": 0.5449199792683217,
+          "finite_repeats": 2000,
+          "high": 0.5610414013450326,
+          "low": 0.5273961598483408,
+          "metric": "Binder",
+          "seed": 271829,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": 0.5552993009842078,
+          "finite_repeats": 2000,
+          "high": 0.5702498359226891,
+          "low": 0.5391086026959833,
+          "metric": "Binder",
+          "seed": 271830,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": 0.6239947543703397,
+          "finite_repeats": 2000,
+          "high": 0.6319624635205142,
+          "low": 0.6149601445124193,
+          "metric": "Binder",
+          "seed": 271831,
+          "total_repeats": 2000
+        }
+      ],
+      "width": 96
+    },
+    {
+      "metric": "energy_mean",
+      "reference": -1.416033721388431,
+      "rows": [
+        {
+          "arm": "F",
+          "estimate": -1.3852449115953946,
+          "finite_repeats": 2000,
+          "high": -1.3784615714089914,
+          "low": -1.392627220823055,
+          "metric": "energy_mean",
+          "seed": 271829,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "F",
+          "estimate": -1.3909004077576728,
+          "finite_repeats": 2000,
+          "high": -1.3839515766344557,
+          "low": -1.3981628846285625,
+          "metric": "energy_mean",
+          "seed": 271830,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "F",
+          "estimate": -1.4507521244517543,
+          "finite_repeats": 2000,
+          "high": -1.4450127317194346,
+          "low": -1.45631402266653,
+          "metric": "energy_mean",
+          "seed": 271831,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": -1.3653680098684216,
+          "finite_repeats": 2000,
+          "high": -1.36054991604989,
+          "low": -1.3704057231702311,
+          "metric": "energy_mean",
+          "seed": 271829,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": -1.3728018777412285,
+          "finite_repeats": 2000,
+          "high": -1.3667107511821546,
+          "low": -1.378727074338678,
+          "metric": "energy_mean",
+          "seed": 271830,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": -1.4160121984649126,
+          "finite_repeats": 2000,
+          "high": -1.4095461768434752,
+          "low": -1.4221798759594297,
+          "metric": "energy_mean",
+          "seed": 271831,
+          "total_repeats": 2000
+        }
+      ],
+      "width": 96
+    },
+    {
+      "metric": "W1_energy",
+      "reference": 0,
+      "rows": [
+        {
+          "arm": "F",
+          "estimate": 0.03769991690652412,
+          "finite_repeats": 2000,
+          "high": 0.04359469765111019,
+          "low": 0.03205586215905976,
+          "metric": "W1_energy",
+          "seed": 271829,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "F",
+          "estimate": 0.0356553462513706,
+          "finite_repeats": 2000,
+          "high": 0.04089196991502192,
+          "low": 0.030774629827131302,
+          "metric": "W1_energy",
+          "seed": 271830,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "F",
+          "estimate": 0.04704450640762061,
+          "finite_repeats": 2000,
+          "high": 0.050775823760450936,
+          "low": 0.043471992894222856,
+          "metric": "W1_energy",
+          "seed": 271831,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": 0.0506665681537829,
+          "finite_repeats": 2000,
+          "high": 0.05594092118112666,
+          "low": 0.04542855781421328,
+          "metric": "W1_energy",
+          "seed": 271829,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": 0.045459948087993425,
+          "finite_repeats": 2000,
+          "high": 0.051137548078570454,
+          "low": 0.04052099395216559,
+          "metric": "W1_energy",
+          "seed": 271830,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": 0.03000627484237939,
+          "finite_repeats": 2000,
+          "high": 0.03391752008806195,
+          "low": 0.026125375848067435,
+          "metric": "W1_energy",
+          "seed": 271831,
+          "total_repeats": 2000
+        }
+      ],
+      "width": 96
+    },
+    {
+      "metric": "mean_M2",
+      "reference": 0.2758210652973503,
+      "rows": [
+        {
+          "arm": "F",
+          "estimate": 0.5437304060615133,
+          "finite_repeats": 2000,
+          "high": 0.5580676691322878,
+          "low": 0.5289492748968769,
+          "metric": "mean_M2",
+          "seed": 271829,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "F",
+          "estimate": 0.5720237726345658,
+          "finite_repeats": 2000,
+          "high": 0.5837925116204132,
+          "low": 0.5593353386124363,
+          "metric": "mean_M2",
+          "seed": 271830,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "F",
+          "estimate": 0.6727520340064075,
+          "finite_repeats": 2000,
+          "high": 0.6776770939555717,
+          "low": 0.6672180958586977,
+          "metric": "mean_M2",
+          "seed": 271831,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": 0.2690395078097936,
+          "finite_repeats": 2000,
+          "high": 0.2840562572331692,
+          "low": 0.254237144329818,
+          "metric": "mean_M2",
+          "seed": 271829,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": 0.32273151486879215,
+          "finite_repeats": 2000,
+          "high": 0.3382028991734842,
+          "low": 0.3056662711249373,
+          "metric": "mean_M2",
+          "seed": 271830,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": 0.5403921818360686,
+          "finite_repeats": 2000,
+          "high": 0.5547126156896411,
+          "low": 0.5247336249129149,
+          "metric": "mean_M2",
+          "seed": 271831,
+          "total_repeats": 2000
+        }
+      ],
+      "width": 128
+    },
+    {
+      "metric": "Binder",
+      "reference": 0.5797622233537487,
+      "rows": [
+        {
+          "arm": "F",
+          "estimate": 0.6356766838214043,
+          "finite_repeats": 2000,
+          "high": 0.6429185104392379,
+          "low": 0.6281506958005331,
+          "metric": "Binder",
+          "seed": 271829,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "F",
+          "estimate": 0.6469890151118973,
+          "finite_repeats": 2000,
+          "high": 0.6524702313417813,
+          "low": 0.6407240914056553,
+          "metric": "Binder",
+          "seed": 271830,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "F",
+          "estimate": 0.6639880620600099,
+          "finite_repeats": 2000,
+          "high": 0.6656276768751811,
+          "low": 0.661950445673603,
+          "metric": "Binder",
+          "seed": 271831,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": 0.5359227213950674,
+          "finite_repeats": 2000,
+          "high": 0.5533505119033124,
+          "low": 0.5174159488164537,
+          "metric": "Binder",
+          "seed": 271829,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": 0.5508139356605095,
+          "finite_repeats": 2000,
+          "high": 0.5657296258081307,
+          "low": 0.5326688221251541,
+          "metric": "Binder",
+          "seed": 271830,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": 0.6316228693171368,
+          "finite_repeats": 2000,
+          "high": 0.6388155250439187,
+          "low": 0.6231150230037797,
+          "metric": "Binder",
+          "seed": 271831,
+          "total_repeats": 2000
+        }
+      ],
+      "width": 128
+    },
+    {
+      "metric": "energy_mean",
+      "reference": -1.4160808052603675,
+      "rows": [
+        {
+          "arm": "F",
+          "estimate": -1.4035692590428148,
+          "finite_repeats": 2000,
+          "high": -1.396006768894946,
+          "low": -1.4113002987358498,
+          "metric": "energy_mean",
+          "seed": 271829,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "F",
+          "estimate": -1.422122985359253,
+          "finite_repeats": 2000,
+          "high": -1.4158206008550682,
+          "low": -1.4281977435735258,
+          "metric": "energy_mean",
+          "seed": 271830,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "F",
+          "estimate": -1.4980701837014037,
+          "finite_repeats": 2000,
+          "high": -1.4948548985278525,
+          "low": -1.5011875543068725,
+          "metric": "energy_mean",
+          "seed": 271831,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": -1.344806581031619,
+          "finite_repeats": 2000,
+          "high": -1.3401539299431742,
+          "low": -1.349624844047967,
+          "metric": "energy_mean",
+          "seed": 271829,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": -1.3604938176673238,
+          "finite_repeats": 2000,
+          "high": -1.3547429602915841,
+          "low": -1.3658761332354206,
+          "metric": "energy_mean",
+          "seed": 271830,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": -1.4348742868017963,
+          "finite_repeats": 2000,
+          "high": -1.428837969922644,
+          "low": -1.440524586354653,
+          "metric": "energy_mean",
+          "seed": 271831,
+          "total_repeats": 2000
+        }
+      ],
+      "width": 128
+    },
+    {
+      "metric": "W1_energy",
+      "reference": 0,
+      "rows": [
+        {
+          "arm": "F",
+          "estimate": 0.04303813543845348,
+          "finite_repeats": 2000,
+          "high": 0.04820385730172705,
+          "low": 0.03813049736924058,
+          "metric": "W1_energy",
+          "seed": 271829,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "F",
+          "estimate": 0.03767797515148252,
+          "finite_repeats": 2000,
+          "high": 0.04163277393250953,
+          "low": 0.03384963809035894,
+          "metric": "W1_energy",
+          "seed": 271830,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "F",
+          "estimate": 0.08375555323803517,
+          "finite_repeats": 2000,
+          "high": 0.08656046409306561,
+          "low": 0.08096679477241095,
+          "metric": "W1_energy",
+          "seed": 271831,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": 0.07127422422874631,
+          "finite_repeats": 2000,
+          "high": 0.07596143437182809,
+          "low": 0.06608183853269561,
+          "metric": "W1_energy",
+          "seed": 271829,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": 0.058053264467735,
+          "finite_repeats": 2000,
+          "high": 0.06335389445147176,
+          "low": 0.05315192064901036,
+          "metric": "W1_energy",
+          "seed": 271830,
+          "total_repeats": 2000
+        },
+        {
+          "arm": "M",
+          "estimate": 0.04267769160233145,
+          "finite_repeats": 2000,
+          "high": 0.045995081503560215,
+          "low": 0.03954553829403375,
+          "metric": "W1_energy",
+          "seed": 271831,
+          "total_repeats": 2000
+        }
+      ],
+      "width": 128
+    }
+  ]
+}

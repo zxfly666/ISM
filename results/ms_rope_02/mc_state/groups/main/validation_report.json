@@ -1,0 +1,87 @@
+{
+  "checks": [
+    {
+      "criterion": "absolute error < 1e-10",
+      "level": "hard",
+      "name": "critical_L512: G(0)=1",
+      "passed": true,
+      "value": 1.0
+    },
+    {
+      "criterion": "Parseval, energy-correlation, and S(0) identities < 1e-10",
+      "level": "hard",
+      "name": "critical_L512: FFT/Parseval identities",
+      "passed": true,
+      "value": 0.0
+    },
+    {
+      "criterion": "energy, Binder U4, and susceptibility are finite",
+      "level": "hard",
+      "name": "critical_L512: finite scalar observables",
+      "passed": true,
+      "value": null
+    },
+    {
+      "criterion": "energy and |m| split R-hat <= 1.05",
+      "level": "warning",
+      "name": "critical_L512: split R-hat",
+      "passed": true,
+      "value": 1.00708478044087
+    },
+    {
+      "criterion": "relative error between mean Wolff cluster size and S(0) <= 0.25",
+      "level": "warning",
+      "name": "critical_L512: Wolff cluster/S(0) identity",
+      "passed": true,
+      "value": 0.004797438425937049
+    },
+    {
+      "criterion": "minimum ESS across energy, |m|, m2, m4, and S(k_min) >= 30",
+      "level": "warning",
+      "name": "critical_L512: chain ESS",
+      "passed": true,
+      "value": 128.1636637547808
+    },
+    {
+      "criterion": "max absolute error <= 0.05 in bins with count >= 500",
+      "level": "warning",
+      "name": "critical_L512: local Gibbs calibration",
+      "passed": true,
+      "value": 0.00010109932186808113
+    },
+    {
+      "criterion": "|E/L^2 + sqrt(2)| <= 0.08",
+      "level": "warning",
+      "name": "largest critical lattice: exact-energy sanity check",
+      "passed": true,
+      "value": 0.0012608748040860984
+    },
+    {
+      "criterion": "|mean signed magnetization| <= 0.10",
+      "level": "warning",
+      "name": "largest critical lattice: spin-flip symmetry",
+      "passed": true,
+      "value": 0.009997453540563583
+    },
+    {
+      "criterion": "|U4 - 0.6106901| <= 0.10",
+      "level": "warning",
+      "name": "largest critical lattice: finite-size Binder benchmark",
+      "passed": true,
+      "value": 0.6082684931944798
+    },
+    {
+      "criterion": "|xi2/L - 0.9050488| <= 0.20",
+      "level": "warning",
+      "name": "largest critical lattice: finite-size xi/L benchmark",
+      "passed": true,
+      "value": 0.8903687160379589
+    }
+  ],
+  "constant_series_rejected_before_IAT": true,
+  "hard_checks_passed": true,
+  "overall_status": "pass",
+  "passed": true,
+  "policy": "Every original hard check and warning must pass; no automatic warning waiver.",
+  "research_quality_warnings_passed": true
+}

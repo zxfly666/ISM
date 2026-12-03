@@ -1,0 +1,26 @@
+{
+  "checkpoint": {
+    "checkpoint_sha256": "efd05c4b7a32ddcb7d1a53dd784c9f954dcbec7badcc1d569e117d677c3936a1",
+    "model_config": {
+      "bias": true,
+      "dropout": 0.05,
+      "mask_token": 2,
+      "mlp_ratio": 4,
+      "n_embd": 64,
+      "n_head": 4,
+      "n_layer": 4,
+      "rope_base": 10000.0,
+      "rope_coordinate_scale": 1.0,
+      "vocab_size": 3
+    },
+    "model_sha256": "6f21316b9dfb67d6a068384d349181b60fd93deee6a961143413a619dbc323ba",
+    "update": 44000
+  },
+  "coordinate_scale": 1.0,
+  "generation_sha256": "cbd04a6340b1e976c95fea75b29976dbdcb8de9554aab6e6463673ced2afa004",
+  "new_samples": 512,
+  "path": "raw_samples/271830/F/best/W96.npz",
+  "reused_from": null,
+  "samples": 512,
+  "source_sha256": null
+}

@@ -1,0 +1,11 @@
+{
+  "error": "Explicit lambda=1 backward differs: W64 blocks.0.attention.qkv.weight",
+  "phase": "preflight",
+  "previous_status": {
+    "elapsed_seconds": 4.5928943157196045,
+    "remaining_seconds": 43195.407104969025,
+    "state": "preflight",
+    "updated_unix": 1796267121.89749
+  },
+  "type": "AssertionError"
+}

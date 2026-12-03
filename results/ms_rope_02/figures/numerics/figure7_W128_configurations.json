@@ -1,0 +1,133 @@
+{
+  "array_file": "figures/numerics/figure7_W128_fields.npz",
+  "array_sha256": "b305179db32eef8ff5a507f7437425b56cbf57b6cbf2db539691a9fa23147975",
+  "panels": [
+    {
+      "arm": "MC",
+      "sample_index": 0,
+      "seed": 271829,
+      "source": "raw_samples/mc/W128.npz",
+      "source_sha256": "052347b2a5f1068ea3bf536df43545162cacce8a3af017081ccc69c32c75752d"
+    },
+    {
+      "arm": "F",
+      "sample_index": 0,
+      "seed": 271829,
+      "source": "raw_samples/271829/F/best/W128.npz",
+      "source_sha256": "9a97ee4eadd5c031b6f84a8a8542c7b4aed67a8c6d2fdcefa586a07a1b0c3341"
+    },
+    {
+      "arm": "M",
+      "sample_index": 0,
+      "seed": 271829,
+      "source": "raw_samples/271829/M/best/W128.npz",
+      "source_sha256": "20eca2a48c06e1eea4745d4f208036bf4df7bc111a8b650f974e8ad74741e063"
+    },
+    {
+      "arm": "MC",
+      "sample_index": 1,
+      "seed": 271829,
+      "source": "raw_samples/mc/W128.npz",
+      "source_sha256": "052347b2a5f1068ea3bf536df43545162cacce8a3af017081ccc69c32c75752d"
+    },
+    {
+      "arm": "F",
+      "sample_index": 1,
+      "seed": 271829,
+      "source": "raw_samples/271829/F/best/W128.npz",
+      "source_sha256": "9a97ee4eadd5c031b6f84a8a8542c7b4aed67a8c6d2fdcefa586a07a1b0c3341"
+    },
+    {
+      "arm": "M",
+      "sample_index": 1,
+      "seed": 271829,
+      "source": "raw_samples/271829/M/best/W128.npz",
+      "source_sha256": "20eca2a48c06e1eea4745d4f208036bf4df7bc111a8b650f974e8ad74741e063"
+    },
+    {
+      "arm": "MC",
+      "sample_index": 0,
+      "seed": 271830,
+      "source": "raw_samples/mc/W128.npz",
+      "source_sha256": "052347b2a5f1068ea3bf536df43545162cacce8a3af017081ccc69c32c75752d"
+    },
+    {
+      "arm": "F",
+      "sample_index": 0,
+      "seed": 271830,
+      "source": "raw_samples/271830/F/best/W128.npz",
+      "source_sha256": "1e2051bf56d0cdeb3b0a8eaf9f912777aee5b6c040cdbacbd0b3d385731ee621"
+    },
+    {
+      "arm": "M",
+      "sample_index": 0,
+      "seed": 271830,
+      "source": "raw_samples/271830/M/best/W128.npz",
+      "source_sha256": "23cd81f22f917d523930780ee40c421c1eac5d253315755ce206d93e0303f494"
+    },
+    {
+      "arm": "MC",
+      "sample_index": 1,
+      "seed": 271830,
+      "source": "raw_samples/mc/W128.npz",
+      "source_sha256": "052347b2a5f1068ea3bf536df43545162cacce8a3af017081ccc69c32c75752d"
+    },
+    {
+      "arm": "F",
+      "sample_index": 1,
+      "seed": 271830,
+      "source": "raw_samples/271830/F/best/W128.npz",
+      "source_sha256": "1e2051bf56d0cdeb3b0a8eaf9f912777aee5b6c040cdbacbd0b3d385731ee621"
+    },
+    {
+      "arm": "M",
+      "sample_index": 1,
+      "seed": 271830,
+      "source": "raw_samples/271830/M/best/W128.npz",
+      "source_sha256": "23cd81f22f917d523930780ee40c421c1eac5d253315755ce206d93e0303f494"
+    },
+    {
+      "arm": "MC",
+      "sample_index": 0,
+      "seed": 271831,
+      "source": "raw_samples/mc/W128.npz",
+      "source_sha256": "052347b2a5f1068ea3bf536df43545162cacce8a3af017081ccc69c32c75752d"
+    },
+    {
+      "arm": "F",
+      "sample_index": 0,
+      "seed": 271831,
+      "source": "raw_samples/271831/F/best/W128.npz",
+      "source_sha256": "95631d9ce39c711c1e9905178fc05e24b0540cb84932fbeb4e208ed46b7bf439"
+    },
+    {
+      "arm": "M",
+      "sample_index": 0,
+      "seed": 271831,
+      "source": "raw_samples/271831/M/best/W128.npz",
+      "source_sha256": "8bcc7dbce134f08075e160b21644f2241aec3d59dbd9f56ea0e9ea9c500c9519"
+    },
+    {
+      "arm": "MC",
+      "sample_index": 1,
+      "seed": 271831,
+      "source": "raw_samples/mc/W128.npz",
+      "source_sha256": "052347b2a5f1068ea3bf536df43545162cacce8a3af017081ccc69c32c75752d"
+    },
+    {
+      "arm": "F",
+      "sample_index": 1,
+      "seed": 271831,
+      "source": "raw_samples/271831/F/best/W128.npz",
+      "source_sha256": "95631d9ce39c711c1e9905178fc05e24b0540cb84932fbeb4e208ed46b7bf439"
+    },
+    {
+      "arm": "M",
+      "sample_index": 1,
+      "seed": 271831,
+      "source": "raw_samples/271831/M/best/W128.npz",
+      "source_sha256": "8bcc7dbce134f08075e160b21644f2241aec3d59dbd9f56ea0e9ea9c500c9519"
+    }
+  ],
+  "width": 128
+}

@@ -1,0 +1,61 @@
+{
+  "estimated_seconds": 4379.599869608879,
+  "maximum_new_samples": 20480,
+  "widths": {
+    "128": {
+      "batch_seconds": [
+        0.4083338249474764,
+        0.4053718079812825,
+        0.40671975701116025,
+        0.40566419693641365
+      ],
+      "estimated_seconds": 1463.4684286117554,
+      "max_configurations": 3584,
+      "old_first_batch_exact": true
+    },
+    "32": {
+      "batch_seconds": [
+        0.3883047280833125,
+        0.38792156893759966,
+        0.37557286908850074,
+        0.37543314904905856
+      ],
+      "estimated_seconds": 198.812020778656,
+      "max_configurations": 4096,
+      "old_first_batch_exact": true
+    },
+    "48": {
+      "batch_seconds": [
+        0.3752017898950726,
+        0.37359175994060934,
+        0.37072362401522696,
+        0.3717268218751997
+      ],
+      "estimated_seconds": 384.2066328525543,
+      "max_configurations": 4096,
+      "old_first_batch_exact": true
+    },
+    "64": {
+      "batch_seconds": [
+        0.38330177403986454,
+        0.3776507980655879,
+        0.3751388811506331,
+        0.37608404899947345
+      ],
+      "estimated_seconds": 981.2525415420532,
+      "max_configurations": 5120,
+      "old_first_batch_exact": true
+    },
+    "96": {
+      "batch_seconds": [
+        0.3758733400609344,
+        0.37719314894638956,
+        0.37361647211946547,
+        0.37320221308618784
+      ],
+      "estimated_seconds": 1351.8602458238602,
+      "max_configurations": 3584,
+      "old_first_batch_exact": true
+    }
+  }
+}

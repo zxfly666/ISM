@@ -1,0 +1,17 @@
+{
+  "automatic_resume_implemented": false,
+  "config_sha256": "6007c9fadc216dfcdc5f304503a76785c723d2b973d59731bc3cebd283cb9691",
+  "diagnostics_select_checkpoint": false,
+  "float32_matmul_precision": "high",
+  "fresh_initialization": true,
+  "generation_rope_scale": 1.0,
+  "historical_config_sha256": "5aa06198291a82f300053fec9e6cd32cede9a4933aa3d2da7d41026deb3acada",
+  "original_trainer_sha256": "82b9e33db20439731a1977b51a494c41d3b9b95874b4fd0f28ff1d5815946257",
+  "parameter_count": 204672,
+  "schema": "s1r-original-stage1-training-v1",
+  "seed": 271830,
+  "selected_checkpoint": "strict minimum original validation NELBO; never diagnostic/test-selected",
+  "training_rope_scale": 1.0,
+  "validation_rope_scale": 1.0,
+  "wrapper_sha256": "f0b3c05f6ce7e687ac77da1076ee97d1287122df086bfc5e3ad1971dbee7e2e2"
+}

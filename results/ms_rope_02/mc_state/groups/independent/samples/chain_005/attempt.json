@@ -1,0 +1,35 @@
+{
+  "chain": 5,
+  "config": {
+    "adaptation_sweeps": 5.0,
+    "base_seed": 4918319,
+    "betas": [
+      {
+        "label": "critical",
+        "value": 0.44068679350977147
+      }
+    ],
+    "burnin_sweeps": 50.0,
+    "eta_fit_r_max_fraction": 0.25,
+    "eta_fit_r_min": 4,
+    "fft_batch_size": 16,
+    "n_chains": 4,
+    "n_samples_per_chain": 512,
+    "output_dir": "groups/independent",
+    "pilot_cluster_steps": 256,
+    "pilot_rounds": 5,
+    "run_name": "msrope02_l512_independent",
+    "save_samples": true,
+    "sizes": [
+      512
+    ],
+    "sweeps_between_samples": 2.0
+  },
+  "deadline": null,
+  "final_dir": "/root/q0_medium_20261202/msrope02/runs/ms_rope_02/mc_state/groups/independent/samples/chain_005",
+  "pid": 2451,
+  "seed": 3491517445,
+  "split": "independent",
+  "staging_dir": "/root/q0_medium_20261202/msrope02/runs/ms_rope_02/mc_state/groups/independent/.partial/chain_005_b12596dbcf4c4c92854f0df20ef56c50",
+  "started_unix": 1796266948.491072
+}

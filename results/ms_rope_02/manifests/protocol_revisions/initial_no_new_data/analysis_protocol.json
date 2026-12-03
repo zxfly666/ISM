@@ -1,0 +1,53 @@
+{
+  "config_sha256": "26b24836999b80bfffa50a83fc4231815f76f4a39fa9544371c373565dff5a13",
+  "confirmatory_seeds": [
+    271830,
+    271831
+  ],
+  "criteria": {
+    "absolute_far_improvement_minimum": 0.02,
+    "accurate_far_error_maximum": 0.1,
+    "confirmation_definition": "Both new seed pairs meet all W96 Best-Raw superiority and main-range protection thresholds",
+    "delta_far_ci95_upper_strictly_below": 0.0,
+    "full_generation_definition": "Report M-Raw and predeclared M-Sym separately. Each verdict requires both new W96 Best pairs to pass eight original engineering and two strict patch checks and far raw G error <= 0.10",
+    "maximum_magnetization_w1": 0.1,
+    "maximum_main_error_increase": 0.02,
+    "nearest_neighbor": "Axis G at component distance 1, and separate horizontal/vertical values",
+    "no_adaptive_stop": true,
+    "primary_far": [
+      25,
+      48
+    ],
+    "primary_width": 96,
+    "relative_far_improvement_minimum": 0.2,
+    "sym_reference": "Compare the exact weighted X/-X mixture against equally symmetrized MC references and controls, retaining original cluster counts",
+    "training_in_definition": "Both new M Best-Raw arms pass eight original engineering and two strict patch-control checks at W32/48/64"
+  },
+  "discovery_seed": 271829,
+  "final_prefix": "W64:repeat0first256; W96/W128:four repeats first64; full Best is not substituted for the matched prefix.",
+  "patch": {
+    "repeats": 8,
+    "seed": "4918319+30000+100*W+k",
+    "source": "independent_spins",
+    "tile": "W//4"
+  },
+  "pi": "Old seed Best, exact63/(W-1), W96/W128 four repeats first64, matched lambda1Best prefix; auxiliary only.",
+  "primary": "Both new Best Raw pairs: W96 far relative reduction>=20%, absolute reduction>=.02, paired upper95%<0, main deterioration<=.02.",
+  "protocol_sha256": "ab976db5893cd94a4f320ad6992ca35104a3b649997f45712181135e21dfd449",
+  "quality": "Separate Raw training-in, Raw W96 complete, Sym W96 complete; each aggregate requires both new seeds. W96 complete=8 native thresholds+2 strict independent patch comparisons+raw far<=.10.",
+  "reference": "Fixed original main chain identities; circular blocks L=max(4,ceil(2max(g_max))); preserve512parents/chain. One MC draw shared across all seeds, roles and widths.",
+  "sampling": "Whole native batches within fixed repeat strata; paired F/M, Raw/Sym, matched Best-prefix/Final/PI; independent draws across training seeds.",
+  "schema": "msrope02_analysis_protocol_v1",
+  "symmetry": "Weighted empirical x/-x mixture with half weights for generated, reference and independent negative controls; original batches/identities retained, no doubled effective count.",
+  "thresholds": {
+    "max_abs_magnetization_wasserstein": 0.1,
+    "max_binder_absolute_error": 0.08,
+    "max_energy_wasserstein": 0.1,
+    "max_g_axis_relative_l2": 0.15,
+    "max_g_connected_relative_l2": 0.12,
+    "max_g_diagonal_relative_l2": 0.15,
+    "max_g_relative_l2": 0.1,
+    "max_magnetization_wasserstein": 0.1
+  },
+  "uncertainty": "2000 pointwise percentile draws; frozen-weight sampling/within-chain MC uncertainty only, not training-population uncertainty. Seed means/SD descriptive."
+}

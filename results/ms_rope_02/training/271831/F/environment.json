@@ -1,0 +1,19 @@
+{
+  "cuda_available": true,
+  "cuda_bf16_supported": true,
+  "cuda_capability": [
+    8,
+    9
+  ],
+  "cuda_device_name": "NVIDIA GeForce RTX 4090",
+  "cuda_total_memory_gb": 23.5164794921875,
+  "logical_cpu_count": 96,
+  "numpy": "1.26.4",
+  "parameter_count": 204672,
+  "platform": "Linux-5.15.0-170-generic-x86_64-with-glibc2.39",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "selected_device": "cuda:0",
+  "torch": "2.7.0a0+7c8ec84dab.nv25.03",
+  "torch_cuda_build": "12.8",
+  "trainable_parameter_count": 204672
+}

@@ -1,0 +1,115 @@
+{
+  "panels": [
+    {
+      "rows": [
+        {
+          "estimate": -0.03393922266046563,
+          "finite_repeats": 2000,
+          "high": -0.011103863090500826,
+          "label": "271829 (discovery)",
+          "low": -0.05556540087490847,
+          "total_repeats": 2000
+        },
+        {
+          "estimate": -0.170517855735176,
+          "finite_repeats": 2000,
+          "high": -0.0920658164523802,
+          "label": "271830",
+          "low": -0.20262294971967004,
+          "total_repeats": 2000
+        },
+        {
+          "estimate": 0.18883006880059375,
+          "finite_repeats": 2000,
+          "high": 0.22942210503363156,
+          "label": "271831",
+          "low": 0.14249537272100532,
+          "total_repeats": 2000
+        },
+        {
+          "estimate": 0.009156106532708885,
+          "finite_repeats": 2000,
+          "high": 0.05511844641408099,
+          "label": "New-pair mean",
+          "low": -0.017857685407650373,
+          "total_repeats": 2000
+        }
+      ],
+      "width": 64
+    },
+    {
+      "rows": [
+        {
+          "estimate": -0.4277377203265592,
+          "finite_repeats": 2000,
+          "high": -0.32961974783768166,
+          "label": "271829 (discovery)",
+          "low": -0.5000926028156869,
+          "total_repeats": 2000
+        },
+        {
+          "estimate": -0.3686635101238986,
+          "finite_repeats": 2000,
+          "high": -0.298120338820522,
+          "label": "271830",
+          "low": -0.4428514982684014,
+          "total_repeats": 2000
+        },
+        {
+          "estimate": -0.17246026251065139,
+          "finite_repeats": 2000,
+          "high": -0.09877536512880881,
+          "label": "271831",
+          "low": -0.24755196508827537,
+          "total_repeats": 2000
+        },
+        {
+          "estimate": -0.270561886317275,
+          "finite_repeats": 2000,
+          "high": -0.22157393837605496,
+          "label": "New-pair mean",
+          "low": -0.32232346855241717,
+          "total_repeats": 2000
+        }
+      ],
+      "width": 96
+    },
+    {
+      "rows": [
+        {
+          "estimate": -0.9022367721805107,
+          "finite_repeats": 2000,
+          "high": -0.8026264883578215,
+          "label": "271829 (discovery)",
+          "low": -0.9698947175801832,
+          "total_repeats": 2000
+        },
+        {
+          "estimate": -0.859121947483359,
+          "finite_repeats": 2000,
+          "high": -0.787069243968948,
+          "label": "271830",
+          "low": -0.938323990429034,
+          "total_repeats": 2000
+        },
+        {
+          "estimate": -0.45093483274509194,
+          "finite_repeats": 2000,
+          "high": -0.3976229694411827,
+          "label": "271831",
+          "low": -0.5115014423939667,
+          "total_repeats": 2000
+        },
+        {
+          "estimate": -0.6550283901142255,
+          "finite_repeats": 2000,
+          "high": -0.6109455903691471,
+          "label": "New-pair mean",
+          "low": -0.7068942413241214,
+          "total_repeats": 2000
+        }
+      ],
+      "width": 128
+    }
+  ]
+}

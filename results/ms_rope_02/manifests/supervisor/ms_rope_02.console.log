@@ -1,0 +1,18 @@
+MS2_STAGE verifying {}
+MS2_STAGE preflight {}
+Traceback (most recent call last):
+  File "/root/q0_medium_20261202/msrope02/src/msrope2/runner.py", line 104, in run
+    measured_train = training.benchmark(config, audited.sources, source_root=audited.source_run, fixed_run=fixed_run,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/q0_medium_20261202/msrope02/src/msrope2/training.py", line 480, in benchmark
+    model, observer, history, summary, preparation = _execute(config, sources, source_root=source_root,
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/q0_medium_20261202/msrope02/src/msrope2/training.py", line 349, in _execute
+    equivalence = ms1._lambda_one_equivalence(model, config, fixed, out, device, amp, deadline)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/q0_medium_20261202/msrope01/src/msrope/training.py", line 142, in _lambda_one_equivalence
+    torch.testing.assert_close(actual, expected, rtol=1e-5, atol=1e-6,
+  File "/usr/local/lib/python3.12/dist-packages/torch/testing/_comparison.py", line 1519, in assert_close
+    raise error_metas[0].to_error(msg)
+AssertionError: Explicit lambda=1 backward differs: W64 blocks.0.attention.qkv.weight
+MS2_STAGE failed {'failed_phase': 'preflight', 'failure': 'Explicit lambda=1 backward differs: W64 blocks.0.attention.qkv.weight', 'complete': False}

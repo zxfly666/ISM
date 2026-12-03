@@ -1,0 +1,16 @@
+{
+  "complete": true,
+  "exact_initialization_and_observed_data_corruption_dropout_metadata": true,
+  "explicit_frozen_validation_same": true,
+  "initial_model_sha256": "274c14da12422dffeb2b756f5b51d3867174977eff20a74aa0d9a7548d5cb359",
+  "input_sha256": {
+    "/root/q0_medium_20261202/msrope02/runs/ms_rope_02/training/271830/F/pairing_summary.json": "67f2ad14cd488513d779b0caf773159e47793cb2b7dc823dc5997defa9077af3",
+    "/root/q0_medium_20261202/msrope02/runs/ms_rope_02/training/271830/M/pairing_summary.json": "72fee76cd20faf5864a02dbab3440ee04b6f5d5b3453392f1e7eaf725f06dc12"
+  },
+  "limitations": "Recorded RNG/input pairing does not claim equal F/M gradients, weights, or saved individual dropout masks",
+  "microbatches": 100000,
+  "preflight": false,
+  "scientific_config_same_except_arm_schedule": true,
+  "seed": 271830,
+  "stream_sha256": "57d05f2cec0642991a8c0fc22e3eb46d8d911edf032a832b5b9bf0c823730724"
+}

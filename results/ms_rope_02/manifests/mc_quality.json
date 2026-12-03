@@ -1,0 +1,279 @@
+{
+  "aggregate_ess_target_is_failure_gate": false,
+  "descriptive_ess_target_met": {
+    "independent": true,
+    "main": true
+  },
+  "descriptive_total_conservative_ess_target_per_group": 500,
+  "full_parent_pool_used": true,
+  "groups": {
+    "independent": {
+      "chain_g_max": [
+        3.7089053651956356,
+        2.758846393413107,
+        1.8722980747489562,
+        3.0763643522288695
+      ],
+      "conservative_slow_ess": 763.5218894393067,
+      "summary": {
+        "abs_m_split_rhat": 0.9991879178269845,
+        "abs_magnetization_chain_se": 0.0019223422013604301,
+        "abs_magnetization_mean": 0.4688285365700722,
+        "beta": 0.44068679350977147,
+        "beta_label": "critical",
+        "binder_u4": 0.6154295542398374,
+        "cluster_s_zero_relative_error": 0.0008677847137837458,
+        "condition_key": "critical_L512",
+        "energy_chain_se": 0.00025298625233082894,
+        "energy_correlation_error": 0.0,
+        "energy_mean": -1.4156870171427727,
+        "energy_split_rhat": 1.000218345253727,
+        "eta_hat": 0.20579657368821622,
+        "eta_intercept": -0.45678216288185103,
+        "eta_n_points": 125.0,
+        "eta_r_squared": 0.9940611405625764,
+        "g_zero": 1.0,
+        "length": 512,
+        "magnetization_mean": 0.01296069473028183,
+        "mean_cluster_size": 61277.69653888082,
+        "min_chain_ess": 138.0461213177903,
+        "n_chains": 4,
+        "n_samples_total": 2048,
+        "s_min": 1707.517895804946,
+        "s_zero": 61330.91857250035,
+        "s_zero_identity_error": 0.0,
+        "structure_sum_rule": 0.9999999999999996,
+        "susceptibility": 27008.32027349171,
+        "xi_over_l": 0.9404779033216353,
+        "xi_second_moment": 481.52468650067726
+      },
+      "validation": {
+        "checks": [
+          {
+            "criterion": "absolute error < 1e-10",
+            "level": "hard",
+            "name": "critical_L512: G(0)=1",
+            "passed": true,
+            "value": 1.0
+          },
+          {
+            "criterion": "Parseval, energy-correlation, and S(0) identities < 1e-10",
+            "level": "hard",
+            "name": "critical_L512: FFT/Parseval identities",
+            "passed": true,
+            "value": 4.440892098500626e-16
+          },
+          {
+            "criterion": "energy, Binder U4, and susceptibility are finite",
+            "level": "hard",
+            "name": "critical_L512: finite scalar observables",
+            "passed": true,
+            "value": null
+          },
+          {
+            "criterion": "energy and |m| split R-hat <= 1.05",
+            "level": "warning",
+            "name": "critical_L512: split R-hat",
+            "passed": true,
+            "value": 1.000218345253727
+          },
+          {
+            "criterion": "relative error between mean Wolff cluster size and S(0) <= 0.25",
+            "level": "warning",
+            "name": "critical_L512: Wolff cluster/S(0) identity",
+            "passed": true,
+            "value": 0.0008677847137837458
+          },
+          {
+            "criterion": "minimum ESS across energy, |m|, m2, m4, and S(k_min) >= 30",
+            "level": "warning",
+            "name": "critical_L512: chain ESS",
+            "passed": true,
+            "value": 138.0461213177903
+          },
+          {
+            "criterion": "max absolute error <= 0.05 in bins with count >= 500",
+            "level": "warning",
+            "name": "critical_L512: local Gibbs calibration",
+            "passed": true,
+            "value": 3.5090942807514125e-05
+          },
+          {
+            "criterion": "|E/L^2 + sqrt(2)| <= 0.08",
+            "level": "warning",
+            "name": "largest critical lattice: exact-energy sanity check",
+            "passed": true,
+            "value": 0.001473454769677529
+          },
+          {
+            "criterion": "|mean signed magnetization| <= 0.10",
+            "level": "warning",
+            "name": "largest critical lattice: spin-flip symmetry",
+            "passed": true,
+            "value": 0.01296069473028183
+          },
+          {
+            "criterion": "|U4 - 0.6106901| <= 0.10",
+            "level": "warning",
+            "name": "largest critical lattice: finite-size Binder benchmark",
+            "passed": true,
+            "value": 0.6154295542398374
+          },
+          {
+            "criterion": "|xi2/L - 0.9050488| <= 0.20",
+            "level": "warning",
+            "name": "largest critical lattice: finite-size xi/L benchmark",
+            "passed": true,
+            "value": 0.9404779033216353
+          }
+        ],
+        "constant_series_rejected_before_IAT": true,
+        "hard_checks_passed": true,
+        "overall_status": "pass",
+        "passed": true,
+        "policy": "Every original hard check and warning must pass; no automatic warning waiver.",
+        "research_quality_warnings_passed": true
+      }
+    },
+    "main": {
+      "chain_g_max": [
+        3.9948920388201783,
+        2.9186634951344184,
+        2.957881654052979,
+        3.167085002910969
+      ],
+      "conservative_slow_ess": 638.3461266397608,
+      "summary": {
+        "abs_m_split_rhat": 1.0009786042882927,
+        "abs_magnetization_chain_se": 0.0050689952694217034,
+        "abs_magnetization_mean": 0.46004387363791466,
+        "beta": 0.44068679350977147,
+        "beta_label": "critical",
+        "binder_u4": 0.6082684931944798,
+        "cluster_s_zero_relative_error": 0.004797438425937049,
+        "condition_key": "critical_L512",
+        "energy_chain_se": 0.00047758756831071296,
+        "energy_correlation_error": 0.0,
+        "energy_mean": -1.4154744371771812,
+        "energy_split_rhat": 1.00708478044087,
+        "eta_hat": 0.21461663820742688,
+        "eta_intercept": -0.4361182465152947,
+        "eta_n_points": 125.0,
+        "eta_r_squared": 0.9965425941972548,
+        "g_zero": 1.0,
+        "length": 512,
+        "magnetization_mean": 0.009997453540563583,
+        "mean_cluster_size": 59832.19053248355,
+        "min_chain_ess": 128.1636637547808,
+        "n_chains": 4,
+        "n_samples_total": 2048,
+        "s_min": 1843.752286910209,
+        "s_zero": 59546.51977040619,
+        "s_zero_identity_error": 0.0,
+        "structure_sum_rule": 1.0,
+        "susceptibility": 26229.81840517061,
+        "xi_over_l": 0.8903687160379589,
+        "xi_second_moment": 455.86878261143494
+      },
+      "validation": {
+        "checks": [
+          {
+            "criterion": "absolute error < 1e-10",
+            "level": "hard",
+            "name": "critical_L512: G(0)=1",
+            "passed": true,
+            "value": 1.0
+          },
+          {
+            "criterion": "Parseval, energy-correlation, and S(0) identities < 1e-10",
+            "level": "hard",
+            "name": "critical_L512: FFT/Parseval identities",
+            "passed": true,
+            "value": 0.0
+          },
+          {
+            "criterion": "energy, Binder U4, and susceptibility are finite",
+            "level": "hard",
+            "name": "critical_L512: finite scalar observables",
+            "passed": true,
+            "value": null
+          },
+          {
+            "criterion": "energy and |m| split R-hat <= 1.05",
+            "level": "warning",
+            "name": "critical_L512: split R-hat",
+            "passed": true,
+            "value": 1.00708478044087
+          },
+          {
+            "criterion": "relative error between mean Wolff cluster size and S(0) <= 0.25",
+            "level": "warning",
+            "name": "critical_L512: Wolff cluster/S(0) identity",
+            "passed": true,
+            "value": 0.004797438425937049
+          },
+          {
+            "criterion": "minimum ESS across energy, |m|, m2, m4, and S(k_min) >= 30",
+            "level": "warning",
+            "name": "critical_L512: chain ESS",
+            "passed": true,
+            "value": 128.1636637547808
+          },
+          {
+            "criterion": "max absolute error <= 0.05 in bins with count >= 500",
+            "level": "warning",
+            "name": "critical_L512: local Gibbs calibration",
+            "passed": true,
+            "value": 0.00010109932186808113
+          },
+          {
+            "criterion": "|E/L^2 + sqrt(2)| <= 0.08",
+            "level": "warning",
+            "name": "largest critical lattice: exact-energy sanity check",
+            "passed": true,
+            "value": 0.0012608748040860984
+          },
+          {
+            "criterion": "|mean signed magnetization| <= 0.10",
+            "level": "warning",
+            "name": "largest critical lattice: spin-flip symmetry",
+            "passed": true,
+            "value": 0.009997453540563583
+          },
+          {
+            "criterion": "|U4 - 0.6106901| <= 0.10",
+            "level": "warning",
+            "name": "largest critical lattice: finite-size Binder benchmark",
+            "passed": true,
+            "value": 0.6082684931944798
+          },
+          {
+            "criterion": "|xi2/L - 0.9050488| <= 0.20",
+            "level": "warning",
+            "name": "largest critical lattice: finite-size xi/L benchmark",
+            "passed": true,
+            "value": 0.8903687160379589
+          }
+        ],
+        "constant_series_rejected_before_IAT": true,
+        "hard_checks_passed": true,
+        "overall_status": "pass",
+        "passed": true,
+        "policy": "Every original hard check and warning must pass; no automatic warning waiver.",
+        "research_quality_warnings_passed": true
+      }
+    }
+  },
+  "native_hard_checks_passed": {
+    "independent": true,
+    "main": true
+  },
+  "native_research_quality_warnings_passed": {
+    "independent": true,
+    "main": true
+  },
+  "seed_changes_extensions_quality_retries_allowed": false,
+  "source_isolation_passed": true,
+  "status": "passed",
+  "warning_policy": "Q0-A: all original hard checks and research warnings block; no automatic waiver"
+}

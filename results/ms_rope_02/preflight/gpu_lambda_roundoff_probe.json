@@ -1,0 +1,2798 @@
+{
+  "math": {
+    "between": {
+      "rows": [
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "token_embedding.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "mask_conditioner.network.0.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "mask_conditioner.network.0.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "mask_conditioner.network.2.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "mask_conditioner.network.2.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.ln_attention.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.ln_attention.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.attention.qkv.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.attention.qkv.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.attention.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.attention.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.ln_mlp.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.ln_mlp.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.mlp.fc.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.mlp.fc.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.mlp.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.mlp.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.ln_attention.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.ln_attention.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.attention.qkv.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.attention.qkv.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.attention.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.attention.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.ln_mlp.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.ln_mlp.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.mlp.fc.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.mlp.fc.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.mlp.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.mlp.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.ln_attention.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.ln_attention.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.attention.qkv.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.attention.qkv.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.attention.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.attention.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.ln_mlp.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.ln_mlp.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.mlp.fc.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.mlp.fc.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.mlp.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.mlp.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.ln_attention.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.ln_attention.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.attention.qkv.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.attention.qkv.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.attention.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.attention.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.ln_mlp.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.ln_mlp.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.mlp.fc.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.mlp.fc.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.mlp.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.mlp.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "final_norm.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "final_norm.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "output_head.weight",
+          "relative_l2": 0.0
+        }
+      ],
+      "same_logits": true,
+      "same_loss": true,
+      "total_failures": 0,
+      "worst": {
+        "failures": 0,
+        "max": 0.0,
+        "name": "token_embedding.weight",
+        "relative_l2": 0.0
+      }
+    },
+    "explicit_repeat": {
+      "rows": [
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "token_embedding.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "mask_conditioner.network.0.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "mask_conditioner.network.0.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "mask_conditioner.network.2.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "mask_conditioner.network.2.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.ln_attention.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.ln_attention.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.attention.qkv.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.attention.qkv.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.attention.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.attention.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.ln_mlp.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.ln_mlp.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.mlp.fc.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.mlp.fc.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.mlp.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.mlp.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.ln_attention.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.ln_attention.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.attention.qkv.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.attention.qkv.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.attention.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.attention.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.ln_mlp.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.ln_mlp.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.mlp.fc.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.mlp.fc.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.mlp.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.mlp.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.ln_attention.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.ln_attention.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.attention.qkv.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.attention.qkv.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.attention.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.attention.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.ln_mlp.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.ln_mlp.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.mlp.fc.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.mlp.fc.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.mlp.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.mlp.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.ln_attention.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.ln_attention.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.attention.qkv.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.attention.qkv.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.attention.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.attention.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.ln_mlp.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.ln_mlp.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.mlp.fc.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.mlp.fc.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.mlp.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.mlp.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "final_norm.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "final_norm.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "output_head.weight",
+          "relative_l2": 0.0
+        }
+      ],
+      "same_logits": true,
+      "same_loss": true,
+      "total_failures": 0,
+      "worst": {
+        "failures": 0,
+        "max": 0.0,
+        "name": "token_embedding.weight",
+        "relative_l2": 0.0
+      }
+    },
+    "implicit_repeat": {
+      "rows": [
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "token_embedding.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "mask_conditioner.network.0.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "mask_conditioner.network.0.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "mask_conditioner.network.2.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "mask_conditioner.network.2.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.ln_attention.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.ln_attention.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.attention.qkv.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.attention.qkv.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.attention.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.attention.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.ln_mlp.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.ln_mlp.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.mlp.fc.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.mlp.fc.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.mlp.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.mlp.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.ln_attention.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.ln_attention.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.attention.qkv.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.attention.qkv.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.attention.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.attention.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.ln_mlp.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.ln_mlp.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.mlp.fc.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.mlp.fc.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.mlp.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.mlp.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.ln_attention.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.ln_attention.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.attention.qkv.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.attention.qkv.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.attention.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.attention.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.ln_mlp.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.ln_mlp.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.mlp.fc.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.mlp.fc.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.mlp.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.mlp.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.ln_attention.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.ln_attention.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.attention.qkv.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.attention.qkv.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.attention.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.attention.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.ln_mlp.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.ln_mlp.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.mlp.fc.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.mlp.fc.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.mlp.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.mlp.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "final_norm.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "final_norm.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "output_head.weight",
+          "relative_l2": 0.0
+        }
+      ],
+      "same_logits": true,
+      "same_loss": true,
+      "total_failures": 0,
+      "worst": {
+        "failures": 0,
+        "max": 0.0,
+        "name": "token_embedding.weight",
+        "relative_l2": 0.0
+      }
+    },
+    "implicit_repeat_later": {
+      "rows": [
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "token_embedding.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "mask_conditioner.network.0.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "mask_conditioner.network.0.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "mask_conditioner.network.2.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "mask_conditioner.network.2.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.ln_attention.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.ln_attention.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.attention.qkv.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.attention.qkv.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.attention.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.attention.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.ln_mlp.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.ln_mlp.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.mlp.fc.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.mlp.fc.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.mlp.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.mlp.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.ln_attention.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.ln_attention.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.attention.qkv.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.attention.qkv.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.attention.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.attention.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.ln_mlp.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.ln_mlp.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.mlp.fc.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.mlp.fc.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.mlp.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.mlp.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.ln_attention.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.ln_attention.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.attention.qkv.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.attention.qkv.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.attention.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.attention.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.ln_mlp.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.ln_mlp.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.mlp.fc.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.mlp.fc.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.mlp.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.mlp.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.ln_attention.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.ln_attention.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.attention.qkv.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.attention.qkv.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.attention.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.attention.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.ln_mlp.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.ln_mlp.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.mlp.fc.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.mlp.fc.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.mlp.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.mlp.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "final_norm.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "final_norm.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "output_head.weight",
+          "relative_l2": 0.0
+        }
+      ],
+      "same_logits": true,
+      "same_loss": true,
+      "total_failures": 0,
+      "worst": {
+        "failures": 0,
+        "max": 0.0,
+        "name": "token_embedding.weight",
+        "relative_l2": 0.0
+      }
+    }
+  },
+  "production": {
+    "between": {
+      "rows": [
+        {
+          "failures": 0,
+          "max": 2.2351741790771484e-08,
+          "name": "token_embedding.weight",
+          "relative_l2": 1.018217901105345e-07
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "mask_conditioner.network.0.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "mask_conditioner.network.0.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "mask_conditioner.network.2.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "mask_conditioner.network.2.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 1.4551915228366852e-11,
+          "name": "blocks.0.ln_attention.weight",
+          "relative_l2": 6.73449429555717e-09
+        },
+        {
+          "failures": 0,
+          "max": 1.4551915228366852e-11,
+          "name": "blocks.0.ln_attention.bias",
+          "relative_l2": 4.5562011941058245e-09
+        },
+        {
+          "failures": 0,
+          "max": 5.960464477539063e-08,
+          "name": "blocks.0.attention.qkv.weight",
+          "relative_l2": 6.103321652517479e-07
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.attention.qkv.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.attention.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.attention.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.ln_mlp.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.ln_mlp.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.mlp.fc.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 2.9802322387695312e-08,
+          "name": "blocks.0.mlp.fc.bias",
+          "relative_l2": 1.6586833453402505e-06
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.mlp.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.mlp.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 4.5838532969355583e-10,
+          "name": "blocks.1.ln_attention.weight",
+          "relative_l2": 2.922659234627645e-07
+        },
+        {
+          "failures": 0,
+          "max": 4.656612873077393e-10,
+          "name": "blocks.1.ln_attention.bias",
+          "relative_l2": 1.627158354722269e-07
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.attention.qkv.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.attention.qkv.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.attention.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.attention.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.ln_mlp.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.ln_mlp.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.mlp.fc.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.mlp.fc.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.mlp.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.mlp.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 2.473825588822365e-10,
+          "name": "blocks.2.ln_attention.weight",
+          "relative_l2": 1.6762460575137084e-07
+        },
+        {
+          "failures": 0,
+          "max": 4.656612873077393e-10,
+          "name": "blocks.2.ln_attention.bias",
+          "relative_l2": 1.8662697698346165e-07
+        },
+        {
+          "failures": 0,
+          "max": 4.656612873077393e-10,
+          "name": "blocks.2.attention.qkv.weight",
+          "relative_l2": 8.893170644341808e-09
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.attention.qkv.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.attention.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.attention.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.ln_mlp.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.ln_mlp.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.mlp.fc.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.mlp.fc.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.mlp.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.mlp.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 2.1100277081131935e-10,
+          "name": "blocks.3.ln_attention.weight",
+          "relative_l2": 1.4043533269614272e-07
+        },
+        {
+          "failures": 0,
+          "max": 1.1641532182693481e-10,
+          "name": "blocks.3.ln_attention.bias",
+          "relative_l2": 8.89600073605834e-08
+        },
+        {
+          "failures": 0,
+          "max": 1.1920928955078125e-07,
+          "name": "blocks.3.attention.qkv.weight",
+          "relative_l2": 1.5030122995085549e-06
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.attention.qkv.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.attention.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.attention.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.ln_mlp.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.ln_mlp.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.mlp.fc.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.mlp.fc.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.mlp.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.mlp.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "final_norm.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "final_norm.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "output_head.weight",
+          "relative_l2": 0.0
+        }
+      ],
+      "same_logits": true,
+      "same_loss": true,
+      "total_failures": 0,
+      "worst": {
+        "failures": 0,
+        "max": 1.1920928955078125e-07,
+        "name": "blocks.3.attention.qkv.weight",
+        "relative_l2": 1.5030122995085549e-06
+      }
+    },
+    "explicit_repeat": {
+      "rows": [
+        {
+          "failures": 0,
+          "max": 1.4901161193847656e-08,
+          "name": "token_embedding.weight",
+          "relative_l2": 4.5356607358826295e-08
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "mask_conditioner.network.0.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "mask_conditioner.network.0.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "mask_conditioner.network.2.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "mask_conditioner.network.2.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 1.4551915228366852e-11,
+          "name": "blocks.0.ln_attention.weight",
+          "relative_l2": 6.73449429555717e-09
+        },
+        {
+          "failures": 0,
+          "max": 1.4551915228366852e-11,
+          "name": "blocks.0.ln_attention.bias",
+          "relative_l2": 4.5562011941058245e-09
+        },
+        {
+          "failures": 0,
+          "max": 5.960464477539063e-08,
+          "name": "blocks.0.attention.qkv.weight",
+          "relative_l2": 6.104290832809056e-07
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.attention.qkv.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.attention.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.attention.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.ln_mlp.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.ln_mlp.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.mlp.fc.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.mlp.fc.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.mlp.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.mlp.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.ln_attention.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.ln_attention.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.attention.qkv.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.attention.qkv.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.attention.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.attention.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.ln_mlp.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.ln_mlp.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.mlp.fc.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.mlp.fc.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.mlp.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.mlp.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 2.473825588822365e-10,
+          "name": "blocks.2.ln_attention.weight",
+          "relative_l2": 1.6762460575137084e-07
+        },
+        {
+          "failures": 0,
+          "max": 4.656612873077393e-10,
+          "name": "blocks.2.ln_attention.bias",
+          "relative_l2": 1.867180827730408e-07
+        },
+        {
+          "failures": 0,
+          "max": 9.313225746154785e-10,
+          "name": "blocks.2.attention.qkv.weight",
+          "relative_l2": 2.2857376436036247e-08
+        },
+        {
+          "failures": 0,
+          "max": 4.656612873077393e-10,
+          "name": "blocks.2.attention.qkv.bias",
+          "relative_l2": 2.7773095823135918e-08
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.attention.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.attention.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.ln_mlp.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.ln_mlp.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.mlp.fc.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.mlp.fc.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.mlp.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.mlp.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.ln_attention.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.ln_attention.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.attention.qkv.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.attention.qkv.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.attention.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.attention.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.ln_mlp.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.ln_mlp.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.mlp.fc.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.mlp.fc.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.mlp.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.mlp.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "final_norm.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "final_norm.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "output_head.weight",
+          "relative_l2": 0.0
+        }
+      ],
+      "same_logits": true,
+      "same_loss": true,
+      "total_failures": 0,
+      "worst": {
+        "failures": 0,
+        "max": 5.960464477539063e-08,
+        "name": "blocks.0.attention.qkv.weight",
+        "relative_l2": 6.104290832809056e-07
+      }
+    },
+    "implicit_repeat": {
+      "rows": [
+        {
+          "failures": 0,
+          "max": 1.4901161193847656e-08,
+          "name": "token_embedding.weight",
+          "relative_l2": 4.67206966447975e-08
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "mask_conditioner.network.0.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "mask_conditioner.network.0.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "mask_conditioner.network.2.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "mask_conditioner.network.2.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.ln_attention.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.ln_attention.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 9.313225746154785e-10,
+          "name": "blocks.0.attention.qkv.weight",
+          "relative_l2": 1.1198317828586823e-08
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.attention.qkv.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.attention.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.attention.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.ln_mlp.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.ln_mlp.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.mlp.fc.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.mlp.fc.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.mlp.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.mlp.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.ln_attention.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.ln_attention.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.attention.qkv.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.attention.qkv.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.attention.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.attention.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.ln_mlp.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.ln_mlp.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.mlp.fc.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.mlp.fc.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.mlp.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.mlp.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.ln_attention.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 1.4551915228366852e-11,
+          "name": "blocks.2.ln_attention.bias",
+          "relative_l2": 5.8320930307331764e-09
+        },
+        {
+          "failures": 0,
+          "max": 9.313225746154785e-10,
+          "name": "blocks.2.attention.qkv.weight",
+          "relative_l2": 1.1375230535293213e-08
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.attention.qkv.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.attention.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.attention.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.ln_mlp.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.ln_mlp.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.mlp.fc.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.mlp.fc.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.mlp.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.mlp.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 2.1100277081131935e-10,
+          "name": "blocks.3.ln_attention.weight",
+          "relative_l2": 1.4043533269614272e-07
+        },
+        {
+          "failures": 0,
+          "max": 1.1641532182693481e-10,
+          "name": "blocks.3.ln_attention.bias",
+          "relative_l2": 8.89600073605834e-08
+        },
+        {
+          "failures": 0,
+          "max": 1.1920928955078125e-07,
+          "name": "blocks.3.attention.qkv.weight",
+          "relative_l2": 1.5030122995085549e-06
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.attention.qkv.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.attention.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.attention.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.ln_mlp.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.ln_mlp.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.mlp.fc.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.mlp.fc.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.mlp.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.mlp.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "final_norm.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "final_norm.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "output_head.weight",
+          "relative_l2": 0.0
+        }
+      ],
+      "same_logits": true,
+      "same_loss": true,
+      "total_failures": 0,
+      "worst": {
+        "failures": 0,
+        "max": 1.1920928955078125e-07,
+        "name": "blocks.3.attention.qkv.weight",
+        "relative_l2": 1.5030122995085549e-06
+      }
+    },
+    "implicit_repeat_later": {
+      "rows": [
+        {
+          "failures": 0,
+          "max": 4.9639493227005e-07,
+          "name": "token_embedding.weight",
+          "relative_l2": 5.660591796186054e-06
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "mask_conditioner.network.0.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "mask_conditioner.network.0.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "mask_conditioner.network.2.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "mask_conditioner.network.2.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 1.0011717677116394e-08,
+          "name": "blocks.0.ln_attention.weight",
+          "relative_l2": 1.304706802329747e-05
+        },
+        {
+          "failures": 0,
+          "max": 1.9310391508042812e-08,
+          "name": "blocks.0.ln_attention.bias",
+          "relative_l2": 1.688090014795307e-05
+        },
+        {
+          "failures": 2,
+          "max": 1.52587890625e-05,
+          "name": "blocks.0.attention.qkv.weight",
+          "relative_l2": 0.00015930466179270297
+        },
+        {
+          "failures": 0,
+          "max": 1.862645149230957e-09,
+          "name": "blocks.0.attention.qkv.bias",
+          "relative_l2": 1.0534908767567686e-07
+        },
+        {
+          "failures": 1,
+          "max": 3.0517578125e-05,
+          "name": "blocks.0.attention.out_proj.weight",
+          "relative_l2": 0.00012489470827858895
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.attention.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.ln_mlp.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.ln_mlp.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.mlp.fc.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 2.9802322387695312e-08,
+          "name": "blocks.0.mlp.fc.bias",
+          "relative_l2": 1.6586833453402505e-06
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.mlp.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.0.mlp.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 4.5838532969355583e-10,
+          "name": "blocks.1.ln_attention.weight",
+          "relative_l2": 4.3567229113250505e-07
+        },
+        {
+          "failures": 0,
+          "max": 4.656612873077393e-10,
+          "name": "blocks.1.ln_attention.bias",
+          "relative_l2": 2.7241634370511747e-07
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.attention.qkv.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 1.862645149230957e-09,
+          "name": "blocks.1.attention.qkv.bias",
+          "relative_l2": 9.625961894244028e-08
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.attention.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.attention.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.ln_mlp.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.ln_mlp.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.mlp.fc.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.mlp.fc.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.mlp.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.1.mlp.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 2.473825588822365e-10,
+          "name": "blocks.2.ln_attention.weight",
+          "relative_l2": 1.6762913901402499e-07
+        },
+        {
+          "failures": 0,
+          "max": 4.656612873077393e-10,
+          "name": "blocks.2.ln_attention.bias",
+          "relative_l2": 1.8663267553620244e-07
+        },
+        {
+          "failures": 0,
+          "max": 3.725290298461914e-09,
+          "name": "blocks.2.attention.qkv.weight",
+          "relative_l2": 5.204680064707645e-08
+        },
+        {
+          "failures": 0,
+          "max": 4.656612873077393e-10,
+          "name": "blocks.2.attention.qkv.bias",
+          "relative_l2": 2.7773095823135918e-08
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.attention.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.attention.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.ln_mlp.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.ln_mlp.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.mlp.fc.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.mlp.fc.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.mlp.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.2.mlp.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 2.1100277081131935e-10,
+          "name": "blocks.3.ln_attention.weight",
+          "relative_l2": 1.4043533269614272e-07
+        },
+        {
+          "failures": 0,
+          "max": 1.1641532182693481e-10,
+          "name": "blocks.3.ln_attention.bias",
+          "relative_l2": 8.949724161766426e-08
+        },
+        {
+          "failures": 0,
+          "max": 1.1920928955078125e-07,
+          "name": "blocks.3.attention.qkv.weight",
+          "relative_l2": 1.5030122995085549e-06
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.attention.qkv.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.attention.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.attention.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.ln_mlp.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.ln_mlp.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.mlp.fc.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.mlp.fc.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.mlp.out_proj.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "blocks.3.mlp.out_proj.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "final_norm.weight",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "final_norm.bias",
+          "relative_l2": 0.0
+        },
+        {
+          "failures": 0,
+          "max": 0.0,
+          "name": "output_head.weight",
+          "relative_l2": 0.0
+        }
+      ],
+      "same_logits": true,
+      "same_loss": true,
+      "total_failures": 3,
+      "worst": {
+        "failures": 1,
+        "max": 3.0517578125e-05,
+        "name": "blocks.0.attention.out_proj.weight",
+        "relative_l2": 0.00012489470827858895
+      }
+    }
+  }
+}

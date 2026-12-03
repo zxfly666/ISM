@@ -1,0 +1,104 @@
+{
+  "chains": [
+    {
+      "conservative_slow_ess": 133.3617999082121,
+      "ess_by_observable": {
+        "abs_m_ess": 264.1964574190084,
+        "energy_ess": 133.3617999082121,
+        "m2_ess": 223.42571896432236,
+        "m4_ess": 203.32954463822958,
+        "s_min_ess": 445.7335711687723
+      },
+      "source_key": "stage0_l512_train_expanded:chain=0:seed=4288713801"
+    },
+    {
+      "conservative_slow_ess": 74.4094818380616,
+      "ess_by_observable": {
+        "abs_m_ess": 155.05787748191938,
+        "energy_ess": 74.4094818380616,
+        "m2_ess": 155.44508611404865,
+        "m4_ess": 148.69226016056072,
+        "s_min_ess": 306.573175462097
+      },
+      "source_key": "stage0_l512_train_expanded:chain=1:seed=2949879325"
+    },
+    {
+      "conservative_slow_ess": 128.8490443542254,
+      "ess_by_observable": {
+        "abs_m_ess": 191.75957973965077,
+        "energy_ess": 128.8490443542254,
+        "m2_ess": 187.22667203437214,
+        "m4_ess": 197.16212964771145,
+        "s_min_ess": 278.6001059407315
+      },
+      "source_key": "stage0_l512_train_expanded:chain=2:seed=2582635493"
+    },
+    {
+      "conservative_slow_ess": 163.93794754315027,
+      "ess_by_observable": {
+        "abs_m_ess": 286.10235279450075,
+        "energy_ess": 163.93794754315027,
+        "m2_ess": 272.78382753633264,
+        "m4_ess": 286.8051522837264,
+        "s_min_ess": 448.8512591962326
+      },
+      "source_key": "stage0_l512_train_expanded:chain=3:seed=1258447296"
+    },
+    {
+      "conservative_slow_ess": 113.71958837345797,
+      "ess_by_observable": {
+        "abs_m_ess": 151.03560186660772,
+        "energy_ess": 113.71958837345797,
+        "m2_ess": 150.57949374655155,
+        "m4_ess": 161.10931343494119,
+        "s_min_ess": 434.3383206482793
+      },
+      "source_key": "stage0_l512_train_expanded:chain=4:seed=2254776275"
+    },
+    {
+      "conservative_slow_ess": 131.26361846065308,
+      "ess_by_observable": {
+        "abs_m_ess": 218.0659624260597,
+        "energy_ess": 131.26361846065308,
+        "m2_ess": 204.98376250898835,
+        "m4_ess": 197.89476498430753,
+        "s_min_ess": 512.0
+      },
+      "source_key": "stage0_l512_train_expanded:chain=5:seed=1051093273"
+    },
+    {
+      "conservative_slow_ess": 157.86665726168172,
+      "ess_by_observable": {
+        "abs_m_ess": 272.51424779162045,
+        "energy_ess": 157.86665726168172,
+        "m2_ess": 259.79942146629037,
+        "m4_ess": 255.88288871682667,
+        "s_min_ess": 355.1261070226839
+      },
+      "source_key": "stage0_l512_train_expanded:chain=6:seed=1317352101"
+    },
+    {
+      "conservative_slow_ess": 138.75590913788784,
+      "ess_by_observable": {
+        "abs_m_ess": 331.3505840873782,
+        "energy_ess": 138.75590913788784,
+        "m2_ess": 305.566186778369,
+        "m4_ess": 289.16584764693516,
+        "s_min_ess": 406.55975147365075
+      },
+      "source_key": "stage0_l512_train_expanded:chain=7:seed=1782937030"
+    }
+  ],
+  "definition": "sum across chains of the minimum ESS over slow observables",
+  "minimum_required": 1000.0,
+  "n_chains": 8,
+  "passed": true,
+  "slow_observables": [
+    "energy_ess",
+    "abs_m_ess",
+    "m2_ess",
+    "m4_ess",
+    "s_min_ess"
+  ],
+  "total_conservative_slow_ess": 1042.16404687733
+}

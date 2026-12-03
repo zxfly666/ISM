@@ -1,0 +1,116 @@
+{
+  "families": 7,
+  "figures": [
+    {
+      "caption": "三个训练实例在共同新 MC 上的开放窗口关联；阴影为冻结权重的逐点95%区间，浅绿为远区间。271829属于发现性实例。非正值不能在双对数轴显示，数量与完整数值均保存；未截断数值文件。",
+      "data": "figures/numerics/figure1a_raw_G.json",
+      "data_sha256": "d4abb2436fc585351735d0b6a6560df36d9b1fa604945f9e9a15d9a8d53b472a",
+      "name": "figure1a_raw_G",
+      "pdf": "figures/figure1a_raw_G.pdf",
+      "pdf_sha256": "b53e04610bebf247b473af772db9abd8ac09c665b8e7cd46399f8dba702ca72c",
+      "png": "figures/figure1a_raw_G.png",
+      "png_sha256": "a0b70d7e326535f7430975d2e2ea2327ce1963774eb04217b875bb9b83eeeea0"
+    },
+    {
+      "caption": "三个训练实例在共同新 MC 上的开放窗口关联；阴影为冻结权重的逐点95%区间，浅绿为远区间。271829属于发现性实例。非正值不能在双对数轴显示，数量与完整数值均保存；未截断数值文件。",
+      "data": "figures/numerics/figure1b_raw_connected.json",
+      "data_sha256": "d913e392053ac010dfeb1bbba40f85c4c718ec90b37b70f42072880a8e6788f1",
+      "name": "figure1b_raw_connected",
+      "pdf": "figures/figure1b_raw_connected.pdf",
+      "pdf_sha256": "36d40feb0b9d57306faaadc6dceb348ee2ce8d30c05122455983820a874087b1",
+      "png": "figures/figure1b_raw_connected.png",
+      "png_sha256": "b2b808ef61f09f517846ca9c5789e33307e01f580970f0728e11c97312a0119a"
+    },
+    {
+      "caption": "三个训练实例在共同新 MC 上的开放窗口关联；阴影为冻结权重的逐点95%区间，浅绿为远区间。271829属于发现性实例。非正值不能在双对数轴显示，数量与完整数值均保存；未截断数值文件。Sym两端采用精确半权重混合，因此其连通曲线等于原始关联。",
+      "data": "figures/numerics/figure1c_sym_connected.json",
+      "data_sha256": "c46553d4ae78773223572afdad64e24ddfdc23686560c8717f17b28d720ae674",
+      "name": "figure1c_sym_connected",
+      "pdf": "figures/figure1c_sym_connected.pdf",
+      "pdf_sha256": "d33b3670ce3692e7a4dd0ba2f39c949af19b9186df56e260e40bf9db2e854842",
+      "png": "figures/figure1c_sym_connected.png",
+      "png_sha256": "9bd721953be6aa0f31f6901a93e5dc64c2eb271daf10b87cdf234716a78be85f"
+    },
+    {
+      "caption": "远程误差差值，负值表示M改善。新增两对均值使用同一个MC重抽样，区间只包括冻结权重的生成与MC不确定性，不是训练seed总体置信区间。",
+      "data": "figures/numerics/figure2_seed_effects.json",
+      "data_sha256": "44a369206707e33be2494328468392ac0dd395c353853d457d9a6fa39fe829c9",
+      "name": "figure2_seed_effects",
+      "pdf": "figures/figure2_seed_effects.pdf",
+      "pdf_sha256": "74a5d2ce34a15da14c908e60ec9f42a214715031bd96937e3828e7f0fad886ae",
+      "png": "figures/figure2_seed_effects.png",
+      "png_sha256": "e73246e4d21af2d723e10d597ed190a12a4dd867d5916274ef4e1b82010ca406"
+    },
+    {
+      "caption": "Raw有符号磁化分布。Sym是每个原样本及其反向构型各半权重，MC亦相同处理；没有增加有效样本量。固定40个等宽区间，未挑选样本。",
+      "data": "figures/numerics/figure3_raw_magnetization.json",
+      "data_sha256": "dd536517542f509c7c8b9881d856ae0a36a18e1a7a52231fec509cf363e09d50",
+      "name": "figure3_raw_magnetization",
+      "pdf": "figures/figure3_raw_magnetization.pdf",
+      "pdf_sha256": "5725b39317b2451a8830947024414f15bb9f68bb62192297bee163dc732129d5",
+      "png": "figures/figure3_raw_magnetization.png",
+      "png_sha256": "55ccfd4cc36cdf866b62a3047831a2a9284f0c7e58a026e54da38482b3f1d1fb"
+    },
+    {
+      "caption": "Sym有符号磁化分布。Sym是每个原样本及其反向构型各半权重，MC亦相同处理；没有增加有效样本量。固定40个等宽区间，未挑选样本。",
+      "data": "figures/numerics/figure3_sym_magnetization.json",
+      "data_sha256": "62947dca494f63ace84b0bf8bcac5bc5f1fef75e66b8c06468f03e6cf974bc90",
+      "name": "figure3_sym_magnetization",
+      "pdf": "figures/figure3_sym_magnetization.pdf",
+      "pdf_sha256": "e32439ef75553d288c9af0fea4933801ba50b7542149b4332675ed4437e2ba15",
+      "png": "figures/figure3_sym_magnetization.png",
+      "png_sha256": "6f8bab6c472c9a0910546f5bbf2fefcbc2a55765b54ca5109ebd10732d70715b"
+    },
+    {
+      "caption": "偶对称物理量及能量分布误差。829*为发现性seed；误差线为冻结权重区间。全局翻转对这些数值不产生改变，因此Raw/Sym不重复绘制。",
+      "data": "figures/numerics/figure4_even_observables.json",
+      "data_sha256": "5a6fe65a5e27fa8785a088c7d28ed5bea4f93c27527b73dccadc216628cf67a6",
+      "name": "figure4_even_observables",
+      "pdf": "figures/figure4_even_observables.pdf",
+      "pdf_sha256": "a66c7f526ee98124a0da27468c2e6da427cb1a82ce3d08d4f1bf32364ffbe2de",
+      "png": "figures/figure4_even_observables.png",
+      "png_sha256": "bcf9bc3f58bf990f87f2d8851b7e81d6e5618b7bb03981e9874c9e6b022e5fab"
+    },
+    {
+      "caption": "相同256张抽样身份下的Best-prefix与Final50k比较。W64使用repeat0，W96/128使用四个repeat各前64张。不能将这幅图的Best-prefix与全量Best主分析混为一谈。",
+      "data": "figures/numerics/figure5_checkpoint_sensitivity.json",
+      "data_sha256": "75a78adc6dec3b7de3163105331b2dc5a71186e6f4bf28b620456d8e0e5f1221",
+      "name": "figure5_checkpoint_sensitivity",
+      "pdf": "figures/figure5_checkpoint_sensitivity.pdf",
+      "pdf_sha256": "90f4d22bd78a555599c7c0790e15f103c8310f51fe0ec446a50ec60e9a1e523b",
+      "png": "figures/figure5_checkpoint_sensitivity.png",
+      "png_sha256": "a2ae624fc6901a9fcfc740c7a3a94ab3d51c5185c9175a66d4db0ccb9683fb55"
+    },
+    {
+      "caption": "旧seed271829的冻结Best权重辅助诊断，PI精确取63/(W−1)。λ=1基线使用相同四个repeat各64张前缀。此结果不参与确认性成功判定，也不能单独识别机制因果关系。",
+      "data": "figures/numerics/figure6_position_interpolation.json",
+      "data_sha256": "2b45c6985ad644a089002cbaa22d1405ac42bbfe9a44da5d313bc5ce1ac51d1d",
+      "name": "figure6_position_interpolation",
+      "pdf": "figures/figure6_position_interpolation.pdf",
+      "pdf_sha256": "00137c20d9afadcf643561285606f8698da7f24427188b3d62cd40f709ab0154",
+      "png": "figures/figure6_position_interpolation.png",
+      "png_sha256": "57054647a7ee059183f465496e86ce85c52a462daf28db4f49021042ecbc032b"
+    },
+    {
+      "caption": "W96真实MC与原始生成构型。每组固定展示保存顺序中的前两张，统一黑白色阶，不据视觉质量挑选。重复的MC列使用同一公共测试参考。",
+      "data": "figures/numerics/figure7_W96_configurations.json",
+      "data_sha256": "e1fa3f0b155fe853ccd20a68abfacc60cf617372b6e1a6c0dc3d942686f670c7",
+      "name": "figure7_W96_configurations",
+      "pdf": "figures/figure7_W96_configurations.pdf",
+      "pdf_sha256": "9082e1a45f7cffc7982d0ee35a24b5375053c346ae41cc15296f753ac8bad908",
+      "png": "figures/figure7_W96_configurations.png",
+      "png_sha256": "9f542706369f66d6711162e333ea56085a619d167cabe00b70fcda59d420dcc9"
+    },
+    {
+      "caption": "W128真实MC与原始生成构型。每组固定展示保存顺序中的前两张，统一黑白色阶，不据视觉质量挑选。重复的MC列使用同一公共测试参考。",
+      "data": "figures/numerics/figure7_W128_configurations.json",
+      "data_sha256": "77e50086c17c28bd3b45eff5892895269e4fd86bd8d608650397404cac6cd71d",
+      "name": "figure7_W128_configurations",
+      "pdf": "figures/figure7_W128_configurations.pdf",
+      "pdf_sha256": "59ab8e3e83885410b48e09946a61f47e0e54979fd831da33e8d2d177a6c7b37a",
+      "png": "figures/figure7_W128_configurations.png",
+      "png_sha256": "110e81f532fa4772370d2377966ecce22a0dd498d45472f0b2dd98f2e213448d"
+    }
+  ],
+  "schema": "msrope02_seven_figure_families_v1"
+}

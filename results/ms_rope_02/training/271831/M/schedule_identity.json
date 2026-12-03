@@ -1,0 +1,468 @@
+{
+  "array_sha256": "e31699ac266599a856f2fe32ad4b1c966745d57f203952c06e338932a446a66f",
+  "counts": [
+    {
+      "microbatches": 1191,
+      "rope_scale": 0.3,
+      "width": 32
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 0.4,
+      "width": 32
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 0.5,
+      "width": 32
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 0.6,
+      "width": 32
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 0.7,
+      "width": 32
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 0.8,
+      "width": 32
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 0.9,
+      "width": 32
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 1.0,
+      "width": 32
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 1.1,
+      "width": 32
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 1.2,
+      "width": 32
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 1.3,
+      "width": 32
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 1.4,
+      "width": 32
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 1.5,
+      "width": 32
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 1.6,
+      "width": 32
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 1.7,
+      "width": 32
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 1.8,
+      "width": 32
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 1.9,
+      "width": 32
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 2.0,
+      "width": 32
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 2.1,
+      "width": 32
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 2.2,
+      "width": 32
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 2.3,
+      "width": 32
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 2.4,
+      "width": 32
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 2.5,
+      "width": 32
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 2.6,
+      "width": 32
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 2.7,
+      "width": 32
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 2.8,
+      "width": 32
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 2.9,
+      "width": 32
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 3.0,
+      "width": 32
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 0.3,
+      "width": 48
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 0.4,
+      "width": 48
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 0.5,
+      "width": 48
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 0.6,
+      "width": 48
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 0.7,
+      "width": 48
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 0.8,
+      "width": 48
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 0.9,
+      "width": 48
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 1.0,
+      "width": 48
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 1.1,
+      "width": 48
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 1.2,
+      "width": 48
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 1.3,
+      "width": 48
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 1.4,
+      "width": 48
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 1.5,
+      "width": 48
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 1.6,
+      "width": 48
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 1.7,
+      "width": 48
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 1.8,
+      "width": 48
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 1.9,
+      "width": 48
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 2.0,
+      "width": 48
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 2.1,
+      "width": 48
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 2.2,
+      "width": 48
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 2.3,
+      "width": 48
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 2.4,
+      "width": 48
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 2.5,
+      "width": 48
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 2.6,
+      "width": 48
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 2.7,
+      "width": 48
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 2.8,
+      "width": 48
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 2.9,
+      "width": 48
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 3.0,
+      "width": 48
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 0.3,
+      "width": 64
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 0.4,
+      "width": 64
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 0.5,
+      "width": 64
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 0.6,
+      "width": 64
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 0.7,
+      "width": 64
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 0.8,
+      "width": 64
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 0.9,
+      "width": 64
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 1.0,
+      "width": 64
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 1.1,
+      "width": 64
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 1.2,
+      "width": 64
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 1.3,
+      "width": 64
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 1.4,
+      "width": 64
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 1.5,
+      "width": 64
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 1.6,
+      "width": 64
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 1.7,
+      "width": 64
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 1.8,
+      "width": 64
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 1.9,
+      "width": 64
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 2.0,
+      "width": 64
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 2.1,
+      "width": 64
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 2.2,
+      "width": 64
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 2.3,
+      "width": 64
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 2.4,
+      "width": 64
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 2.5,
+      "width": 64
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 2.6,
+      "width": 64
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 2.7,
+      "width": 64
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 2.8,
+      "width": 64
+    },
+    {
+      "microbatches": 1191,
+      "rope_scale": 2.9,
+      "width": 64
+    },
+    {
+      "microbatches": 1190,
+      "rope_scale": 3.0,
+      "width": 64
+    }
+  ],
+  "dtype": "float64",
+  "file_sha256": "b383549b565b5ebfc271b6a6c94ba608f9d4da3bd1975e38e2c5aeb1c996f8c7",
+  "microbatches": 100000,
+  "original_stage3_sha256": "d4cae757aa2fde504df9b9fdcfe16007f67ccc5d488e163c84fb93159429e4ee",
+  "randomness": "Independent native default_rng; no data, corruption or dropout RNG consumption",
+  "scales": [
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0,
+    1.1,
+    1.2,
+    1.3,
+    1.4,
+    1.5,
+    1.6,
+    1.7,
+    1.8,
+    1.9,
+    2.0,
+    2.1,
+    2.2,
+    2.3,
+    2.4,
+    2.5,
+    2.6,
+    2.7,
+    2.8,
+    2.9,
+    3.0
+  ],
+  "schema": "msrope02-native-scale-schedule-v1",
+  "seed": 332831,
+  "shape": [
+    50000,
+    2
+  ],
+  "training_seed": 271831,
+  "updates": 50000
+}

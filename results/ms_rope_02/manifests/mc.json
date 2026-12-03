@@ -1,0 +1,112 @@
+{
+  "128": {
+    "count_each": 2048,
+    "independent_chains": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "independent_seed": 4943447,
+    "one_crop_per_parent": true,
+    "paired_parent_identities_across_widths": true,
+    "parent_chain_g_provenance": "mc_state/groups/{main,independent}/tables/chain_metrics.csv",
+    "path": "raw_samples/mc/W128.npz",
+    "sha256": "052347b2a5f1068ea3bf536df43545162cacce8a3af017081ccc69c32c75752d",
+    "target_chains": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "target_seed": 4938447
+  },
+  "32": {
+    "count_each": 2048,
+    "independent_chains": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "independent_seed": 4943351,
+    "one_crop_per_parent": true,
+    "paired_parent_identities_across_widths": true,
+    "parent_chain_g_provenance": "mc_state/groups/{main,independent}/tables/chain_metrics.csv",
+    "path": "raw_samples/mc/W32.npz",
+    "sha256": "ff73e645717e26b01466bc2a70dee46b4843f9a648e27f43e94b681e8326e4f0",
+    "target_chains": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "target_seed": 4938351
+  },
+  "48": {
+    "count_each": 2048,
+    "independent_chains": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "independent_seed": 4943367,
+    "one_crop_per_parent": true,
+    "paired_parent_identities_across_widths": true,
+    "parent_chain_g_provenance": "mc_state/groups/{main,independent}/tables/chain_metrics.csv",
+    "path": "raw_samples/mc/W48.npz",
+    "sha256": "0323fae40b14ca66da39381933caafea7852fd8c9cd7522b2e19dd0174b049a7",
+    "target_chains": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "target_seed": 4938367
+  },
+  "64": {
+    "count_each": 2048,
+    "independent_chains": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "independent_seed": 4943383,
+    "one_crop_per_parent": true,
+    "paired_parent_identities_across_widths": true,
+    "parent_chain_g_provenance": "mc_state/groups/{main,independent}/tables/chain_metrics.csv",
+    "path": "raw_samples/mc/W64.npz",
+    "sha256": "31c7c45cf56ceec1dfe3af4566eee8e78bd34c00da01346b81482a5d3167e9a2",
+    "target_chains": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "target_seed": 4938383
+  },
+  "96": {
+    "count_each": 2048,
+    "independent_chains": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "independent_seed": 4943415,
+    "one_crop_per_parent": true,
+    "paired_parent_identities_across_widths": true,
+    "parent_chain_g_provenance": "mc_state/groups/{main,independent}/tables/chain_metrics.csv",
+    "path": "raw_samples/mc/W96.npz",
+    "sha256": "7c5f508d050b8413bc5a3673ebc3ff284dd9ebf35da9ec3844e523aa841d57fc",
+    "target_chains": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "target_seed": 4938415
+  }
+}

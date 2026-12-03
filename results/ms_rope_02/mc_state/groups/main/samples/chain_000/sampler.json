@@ -1,0 +1,23 @@
+{
+  "adaptation_cluster_steps": 11,
+  "adaptation_updated_spins": 1397438,
+  "beta": 0.44068679350977147,
+  "burnin_cluster_steps": 224,
+  "burnin_mean_cluster_size": 57947.875,
+  "fixed_cluster_steps_per_gap": 9,
+  "initial_pilot_cluster_steps_total": 1280,
+  "initial_pilot_mean_cluster_size": 58622.84765625,
+  "initial_pilot_rounds": 5,
+  "initial_state": "plus",
+  "length": 512,
+  "max_cluster_size": 165135,
+  "mean_cluster_flips_per_gap": 9.0,
+  "mean_cluster_fraction": 0.23005379156933892,
+  "mean_cluster_size": 60307.22113715278,
+  "mean_realized_gap_sweeps": 2.07048412412405,
+  "n_samples": 512,
+  "pilot_mean_cluster_size": 62558.44921875,
+  "production_cluster_flips": 4608,
+  "seed": 1301447088,
+  "std_cluster_size": 64834.90990447951
+}

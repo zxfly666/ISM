@@ -1,0 +1,195 @@
+{
+  "bootstrap": {
+    "confidence_level": 0.95,
+    "generation_unit": "paired whole native batches within each sampling repeat",
+    "mc_block_rule": "max(4, ceil(2*max(g_max_chains)))",
+    "minimum_block_length": 4,
+    "minimum_effective_blocks": 20,
+    "repeats": 2000,
+    "reporting_scope": "Conditional on trained weights and the four fixed main MC chains. New-seed mean and spread are descriptive.",
+    "seed": 418272,
+    "shared_reference_draws": "Same MC draw index across paired training seeds, roles and conditions per width"
+  },
+  "criteria": {
+    "absolute_far_improvement_minimum": 0.02,
+    "accurate_far_error_maximum": 0.1,
+    "confirmation_definition": "Both new seed pairs meet all W96 Best-Raw superiority and main-range protection thresholds",
+    "delta_far_ci95_upper_strictly_below": 0.0,
+    "full_generation_definition": "Report M-Raw and predeclared M-Sym separately. Each verdict requires both new W96 Best pairs to pass eight original engineering and two strict patch checks and far raw G error <= 0.10",
+    "maximum_magnetization_w1": 0.1,
+    "maximum_main_error_increase": 0.02,
+    "nearest_neighbor": "Axis G at component distance 1, and separate horizontal/vertical values",
+    "no_adaptive_stop": true,
+    "primary_far": [
+      25,
+      48
+    ],
+    "primary_width": 96,
+    "relative_far_improvement_minimum": 0.2,
+    "sym_reference": "Compare the exact weighted X/-X mixture against equally symmetrized MC references and controls, retaining original cluster counts",
+    "training_in_definition": "Both new M Best-Raw arms pass eight original engineering and two strict patch-control checks at W32/48/64"
+  },
+  "lock_before_fixed_outputs": true,
+  "provenance": {
+    "msrope01_commit": "78ae6aa5b8fdb3c7b04443707878fadc145767ca",
+    "msrope01_manifest_sha256": "fe12334ef2f6c9aba261b782138a6f728435320c6326f16b589dbece482b15d0",
+    "q0a_commit": "c0693904a9859b072c4c4c7fdb07793abc0867bf",
+    "s1r_commit": "fb55b85fa413128c401941871c68a70706a24722"
+  },
+  "reference": {
+    "base_seed": 4918319,
+    "count_each": 2048,
+    "crop_seed_offsets": [
+      20000,
+      25000
+    ],
+    "descriptive_total_conservative_ess_target_per_group": 500,
+    "independent_chains": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "max_cpu_workers": 4,
+    "patch_shuffle_repeats": 8,
+    "primary_chains": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "samples_per_chain": 512,
+    "target": "One open crop per parent and width, from periodic L512 Wolff parents at beta_c, with shared parent identities across widths"
+  },
+  "sampling": {
+    "batch_size_by_width": {
+      "128": 1,
+      "32": 8,
+      "48": 4,
+      "64": 2,
+      "96": 1
+    },
+    "best_count_by_width": {
+      "128": 512,
+      "32": 1024,
+      "48": 1024,
+      "64": 1024,
+      "96": 512
+    },
+    "best_new_generation": 16384,
+    "final_count": 256,
+    "final_new_generation": 3072,
+    "final_prefixes": {
+      "128": {
+        "repeat_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "samples_each": 64
+      },
+      "64": {
+        "repeat_indices": [
+          0
+        ],
+        "samples_each": 256
+      },
+      "96": {
+        "repeat_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "samples_each": 64
+      }
+    },
+    "final_widths": [
+      64,
+      96,
+      128
+    ],
+    "generation_seed_formula": "920000000 + (seed-271830)*1000000 + width_index*10000 + repeat*1000 + batch_start",
+    "max_new_generation": 20480,
+    "namespace_base": 920000000,
+    "pi": {
+      "role": "best",
+      "samples_each_repeat": 64,
+      "scale_numerator": 63,
+      "seed": 271829,
+      "widths": [
+        96,
+        128
+      ]
+    },
+    "pi_new_generation": 1024,
+    "scale": 1.0,
+    "schedule": "cosine",
+    "seed_repeats": 4,
+    "seed_stride": 1000003,
+    "steps": 64,
+    "temperature": 1.0,
+    "widths": [
+      32,
+      48,
+      64,
+      96,
+      128
+    ]
+  },
+  "schema": "ms-rope-02-v1",
+  "scope": "Two new paired training seeds are confirmatory. The old seed is discovery, reevaluated on new open L512 crops.",
+  "training": {
+    "confirmation_seeds": [
+      271830,
+      271831
+    ],
+    "discovery_seed": 271829,
+    "scales": [
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0,
+      1.1,
+      1.2,
+      1.3,
+      1.4,
+      1.5,
+      1.6,
+      1.7,
+      1.8,
+      1.9,
+      2.0,
+      2.1,
+      2.2,
+      2.3,
+      2.4,
+      2.5,
+      2.6,
+      2.7,
+      2.8,
+      2.9,
+      3.0
+    ],
+    "schedule_config_git_sha256": "53ade471acec38c16ee2a99f2bab530fb708749b9c6b4e9c3fed2c6e64e17e17",
+    "schedule_seed": 332829,
+    "schedule_seeds": {
+      "271830": 332830,
+      "271831": 332831
+    },
+    "seed": 271829,
+    "train_widths": [
+      32,
+      48,
+      64
+    ],
+    "updates": 50000,
+    "validation_bank": "S1-R frozen arrays, byte-verified under native ordering",
+    "validation_scale": 1.0
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "chain_seeds": {
+    "0": 1301447088,
+    "1": 4171942037,
+    "2": 1187319397,
+    "3": 1931991052,
+    "4": 1145470530,
+    "5": 3491517445,
+    "6": 4263977194,
+    "7": 577678239
+  },
+  "code_files": {
+    "configs/stage0_l512_test_expanded.json": "3cdb3bacb81c9a2f1f02d71a58450c56f6642a5b911a3121c899bd057777ae10",
+    "msrope02/src/msrope2/reference.py": "cd64964fcab097c72539de5ff88fd2788d61a8ac3748e0adcc88b3718ddff880",
+    "q0_w96_l1_medium_early20/src/q0/common.py": "64a59ec735d73f8061577f6ac7b55dee4df2eb14078aea30f7093029be260197",
+    "q0_w96_l1_medium_early20/src/q0/data.py": "9eaaa9471ae797829abd3d2de375ff44cde37d2e8d3f1df1a5f84e7503b28675",
+    "src/critical_ising/diagnostics.py": "33bbe3bd4d095d3b753606cfeea6077df6a02d4f195b12178ade1ffab1cfa9cd",
+    "src/critical_ising/observables.py": "4d71af15109a16dffce6fd9f0bf9e7c327844d1891d1aa5c671da709a9fc3770",
+    "src/critical_ising/stage1_data.py": "bd0207397c75530da431b22d81acc123f638af1c96c01091953db64a88817bfc",
+    "src/critical_ising/wolff.py": "8224344c087f9b10ef35396756efc70d52d26bd5b41c7ded7147b785d38a7340"
+  },
+  "configs": {
+    "independent": {
+      "adaptation_sweeps": 5.0,
+      "base_seed": 4918319,
+      "betas": [
+        {
+          "label": "critical",
+          "value": 0.44068679350977147
+        }
+      ],
+      "burnin_sweeps": 50.0,
+      "eta_fit_r_max_fraction": 0.25,
+      "eta_fit_r_min": 4,
+      "fft_batch_size": 16,
+      "n_chains": 4,
+      "n_samples_per_chain": 512,
+      "output_dir": "groups/independent",
+      "pilot_cluster_steps": 256,
+      "pilot_rounds": 5,
+      "run_name": "msrope02_l512_independent",
+      "save_samples": true,
+      "sizes": [
+        512
+      ],
+      "sweeps_between_samples": 2.0
+    },
+    "main": {
+      "adaptation_sweeps": 5.0,
+      "base_seed": 4918319,
+      "betas": [
+        {
+          "label": "critical",
+          "value": 0.44068679350977147
+        }
+      ],
+      "burnin_sweeps": 50.0,
+      "eta_fit_r_max_fraction": 0.25,
+      "eta_fit_r_min": 4,
+      "fft_batch_size": 16,
+      "n_chains": 4,
+      "n_samples_per_chain": 512,
+      "output_dir": "groups/main",
+      "pilot_cluster_steps": 256,
+      "pilot_rounds": 5,
+      "run_name": "msrope02_l512_main",
+      "save_samples": true,
+      "sizes": [
+        512
+      ],
+      "sweeps_between_samples": 2.0
+    }
+  },
+  "crop_seed_derivation": "4918319 + group offset (20000/25000) + width",
+  "identity_sha256": "d2d9fd4dea1b44398ec318f46705472e49b6bb5b68e05456ceb2933cfa85b994",
+  "prior_parent_files": {
+    "stage0_l512_test_expanded:chain=0:seed=3092884908": "1e10f595d5f75e28a7ccbe4eb2641d1cdeeedcd895b19f915a7d23635cfd6988",
+    "stage0_l512_test_expanded:chain=1:seed=2241103308": "833637aa295bbbf0c3092e0de4219c45188242809e70973a4abf9b9dd5aface4",
+    "stage0_l512_test_expanded:chain=2:seed=3172832918": "c896e3a7c14a6e5b0b91d7467a17bb744f3fa0d166b12215dbca2139d972b11c",
+    "stage0_l512_test_expanded:chain=3:seed=1233941090": "99ef8bf8503ee769ab9791c9eac6eaba5c0004bfb7c1ceff38126ef9d42aa13e",
+    "stage0_l512_train_expanded:chain=0:seed=4288713801": "db9469021c6ed9fdc4c901f4ebde6b2ad3d97266a4f1bd629450c291b9a5e424",
+    "stage0_l512_train_expanded:chain=1:seed=2949879325": "a5bad4b6b584a5f7db7546e0d5774150096e739431f3a433e607330acbd1249f",
+    "stage0_l512_train_expanded:chain=2:seed=2582635493": "7328d0486c8f2e805b954d111e924b53c3f8e146720016b4b1f9dabfc03aedf6",
+    "stage0_l512_train_expanded:chain=3:seed=1258447296": "ed2d3d2e752a3d05467df020c30f74e4610c1ac3379b953d03f99b845ec4d791",
+    "stage0_l512_train_expanded:chain=4:seed=2254776275": "64fa72fbf39182691175ccaf28dc823b9755b258a6e3f353502e4fb1659a6dbc",
+    "stage0_l512_train_expanded:chain=5:seed=1051093273": "04a34d25568547f1e70dc0a34dc3526d495bd0dc67a3b3a158908e9d9dafb929",
+    "stage0_l512_train_expanded:chain=6:seed=1317352101": "638745a8e49d4b40b9f08c33e2f3126fb0b7c59005fc600d01cddd1fc67cc713",
+    "stage0_l512_train_expanded:chain=7:seed=1782937030": "bae8b7c264df7e2fc240642e310000d0d4fb7a84b42f9b4bebe3aea13612dd07",
+    "stage0_l512_val_expanded:chain=0:seed=2213118228": "a8ff5ecdc46bb97b3085496ca86f034abe9e478d04e6ba5f39fa3c581b3b1f69",
+    "stage0_l512_val_expanded:chain=1:seed=2754532598": "a6ce096f445eb7f9af6d6cdf08d7e36914696568124f564e71b6410f249701cb",
+    "stage0_l512_val_expanded:chain=2:seed=1504345159": "91cde06cd831e5dcf3a4779dc40529e1a26a1e530c9e05fcfa5e84488e368b15",
+    "stage0_l512_val_expanded:chain=3:seed=1654153269": "41d630e45be696dfaf9540f4d2b43cb0e53a7f60abeda60627b5f9316a9a6b38"
+  },
+  "reference": {
+    "base_seed": 4918319,
+    "count_each": 2048,
+    "crop_seed_offsets": [
+      20000,
+      25000
+    ],
+    "descriptive_total_conservative_ess_target_per_group": 500,
+    "independent_chains": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "max_cpu_workers": 4,
+    "patch_shuffle_repeats": 8,
+    "primary_chains": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "samples_per_chain": 512,
+    "target": "One open crop per parent and width, from periodic L512 Wolff parents at beta_c, with shared parent identities across widths"
+  },
+  "schema": "msrope02-independent-mc-v1",
+  "seed_derivation": "SeedSequence([4918319, 0, 512, global_chain_id]) -> uint32",
+  "source_data_manifest_sha256": "bfdb9da62ccc4d2f11a512cbaa58ed335de132b5bb3314e2485c6cfdd5ea4162",
+  "source_quality_sha256": "1751d5fd2d6f6aeaf1995b992c2695042a384b112142c2953b14c2d00bc06eb9",
+  "training_dependency": false,
+  "widths": [
+    32,
+    48,
+    64,
+    96,
+    128
+  ]
+}

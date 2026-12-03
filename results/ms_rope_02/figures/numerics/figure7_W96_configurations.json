@@ -1,0 +1,133 @@
+{
+  "array_file": "figures/numerics/figure7_W96_fields.npz",
+  "array_sha256": "91da8b2a780c0eaa0c1f2e45510c16369cd792ef9bec2aab557f05035f9330e5",
+  "panels": [
+    {
+      "arm": "MC",
+      "sample_index": 0,
+      "seed": 271829,
+      "source": "raw_samples/mc/W96.npz",
+      "source_sha256": "7c5f508d050b8413bc5a3673ebc3ff284dd9ebf35da9ec3844e523aa841d57fc"
+    },
+    {
+      "arm": "F",
+      "sample_index": 0,
+      "seed": 271829,
+      "source": "raw_samples/271829/F/best/W96.npz",
+      "source_sha256": "949b60e5f54b847104096f51fd5979789123acfe0395b15039db8310e321d898"
+    },
+    {
+      "arm": "M",
+      "sample_index": 0,
+      "seed": 271829,
+      "source": "raw_samples/271829/M/best/W96.npz",
+      "source_sha256": "2d196fd3dc478a2f0af5f7c96c94ac18570b0b877639209584a342fdb5afff06"
+    },
+    {
+      "arm": "MC",
+      "sample_index": 1,
+      "seed": 271829,
+      "source": "raw_samples/mc/W96.npz",
+      "source_sha256": "7c5f508d050b8413bc5a3673ebc3ff284dd9ebf35da9ec3844e523aa841d57fc"
+    },
+    {
+      "arm": "F",
+      "sample_index": 1,
+      "seed": 271829,
+      "source": "raw_samples/271829/F/best/W96.npz",
+      "source_sha256": "949b60e5f54b847104096f51fd5979789123acfe0395b15039db8310e321d898"
+    },
+    {
+      "arm": "M",
+      "sample_index": 1,
+      "seed": 271829,
+      "source": "raw_samples/271829/M/best/W96.npz",
+      "source_sha256": "2d196fd3dc478a2f0af5f7c96c94ac18570b0b877639209584a342fdb5afff06"
+    },
+    {
+      "arm": "MC",
+      "sample_index": 0,
+      "seed": 271830,
+      "source": "raw_samples/mc/W96.npz",
+      "source_sha256": "7c5f508d050b8413bc5a3673ebc3ff284dd9ebf35da9ec3844e523aa841d57fc"
+    },
+    {
+      "arm": "F",
+      "sample_index": 0,
+      "seed": 271830,
+      "source": "raw_samples/271830/F/best/W96.npz",
+      "source_sha256": "cbd04a6340b1e976c95fea75b29976dbdcb8de9554aab6e6463673ced2afa004"
+    },
+    {
+      "arm": "M",
+      "sample_index": 0,
+      "seed": 271830,
+      "source": "raw_samples/271830/M/best/W96.npz",
+      "source_sha256": "0efffbdd58e075ab859670dc2eb99b8604af5f49b221a8a58c3f3fc996ad8a5a"
+    },
+    {
+      "arm": "MC",
+      "sample_index": 1,
+      "seed": 271830,
+      "source": "raw_samples/mc/W96.npz",
+      "source_sha256": "7c5f508d050b8413bc5a3673ebc3ff284dd9ebf35da9ec3844e523aa841d57fc"
+    },
+    {
+      "arm": "F",
+      "sample_index": 1,
+      "seed": 271830,
+      "source": "raw_samples/271830/F/best/W96.npz",
+      "source_sha256": "cbd04a6340b1e976c95fea75b29976dbdcb8de9554aab6e6463673ced2afa004"
+    },
+    {
+      "arm": "M",
+      "sample_index": 1,
+      "seed": 271830,
+      "source": "raw_samples/271830/M/best/W96.npz",
+      "source_sha256": "0efffbdd58e075ab859670dc2eb99b8604af5f49b221a8a58c3f3fc996ad8a5a"
+    },
+    {
+      "arm": "MC",
+      "sample_index": 0,
+      "seed": 271831,
+      "source": "raw_samples/mc/W96.npz",
+      "source_sha256": "7c5f508d050b8413bc5a3673ebc3ff284dd9ebf35da9ec3844e523aa841d57fc"
+    },
+    {
+      "arm": "F",
+      "sample_index": 0,
+      "seed": 271831,
+      "source": "raw_samples/271831/F/best/W96.npz",
+      "source_sha256": "f681c594cae2c2e446aa7ff495f8998856ed5e0324e9e2c5ba217937ac9d8dcd"
+    },
+    {
+      "arm": "M",
+      "sample_index": 0,
+      "seed": 271831,
+      "source": "raw_samples/271831/M/best/W96.npz",
+      "source_sha256": "15aa95adad25561c23f1afc8bc4e2cb4bfb78b3d087e9f4cbe6ca47f8e161243"
+    },
+    {
+      "arm": "MC",
+      "sample_index": 1,
+      "seed": 271831,
+      "source": "raw_samples/mc/W96.npz",
+      "source_sha256": "7c5f508d050b8413bc5a3673ebc3ff284dd9ebf35da9ec3844e523aa841d57fc"
+    },
+    {
+      "arm": "F",
+      "sample_index": 1,
+      "seed": 271831,
+      "source": "raw_samples/271831/F/best/W96.npz",
+      "source_sha256": "f681c594cae2c2e446aa7ff495f8998856ed5e0324e9e2c5ba217937ac9d8dcd"
+    },
+    {
+      "arm": "M",
+      "sample_index": 1,
+      "seed": 271831,
+      "source": "raw_samples/271831/M/best/W96.npz",
+      "source_sha256": "15aa95adad25561c23f1afc8bc4e2cb4bfb78b3d087e9f4cbe6ca47f8e161243"
+    }
+  ],
+  "width": 96
+}

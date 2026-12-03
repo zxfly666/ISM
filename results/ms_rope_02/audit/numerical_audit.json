@@ -1,0 +1,105 @@
+{
+  "audit_source_sha256": "2fbf90dacbb4c5ea8f67f19a2ef66cdffdfad4f88df85348e77b5ceb90fe48df",
+  "comparisons": [
+    {
+      "all_intervals_reaggregated": true,
+      "all_raw_sym_draws_recomputed": true,
+      "draws": 2000,
+      "kind": "best",
+      "passed": true,
+      "physical_arms": 6,
+      "width": 32
+    },
+    {
+      "all_intervals_reaggregated": true,
+      "all_raw_sym_draws_recomputed": true,
+      "draws": 2000,
+      "kind": "best",
+      "passed": true,
+      "physical_arms": 6,
+      "width": 48
+    },
+    {
+      "all_intervals_reaggregated": true,
+      "all_raw_sym_draws_recomputed": true,
+      "draws": 2000,
+      "kind": "best",
+      "passed": true,
+      "physical_arms": 6,
+      "width": 64
+    },
+    {
+      "all_intervals_reaggregated": true,
+      "all_raw_sym_draws_recomputed": true,
+      "draws": 2000,
+      "kind": "sensitivity",
+      "passed": true,
+      "physical_arms": 12,
+      "width": 64
+    },
+    {
+      "all_intervals_reaggregated": true,
+      "all_raw_sym_draws_recomputed": true,
+      "draws": 2000,
+      "kind": "best",
+      "passed": true,
+      "physical_arms": 6,
+      "width": 96
+    },
+    {
+      "all_intervals_reaggregated": true,
+      "all_raw_sym_draws_recomputed": true,
+      "draws": 2000,
+      "kind": "sensitivity",
+      "passed": true,
+      "physical_arms": 12,
+      "width": 96
+    },
+    {
+      "all_intervals_reaggregated": true,
+      "all_raw_sym_draws_recomputed": true,
+      "draws": 2000,
+      "kind": "pi",
+      "passed": true,
+      "physical_arms": 4,
+      "width": 96
+    },
+    {
+      "all_intervals_reaggregated": true,
+      "all_raw_sym_draws_recomputed": true,
+      "draws": 2000,
+      "kind": "best",
+      "passed": true,
+      "physical_arms": 6,
+      "width": 128
+    },
+    {
+      "all_intervals_reaggregated": true,
+      "all_raw_sym_draws_recomputed": true,
+      "draws": 2000,
+      "kind": "sensitivity",
+      "passed": true,
+      "physical_arms": 12,
+      "width": 128
+    },
+    {
+      "all_intervals_reaggregated": true,
+      "all_raw_sym_draws_recomputed": true,
+      "draws": 2000,
+      "kind": "pi",
+      "passed": true,
+      "physical_arms": 4,
+      "width": 128
+    }
+  ],
+  "comparisons_checked": 10,
+  "complete": true,
+  "draws_checked": 20000,
+  "method": "Every raw field independently recomputed with odd-rFFT/integer products; all20000MC and generation draws replayed; Raw/Sym atom-mass W1, all scalar/curve intervals, contrasts and gates independently verified.",
+  "passed": true,
+  "protocol_sha256": "8a17494c8a700b606e195be777991964c808db445f47703bb6b14735f979993d",
+  "randomized_symmetry_files_replayed": 52,
+  "schema": "msrope02_independent_numerical_audit_v1",
+  "scope": "Numerical evaluation and raw artifact identities. Training/source/MC-quality provenance is retained in dedicated upstream manifests; no new model inference.",
+  "summary_sha256": "e174f47ac65e5f31992f7232286b8b8d031a34b2a50ec8a5bc8eed381bbacf78"
+}

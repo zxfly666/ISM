@@ -1,0 +1,17 @@
+{
+  "chain": 4,
+  "config_sha256": "f3d74ca179adfcbebd09a9390d8d5a95715db5d545081af9bc90cf447acac380",
+  "files": {
+    "local_gibbs.json": "4698b8d71101a2837cdc6353543793f25a489efc1c16add7aa9357b6a6cee1d4",
+    "metrics.json": "caa8567b3bcc5cb0bb02f005cbaacaa8e91d1115b9a58fbdc39fe9c9e18a7684",
+    "observables.npz": "5147ffc0bd98341ed2cf792ce90887a54c13b12a7ae81056ce41749581c5ddf4",
+    "parents.npz": "3b2337d14d975865b5bebdbadc7b5f4aead3bf2a654e6b74f3ab5e855bec7822",
+    "sampler.json": "1840bb4d7a6109b9224d43459048aa93ae926a9a7a2cdda6d773affcb1ebb6cf",
+    "series.csv": "f7c8f78c6b8adcd30b3d87abc5349031a09d5c14ffb0cd52ee43bc5fbf686115",
+    "series.npz": "ab95afa9a4512362922e851c265d694452c69a91e9b77c7876ef99ab918a7c6f"
+  },
+  "seed": 1145470530,
+  "spins_sha256": "4e03e8cf3956d4a850dbae5ebf041268f93aafb6919ec7d8c6cea8c4319dc5fa",
+  "split": "independent",
+  "status": "complete"
+}

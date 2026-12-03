@@ -1,0 +1,42 @@
+[
+  {
+    "absolute_error": 5.783341420650262e-05,
+    "binomial_se": 2.5319630442248935e-05,
+    "count": 43244352.0,
+    "empirical_p_plus": 0.028537645794761823,
+    "exact_p_plus": 0.028595479208968325,
+    "neighbor_sum": -4.0
+  },
+  {
+    "absolute_error": 4.1825625230751395e-05,
+    "binomial_se": 8.446262498455352e-05,
+    "count": 17526032.0,
+    "empirical_p_plus": 0.14648843503195702,
+    "exact_p_plus": 0.14644660940672627,
+    "neighbor_sum": -2.0
+  },
+  {
+    "absolute_error": 0.00017246803521875353,
+    "binomial_se": 0.00014847039405667056,
+    "count": 11341232.0,
+    "empirical_p_plus": 0.5001724680352188,
+    "exact_p_plus": 0.5,
+    "neighbor_sum": 0.0
+  },
+  {
+    "absolute_error": 7.347237469024215e-05,
+    "binomial_se": 8.376322001691092e-05,
+    "count": 17823120.0,
+    "empirical_p_plus": 0.8534799182185835,
+    "exact_p_plus": 0.8535533905932737,
+    "neighbor_sum": 2.0
+  },
+  {
+    "absolute_error": 1.2956903839844713e-06,
+    "binomial_se": 2.504498186874007e-05,
+    "count": 44282992.0,
+    "empirical_p_plus": 0.9714058164814157,
+    "exact_p_plus": 0.9714045207910317,
+    "neighbor_sum": 4.0
+  }
+]
