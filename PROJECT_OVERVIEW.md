@@ -32,63 +32,51 @@ LatticeShift 用临界 Ising 系统研究尺度外推。模型从有限窗口和
 
 ### 研究路线图
 
-箭头上的问题说明为什么需要下一组实验。图中合并节点表示围绕同一问题开展了多项实验，各自的训练和权重谱系见下文。虚线标出跨仓库的问题对照或还待验证的方向。
+[![临界 Ising 研究路线图。以同尺寸基线和冻结扩窗为起点，展开真实距离、RoPE、注意力与磁化、模型架构、联合生成和重整化六条研究线。每条列出目的、主要结果与下一问。](docs/figures/research-roadmap.png)](docs/figures/research-roadmap.png)
 
-```mermaid
-flowchart TB
-    idea["老师的研究设想<br/>有限窗口能否学到<br/>跨尺度关系？"]
-    base["项目验证方案<br/>匹配 MC 与局部真值"]
-    hc["HC-01～05<br/>开放窗口生成基线"]
-    ism["ISM-07<br/>周期 L64 生成基线"]
-    expand["HC-06 / ISM-08<br/>各自冻结权重扩窗"]
-    geometry["ISM-10 / 14 / 15<br/>ISM-24 / 26<br/>窗口、间距与坐标"]
-    positional["HC-07～09<br/>ISM-34 / 35 / 39 / 40<br/>编码覆盖与基线复现"]
-    joint["ISM-21～23 / 32<br/>条件预测到整场生成"]
-    local["ISM-27～31<br/>固定真值诊断扩容"]
-    decay["HC-10～14<br/>注意力衰减<br/>磁化与采样诊断"]
-    q0["ISM-36～38<br/>固定尺寸下的偏磁"]
-    mechanism["ISM-41～44<br/>前缀、容量与 MASK"]
-    rg["ISM-33<br/>粗尺度训练先导"]
-    rg2["ISM-45<br/>粗变量、真实抽点<br/>与坐标增广"]
-    arch["待正式检验<br/>Sparse Attention<br/>Loop Transformer"]
+点击图片可查看大图。图中的箭头表示实验之间的问题衔接。下面按路线列出关键结果和证据，各轮完整对照及权重谱系见后面的实验表。
 
-    idea --> base
-    base --> hc
-    base --> ism
-    hc -->|"同尺寸达标，能外推吗？"| expand
-    ism --> expand
-    expand -->|"点数或距离导致退化？"| geometry
-    expand -->|"扩大编码覆盖有用吗？"| positional
-    expand -->|"局部改善能传到整场吗？"| joint
-    geometry -->|"细几何收益不稳，误差在哪？"| local
-    geometry -->|"块聚合有额外作用吗？"| rg
-    positional -->|"距离加权和采样哪里偏？"| decay
-    positional -->|"远距改善，整体为何仍失败？"| mechanism
-    decay -.->|"固定 W96 时偏磁还在吗？"| q0
-    joint -->|"生成收益未确认，误差在哪？"| mechanism
-    rg -->|"粗任务改善，能迁移到细场吗？"| rg2
-    local -.->|"大窗口怎样保住局部精度？"| arch
+#### 从同尺寸基线到冻结扩窗（HC-01–06、ISM-07–08）
 
-    classDef question fill:#eaf2ff,stroke:#496da6,color:#172b4d
-    classDef collaborator fill:#eaf7f1,stroke:#3e7d67,color:#173b30
-    classDef planned fill:#fff3dc,stroke:#9a6724,color:#4c320e
-    class idea,base question
-    class hc,decay collaborator
-    class arch planned
-```
+- **目的。** 合作者先核对独立 Monte Carlo 参考、父场尺寸和开放裁剪，ISM 先建立周期 L64 生成基线。两边随后冻结各自的权重，问已有规律能否迁移到更大的输入。
+- **主要结果。** HC-03 的三个训练宽度通过工程门。HC-06 扩到 W128 后，已计分距离内的连通关联相对误差约为 41.98%，对应 MC–MC 约为 0.83%。预设的未见距离尾部由 W192 和 W256 检验，两者均偏离 MC。ISM-08 在周期 L128 的距离 33–64 上，原始关联 NRMSE 为 22.09%。[两仓库早期结果对照](docs/EARLY_BASELINE_COMPARISON_PUBLIC_ZH.md) · [ISM 冻结扩窗结果](artifacts/final_l128_zero_shot/final_summary.json)
+- **引出的下一轮。** 直接扩窗同时改变了点数、物理距离范围和编码覆盖，因此分别引出真实几何对照与 RoPE 乘数对照。
 
-#### Idea、实验编号与轮次衔接
+#### 真实距离与细几何（ISM-10、12、14、15、24–26）
 
-| 老师的 idea / 项目的做法 | 实验衔接与留下的问题 |
-|---|---|
-| **项目基线：独立物理参考与直接外推** | **HC-01/02 → HC-03 → HC-06**：校验参考和开放边界后，先确认已见窗口的生成质量，再冻结模型检验更大窗口。**ISM-07 → ISM-08** 在周期晶格上做对应的基线与扩容检验。两条路线共同暴露了外推退化。 |
-| **多尺寸与真实间距：拆开训练覆盖和几何对应** | **ISM-10/12/14 → ISM-15 → ISM-24 → ISM-26**：初筛出现长程收益与局部代价，坐标单独贡献也不清楚，因而使用同一物理数据做多种子坐标对照。真实坐标的收益随任务变化，G 再分开尺寸与间距；控制跨度后细排列增益未确认，引出 I。 |
-| **多尺度编码：校准基线并分开乘数与频率底数** | **HC-07 → HC-08 → HC-09**：固定乘数之后测试多乘数，再用等步数与固定 1.0 对照，检查收益是否只来自见过推理乘数。**HC-03 ⇢ ISM-34 → ISM-39 → ISM-40**：复现原协议作为固定乘数对照，随后检验单对收益能否在新训练种子上重复。**HC-03/07 ⇢ ISM-35** 专门查频率底数，历史权重的成对比较仍待补齐。 |
-| **注意力衰减：区分模型内部读数和生成物理量** | **HC-10** 逐层逐头测注意力随距离的变化，**ISM-25** 逐距离复算生成的两点关联。**HC-11 至 HC-14** 并行检查中心裁剪、精确局部条件、采样步数和偏磁时段。**HC-14 ⇢ ISM-36 → ISM-37/38**：偏磁在早期形成后，先查固定宽度时是否仍出现，再分别检验平衡续训和冻结权重的采样干预。 |
-| **稀疏注意力：先找出扩容时哪些交互影响局部判断** | **ISM-12/13、ISM-27 → ISM-28 → ISM-29/31** 给出局部—全局分支、远处输入和仅观测 K/V 的相关证据。去掉未观测 K/V 后，扩容不变性仍不足以保证准确，引出精确局部任务。宽尺寸训练改善均值后，最坏模式仍待解决。分层稀疏注意力的效率与物理保真仍待正式对照。 |
-| **Loop Transformer：测试重复计算能否改善外推** | **ISM-31、ISM-43** 提供局部真值与容量对照的参照。它们留下的问题是扩大训练覆盖或加宽模型后仍有误差。固定参数量改变循环次数、与计算量相近的模型配对的实验尚无独立编号。 |
-| **联合生成：从条件误差追到采样误差** | **ISM-21 → ISM-22 → ISM-23**：拆开掩码与查询的贡献，再用独立参考复核生成收益。**ISM-32** 另检验末段 MASK 覆盖和等调用纠错。**ISM-40 → ISM-41 → ISM-42 → ISM-43 → ISM-44**：完整质量未过后，依次追问偏差何时出现、给真实前缀后是否还在、加宽是否有用，以及改变 MASK 上下文或续训能否同时改善条件和自由生成。共享潜变量仍是后续设想。 |
-| **重整化：粗任务的收益能否传到细场** | **ISM-33 → ISM-45**：粗任务学得更好，但细尺度迁移未确认。RG‑2 加入纯坐标、实际抽点和块多数票对照，追问细场的变化来自何种操作。独立确认阶段尚未启动。 |
+- **目的。** 保持模型或物理数据可比，分别改动窗口、真实间距与坐标，定位收益来自训练覆盖还是精细位置关系。
+- **主要结果。** ISM-10 单种子筛选中，匹配坐标组的中长程误差从 0.1643 降至 0.0466，短程误差却从 0.0354 升至 0.0541。ISM-12 的局部—全局分支减轻了远端 MASK 干扰，坐标的独立增益仍低于预设阈值。ISM-14 修正旧对照后只保留单种子信号，ISM-15 的多种子比较进一步发现真实坐标的收益随任务反转。[早期筛选与更正](experiments/HISTORY_ZH.md) · [多种子几何对齐](experiments/geometry-aligned-conditioning/README.md)
+- **引出的下一轮。** ISM-24 将训练尺寸与真实间距分开。真实间距改善了 W48 留出间距任务，尺寸覆盖改善了 W96 连续任务，固定总跨度后的细排列增益未确认。ISM-26 因此单独对照真实细几何、等距坐标和随机对应。指定 H48 任务相对随机对应有实质收益，H96 仍出现反转。这引出下一步固定局部真值来查扩容失准。[G 报告](experiments/size-spacing-factorial/REPORT_ZH.md) · [I 报告](experiments/fine-geometry-identification/REPORT_ZH.md)
+
+#### RoPE 编码覆盖与复现（HC-07–09、ISM-34、35、39、40）
+
+- **目的。** 在合作者的多窗口试验中改变编码乘数，检验推理乘数是否需要训练覆盖。ISM 另复现固定乘数基线，拆开乘数覆盖、频率底数和权重选择。
+- **主要结果。** HC-07/08 的历史比较中，W128 连通关联误差从 82.06% 降至 36.70%，两组使用的最佳权重来自不同训练步数。HC-09 固定 50k 步后，分组训练在该连通关联指标上优于固定 1.0，固定 0.3 的近距连通关联误差更低。总体排序随距离区间和统计量变化。ISM-34 通过原工程门，较严的 W64 复现门未过。ISM-35 的历史底数配对仍缺对照，现有同一训练的权重比较显示，磁化更接近参考时 W96 主区间的原始关联误差仍可能变大。[HC 等步数比较](https://github.com/zdacongming-glitch/Hackathon-3/blob/75294f8e5c29f882c718e4f6d2bb69db34c305cf/results/stage3_multiscale/README.md#等步数同条件对照) · [ISM 复现](https://github.com/zxfly666/ISM/blob/fb55b85fa413128c401941871c68a70706a24722/results/stage1_replication_20261203/REPORT_ZH.md) · [底数对照](https://github.com/zxfly666/ISM/blob/db16f5120f72d30c8ee273d66365c3043b385182/results/stage1_stage3_bridge_20261203/REPORT_ZH.md)
+- **引出的下一轮。** ISM-39 的单训练配对给出远距改善，ISM-40 的两个新训练配对分别降低 W96 远距原始关联误差 36.87 和 17.25 个百分点，达到主判据。训练内能力及 W96 完整质量仍未过门，继而需要追查误差何时出现，以及有没有独立于偏磁的结构残差。[两对新种子报告](https://github.com/zxfly666/ISM/blob/22229394ed0bc68155fbe1afdebcf2f45493a2f1/results/ms_rope_02/REPORT_ZH.md)
+
+#### 注意力衰减、早期偏磁与采样（HC-10–14、ISM-25、36–38）
+
+- **目的。** 分别追踪注意力权重随距离的变化、生成样本的两点关联，以及采样何时开始偏向单一自旋方向。
+- **主要结果。** HC-10 的逐层诊断观察到随距离总体减弱的单键注意力，也存在局部峰谷。ISM-25 则在冻结样本上复算物理关联，原 W96 长程区间仍高估约三成。HC-11/12 表明直接生成的 W96 已有偏差，对 W128 另做精确 Gibbs 检验时，部分低 MASK 的单点条件预测仍较准。HC-13 增加采样步数改善近距连通关联，远距原始关联未同步恢复。HC-14 的偏磁主要在最早约 5% 的揭开过程中形成。[HC 距离与生成诊断](https://github.com/zdacongming-glitch/Hackathon-3/blob/75294f8e5c29f882c718e4f6d2bb69db34c305cf/results/stage3_multiscale/README.md) · [HC 翻转诊断](https://github.com/zdacongming-glitch/Hackathon-3/blob/75294f8e5c29f882c718e4f6d2bb69db34c305cf/results/stage3_multiscale/spin_symmetry/README.md) · [ISM 逐距离复算](experiments/size-spacing-factorial/supplemental/generation-curves-20261116/README_ZH.md)
+- **引出的下一轮。** ISM-36 固定 W96 和 RoPE 乘数后仍有偏磁。以它为基座，ISM-37 的成对翻转续训未过预设门。ISM-38 的在线对称化使平均磁化更接近零，增加步数改善能量，关联误差仍有较大不确定性。由此继续检验修正方向偏差后剩余的长程结构误差。[Q0 训练对照](https://github.com/zxfly666/ISM/blob/dc7ea57c856054a5d2236b7da3549b760db9c8cb/results/q0b_paired_flip_20261202/REPORT_ZH.md) · [Q0 采样对照](https://github.com/zxfly666/ISM/blob/e9d6f6515097720e943601e05a43c858e395c76e/results/q0c_frozen_sampling_20261202/REPORT_ZH.md)
+
+#### 扩容下的局部准确性与架构设想（ISM-27–31、43）
+
+- **目的。** 保持局部真值不变，检验仅让观测自旋进入 K/V、增加训练窗口覆盖以及增宽模型，能否改善扩容后的条件预测。
+- **主要结果。** ISM-27 在固定 clock 下得到扩容不变性，局部能力仍未达标。ISM-28 的 dense 模型能通过 4×4 精确任务，扩到 8×8 后失准。ISM-29 在固定 clock 下有相对收益，逐种子的绝对门仍为 0/3。ISM-31 的 W20 平均精确 KL 从 0.092391 降至 0.009247，最坏误差绝对门仍为 0/6。ISM-43 的增宽增头结果因训练谱系而异。[精确任务与尺寸泛化](experiments/REPORT_ZH.md) · [容量对照](https://github.com/zxfly666/ISM/blob/137637044f28ff14a1f4e64d6d620988bc87a8b3/results/ms_capacity_01/REPORT_ZH.md)
+- **引出的下一轮。** 分层 Sparse Attention 要在可比的 dense 基线上测计算成本和长程保真。Loop Transformer 要固定参数量改变循环次数，并与计算量相近的模型比较。两项架构设想都还没有独立编号和正式结果。
+
+#### 条件预测到联合生成（ISM-21–23、32、41–44）
+
+- **目的。** 查清条件改善能否传到整场生成，并用冻结权重干预区分早期前缀、MASK 上下文和后续采样的影响。
+- **主要结果。** ISM-21 的两项主指标通过，顺序 TV 变差。ISM-22 拆分掩码与查询后，条件 KL 改善，生成未通过校正后的主门。ISM-23 更换独立参考后仍未确认生成收益。ISM-32 检验少 MASK 覆盖和等调用纠错，两项联合区间均跨零。[条件与生成综合报告](experiments/REPORT_ZH.md) · [末期干预结果](experiments/late-mask-coverage-and-committed-spin-correction/RESULTS_ZH.md)
+- **引出的下一轮。** ISM-41 的早段对称化能缓解部分误差。ISM-42 给主要诊断模型真实 MC 前缀后，W96 上后续生成点对的远距关联误差从 38.28% 降至 21.91%，仍有残差。ISM-43 随后测试容量解释，收益因谱系而异。ISM-44 进一步比较 MASK 干预与续训。该续训中软标签在两条固定训练谱系上都改善了条件预测，W64 自由生成的误差点估计仍高于 Control。ISM-44 的原始报告尚无公开链接。共享潜变量能否用更少采样轮次保留联合依赖，仍待验证。[早段对称化](https://github.com/zxfly666/ISM/blob/cf9b5e7a45ee0b8a28eb756c11d8d5317f497e2a/results/ms_mechanism_01/REPORT_ZH.md) · [真实前缀对照](https://github.com/zxfly666/ISM/blob/2125daf292e95f810acb7e8929b4650e97fe31af/results/ms_mechanism_02/REPORT_ZH.md)
+
+#### 重整化与细尺度迁移（ISM-33 → ISM-45）
+
+- **目的。** 先问粗数据能否改善粗任务并迁移到细尺度，再用等预算对照区分纯坐标增广、真实抽点与块多数投票。
+- **主要结果。** ISM-33 的三个旧谱系都改善了粗任务，W96 细尺度主比较的两类区间跨零。ISM-45 的两个开发种子在 256 步下，多数投票组的长程误差均低于连续细场组和真实抽点组。纯坐标增广组的点估计更好，多数投票组也相对细场组有能量代价。[RG 先导](experiments/rg-coarse-data-training-transfer/REPORT_ZH.md) · [RG‑2 四臂报告](https://github.com/zxfly666/ISM/blob/9e9080b2863ec37dc2818f4558626cfd0cbb7617/experiments/rg2-v12-fresh-four-arm/REPORT_ZH.md)
+- **引出的下一轮。** 独立确认阶段 C 尚未启动。现有结果提出了一个可做的确认问题，多数投票的收益能否在保留纯坐标对照、能量和局部指标的条件下复现。
 
 ### 合作者 Hackathon-3：从参考分布到生成失效诊断
 
