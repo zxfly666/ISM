@@ -1,0 +1,83 @@
+{
+  "independent_chain_ids": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "independent_fields": 2048,
+  "independent_spins_sha256": "ef6098aa2e181ea4e3a751c09e53fd657f2b71591744606c82d937105c80140f",
+  "label": "TEST",
+  "mc_vs_mc": {
+    "G_axis_main_relative_error": 0.0028747530843971627,
+    "G_connected_main_relative_error": 0.00222049430365813,
+    "G_diagonal_main_relative_error": 0.0016089646612927016,
+    "G_raw_far_relative_error": 0.0031510486948782696,
+    "G_raw_main_relative_error": 0.0018904312457886006,
+    "G_raw_shared_far_relative_error": 0.0031510486948782696,
+    "G_raw_shared_far_signed_error": -0.0010103689042931009,
+    "W1_M": 0.009703318277994793,
+    "W1_abs_M": 0.007148318820529515,
+    "W1_energy": 0.001402509973404255,
+    "abs_delta_Binder": 0.0041568144876221735,
+    "energy_mean": -1.4144395327737147,
+    "mean_M2": 0.33465423848893905,
+    "mean_M4": 0.14466139402547962
+  },
+  "median_errors": {
+    "G_connected_main_relative_error": 0.12252118261339005,
+    "G_raw_main_relative_error": 0.122112609584896
+  },
+  "primary_chain_ids": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "primary_spins_sha256": "186cadc0b8b35aba792d236b8639dff55577e58c684f977706749be73e7f19bb",
+  "repeats": 8,
+  "rows": [
+    {
+      "G_connected_main_relative_error": 0.12188040297270361,
+      "G_raw_main_relative_error": 0.12147187846312883,
+      "seed": 4953119
+    },
+    {
+      "G_connected_main_relative_error": 0.12382164623231061,
+      "G_raw_main_relative_error": 0.12341295222464597,
+      "seed": 4953120
+    },
+    {
+      "G_connected_main_relative_error": 0.12200705191108344,
+      "G_raw_main_relative_error": 0.1215985689250869,
+      "seed": 4953121
+    },
+    {
+      "G_connected_main_relative_error": 0.12237996970055204,
+      "G_raw_main_relative_error": 0.12197148157993834,
+      "seed": 4953122
+    },
+    {
+      "G_connected_main_relative_error": 0.12311026700557798,
+      "G_raw_main_relative_error": 0.12270158700382977,
+      "seed": 4953123
+    },
+    {
+      "G_connected_main_relative_error": 0.12266239552622807,
+      "G_raw_main_relative_error": 0.12225373758985368,
+      "seed": 4953124
+    },
+    {
+      "G_connected_main_relative_error": 0.12213229465621334,
+      "G_raw_main_relative_error": 0.1217237229008836,
+      "seed": 4953125
+    },
+    {
+      "G_connected_main_relative_error": 0.12311160479171869,
+      "G_raw_main_relative_error": 0.12270297555548239,
+      "seed": 4953126
+    }
+  ],
+  "tile_size": 12,
+  "width": 48
+}

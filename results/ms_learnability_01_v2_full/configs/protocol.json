@@ -1,0 +1,39 @@
+{
+  "bootstrap_draws": 2000,
+  "far_W64": [
+    17,
+    32
+  ],
+  "formal_max_seconds": 21600,
+  "name": "MS-Learnability-01 V2",
+  "near_W64": [
+    2,
+    16
+  ],
+  "precision": "CUDA BF16 autocast",
+  "primary_decisions": [
+    "M",
+    "L"
+  ],
+  "repo_sources": {
+    "src/mslearnability/__init__.py": "9d94136830a90c2009f89856a9587267907ac51ce82d19bfd2fb78427b3245d2",
+    "src/mslearnability/artifacts.py": "b16bff245516d0a415ad793adf7002dcb94548348ce67b8a78eceb37c852608f",
+    "src/mslearnability/context.py": "937cb23e0bdc4b5665a0cdc31b69af481f401ea4de730aa9f0f0aad79ae86fa3",
+    "src/mslearnability/diagnostics.py": "d1ba66310982903cb1fcb8c8e510735ffbb0dea62a7b3ffc011f14476a39a65a",
+    "src/mslearnability/diagnostics_reporting.py": "92c4759d9ada6264f17d2bfb6014f3162c592cb64cd04b65188a452a587d0fe7",
+    "src/mslearnability/generation.py": "ff3deededfbcd768081bf3e098c0a3fb0a3cdddaafbcd3c9f697500f04be94c0",
+    "src/mslearnability/physics.py": "2c8ebd2d565c41a35d4b9f648ceca98341950dff36185a9271595c4196cc4b6b",
+    "src/mslearnability/physics_audit.py": "afd723837cbbdfea2a0b675cda9befc569c1b31306a23a9840dad5eae3cf1746",
+    "src/mslearnability/reporting.py": "9550b65a0f2ff41ea7550a71cb432aefcf2f58f18e163f0a5f6865fd8cfb2258",
+    "src/mslearnability/runner.py": "9d2ed745d2e06c52762ece054874cf5f9f6304a1d117d4c6a25f96463cf69d0a",
+    "src/mslearnability/teacher.py": "7df390a7650ed47e6e2bc74dab37251868ce08cbc18ef4d45e8f894bd340df53",
+    "src/mslearnability/training.py": "9075c2c51d0238e24e7705d0e1d0c7a2576477c0bce3ca63e86ff6ac453f0422",
+    "src/mslearnability/training_inputs.py": "9f6950c5c4debd6b52127628da261f6b22d656d2dc99275bd55c2841251d9d38",
+    "src/mslearnability/training_reporting.py": "537e3206dc6f05422a9f0afca94b2ab9c2e36f006afb21372a4955d9978a1b35"
+  },
+  "seed_order": [
+    271830,
+    271831
+  ],
+  "spec_sha256": "bbe6e402773d1feebec5cc42342beda1f992cded3f3a92daa8a3228bc35cc86e"
+}

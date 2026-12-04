@@ -1,0 +1,26 @@
+{
+  "all_h_s_inputs_bitwise_matched": true,
+  "auxiliary_microbatches": 2500,
+  "complete": true,
+  "fallback_microbatches": 0,
+  "fixed_k_counts": {
+    "0": 250,
+    "1": 250,
+    "128": 250,
+    "16": 250,
+    "2": 250,
+    "256": 250,
+    "32": 250,
+    "4": 250,
+    "64": 250,
+    "8": 250
+  },
+  "input_sha256": "862a55d9b77c7fa9ec82230d7f71538bcb8e2b347242d1f0c337fdf058ce5aac",
+  "ordinary_inputs_and_dropout_all_arms_bitwise_matched": true,
+  "ordinary_microbatches": 27500,
+  "seed": 271831,
+  "soft_fraction": 0.025,
+  "soft_mean_inverse_t": 1.0002442400097433,
+  "soft_microbatches": 750,
+  "updates": 15000
+}

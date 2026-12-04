@@ -1,0 +1,13 @@
+{
+  "distinct_from_dev": true,
+  "nested_shape": [
+    32,
+    48,
+    64,
+    96,
+    128
+  ],
+  "path": "/root/q0_medium_20261202/msrope02/releases/ms_rope_02/raw_samples/mc/W128.npz",
+  "sha256": "052347b2a5f1068ea3bf536df43545162cacce8a3af017081ccc69c32c75752d",
+  "training_already_locked": true
+}

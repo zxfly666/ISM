@@ -1,0 +1,72 @@
+{
+  "P3": {
+    "A": [
+      64,
+      512
+    ],
+    "B": [
+      64,
+      512
+    ],
+    "C": [
+      64,
+      512
+    ],
+    "D": [
+      64,
+      512
+    ],
+    "F": [
+      128,
+      256
+    ],
+    "J": [
+      64,
+      256
+    ],
+    "N": [
+      128,
+      256
+    ]
+  },
+  "P3_samples": 5632,
+  "design": "Predefined full tier after minimum results were inspected; overlapping frozen simulation identities are not independent replication.",
+  "hard_stop_epoch": null,
+  "launcher_sha256": "7a9bf79cfb4e842df2d7eb451840e803204708084605399f41d62e5164a62c5e",
+  "protocol_sha256": "a6ba5dcf8fe10d0756298053895694641f35b0b8ed5d6a2c2bb9e5a44cefd9f5",
+  "scope": "full_after_minimum",
+  "source_audit_sha256": "e0f5dac893df818baba0310598d76b6c1e1cd99ac3ebcbdea62e6ebd917d6be9",
+  "source_run": "/root/q0_medium_20261202/results/ms_learnability_01_v2",
+  "source_status_sha256": "746f81e4b1ac2e953b03974066f8b49e0f6b1aedeaf820af7dc092466c0185a5",
+  "stage_C": {
+    "C": {
+      "W128_E64": 256,
+      "W32_E64": 128,
+      "W48_E64": 128,
+      "W64_E64": 512,
+      "W64_R64": 256,
+      "W96_E64": 256
+    },
+    "H": {
+      "W128_E64": 256,
+      "W32_E64": 128,
+      "W48_E64": 128,
+      "W64_E64": 512,
+      "W64_R64": 256,
+      "W96_E64": 256
+    },
+    "S": {
+      "W128_E64": 256,
+      "W32_E64": 128,
+      "W48_E64": 128,
+      "W64_E64": 512,
+      "W64_R64": 256,
+      "W96_E64": 256
+    }
+  },
+  "stage_C_samples": 9216,
+  "tier": "full",
+  "training_start": "All six trajectories start again from the published 50k Final checkpoint; no outcome-based tier, arm, or checkpoint selection.",
+  "training_update_count": 90000,
+  "updates_per_branch": 15000
+}

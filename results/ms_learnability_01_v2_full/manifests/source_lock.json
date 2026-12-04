@@ -1,0 +1,40 @@
+{
+  "DEV": {
+    "path": "/root/q0_medium_20261202/mscapacity01/releases/ms_capacity_01/raw_samples/mc/W128.npz",
+    "sha256": "1157e42f7367ddbf3aa6740717304fcb1d91f80536b7c718512fc6b1bcfc1582",
+    "source": "stage0_l512_test_expanded"
+  },
+  "TEST": {
+    "path": "/root/q0_medium_20261202/msrope02/releases/ms_rope_02/raw_samples/mc/W128.npz",
+    "sha256": "052347b2a5f1068ea3bf536df43545162cacce8a3af017081ccc69c32c75752d",
+    "sources": [
+      "msrope02_l512_independent",
+      "msrope02_l512_main"
+    ]
+  },
+  "nested_widths": [
+    32,
+    48,
+    64,
+    96,
+    128
+  ],
+  "weights": {
+    "medium_271830": {
+      "path": "/root/q0_medium_20261202/mscapacity01/releases/ms_capacity_01/training/medium/271830/checkpoint_final.pt",
+      "sha256": "36ba6e812651df8c85e92fc7cb9eb3f18cad70f17f3ee3657f72ca17dcb22d1e"
+    },
+    "medium_271831": {
+      "path": "/root/q0_medium_20261202/mscapacity01/releases/ms_capacity_01/training/medium/271831/checkpoint_final.pt",
+      "sha256": "bceb4fc39daaf2469c0df923252f4c9317e630fd28b7101fcb08fd8aa56596a9"
+    },
+    "small_271830": {
+      "path": "/root/q0_medium_20261202/mscapacity01/releases/ms_capacity_01/weights/small/271830/checkpoint_final.pt",
+      "sha256": "91ef18a5140b71e890765753b91799939fdb22378016f35dfa80fe447c7c26a4"
+    },
+    "small_271831": {
+      "path": "/root/q0_medium_20261202/mscapacity01/releases/ms_capacity_01/weights/small/271831/checkpoint_final.pt",
+      "sha256": "56a46c7b9697f0fb286544e60034ed4cefa79af6c9b0fca91cffa0b36ddb82c5"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "complete": true,
+  "completed_phases": [
+    "P0",
+    "stage_a",
+    "p2",
+    "p3",
+    "training",
+    "stage_c",
+    "p4"
+  ],
+  "finished_at_epoch": 1796412424.630016,
+  "hard_stop_epoch": null,
+  "last_update_epoch": 1796412424.6300137,
+  "phase": "complete",
+  "scope": "full_after_minimum",
+  "started_at_epoch": 1796400958.7877333,
+  "status": "complete",
+  "tier": "full"
+}

@@ -1,0 +1,80 @@
+{
+  "specification": "MS-Learnability-01 V2 §15.4",
+  "exploratory_secondary": true,
+  "width": 128,
+  "core_width": 64,
+  "anchors_w64": [
+    [
+      31,
+      31
+    ],
+    [
+      30,
+      34
+    ],
+    [
+      23,
+      32
+    ],
+    [
+      40,
+      31
+    ]
+  ],
+  "observed_spin_order": [
+    -1,
+    1
+  ],
+  "t": 0.9996988186962042,
+  "rope_scale": 1.0,
+  "autocast": "bfloat16",
+  "batch_size": 1,
+  "inference_mode": true,
+  "attention": "native open SDPA in both arms",
+  "clamp": "replace exterior residual entries at each block entrance with same-time all-MASK entries",
+  "primary_use": "explore involvement of exterior-state relay in core response",
+  "near_shells_inclusive": [
+    2,
+    16
+  ],
+  "far_shells_inclusive": [
+    17,
+    32
+  ],
+  "bf16_probability_tolerance": 0.002,
+  "sources": {
+    "run_dir": "/root/q0_medium_20261202/results/ms_learnability_01_v2_full",
+    "source_lock_sha256": "43a9f4d9dea5eb17e94611b4daf3331165e555fb4b288cbd6f6fb1ce02f25ff1",
+    "stage_a_summary_sha256": "711677a1c8e2e7797b4a53877f0728fc99f8aa79af67e1b2f93c88517e6877bf",
+    "models": {
+      "medium_271830": {
+        "checkpoint": "/root/q0_medium_20261202/mscapacity01/releases/ms_capacity_01/training/medium/271830/checkpoint_final.pt",
+        "checkpoint_sha256": "36ba6e812651df8c85e92fc7cb9eb3f18cad70f17f3ee3657f72ca17dcb22d1e",
+        "stage_a_arrays": "/root/q0_medium_20261202/results/ms_learnability_01_v2_full/diagnostics/stage_a/medium_271830.npz",
+        "stage_a_arrays_sha256": "808c688c1f0f4174dd206194ce8a43bb3766a007342cc642914c698c544bd026",
+        "stage_a_model_sha256": "3398a8bef92a3fc5ae676fb88462c91a5b2cf74d346617450b0942f14f3305a0",
+        "stage_a_state_dict_sha256": "2574bf82b719220d95c294f74de1c3e727b39f16751e0f804a9d0322e23a6256"
+      },
+      "medium_271831": {
+        "checkpoint": "/root/q0_medium_20261202/mscapacity01/releases/ms_capacity_01/training/medium/271831/checkpoint_final.pt",
+        "checkpoint_sha256": "bceb4fc39daaf2469c0df923252f4c9317e630fd28b7101fcb08fd8aa56596a9",
+        "stage_a_arrays": "/root/q0_medium_20261202/results/ms_learnability_01_v2_full/diagnostics/stage_a/medium_271831.npz",
+        "stage_a_arrays_sha256": "816c2eaf4033b9c66e4d782a0b74a50eaa2b0c8a5dce7cf12c7f3ce2af3f2e90",
+        "stage_a_model_sha256": "0776dce2f3069cd85e946db5275e3edd9e1186f3bc3f2f8b94b4bf5c9260dbb4",
+        "stage_a_state_dict_sha256": "ecb4d3c5ee377fce8ddd63c133af768f7d72ce0af9f31d5def4ef3776ee7b8d7"
+      }
+    }
+  },
+  "implementation_sha256": {
+    "attention_relay_control.py": "7beb932d1c6c1eb8e310ceaaa03c2c4d81c2cb2eb7c2d9948295774302b68950",
+    "context.py": "937cb23e0bdc4b5665a0cdc31b69af481f401ea4de730aa9f0f0aad79ae86fa3",
+    "diagnostics.py": "d1ba66310982903cb1fcb8c8e510735ffbb0dea62a7b3ffc011f14476a39a65a",
+    "masked_transformer.py": "d647377ef7cf4d3fdf931487b95a924e6c140e7aa6f64d829df5e87b29146cb1"
+  },
+  "runtime": {
+    "device": "cuda:0",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "torch": "2.7.0a0+7c8ec84dab.nv25.03",
+    "cuda": "12.8"
+  }
+}

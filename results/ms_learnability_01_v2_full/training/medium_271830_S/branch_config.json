@@ -1,0 +1,73 @@
+{
+  "arm": "S",
+  "backward_determinism": {
+    "cublas_workspace": ":4096:8",
+    "cuda_sdpa": "FLASH_ATTENTION",
+    "cuda_version": "12.8",
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "deterministic_algorithms": true,
+    "float32_matmul_precision": "highest",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "torch_version": "2.7.0a0+7c8ec84dab.nv25.03"
+  },
+  "checkpoint_interval": 250,
+  "device": "cuda",
+  "dropout": 0.05,
+  "extended_schedule_sha256": "acdef08de907fabd1cdbbbbf61947b830e82082a83bad08880b673a981888bc2",
+  "learning_rate": 1e-05,
+  "nodes": [
+    0,
+    2500,
+    5000,
+    7500,
+    10000,
+    12500,
+    15000
+  ],
+  "optimizer": "restored AdamW",
+  "origin_sha256": "36ba6e812651df8c85e92fc7cb9eb3f18cad70f17f3ee3657f72ca17dcb22d1e",
+  "planned_updates": 15000,
+  "precision": "BF16 autocast, FP32 parameters and moments",
+  "release_sha256": "1ada6f92104b4fea330e6c6761a97ffe2416b10fd00931f3179b00b64f9f9e28",
+  "scratch": false,
+  "seed": 271830,
+  "sf_fallback": "hard CE only for empirical support below 0.01",
+  "teacher_sha256": "47f2656ab956759b75d51f1f8f607e36485d19364ddcac8b35ec3f6b20e05ba0",
+  "true_bernoulli_suffix": true,
+  "validation": {
+    "32": {
+      "arrays": {
+        "clean": "6f6f88fb781fdcbe7a5689d8f348e6b6ccd1b0905cdf1e579ddb54e5a3514add",
+        "corrupted": "dae61a2b6bb87681717a52e6cc72458f33a25bfe1ce77ec330ca95bfc0433edc",
+        "mask": "5e60c3996fe759ff1e38758f9f375f2fb102f68a400cf6b74e2a33e69426dc8d",
+        "realized_mask_ratio": "7ed331549441acc98b830c585646ecd35a17e70aa151f765a18302f7b4b5e3fd",
+        "sampled_t": "363897f964145fe1e5d9dcc251c7dfcb1347692b19d048d977bf37ee5519bf67"
+      },
+      "path": "/root/q0_medium_20261202/s1r/runs/stage1_replication_20261203/training/validation_bank/W32.npz",
+      "sha256": "121d7fa4e153f69a997ec5e56746b3f9b6654c3c2d5aea0a14c93ff9e4407f7f"
+    },
+    "48": {
+      "arrays": {
+        "clean": "e08815213d2aec07175f973b389da26e7579257c8517f5e32d81de98b2d71967",
+        "corrupted": "2ede7b5374111c4b3ff764bb57ebc9efc15d04d8be4b152b50a74c5ad92f6655",
+        "mask": "3b82c4c735dfd5b4c00f826d78ef9f0791cc3c1e718fea88801dda8eff3a08be",
+        "realized_mask_ratio": "91d3008cf806c57c59c6dece37b153c56fe5db0f7742138521986a62b7dad9dd",
+        "sampled_t": "363897f964145fe1e5d9dcc251c7dfcb1347692b19d048d977bf37ee5519bf67"
+      },
+      "path": "/root/q0_medium_20261202/s1r/runs/stage1_replication_20261203/training/validation_bank/W48.npz",
+      "sha256": "e405ef564c531febef9eeaee87fe11e7b5853c2887534864cdd26a5a7b5a3555"
+    },
+    "64": {
+      "arrays": {
+        "clean": "24fd995c8a3798266f07343b9174e7a2c66ceb0298ddf6993bf7de59f342af77",
+        "corrupted": "d0c9cbd7fe201e2c71e6d4401de3703ee7ad72b58c23b8a8ff8f537b836f0231",
+        "mask": "91a1a40deba190f64cd95bc365bf70230b57184b868ff8708685b96ef0618a72",
+        "realized_mask_ratio": "33c60924f1fea594671eb2fc2453c3d0b73565c1a3335ef221c63377b0605db1",
+        "sampled_t": "363897f964145fe1e5d9dcc251c7dfcb1347692b19d048d977bf37ee5519bf67"
+      },
+      "path": "/root/q0_medium_20261202/s1r/runs/stage1_replication_20261203/training/validation_bank/W64.npz",
+      "sha256": "353a99c84cb9a8040be74b6afdc604b2a4399f054389d97dd24447042f5358a5"
+    }
+  }
+}

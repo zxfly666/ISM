@@ -1,0 +1,81 @@
+{
+  "audit": {
+    "bytes": 47921,
+    "count": 6,
+    "summary_hashes": {}
+  },
+  "checkpoints": {
+    "bytes": 59035030,
+    "count": 6,
+    "summary_hashes": {}
+  },
+  "configs": {
+    "bytes": 3609,
+    "count": 2,
+    "summary_hashes": {}
+  },
+  "diagnostics": {
+    "bytes": 112929158,
+    "count": 27,
+    "summary_hashes": {
+      "diagnostics/p2/summary.json": "65dbc90eabf157540f18ba914ad805208eb847f389755232449135ed7d8ca16a",
+      "diagnostics/p2_joint/summary.json": "6f391ac66b6597ed15bffcc164245763e286d7ff96b8e0c7f3f5cd51d4f9911e",
+      "diagnostics/p2_prefix/summary.json": "77fee6caec39ac8101613c12575ed768bf7a41b3fff52978603b8ffe2e6fb38c",
+      "diagnostics/stage_a/summary.json": "711677a1c8e2e7797b4a53877f0728fc99f8aa79af67e1b2f93c88517e6877bf"
+    }
+  },
+  "evaluation": {
+    "bytes": 331338940,
+    "count": 716,
+    "summary_hashes": {
+      "evaluation/stage_c/cross_width_271830/summary.json": "204cc1325170c12c0e13be8d83481f1d0afa85a6ab4a3747d1c2fc908d86d097",
+      "evaluation/stage_c/cross_width_271831/summary.json": "f0dc1f3aa15b9180a2f14dcdfee42f7236e6b768f9b93c0cf00bebc211d07c00",
+      "evaluation/stage_c/diagnostics/test/summary.json": "d7a7f9792e2ba4d6d4a41cdb3461593093389d5788a64145e1c4348e02365633",
+      "evaluation/stage_c/statistics_271830_W128_E64/summary.json": "83e8f0b79ef16d6489e2bd9fabc141474c870485df94b8a4b54492302c17b086",
+      "evaluation/stage_c/statistics_271830_W32_E64/summary.json": "c1288ddb5ba13bb21e0a336c3a9fc14ba1652d76ac2908d5bfaffb2b4d284baa",
+      "evaluation/stage_c/statistics_271830_W48_E64/summary.json": "22688411f6c2c4c1b21d85b6f78241fc031eb94643bff9d3d170220dd5e2691c",
+      "evaluation/stage_c/statistics_271830_W64_E64/summary.json": "7642c363d5d130d7cc778cf894e0f8a7d8a3d0b9ddd8bd17b735dce498761530",
+      "evaluation/stage_c/statistics_271830_W64_R64/summary.json": "bacbb9c1d593f29c649ab63373534bbd87bd955efa79ff72de08c4fa41ee9de8",
+      "evaluation/stage_c/statistics_271830_W96_E64/summary.json": "7c2316305ffd5dc8fcd17ea105c9af9eed9e7105073055bf7dde46b52906d772",
+      "evaluation/stage_c/statistics_271831_W128_E64/summary.json": "96ac3dccd9643e5090eff5e87adde58d7f0a569f0d5d34f02b2ad5294b6ff3cd",
+      "evaluation/stage_c/statistics_271831_W32_E64/summary.json": "bc90e69db8b00a4b568d5e7fbaaf4f4a28c22dbf1413cc1cbafc8a9f1f9a87d0",
+      "evaluation/stage_c/statistics_271831_W48_E64/summary.json": "cd6ed24ea0ab6e30505f85716bde7209a6d01e372c5bf23e1150f80e8add3e3b",
+      "evaluation/stage_c/statistics_271831_W64_E64/summary.json": "f9bc65b6def7838a6c9cb795d5c2382c513a3c41fa919bfb6af22c26c2efe32a",
+      "evaluation/stage_c/statistics_271831_W64_R64/summary.json": "51b38b550fec8d727b62d69b43a04d9dab962332ab2354a519f8975d77493688",
+      "evaluation/stage_c/statistics_271831_W96_E64/summary.json": "047b6a0c8c8361bd437e0d58b3edbab8e49bd9bd3d93e66118a9e354c663ac06"
+    }
+  },
+  "figures": {
+    "bytes": 13981767,
+    "count": 109,
+    "summary_hashes": {
+      "figures/manifest.json": "b79344c27cefa004c5e03df5c7d267518653bdb0a2b6273a41ab40f70e5a7871"
+    }
+  },
+  "manifests": {
+    "bytes": 50175,
+    "count": 7,
+    "summary_hashes": {}
+  },
+  "mechanism": {
+    "bytes": 109536515,
+    "count": 427,
+    "summary_hashes": {
+      "mechanism/p3_factorial/statistics_271830/summary.json": "8a9b76399b5be556ee279bdc321e1bcefad4ffd4c228850a81a753a8e151d1d3",
+      "mechanism/p3_factorial/statistics_271831/summary.json": "e7b70978db116666281d4ce10d021cd23cae9947b92c1a7c0f920b8fe57d2a02",
+      "mechanism/p3_factorial/summary.json": "c073c9215d81f41551e7dfdaf052027e543a1073ad5ba730a865023b63a28a72"
+    }
+  },
+  "training": {
+    "bytes": 467257306,
+    "count": 864,
+    "summary_hashes": {
+      "training/medium_271830_C/training_status.json": "f11ef26c13858d699ce25d16686f260de2bee42be40d1d87e4deccef3fcbf968",
+      "training/medium_271830_H/training_status.json": "8d940b2e927ea3b52ed19c092a35cd9faf8bfa3d5b5240cd0f13eb44f6045e2d",
+      "training/medium_271830_S/training_status.json": "0c60d3cbaad70ab7b71b88afc34153973a1088cda9b2432f2d62bfe1e3a70a53",
+      "training/medium_271831_C/training_status.json": "e10b6ad52336a3a87b2dc569479df1894d33306d88d1628a48d9e58b84c22ade",
+      "training/medium_271831_H/training_status.json": "bd15ccce8e8ec6cd142d87fb660b34186c9ffcb48d444910b95bde574214c0e2",
+      "training/medium_271831_S/training_status.json": "c6f9f54b1b2a18dd4782f063b5da10884295147d814581c0e02e9fb8eeb5c5df"
+    }
+  }
+}

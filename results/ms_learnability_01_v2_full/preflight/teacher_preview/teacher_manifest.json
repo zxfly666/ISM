@@ -1,0 +1,196 @@
+{
+  "ancestry": {
+    "chains": [
+      {
+        "frames": 512,
+        "parent_width": 512,
+        "selected_indices_sha256": "61f3f6fd3aa109e05aa31cc4d74f333d17c8f73ced22284db2209e96a39884af",
+        "sha256": "db9469021c6ed9fdc4c901f4ebde6b2ad3d97266a4f1bd629450c291b9a5e424",
+        "source_key": "stage0_l512_train_expanded:chain=0:seed=4288713801"
+      },
+      {
+        "frames": 512,
+        "parent_width": 512,
+        "selected_indices_sha256": "61f3f6fd3aa109e05aa31cc4d74f333d17c8f73ced22284db2209e96a39884af",
+        "sha256": "a5bad4b6b584a5f7db7546e0d5774150096e739431f3a433e607330acbd1249f",
+        "source_key": "stage0_l512_train_expanded:chain=1:seed=2949879325"
+      },
+      {
+        "frames": 512,
+        "parent_width": 512,
+        "selected_indices_sha256": "61f3f6fd3aa109e05aa31cc4d74f333d17c8f73ced22284db2209e96a39884af",
+        "sha256": "7328d0486c8f2e805b954d111e924b53c3f8e146720016b4b1f9dabfc03aedf6",
+        "source_key": "stage0_l512_train_expanded:chain=2:seed=2582635493"
+      },
+      {
+        "frames": 512,
+        "parent_width": 512,
+        "selected_indices_sha256": "61f3f6fd3aa109e05aa31cc4d74f333d17c8f73ced22284db2209e96a39884af",
+        "sha256": "ed2d3d2e752a3d05467df020c30f74e4610c1ac3379b953d03f99b845ec4d791",
+        "source_key": "stage0_l512_train_expanded:chain=3:seed=1258447296"
+      },
+      {
+        "frames": 512,
+        "parent_width": 512,
+        "selected_indices_sha256": "61f3f6fd3aa109e05aa31cc4d74f333d17c8f73ced22284db2209e96a39884af",
+        "sha256": "64fa72fbf39182691175ccaf28dc823b9755b258a6e3f353502e4fb1659a6dbc",
+        "source_key": "stage0_l512_train_expanded:chain=4:seed=2254776275"
+      },
+      {
+        "frames": 512,
+        "parent_width": 512,
+        "selected_indices_sha256": "61f3f6fd3aa109e05aa31cc4d74f333d17c8f73ced22284db2209e96a39884af",
+        "sha256": "04a34d25568547f1e70dc0a34dc3526d495bd0dc67a3b3a158908e9d9dafb929",
+        "source_key": "stage0_l512_train_expanded:chain=5:seed=1051093273"
+      },
+      {
+        "frames": 512,
+        "parent_width": 512,
+        "selected_indices_sha256": "61f3f6fd3aa109e05aa31cc4d74f333d17c8f73ced22284db2209e96a39884af",
+        "sha256": "638745a8e49d4b40b9f08c33e2f3126fb0b7c59005fc600d01cddd1fc67cc713",
+        "source_key": "stage0_l512_train_expanded:chain=6:seed=1317352101"
+      },
+      {
+        "frames": 512,
+        "parent_width": 512,
+        "selected_indices_sha256": "61f3f6fd3aa109e05aa31cc4d74f333d17c8f73ced22284db2209e96a39884af",
+        "sha256": "bae8b7c264df7e2fc240642e310000d0d4fb7a84b42f9b4bebe3aea13612dd07",
+        "source_key": "stage0_l512_train_expanded:chain=7:seed=1782937030"
+      }
+    ],
+    "release": "1ada6f92104b4fea330e6c6761a97ffe2416b10fd00931f3179b00b64f9f9e28",
+    "split": "train"
+  },
+  "chain_audit": [
+    {
+      "max_fft_integer_residual": 0.03125,
+      "samples": 512,
+      "source_key": "stage0_l512_train_expanded:chain=0:seed=4288713801"
+    },
+    {
+      "max_fft_integer_residual": 0.03125,
+      "samples": 512,
+      "source_key": "stage0_l512_train_expanded:chain=1:seed=2949879325"
+    },
+    {
+      "max_fft_integer_residual": 0.046875,
+      "samples": 512,
+      "source_key": "stage0_l512_train_expanded:chain=2:seed=2582635493"
+    },
+    {
+      "max_fft_integer_residual": 0.03125,
+      "samples": 512,
+      "source_key": "stage0_l512_train_expanded:chain=3:seed=1258447296"
+    },
+    {
+      "max_fft_integer_residual": 0.0390625,
+      "samples": 512,
+      "source_key": "stage0_l512_train_expanded:chain=4:seed=2254776275"
+    },
+    {
+      "max_fft_integer_residual": 0.03125,
+      "samples": 512,
+      "source_key": "stage0_l512_train_expanded:chain=5:seed=1051093273"
+    },
+    {
+      "max_fft_integer_residual": 0.046875,
+      "samples": 512,
+      "source_key": "stage0_l512_train_expanded:chain=6:seed=1317352101"
+    },
+    {
+      "max_fft_integer_residual": 0.0390625,
+      "samples": 512,
+      "source_key": "stage0_l512_train_expanded:chain=7:seed=1782937030"
+    }
+  ],
+  "distribution": "periodic translations × D4 × global spin flips",
+  "excluded_source_keys": [
+    "stage0_l512_train_expanded:chain=0:seed=4288713801",
+    "stage0_l512_train_expanded:chain=1:seed=2949879325",
+    "stage0_l512_train_expanded:chain=2:seed=2582635493",
+    "stage0_l512_train_expanded:chain=3:seed=1258447296",
+    "stage0_l512_train_expanded:chain=4:seed=2254776275",
+    "stage0_l512_train_expanded:chain=5:seed=1051093273",
+    "stage0_l512_train_expanded:chain=6:seed=1317352101",
+    "stage0_l512_train_expanded:chain=7:seed=1782937030"
+  ],
+  "fallback": "hard label only for support below 0.01",
+  "illegal_probability": "stop S immediately",
+  "included_source_keys": {
+    "stage0_l512_train_expanded:chain=0:seed=4288713801": [
+      "stage0_l512_train_expanded:chain=1:seed=2949879325",
+      "stage0_l512_train_expanded:chain=2:seed=2582635493",
+      "stage0_l512_train_expanded:chain=3:seed=1258447296",
+      "stage0_l512_train_expanded:chain=4:seed=2254776275",
+      "stage0_l512_train_expanded:chain=5:seed=1051093273",
+      "stage0_l512_train_expanded:chain=6:seed=1317352101",
+      "stage0_l512_train_expanded:chain=7:seed=1782937030"
+    ],
+    "stage0_l512_train_expanded:chain=1:seed=2949879325": [
+      "stage0_l512_train_expanded:chain=0:seed=4288713801",
+      "stage0_l512_train_expanded:chain=2:seed=2582635493",
+      "stage0_l512_train_expanded:chain=3:seed=1258447296",
+      "stage0_l512_train_expanded:chain=4:seed=2254776275",
+      "stage0_l512_train_expanded:chain=5:seed=1051093273",
+      "stage0_l512_train_expanded:chain=6:seed=1317352101",
+      "stage0_l512_train_expanded:chain=7:seed=1782937030"
+    ],
+    "stage0_l512_train_expanded:chain=2:seed=2582635493": [
+      "stage0_l512_train_expanded:chain=0:seed=4288713801",
+      "stage0_l512_train_expanded:chain=1:seed=2949879325",
+      "stage0_l512_train_expanded:chain=3:seed=1258447296",
+      "stage0_l512_train_expanded:chain=4:seed=2254776275",
+      "stage0_l512_train_expanded:chain=5:seed=1051093273",
+      "stage0_l512_train_expanded:chain=6:seed=1317352101",
+      "stage0_l512_train_expanded:chain=7:seed=1782937030"
+    ],
+    "stage0_l512_train_expanded:chain=3:seed=1258447296": [
+      "stage0_l512_train_expanded:chain=0:seed=4288713801",
+      "stage0_l512_train_expanded:chain=1:seed=2949879325",
+      "stage0_l512_train_expanded:chain=2:seed=2582635493",
+      "stage0_l512_train_expanded:chain=4:seed=2254776275",
+      "stage0_l512_train_expanded:chain=5:seed=1051093273",
+      "stage0_l512_train_expanded:chain=6:seed=1317352101",
+      "stage0_l512_train_expanded:chain=7:seed=1782937030"
+    ],
+    "stage0_l512_train_expanded:chain=4:seed=2254776275": [
+      "stage0_l512_train_expanded:chain=0:seed=4288713801",
+      "stage0_l512_train_expanded:chain=1:seed=2949879325",
+      "stage0_l512_train_expanded:chain=2:seed=2582635493",
+      "stage0_l512_train_expanded:chain=3:seed=1258447296",
+      "stage0_l512_train_expanded:chain=5:seed=1051093273",
+      "stage0_l512_train_expanded:chain=6:seed=1317352101",
+      "stage0_l512_train_expanded:chain=7:seed=1782937030"
+    ],
+    "stage0_l512_train_expanded:chain=5:seed=1051093273": [
+      "stage0_l512_train_expanded:chain=0:seed=4288713801",
+      "stage0_l512_train_expanded:chain=1:seed=2949879325",
+      "stage0_l512_train_expanded:chain=2:seed=2582635493",
+      "stage0_l512_train_expanded:chain=3:seed=1258447296",
+      "stage0_l512_train_expanded:chain=4:seed=2254776275",
+      "stage0_l512_train_expanded:chain=6:seed=1317352101",
+      "stage0_l512_train_expanded:chain=7:seed=1782937030"
+    ],
+    "stage0_l512_train_expanded:chain=6:seed=1317352101": [
+      "stage0_l512_train_expanded:chain=0:seed=4288713801",
+      "stage0_l512_train_expanded:chain=1:seed=2949879325",
+      "stage0_l512_train_expanded:chain=2:seed=2582635493",
+      "stage0_l512_train_expanded:chain=3:seed=1258447296",
+      "stage0_l512_train_expanded:chain=4:seed=2254776275",
+      "stage0_l512_train_expanded:chain=5:seed=1051093273",
+      "stage0_l512_train_expanded:chain=7:seed=1782937030"
+    ],
+    "stage0_l512_train_expanded:chain=7:seed=1782937030": [
+      "stage0_l512_train_expanded:chain=0:seed=4288713801",
+      "stage0_l512_train_expanded:chain=1:seed=2949879325",
+      "stage0_l512_train_expanded:chain=2:seed=2582635493",
+      "stage0_l512_train_expanded:chain=3:seed=1258447296",
+      "stage0_l512_train_expanded:chain=4:seed=2254776275",
+      "stage0_l512_train_expanded:chain=5:seed=1051093273",
+      "stage0_l512_train_expanded:chain=6:seed=1317352101"
+    ]
+  },
+  "minimum_condition_support": 0.01,
+  "schema": "mslearnability-train-loco-v1",
+  "sha256": "47f2656ab956759b75d51f1f8f607e36485d19364ddcac8b35ec3f6b20e05ba0"
+}

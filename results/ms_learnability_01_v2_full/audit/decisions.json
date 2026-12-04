@@ -1,0 +1,94 @@
+{
+  "L": {
+    "271830": {
+      "absolute_checks": {
+        "G_axis_main_relative_error": true,
+        "G_connected_main_relative_error": true,
+        "G_diagonal_main_relative_error": true,
+        "G_raw_far_relative_error": true,
+        "G_raw_main_relative_error": true,
+        "W1_M": true,
+        "W1_abs_M": true,
+        "W1_energy": true,
+        "abs_delta_Binder": true
+      },
+      "conditional": false,
+      "generated": {
+        "bias_reduced": false,
+        "direction_ci": false,
+        "point_drop_5pp": false,
+        "retention": {
+          "G_raw_main_relative_error": true,
+          "W1_abs_M": true,
+          "W1_energy": true,
+          "abs_delta_Binder": true
+        }
+      }
+    },
+    "271831": {
+      "absolute_checks": {
+        "G_axis_main_relative_error": true,
+        "G_connected_main_relative_error": true,
+        "G_diagonal_main_relative_error": true,
+        "G_raw_far_relative_error": false,
+        "G_raw_main_relative_error": true,
+        "W1_M": true,
+        "W1_abs_M": true,
+        "W1_energy": true,
+        "abs_delta_Binder": true
+      },
+      "conditional": false,
+      "generated": {
+        "bias_reduced": false,
+        "direction_ci": false,
+        "point_drop_5pp": false,
+        "retention": {
+          "G_raw_main_relative_error": false,
+          "W1_abs_M": true,
+          "W1_energy": true,
+          "abs_delta_Binder": true
+        }
+      }
+    }
+  },
+  "M_generation": {
+    "271830": {
+      "chain_pass": false,
+      "conditional": true,
+      "delta_mask": -0.11991582896176939,
+      "generation": {
+        "bias_reduced": true,
+        "direction_ci": false,
+        "point_drop_5pp": true,
+        "retention": {
+          "G_raw_main_relative_error": true,
+          "W1_abs_M": true,
+          "W1_energy": true,
+          "abs_delta_Binder": true
+        }
+      }
+    },
+    "271831": {
+      "chain_pass": false,
+      "conditional": true,
+      "delta_mask": -0.06181566484002865,
+      "generation": {
+        "bias_reduced": true,
+        "direction_ci": true,
+        "point_drop_5pp": true,
+        "retention": {
+          "G_raw_main_relative_error": true,
+          "W1_abs_M": true,
+          "W1_energy": false,
+          "abs_delta_Binder": true
+        }
+      }
+    }
+  },
+  "artifacts_available": {
+    "A": true,
+    "C": true,
+    "P2": true,
+    "P3": true
+  }
+}

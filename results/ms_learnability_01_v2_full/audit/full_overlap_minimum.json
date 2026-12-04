@@ -1,0 +1,149 @@
+{
+  "branches": {
+    "medium_271830_C": {
+      "adamw": {
+        "compared_tensors": 168,
+        "different_fields": [],
+        "match": true
+      },
+      "realized_trace": {
+        "differing_rows": 0,
+        "first_difference": null,
+        "full_trace_chunks": 40,
+        "match": true,
+        "minimum_trace_chunks": 40,
+        "rows": 20000
+      },
+      "source_full_checkpoint_sha256": "431fc829f00661c398deee8c2f22d94c8c77e0ea1656df5d45157645456d2663",
+      "source_minimum_checkpoint_sha256": "f1371ec1dd4c3205dbb77754b77e64bbb25eb3cefff29136bbe11aa9e69dac97",
+      "status": "match",
+      "weights": {
+        "compared_tensors": 56,
+        "different_fields": [],
+        "match": true
+      }
+    },
+    "medium_271830_H": {
+      "adamw": {
+        "compared_tensors": 168,
+        "different_fields": [],
+        "match": true
+      },
+      "realized_trace": {
+        "differing_rows": 0,
+        "first_difference": null,
+        "full_trace_chunks": 40,
+        "match": true,
+        "minimum_trace_chunks": 40,
+        "rows": 20000
+      },
+      "source_full_checkpoint_sha256": "22b3b5a67b147551b9346f47b8d5516f562d89e94456287c04a5f00a8d69b841",
+      "source_minimum_checkpoint_sha256": "14dd4fcf34563e8d581d73b8d986b34c38db1363b3813265bc8c404b8b44f916",
+      "status": "match",
+      "weights": {
+        "compared_tensors": 56,
+        "different_fields": [],
+        "match": true
+      }
+    },
+    "medium_271830_S": {
+      "adamw": {
+        "compared_tensors": 168,
+        "different_fields": [],
+        "match": true
+      },
+      "realized_trace": {
+        "differing_rows": 0,
+        "first_difference": null,
+        "full_trace_chunks": 40,
+        "match": true,
+        "minimum_trace_chunks": 40,
+        "rows": 20000
+      },
+      "source_full_checkpoint_sha256": "97f06bd02e19ea3d1042ffc16abea8989a02243631b3c86a31254161050ed2a3",
+      "source_minimum_checkpoint_sha256": "e8b242e2986b586ef2ac493c979da3a1a9a700382a2928643db9d81ac339526a",
+      "status": "match",
+      "weights": {
+        "compared_tensors": 56,
+        "different_fields": [],
+        "match": true
+      }
+    },
+    "medium_271831_C": {
+      "adamw": {
+        "compared_tensors": 168,
+        "different_fields": [],
+        "match": true
+      },
+      "realized_trace": {
+        "differing_rows": 0,
+        "first_difference": null,
+        "full_trace_chunks": 40,
+        "match": true,
+        "minimum_trace_chunks": 40,
+        "rows": 20000
+      },
+      "source_full_checkpoint_sha256": "5429ddf0c58bf2de7f39f72e95662507324676067ef6d4ea483930e23cb51dd3",
+      "source_minimum_checkpoint_sha256": "5438d57f811dd8ac501a1d0890c2b8813e468be53d4ab831ef04b21c16d28f21",
+      "status": "match",
+      "weights": {
+        "compared_tensors": 56,
+        "different_fields": [],
+        "match": true
+      }
+    },
+    "medium_271831_H": {
+      "adamw": {
+        "compared_tensors": 168,
+        "different_fields": [],
+        "match": true
+      },
+      "realized_trace": {
+        "differing_rows": 0,
+        "first_difference": null,
+        "full_trace_chunks": 40,
+        "match": true,
+        "minimum_trace_chunks": 40,
+        "rows": 20000
+      },
+      "source_full_checkpoint_sha256": "e57e3fe58c7bfc440a4012350e4352ce81b8af0d0157c8fb1289ec057df9bbd8",
+      "source_minimum_checkpoint_sha256": "de0a1baf223b4a1584e6749ff7b977c50bf862e2a79d46ff49facb492adf64a6",
+      "status": "match",
+      "weights": {
+        "compared_tensors": 56,
+        "different_fields": [],
+        "match": true
+      }
+    },
+    "medium_271831_S": {
+      "adamw": {
+        "compared_tensors": 168,
+        "different_fields": [],
+        "match": true
+      },
+      "realized_trace": {
+        "differing_rows": 0,
+        "first_difference": null,
+        "full_trace_chunks": 40,
+        "match": true,
+        "minimum_trace_chunks": 40,
+        "rows": 20000
+      },
+      "source_full_checkpoint_sha256": "73921be6f5f39806d048f7876f9a2f1b6e37608afbecefad60224461ade9ccb1",
+      "source_minimum_checkpoint_sha256": "c952683fee6f140f4014aa4f6222938dad9e281e836d74f627c3ed156f946dc4",
+      "status": "match",
+      "weights": {
+        "compared_tensors": 56,
+        "different_fields": [],
+        "match": true
+      }
+    }
+  },
+  "full_root": "/root/q0_medium_20261202/results/ms_learnability_01_v2_full",
+  "minimum_root": "/root/q0_medium_20261202/results/ms_learnability_01_v2",
+  "overlap_microbatches_per_branch": 20000,
+  "overlap_updates_per_branch": 10000,
+  "purpose": "supplemental provenance",
+  "schema": "mslearnability-full-minimum-overlap-v1",
+  "status": "match"
+}

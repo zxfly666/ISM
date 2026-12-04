@@ -1,0 +1,5437 @@
+{
+  "local_joint": {
+    "oracle_parallel": {
+      "2-8": {
+        "geometries": 64,
+        "TV": 0.1659412384033203,
+        "KL_true_model": 0.07372056065328207,
+        "kl_infinite": 0.0,
+        "correlation_residual": -0.3318824768066406,
+        "covariance_residual": -0.3318824768066406,
+        "first_plus": 0.5,
+        "second_plus": 0.5
+      },
+      "9-16": {
+        "geometries": 64,
+        "TV": 0.12663331627845764,
+        "KL_true_model": 0.041511186735414,
+        "kl_infinite": 0.0,
+        "correlation_residual": -0.2532666325569153,
+        "covariance_residual": -0.2532666325569153,
+        "first_plus": 0.5,
+        "second_plus": 0.5
+      },
+      "17-24": {
+        "geometries": 64,
+        "TV": 0.1137228012084961,
+        "KL_true_model": 0.03335066560253998,
+        "kl_infinite": 0.0,
+        "correlation_residual": -0.2274456024169922,
+        "covariance_residual": -0.2274456024169922,
+        "first_plus": 0.5,
+        "second_plus": 0.5
+      },
+      "25-32": {
+        "geometries": 64,
+        "TV": 0.10111215710639954,
+        "KL_true_model": 0.026587980082990695,
+        "kl_infinite": 0.0,
+        "correlation_residual": -0.20222431421279907,
+        "covariance_residual": -0.20222431421279907,
+        "first_plus": 0.5,
+        "second_plus": 0.5
+      },
+      "2-32": {
+        "geometries": 256,
+        "TV": 0.1268523782491684,
+        "KL_true_model": 0.043792598268556686,
+        "kl_infinite": 0.0,
+        "correlation_residual": -0.2537047564983368,
+        "covariance_residual": -0.2537047564983368,
+        "first_plus": 0.5,
+        "second_plus": 0.5
+      }
+    },
+    "k0_earlysym_mean_residual": -0.37816619873046875,
+    "windows": {
+      "A64": {
+        "same_t": {
+          "Raw": {
+            "decomposition": {
+              "2-8": {
+                "geometries": 64,
+                "P": 0.1258944279012275,
+                "C": 0.3318824768066406,
+                "net": -0.2059880489054131,
+                "abs_P": 0.1258944279012275,
+                "abs_C": 0.3318824768066406,
+                "compensation_direction": 1.0,
+                "cancellation": 0.5469271376017616,
+                "cancellation_given_expected_direction": 0.5469271376017616,
+                "order_TV": 0.042931718024425344,
+                "second_drift_ij": 0.0033963982374326934,
+                "second_drift_ji": 0.002712302057355613,
+                "edge_abs_error_i": 0.07678790495265275,
+                "edge_abs_error_j": 0.07215057546272874
+              },
+              "9-16": {
+                "geometries": 64,
+                "P": 0.13054249049462568,
+                "C": 0.2532666325569153,
+                "net": -0.12272414206228958,
+                "abs_P": 0.13054249049462568,
+                "abs_C": 0.2532666325569153,
+                "compensation_direction": 1.0,
+                "cancellation": 0.6740056228448653,
+                "cancellation_given_expected_direction": 0.6740056228448653,
+                "order_TV": 0.05117770739040739,
+                "second_drift_ij": 0.0037458854157465544,
+                "second_drift_ji": 0.0023853292013261227,
+                "edge_abs_error_i": 0.07758163090329617,
+                "edge_abs_error_j": 0.07658532122150064
+              },
+              "17-24": {
+                "geometries": 64,
+                "P": 0.13312936117819038,
+                "C": 0.2274456024169922,
+                "net": -0.0943162412388018,
+                "abs_P": 0.13312936117819038,
+                "abs_C": 0.2274456024169922,
+                "compensation_direction": 1.0,
+                "cancellation": 0.737759261246236,
+                "cancellation_given_expected_direction": 0.737759261246236,
+                "order_TV": 0.04734564606931324,
+                "second_drift_ij": -0.00047192840778112477,
+                "second_drift_ji": -0.0001375790527262128,
+                "edge_abs_error_i": 0.07927152141928673,
+                "edge_abs_error_j": 0.07824168226215988
+              },
+              "25-32": {
+                "geometries": 64,
+                "P": 0.129488164769247,
+                "C": 0.20222431421279907,
+                "net": -0.07273614944355208,
+                "abs_P": 0.129488164769247,
+                "abs_C": 0.20222431421279907,
+                "compensation_direction": 1.0,
+                "cancellation": 0.7781151044061189,
+                "cancellation_given_expected_direction": 0.7781151044061189,
+                "order_TV": 0.04593209867028151,
+                "second_drift_ij": -0.000244784829155624,
+                "second_drift_ji": -0.0011057522824165136,
+                "edge_abs_error_i": 0.07729916635435075,
+                "edge_abs_error_j": 0.07572392816655338
+              },
+              "2-32": {
+                "geometries": 256,
+                "P": 0.12976361108582263,
+                "C": 0.2537047564983368,
+                "net": -0.12394114541251415,
+                "abs_P": 0.12976361108582263,
+                "abs_C": 0.2537047564983368,
+                "compensation_direction": 1.0,
+                "cancellation": 0.6842017815247454,
+                "cancellation_given_expected_direction": 0.6842017815247454,
+                "order_TV": 0.046846792538606866,
+                "second_drift_ij": 0.0016063926040606248,
+                "second_drift_ji": 0.0009635749808847524,
+                "edge_abs_error_i": 0.0777350559073966,
+                "edge_abs_error_j": 0.07567537677823566
+              }
+            },
+            "distributions": {
+              "parallel": {
+                "2-8": {
+                  "geometries": 64,
+                  "TV": 0.13060692866806461,
+                  "KL_true_model": 0.10545918961665718,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.2059880489054131,
+                  "covariance_residual": -0.3318824768066406,
+                  "first_plus": 0.49993903178256005,
+                  "second_plus": 0.5000130583066493
+                },
+                "9-16": {
+                  "geometries": 64,
+                  "TV": 0.10826823432705793,
+                  "KL_true_model": 0.07427566938487937,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.12272414206228958,
+                  "covariance_residual": -0.2532666325569153,
+                  "first_plus": 0.5011698902817443,
+                  "second_plus": 0.5004654680378735
+                },
+                "17-24": {
+                  "geometries": 64,
+                  "TV": 0.10348977429366771,
+                  "KL_true_model": 0.06728380714999686,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.0943162412388018,
+                  "covariance_residual": -0.2274456024169922,
+                  "first_plus": 0.5009407624602318,
+                  "second_plus": 0.5004608681192622
+                },
+                "25-32": {
+                  "geometries": 64,
+                  "TV": 0.09874684836465951,
+                  "KL_true_model": 0.059086452413005676,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.07273614944355208,
+                  "covariance_residual": -0.20222431421279907,
+                  "first_plus": 0.5005730699049309,
+                  "second_plus": 0.49952784460037947
+                },
+                "2-32": {
+                  "geometries": 256,
+                  "TV": 0.11027794641336244,
+                  "KL_true_model": 0.07652627964113477,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.12394114541251415,
+                  "covariance_residual": -0.2537047564983368,
+                  "first_plus": 0.5006556886073668,
+                  "second_plus": 0.5001168097660411
+                }
+              },
+              "sequential_ij": {
+                "2-8": {
+                  "geometries": 64,
+                  "TV": 0.08044701566635495,
+                  "KL_true_model": 0.01991321058270574,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.048706460265990556,
+                  "covariance_residual": -0.044507533509552645,
+                  "first_plus": 0.49993903178256005,
+                  "second_plus": 0.503409456544082
+                },
+                "9-16": {
+                  "geometries": 64,
+                  "TV": 0.0865916551802921,
+                  "KL_true_model": 0.021843790524358753,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.09207380587158136,
+                  "covariance_residual": -0.0006733361491518637,
+                  "first_plus": 0.5011698902817443,
+                  "second_plus": 0.50421135345362
+                },
+                "17-24": {
+                  "geometries": 64,
+                  "TV": 0.09168284878128792,
+                  "KL_true_model": 0.02404360853390558,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.09815853264763189,
+                  "covariance_residual": -0.0023554728412779847,
+                  "first_plus": 0.5009407624602318,
+                  "second_plus": 0.49998893971148106
+                },
+                "25-32": {
+                  "geometries": 64,
+                  "TV": 0.08870845351896096,
+                  "KL_true_model": 0.022396389164863702,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.10387008117991445,
+                  "covariance_residual": 0.008869078661253091,
+                  "first_plus": 0.5005730699049309,
+                  "second_plus": 0.49928305977122384
+                },
+                "2-32": {
+                  "geometries": 256,
+                  "TV": 0.08685749328672399,
+                  "KL_true_model": 0.022049249701458443,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.08570221999127955,
+                  "covariance_residual": -0.00966681595968235,
+                  "first_plus": 0.5006556886073668,
+                  "second_plus": 0.5017232023701017
+                }
+              },
+              "sequential_ji": {
+                "2-8": {
+                  "geometries": 64,
+                  "TV": 0.07788157077143984,
+                  "KL_true_model": 0.018842811940673714,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.04500029880037906,
+                  "covariance_residual": -0.04788009514163503,
+                  "first_plus": 0.5026513338399157,
+                  "second_plus": 0.5000130583066493
+                },
+                "9-16": {
+                  "geometries": 64,
+                  "TV": 0.08353127869483619,
+                  "KL_true_model": 0.0204731963236779,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.07590052963266142,
+                  "covariance_residual": -0.0184330542238024,
+                  "first_plus": 0.5035552194830704,
+                  "second_plus": 0.5004654680378735
+                },
+                "17-24": {
+                  "geometries": 64,
+                  "TV": 0.08865476300974508,
+                  "KL_true_model": 0.021682834613883768,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.09240819662588334,
+                  "covariance_residual": -0.006411366440457176,
+                  "first_plus": 0.5008031834075056,
+                  "second_plus": 0.5004608681192622
+                },
+                "25-32": {
+                  "geometries": 64,
+                  "TV": 0.08856372610778868,
+                  "KL_true_model": 0.021918541956030095,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.10196054948441827,
+                  "covariance_residual": 0.005190142004480195,
+                  "first_plus": 0.4994673176225144,
+                  "second_plus": 0.49952784460037947
+                },
+                "2-32": {
+                  "geometries": 256,
+                  "TV": 0.08465783464595245,
+                  "KL_true_model": 0.020729346208566368,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.07881739363583552,
+                  "covariance_residual": -0.016883593450353604,
+                  "first_plus": 0.5016192635882515,
+                  "second_plus": 0.5001168097660411
+                }
+              }
+            },
+            "mc_reference_ci": {
+              "2-8": {
+                "P": [
+                  0.11705555617809296,
+                  0.13428500294685364
+                ],
+                "C": [
+                  0.32293541431427003,
+                  0.34006798565387725
+                ],
+                "net": [
+                  -0.21441166400909423,
+                  -0.19701435565948489
+                ],
+                "parallel_TV": [
+                  0.12725424825477788,
+                  0.13625561251673035
+                ],
+                "seq_ij_TV_minus_parallel": [
+                  -0.05377414420162669,
+                  -0.044805071939791705
+                ],
+                "seq_ji_TV_minus_parallel": [
+                  -0.056483877688686374,
+                  -0.04704984353188545
+                ]
+              },
+              "9-16": {
+                "P": [
+                  0.1212993547320366,
+                  0.13841550797224045
+                ],
+                "C": [
+                  0.24522850662469864,
+                  0.2607541173696518
+                ],
+                "net": [
+                  -0.1327049195766449,
+                  -0.11326064467430116
+                ],
+                "parallel_TV": [
+                  0.10431605098365959,
+                  0.11424573976088143
+                ],
+                "seq_ij_TV_minus_parallel": [
+                  -0.024760697531226342,
+                  -0.016846636402674618
+                ],
+                "seq_ji_TV_minus_parallel": [
+                  -0.027740108885297314,
+                  -0.020096976605318815
+                ]
+              },
+              "17-24": {
+                "P": [
+                  0.12334461659193038,
+                  0.14151313453912734
+                ],
+                "C": [
+                  0.21869432926177979,
+                  0.23520721048116683
+                ],
+                "net": [
+                  -0.10716643333435058,
+                  -0.08158888816833497
+                ],
+                "parallel_TV": [
+                  0.10034220231785206,
+                  0.11041760270481038
+                ],
+                "seq_ij_TV_minus_parallel": [
+                  -0.016513233474319593,
+                  -0.007637547382979762
+                ],
+                "seq_ji_TV_minus_parallel": [
+                  -0.019637344770053303,
+                  -0.010438921191136718
+                ]
+              },
+              "25-32": {
+                "P": [
+                  0.12057271301746368,
+                  0.13803959041833877
+                ],
+                "C": [
+                  0.19314929693937302,
+                  0.21082234680652617
+                ],
+                "net": [
+                  -0.08549935817718506,
+                  -0.059460997581481934
+                ],
+                "parallel_TV": [
+                  0.09525290470221787,
+                  0.10608233445461634
+                ],
+                "seq_ij_TV_minus_parallel": [
+                  -0.014208141590481803,
+                  -0.0055686168228495534
+                ],
+                "seq_ji_TV_minus_parallel": [
+                  -0.014259228645280078,
+                  -0.005752248046059784
+                ]
+              },
+              "2-32": {
+                "P": [
+                  0.12089980617165566,
+                  0.13760168217122554
+                ],
+                "C": [
+                  0.24790365062654018,
+                  0.25905393064022064
+                ],
+                "net": [
+                  -0.13298217616975308,
+                  -0.11515895761549473
+                ],
+                "parallel_TV": [
+                  0.10732708916898329,
+                  0.11624052881495812
+                ],
+                "seq_ij_TV_minus_parallel": [
+                  -0.02632705631232326,
+                  -0.019698680216456096
+                ],
+                "seq_ji_TV_minus_parallel": [
+                  -0.028706481935279443,
+                  -0.021896760740179894
+                ]
+              }
+            }
+          },
+          "EarlySym": {
+            "decomposition": {
+              "2-8": {
+                "geometries": 64,
+                "P": 0.12584984057803245,
+                "C": 0.3318824768066406,
+                "net": -0.20603263622860818,
+                "abs_P": 0.12584984057803245,
+                "abs_C": 0.3318824768066406,
+                "compensation_direction": 1.0,
+                "cancellation": 0.5472536616088575,
+                "cancellation_given_expected_direction": 0.5472536616088575,
+                "order_TV": 0.04207179801802021,
+                "second_drift_ij": -8.673617379884035e-19,
+                "second_drift_ji": -1.3010426069826053e-18,
+                "edge_abs_error_i": 0.07678790495265275,
+                "edge_abs_error_j": 0.07211761525832117
+              },
+              "9-16": {
+                "geometries": 64,
+                "P": 0.13049718743844346,
+                "C": 0.2532666325569153,
+                "net": -0.12276944511847182,
+                "abs_P": 0.13049718743844346,
+                "abs_C": 0.2532666325569153,
+                "compensation_direction": 1.0,
+                "cancellation": 0.6746299314462896,
+                "cancellation_given_expected_direction": 0.6746299314462896,
+                "order_TV": 0.05053778753459109,
+                "second_drift_ij": 0.0,
+                "second_drift_ji": -8.673617379884035e-19,
+                "edge_abs_error_i": 0.07758163090329617,
+                "edge_abs_error_j": 0.07658532122150064
+              },
+              "17-24": {
+                "geometries": 64,
+                "P": 0.13311038739799036,
+                "C": 0.2274456024169922,
+                "net": -0.09433521501900181,
+                "abs_P": 0.13311038739799036,
+                "abs_C": 0.2274456024169922,
+                "compensation_direction": 1.0,
+                "cancellation": 0.7385641141339366,
+                "cancellation_given_expected_direction": 0.7385641141339366,
+                "order_TV": 0.04672559822814848,
+                "second_drift_ij": 4.336808689942018e-19,
+                "second_drift_ji": 0.0,
+                "edge_abs_error_i": 0.07927152141928673,
+                "edge_abs_error_j": 0.07824168226215988
+              },
+              "25-32": {
+                "geometries": 64,
+                "P": 0.1294908418117625,
+                "C": 0.20222431421279907,
+                "net": -0.07273347240103654,
+                "abs_P": 0.1294908418117625,
+                "abs_C": 0.20222431421279907,
+                "compensation_direction": 1.0,
+                "cancellation": 0.7787950532741643,
+                "cancellation_given_expected_direction": 0.7787950532741643,
+                "order_TV": 0.044624474095087394,
+                "second_drift_ij": 8.673617379884035e-19,
+                "second_drift_ji": 1.3010426069826053e-18,
+                "edge_abs_error_i": 0.07729916635435075,
+                "edge_abs_error_j": 0.07572150998748839
+              },
+              "2-32": {
+                "geometries": 256,
+                "P": 0.12973706430655718,
+                "C": 0.2537047564983368,
+                "net": -0.12396769219177958,
+                "abs_P": 0.12973706430655718,
+                "abs_C": 0.2537047564983368,
+                "compensation_direction": 1.0,
+                "cancellation": 0.684810690115812,
+                "cancellation_given_expected_direction": 0.684810690115812,
+                "order_TV": 0.04598991446896179,
+                "second_drift_ij": 1.0842021724855044e-19,
+                "second_drift_ji": -2.168404344971009e-19,
+                "edge_abs_error_i": 0.0777350559073966,
+                "edge_abs_error_j": 0.07566653218236752
+              }
+            },
+            "distributions": {
+              "parallel": {
+                "2-8": {
+                  "geometries": 64,
+                  "TV": 0.13046487492688985,
+                  "KL_true_model": 0.10536961783057489,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.20603263622860818,
+                  "covariance_residual": -0.3318824768066406,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "9-16": {
+                  "geometries": 64,
+                  "TV": 0.10819144273149145,
+                  "KL_true_model": 0.07414713050509103,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.12276944511847182,
+                  "covariance_residual": -0.2532666325569153,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "17-24": {
+                  "geometries": 64,
+                  "TV": 0.10331649854269898,
+                  "KL_true_model": 0.06713549442814931,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.09433521501900183,
+                  "covariance_residual": -0.2274456024169922,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "25-32": {
+                  "geometries": 64,
+                  "TV": 0.09859909874758421,
+                  "KL_true_model": 0.05897398006275543,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.07273347240103654,
+                  "covariance_residual": -0.20222431421279907,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "2-32": {
+                  "geometries": 256,
+                  "TV": 0.11014297873716612,
+                  "KL_true_model": 0.07640655570664266,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.1239676921917796,
+                  "covariance_residual": -0.2537047564983368,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                }
+              },
+              "sequential_ij": {
+                "2-8": {
+                  "geometries": 64,
+                  "TV": 0.08017612599096809,
+                  "KL_true_model": 0.01958135972565983,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.04867969648508094,
+                  "covariance_residual": -0.04450871046382823,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "9-16": {
+                  "geometries": 64,
+                  "TV": 0.08632669581606187,
+                  "KL_true_model": 0.02148289846010659,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.0920811507862129,
+                  "covariance_residual": -0.0006319107815764735,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "17-24": {
+                  "geometries": 64,
+                  "TV": 0.09151356263606784,
+                  "KL_true_model": 0.02365826360429915,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.098164477910516,
+                  "covariance_residual": -0.002342350228526884,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "25-32": {
+                  "geometries": 64,
+                  "TV": 0.08849084514058639,
+                  "KL_true_model": 0.021976586706895358,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.10386093911738462,
+                  "covariance_residual": 0.008845801157786645,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "2-32": {
+                  "geometries": 256,
+                  "TV": 0.08662680739592105,
+                  "KL_true_model": 0.021674777124240232,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.08569656607479861,
+                  "covariance_residual": -0.009659292579036237,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                }
+              },
+              "sequential_ji": {
+                "2-8": {
+                  "geometries": 64,
+                  "TV": 0.07741821987119907,
+                  "KL_true_model": 0.018426472567673085,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.04494614135014802,
+                  "covariance_residual": -0.04790960467786102,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "9-16": {
+                  "geometries": 64,
+                  "TV": 0.0833221981894501,
+                  "KL_true_model": 0.020009635521202385,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.07587941088865094,
+                  "covariance_residual": -0.018413598712067478,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "17-24": {
+                  "geometries": 64,
+                  "TV": 0.08830952474512507,
+                  "KL_true_model": 0.021333780964128954,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.09242211455136656,
+                  "covariance_residual": -0.006372525876311274,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "25-32": {
+                  "geometries": 64,
+                  "TV": 0.08827273282410797,
+                  "KL_true_model": 0.021439030515250715,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.10199804822176438,
+                  "covariance_residual": 0.005235032501650685,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "2-32": {
+                  "geometries": 256,
+                  "TV": 0.08433066890747054,
+                  "KL_true_model": 0.020302229892063785,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.07881142875298247,
+                  "covariance_residual": -0.016865174191147272,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                }
+              }
+            },
+            "mc_reference_ci": {
+              "2-8": {
+                "P": [
+                  0.11701097190380097,
+                  0.13424041867256165
+                ],
+                "C": [
+                  0.32293541431427003,
+                  0.34006798565387725
+                ],
+                "net": [
+                  -0.21445624828338622,
+                  -0.19705893993377688
+                ],
+                "parallel_TV": [
+                  0.12709812210439292,
+                  0.13616546591480733
+                ],
+                "seq_ij_TV_minus_parallel": [
+                  -0.05404144757918801,
+                  -0.04502046162583328
+                ],
+                "seq_ji_TV_minus_parallel": [
+                  -0.05685701897481963,
+                  -0.04734835494676921
+                ]
+              },
+              "9-16": {
+                "P": [
+                  0.1212540552020073,
+                  0.13837020844221115
+                ],
+                "C": [
+                  0.24522850662469864,
+                  0.2607541173696518
+                ],
+                "net": [
+                  -0.1327502191066742,
+                  -0.11330594420433046
+                ],
+                "parallel_TV": [
+                  0.10404452162588367,
+                  0.11406500767028335
+                ],
+                "seq_ij_TV_minus_parallel": [
+                  -0.024963461165617543,
+                  -0.01692537033502429
+                ],
+                "seq_ji_TV_minus_parallel": [
+                  -0.027842120276527334,
+                  -0.020263029674346587
+                ]
+              },
+              "17-24": {
+                "P": [
+                  0.12332563251256942,
+                  0.14149415045976638
+                ],
+                "C": [
+                  0.21869432926177979,
+                  0.23520721048116683
+                ],
+                "net": [
+                  -0.10718541741371154,
+                  -0.08160787224769593
+                ],
+                "parallel_TV": [
+                  0.10016445174395373,
+                  0.11030528237383595
+                ],
+                "seq_ij_TV_minus_parallel": [
+                  -0.016586862001061742,
+                  -0.007663887553677566
+                ],
+                "seq_ji_TV_minus_parallel": [
+                  -0.01983942382744409,
+                  -0.010544469793907328
+                ]
+              },
+              "25-32": {
+                "P": [
+                  0.12057539522647857,
+                  0.13804227262735366
+                ],
+                "C": [
+                  0.19314929693937302,
+                  0.21082234680652617
+                ],
+                "net": [
+                  -0.08549667596817016,
+                  -0.05945831537246704
+                ],
+                "parallel_TV": [
+                  0.09506629028485525,
+                  0.10590716304814884
+                ],
+                "seq_ij_TV_minus_parallel": [
+                  -0.014318141941192753,
+                  -0.005701284269824974
+                ],
+                "seq_ji_TV_minus_parallel": [
+                  -0.014466503175058614,
+                  -0.005792001860246518
+                ]
+              },
+              "2-32": {
+                "P": [
+                  0.12087328210473061,
+                  0.1375751581043005
+                ],
+                "C": [
+                  0.24790365062654018,
+                  0.25905393064022064
+                ],
+                "net": [
+                  -0.13300870023667813,
+                  -0.11518548168241978
+                ],
+                "parallel_TV": [
+                  0.1071749106155819,
+                  0.11608002321321682
+                ],
+                "seq_ij_TV_minus_parallel": [
+                  -0.026459173070488975,
+                  -0.019800614484271877
+                ],
+                "seq_ji_TV_minus_parallel": [
+                  -0.028887259831261506,
+                  -0.02203473396833923
+                ]
+              }
+            }
+          }
+        },
+        "updated_natural_t": {
+          "Raw": {
+            "decomposition": {
+              "2-8": {
+                "geometries": 64,
+                "P": 0.1258944279012275,
+                "C": 0.3318824768066406,
+                "net": -0.2059880489054131,
+                "abs_P": 0.1258944279012275,
+                "abs_C": 0.3318824768066406,
+                "compensation_direction": 1.0,
+                "cancellation": 0.5469271376017616,
+                "cancellation_given_expected_direction": 0.5469271376017616,
+                "order_TV": 0.042931718024425344,
+                "second_drift_ij": 0.0033963982374326934,
+                "second_drift_ji": 0.002712302057355613,
+                "edge_abs_error_i": 0.07678790495265275,
+                "edge_abs_error_j": 0.07215057546272874
+              },
+              "9-16": {
+                "geometries": 64,
+                "P": 0.13054249049462568,
+                "C": 0.2532666325569153,
+                "net": -0.12272414206228958,
+                "abs_P": 0.13054249049462568,
+                "abs_C": 0.2532666325569153,
+                "compensation_direction": 1.0,
+                "cancellation": 0.6740056228448653,
+                "cancellation_given_expected_direction": 0.6740056228448653,
+                "order_TV": 0.05117770739040739,
+                "second_drift_ij": 0.0037458854157465544,
+                "second_drift_ji": 0.0023853292013261227,
+                "edge_abs_error_i": 0.07758163090329617,
+                "edge_abs_error_j": 0.07658532122150064
+              },
+              "17-24": {
+                "geometries": 64,
+                "P": 0.13312936117819038,
+                "C": 0.2274456024169922,
+                "net": -0.0943162412388018,
+                "abs_P": 0.13312936117819038,
+                "abs_C": 0.2274456024169922,
+                "compensation_direction": 1.0,
+                "cancellation": 0.737759261246236,
+                "cancellation_given_expected_direction": 0.737759261246236,
+                "order_TV": 0.04734564606931324,
+                "second_drift_ij": -0.00047192840778112477,
+                "second_drift_ji": -0.0001375790527262128,
+                "edge_abs_error_i": 0.07927152141928673,
+                "edge_abs_error_j": 0.07824168226215988
+              },
+              "25-32": {
+                "geometries": 64,
+                "P": 0.129488164769247,
+                "C": 0.20222431421279907,
+                "net": -0.07273614944355208,
+                "abs_P": 0.129488164769247,
+                "abs_C": 0.20222431421279907,
+                "compensation_direction": 1.0,
+                "cancellation": 0.7781151044061189,
+                "cancellation_given_expected_direction": 0.7781151044061189,
+                "order_TV": 0.04593209867028151,
+                "second_drift_ij": -0.000244784829155624,
+                "second_drift_ji": -0.0011057522824165136,
+                "edge_abs_error_i": 0.07729916635435075,
+                "edge_abs_error_j": 0.07572392816655338
+              },
+              "2-32": {
+                "geometries": 256,
+                "P": 0.12976361108582263,
+                "C": 0.2537047564983368,
+                "net": -0.12394114541251415,
+                "abs_P": 0.12976361108582263,
+                "abs_C": 0.2537047564983368,
+                "compensation_direction": 1.0,
+                "cancellation": 0.6842017815247454,
+                "cancellation_given_expected_direction": 0.6842017815247454,
+                "order_TV": 0.046846792538606866,
+                "second_drift_ij": 0.0016063926040606248,
+                "second_drift_ji": 0.0009635749808847524,
+                "edge_abs_error_i": 0.0777350559073966,
+                "edge_abs_error_j": 0.07567537677823566
+              }
+            },
+            "distributions": {
+              "parallel": {
+                "2-8": {
+                  "geometries": 64,
+                  "TV": 0.13060692866806461,
+                  "KL_true_model": 0.10545918961665718,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.2059880489054131,
+                  "covariance_residual": -0.3318824768066406,
+                  "first_plus": 0.49993903178256005,
+                  "second_plus": 0.5000130583066493
+                },
+                "9-16": {
+                  "geometries": 64,
+                  "TV": 0.10826823432705793,
+                  "KL_true_model": 0.07427566938487937,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.12272414206228958,
+                  "covariance_residual": -0.2532666325569153,
+                  "first_plus": 0.5011698902817443,
+                  "second_plus": 0.5004654680378735
+                },
+                "17-24": {
+                  "geometries": 64,
+                  "TV": 0.10348977429366771,
+                  "KL_true_model": 0.06728380714999686,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.0943162412388018,
+                  "covariance_residual": -0.2274456024169922,
+                  "first_plus": 0.5009407624602318,
+                  "second_plus": 0.5004608681192622
+                },
+                "25-32": {
+                  "geometries": 64,
+                  "TV": 0.09874684836465951,
+                  "KL_true_model": 0.059086452413005676,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.07273614944355208,
+                  "covariance_residual": -0.20222431421279907,
+                  "first_plus": 0.5005730699049309,
+                  "second_plus": 0.49952784460037947
+                },
+                "2-32": {
+                  "geometries": 256,
+                  "TV": 0.11027794641336244,
+                  "KL_true_model": 0.07652627964113477,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.12394114541251415,
+                  "covariance_residual": -0.2537047564983368,
+                  "first_plus": 0.5006556886073668,
+                  "second_plus": 0.5001168097660411
+                }
+              },
+              "sequential_ij": {
+                "2-8": {
+                  "geometries": 64,
+                  "TV": 0.08044701566635495,
+                  "KL_true_model": 0.01991321058270574,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.048706460265990556,
+                  "covariance_residual": -0.044507533509552645,
+                  "first_plus": 0.49993903178256005,
+                  "second_plus": 0.503409456544082
+                },
+                "9-16": {
+                  "geometries": 64,
+                  "TV": 0.0865916551802921,
+                  "KL_true_model": 0.021843790524358753,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.09207380587158136,
+                  "covariance_residual": -0.0006733361491518637,
+                  "first_plus": 0.5011698902817443,
+                  "second_plus": 0.50421135345362
+                },
+                "17-24": {
+                  "geometries": 64,
+                  "TV": 0.09168284878128792,
+                  "KL_true_model": 0.02404360853390558,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.09815853264763189,
+                  "covariance_residual": -0.0023554728412779847,
+                  "first_plus": 0.5009407624602318,
+                  "second_plus": 0.49998893971148106
+                },
+                "25-32": {
+                  "geometries": 64,
+                  "TV": 0.08870845351896096,
+                  "KL_true_model": 0.022396389164863702,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.10387008117991445,
+                  "covariance_residual": 0.008869078661253091,
+                  "first_plus": 0.5005730699049309,
+                  "second_plus": 0.49928305977122384
+                },
+                "2-32": {
+                  "geometries": 256,
+                  "TV": 0.08685749328672399,
+                  "KL_true_model": 0.022049249701458443,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.08570221999127955,
+                  "covariance_residual": -0.00966681595968235,
+                  "first_plus": 0.5006556886073668,
+                  "second_plus": 0.5017232023701017
+                }
+              },
+              "sequential_ji": {
+                "2-8": {
+                  "geometries": 64,
+                  "TV": 0.07788157077143984,
+                  "KL_true_model": 0.018842811940673714,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.04500029880037906,
+                  "covariance_residual": -0.04788009514163503,
+                  "first_plus": 0.5026513338399157,
+                  "second_plus": 0.5000130583066493
+                },
+                "9-16": {
+                  "geometries": 64,
+                  "TV": 0.08353127869483619,
+                  "KL_true_model": 0.0204731963236779,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.07590052963266142,
+                  "covariance_residual": -0.0184330542238024,
+                  "first_plus": 0.5035552194830704,
+                  "second_plus": 0.5004654680378735
+                },
+                "17-24": {
+                  "geometries": 64,
+                  "TV": 0.08865476300974508,
+                  "KL_true_model": 0.021682834613883768,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.09240819662588334,
+                  "covariance_residual": -0.006411366440457176,
+                  "first_plus": 0.5008031834075056,
+                  "second_plus": 0.5004608681192622
+                },
+                "25-32": {
+                  "geometries": 64,
+                  "TV": 0.08856372610778868,
+                  "KL_true_model": 0.021918541956030095,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.10196054948441827,
+                  "covariance_residual": 0.005190142004480195,
+                  "first_plus": 0.4994673176225144,
+                  "second_plus": 0.49952784460037947
+                },
+                "2-32": {
+                  "geometries": 256,
+                  "TV": 0.08465783464595245,
+                  "KL_true_model": 0.020729346208566368,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.07881739363583552,
+                  "covariance_residual": -0.016883593450353604,
+                  "first_plus": 0.5016192635882515,
+                  "second_plus": 0.5001168097660411
+                }
+              }
+            }
+          },
+          "EarlySym": {
+            "decomposition": {
+              "2-8": {
+                "geometries": 64,
+                "P": 0.12584984057803245,
+                "C": 0.3318824768066406,
+                "net": -0.20603263622860818,
+                "abs_P": 0.12584984057803245,
+                "abs_C": 0.3318824768066406,
+                "compensation_direction": 1.0,
+                "cancellation": 0.5472536616088575,
+                "cancellation_given_expected_direction": 0.5472536616088575,
+                "order_TV": 0.04207179801802021,
+                "second_drift_ij": -8.673617379884035e-19,
+                "second_drift_ji": -1.3010426069826053e-18,
+                "edge_abs_error_i": 0.07678790495265275,
+                "edge_abs_error_j": 0.07211761525832117
+              },
+              "9-16": {
+                "geometries": 64,
+                "P": 0.13049718743844346,
+                "C": 0.2532666325569153,
+                "net": -0.12276944511847182,
+                "abs_P": 0.13049718743844346,
+                "abs_C": 0.2532666325569153,
+                "compensation_direction": 1.0,
+                "cancellation": 0.6746299314462896,
+                "cancellation_given_expected_direction": 0.6746299314462896,
+                "order_TV": 0.05053778753459109,
+                "second_drift_ij": 0.0,
+                "second_drift_ji": -8.673617379884035e-19,
+                "edge_abs_error_i": 0.07758163090329617,
+                "edge_abs_error_j": 0.07658532122150064
+              },
+              "17-24": {
+                "geometries": 64,
+                "P": 0.13311038739799036,
+                "C": 0.2274456024169922,
+                "net": -0.09433521501900181,
+                "abs_P": 0.13311038739799036,
+                "abs_C": 0.2274456024169922,
+                "compensation_direction": 1.0,
+                "cancellation": 0.7385641141339366,
+                "cancellation_given_expected_direction": 0.7385641141339366,
+                "order_TV": 0.04672559822814848,
+                "second_drift_ij": 4.336808689942018e-19,
+                "second_drift_ji": 0.0,
+                "edge_abs_error_i": 0.07927152141928673,
+                "edge_abs_error_j": 0.07824168226215988
+              },
+              "25-32": {
+                "geometries": 64,
+                "P": 0.1294908418117625,
+                "C": 0.20222431421279907,
+                "net": -0.07273347240103654,
+                "abs_P": 0.1294908418117625,
+                "abs_C": 0.20222431421279907,
+                "compensation_direction": 1.0,
+                "cancellation": 0.7787950532741643,
+                "cancellation_given_expected_direction": 0.7787950532741643,
+                "order_TV": 0.044624474095087394,
+                "second_drift_ij": 8.673617379884035e-19,
+                "second_drift_ji": 1.3010426069826053e-18,
+                "edge_abs_error_i": 0.07729916635435075,
+                "edge_abs_error_j": 0.07572150998748839
+              },
+              "2-32": {
+                "geometries": 256,
+                "P": 0.12973706430655718,
+                "C": 0.2537047564983368,
+                "net": -0.12396769219177958,
+                "abs_P": 0.12973706430655718,
+                "abs_C": 0.2537047564983368,
+                "compensation_direction": 1.0,
+                "cancellation": 0.684810690115812,
+                "cancellation_given_expected_direction": 0.684810690115812,
+                "order_TV": 0.04598991446896179,
+                "second_drift_ij": 1.0842021724855044e-19,
+                "second_drift_ji": -2.168404344971009e-19,
+                "edge_abs_error_i": 0.0777350559073966,
+                "edge_abs_error_j": 0.07566653218236752
+              }
+            },
+            "distributions": {
+              "parallel": {
+                "2-8": {
+                  "geometries": 64,
+                  "TV": 0.13046487492688985,
+                  "KL_true_model": 0.10536961783057489,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.20603263622860818,
+                  "covariance_residual": -0.3318824768066406,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "9-16": {
+                  "geometries": 64,
+                  "TV": 0.10819144273149145,
+                  "KL_true_model": 0.07414713050509103,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.12276944511847182,
+                  "covariance_residual": -0.2532666325569153,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "17-24": {
+                  "geometries": 64,
+                  "TV": 0.10331649854269898,
+                  "KL_true_model": 0.06713549442814931,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.09433521501900183,
+                  "covariance_residual": -0.2274456024169922,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "25-32": {
+                  "geometries": 64,
+                  "TV": 0.09859909874758421,
+                  "KL_true_model": 0.05897398006275543,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.07273347240103654,
+                  "covariance_residual": -0.20222431421279907,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "2-32": {
+                  "geometries": 256,
+                  "TV": 0.11014297873716612,
+                  "KL_true_model": 0.07640655570664266,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.1239676921917796,
+                  "covariance_residual": -0.2537047564983368,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                }
+              },
+              "sequential_ij": {
+                "2-8": {
+                  "geometries": 64,
+                  "TV": 0.08017612599096809,
+                  "KL_true_model": 0.01958135972565983,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.04867969648508094,
+                  "covariance_residual": -0.04450871046382823,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "9-16": {
+                  "geometries": 64,
+                  "TV": 0.08632669581606187,
+                  "KL_true_model": 0.02148289846010659,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.0920811507862129,
+                  "covariance_residual": -0.0006319107815764735,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "17-24": {
+                  "geometries": 64,
+                  "TV": 0.09151356263606784,
+                  "KL_true_model": 0.02365826360429915,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.098164477910516,
+                  "covariance_residual": -0.002342350228526884,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "25-32": {
+                  "geometries": 64,
+                  "TV": 0.08849084514058639,
+                  "KL_true_model": 0.021976586706895358,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.10386093911738462,
+                  "covariance_residual": 0.008845801157786645,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "2-32": {
+                  "geometries": 256,
+                  "TV": 0.08662680739592105,
+                  "KL_true_model": 0.021674777124240232,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.08569656607479861,
+                  "covariance_residual": -0.009659292579036237,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                }
+              },
+              "sequential_ji": {
+                "2-8": {
+                  "geometries": 64,
+                  "TV": 0.07741821987119907,
+                  "KL_true_model": 0.018426472567673085,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.04494614135014802,
+                  "covariance_residual": -0.04790960467786102,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "9-16": {
+                  "geometries": 64,
+                  "TV": 0.0833221981894501,
+                  "KL_true_model": 0.020009635521202385,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.07587941088865094,
+                  "covariance_residual": -0.018413598712067478,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "17-24": {
+                  "geometries": 64,
+                  "TV": 0.08830952474512507,
+                  "KL_true_model": 0.021333780964128954,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.09242211455136656,
+                  "covariance_residual": -0.006372525876311274,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "25-32": {
+                  "geometries": 64,
+                  "TV": 0.08827273282410797,
+                  "KL_true_model": 0.021439030515250715,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.10199804822176438,
+                  "covariance_residual": 0.005235032501650685,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "2-32": {
+                  "geometries": 256,
+                  "TV": 0.08433066890747054,
+                  "KL_true_model": 0.020302229892063785,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": 0.07881142875298247,
+                  "covariance_residual": -0.016865174191147272,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                }
+              }
+            }
+          }
+        }
+      },
+      "M128": {
+        "same_t": {
+          "Raw": {
+            "decomposition": {
+              "2-8": {
+                "geometries": 64,
+                "P": 0.01105163166353093,
+                "C": 0.3318824768066406,
+                "net": -0.32083084514310967,
+                "abs_P": 0.03953160818572096,
+                "abs_C": 0.3318824768066406,
+                "compensation_direction": 0.6953125,
+                "cancellation": 0.12666624849162933,
+                "cancellation_given_expected_direction": 0.18217168322391633,
+                "order_TV": 0.04388472066154615,
+                "second_drift_ij": 0.013403359354077719,
+                "second_drift_ji": 0.012498641473664678,
+                "edge_abs_error_i": 0.02874951413832605,
+                "edge_abs_error_j": 0.02711390145123005
+              },
+              "9-16": {
+                "geometries": 64,
+                "P": 0.016488810263389858,
+                "C": 0.2532666325569153,
+                "net": -0.23677782229352543,
+                "abs_P": 0.03231839078771384,
+                "abs_C": 0.2532666325569153,
+                "compensation_direction": 0.765625,
+                "cancellation": 0.15966971738818783,
+                "cancellation_given_expected_direction": 0.20854820230293922,
+                "order_TV": 0.04664173964360836,
+                "second_drift_ij": 0.01312722917485316,
+                "second_drift_ji": 0.011483351211664439,
+                "edge_abs_error_i": 0.023784070508554578,
+                "edge_abs_error_j": 0.02327438280917704
+              },
+              "17-24": {
+                "geometries": 64,
+                "P": 0.02117049084829109,
+                "C": 0.2274456024169922,
+                "net": -0.2062751115687011,
+                "abs_P": 0.028112649356068276,
+                "abs_C": 0.2274456024169922,
+                "compensation_direction": 0.78125,
+                "cancellation": 0.17706279504970215,
+                "cancellation_given_expected_direction": 0.22664037766361872,
+                "order_TV": 0.043687524604457115,
+                "second_drift_ij": 0.01223923713587392,
+                "second_drift_ji": 0.01342863722837228,
+                "edge_abs_error_i": 0.02624389762058854,
+                "edge_abs_error_j": 0.0239176950417459
+              },
+              "25-32": {
+                "geometries": 64,
+                "P": 0.017380879303481422,
+                "C": 0.20222431421279907,
+                "net": -0.18484343490931765,
+                "abs_P": 0.02683031980285505,
+                "abs_C": 0.20222431421279907,
+                "compensation_direction": 0.7421875,
+                "cancellation": 0.17537165637594365,
+                "cancellation_given_expected_direction": 0.23629023174863992,
+                "order_TV": 0.039213273541804074,
+                "second_drift_ij": 0.012672342906327044,
+                "second_drift_ji": 0.011762668145319469,
+                "edge_abs_error_i": 0.02356587373651564,
+                "edge_abs_error_j": 0.02458499581553042
+              },
+              "2-32": {
+                "geometries": 256,
+                "P": 0.016522953019673325,
+                "C": 0.2537047564983368,
+                "net": -0.23718180347866347,
+                "abs_P": 0.03169824203308953,
+                "abs_C": 0.2537047564983368,
+                "compensation_direction": 0.74609375,
+                "cancellation": 0.15969260432636573,
+                "cancellation_given_expected_direction": 0.21403825501334886,
+                "order_TV": 0.04335681461285393,
+                "second_drift_ij": 0.012860542142782962,
+                "second_drift_ji": 0.012293324514755215,
+                "edge_abs_error_i": 0.025585839000996202,
+                "edge_abs_error_j": 0.024722743779420853
+              }
+            },
+            "distributions": {
+              "parallel": {
+                "2-8": {
+                  "geometries": 64,
+                  "TV": 0.16041542257155483,
+                  "KL_true_model": 0.0790786147275018,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.32083084514310967,
+                  "covariance_residual": -0.3318824768066406,
+                  "first_plus": 0.5031037137378007,
+                  "second_plus": 0.5030370419844985
+                },
+                "9-16": {
+                  "geometries": 64,
+                  "TV": 0.11887844248152592,
+                  "KL_true_model": 0.045199450332294756,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.23677782229352543,
+                  "covariance_residual": -0.2532666325569153,
+                  "first_plus": 0.5039082935545594,
+                  "second_plus": 0.5032715022098273
+                },
+                "17-24": {
+                  "geometries": 64,
+                  "TV": 0.10317443397801526,
+                  "KL_true_model": 0.03718996661830867,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.2062751115687011,
+                  "covariance_residual": -0.2274456024169922,
+                  "first_plus": 0.5038918307982385,
+                  "second_plus": 0.5030826977454126
+                },
+                "25-32": {
+                  "geometries": 64,
+                  "TV": 0.09389208602616965,
+                  "KL_true_model": 0.030936691100634142,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.18484343490931765,
+                  "covariance_residual": -0.20222431421279907,
+                  "first_plus": 0.5034673272166401,
+                  "second_plus": 0.5027268205303699
+                },
+                "2-32": {
+                  "geometries": 256,
+                  "TV": 0.11909009626431641,
+                  "KL_true_model": 0.048101180694684845,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.23718180347866347,
+                  "covariance_residual": -0.2537047564983368,
+                  "first_plus": 0.5035927913268097,
+                  "second_plus": 0.5030295156175271
+                }
+              },
+              "sequential_ij": {
+                "2-8": {
+                  "geometries": 64,
+                  "TV": 0.06944504411344947,
+                  "KL_true_model": 0.017073722688339864,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.11225723250960098,
+                  "covariance_residual": -0.09700331211450995,
+                  "first_plus": 0.5031037137378007,
+                  "second_plus": 0.5164404013385762
+                },
+                "9-16": {
+                  "geometries": 64,
+                  "TV": 0.04651458163163068,
+                  "KL_true_model": 0.007846838528457415,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.045203699117577566,
+                  "covariance_residual": -0.03378322676774356,
+                  "first_plus": 0.5039082935545594,
+                  "second_plus": 0.5163987313846805
+                },
+                "17-24": {
+                  "geometries": 64,
+                  "TV": 0.040754643442182534,
+                  "KL_true_model": 0.0068984208566693,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.01708780366070608,
+                  "covariance_residual": -0.014432207113851394,
+                  "first_plus": 0.5038918307982385,
+                  "second_plus": 0.5153219348812865
+                },
+                "25-32": {
+                  "geometries": 64,
+                  "TV": 0.041323430294314296,
+                  "KL_true_model": 0.007003402853409802,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.008568724653102044,
+                  "covariance_residual": -0.0032565158363545357,
+                  "first_plus": 0.5034673272166401,
+                  "second_plus": 0.515399163436697
+                },
+                "2-32": {
+                  "geometries": 256,
+                  "TV": 0.049509424870394246,
+                  "KL_true_model": 0.009705596231719096,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.04577936498524667,
+                  "covariance_residual": -0.03711881545811486,
+                  "first_plus": 0.5035927913268097,
+                  "second_plus": 0.51589005776031
+                }
+              },
+              "sequential_ji": {
+                "2-8": {
+                  "geometries": 64,
+                  "TV": 0.0677650224354722,
+                  "KL_true_model": 0.015811227023240733,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.11785171190563251,
+                  "covariance_residual": -0.10350959235566792,
+                  "first_plus": 0.5156023552114655,
+                  "second_plus": 0.5030370419844985
+                },
+                "9-16": {
+                  "geometries": 64,
+                  "TV": 0.04660565466377511,
+                  "KL_true_model": 0.008031339375639783,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.052377854000373036,
+                  "covariance_residual": -0.04217043701315454,
+                  "first_plus": 0.5153916447662238,
+                  "second_plus": 0.5032715022098273
+                },
+                "17-24": {
+                  "geometries": 64,
+                  "TV": 0.04074277721404622,
+                  "KL_true_model": 0.006779425070367885,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.018169325810514017,
+                  "covariance_residual": -0.014846039516276277,
+                  "first_plus": 0.5173204680266108,
+                  "second_plus": 0.5030826977454126
+                },
+                "25-32": {
+                  "geometries": 64,
+                  "TV": 0.04052970884681448,
+                  "KL_true_model": 0.006894339051570843,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.011806944567557404,
+                  "covariance_residual": -0.007476393806388641,
+                  "first_plus": 0.5152299953619597,
+                  "second_plus": 0.5027268205303699
+                },
+                "2-32": {
+                  "geometries": 256,
+                  "TV": 0.048910790790027,
+                  "KL_true_model": 0.00937908263020481,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.05005145907101924,
+                  "covariance_residual": -0.04200061567287185,
+                  "first_plus": 0.5158861158415649,
+                  "second_plus": 0.5030295156175271
+                }
+              }
+            },
+            "mc_reference_ci": {
+              "2-8": {
+                "P": [
+                  0.0022127538919448856,
+                  0.019442200660705563
+                ],
+                "C": [
+                  0.32293541431427003,
+                  0.34006798565387725
+                ],
+                "net": [
+                  -0.3292544662952423,
+                  -0.31185715794563296
+                ],
+                "parallel_TV": [
+                  0.1561589779811186,
+                  0.16467282093811356
+                ],
+                "seq_ij_TV_minus_parallel": [
+                  -0.0909915885150041,
+                  -0.08566402896271538
+                ],
+                "seq_ji_TV_minus_parallel": [
+                  -0.09244025413364361,
+                  -0.08788556926382382
+                ]
+              },
+              "9-16": {
+                "P": [
+                  0.00724567323923111,
+                  0.024361826479434964
+                ],
+                "C": [
+                  0.24522850662469864,
+                  0.2607541173696518
+                ],
+                "net": [
+                  -0.24675860106945038,
+                  -0.22731432616710665
+                ],
+                "parallel_TV": [
+                  0.11495277149998989,
+                  0.12385004414116277
+                ],
+                "seq_ij_TV_minus_parallel": [
+                  -0.07230754299368042,
+                  -0.0645773971603636
+                ],
+                "seq_ji_TV_minus_parallel": [
+                  -0.07203146632839337,
+                  -0.06475861104878482
+                ]
+              },
+              "17-24": {
+                "P": [
+                  0.011385755240917205,
+                  0.029554273188114166
+                ],
+                "C": [
+                  0.21869432926177979,
+                  0.23520721048116683
+                ],
+                "net": [
+                  -0.21912529468536376,
+                  -0.19354774951934817
+                ],
+                "parallel_TV": [
+                  0.09826770303573348,
+                  0.10974128351410004
+                ],
+                "seq_ij_TV_minus_parallel": [
+                  -0.0638927838317788,
+                  -0.05193247495685872
+                ],
+                "seq_ji_TV_minus_parallel": [
+                  -0.064049479623568,
+                  -0.05262335250139167
+                ]
+              },
+              "25-32": {
+                "P": [
+                  0.008465421199798585,
+                  0.025932298600673673
+                ],
+                "C": [
+                  0.19314929693937302,
+                  0.21082234680652617
+                ],
+                "net": [
+                  -0.19760664999485017,
+                  -0.17156828939914703
+                ],
+                "parallel_TV": [
+                  0.0897536432559139,
+                  0.10034330376120107
+                ],
+                "seq_ij_TV_minus_parallel": [
+                  -0.054703647436537294,
+                  -0.0430187780085777
+                ],
+                "seq_ji_TV_minus_parallel": [
+                  -0.05480898532252294,
+                  -0.043580242228454545
+                ]
+              },
+              "2-32": {
+                "P": [
+                  0.00765916183590889,
+                  0.024361037835478782
+                ],
+                "C": [
+                  0.24790365062654018,
+                  0.25905393064022064
+                ],
+                "net": [
+                  -0.24622282050549985,
+                  -0.2283996019512415
+                ],
+                "parallel_TV": [
+                  0.11596343224882427,
+                  0.12368251283162912
+                ],
+                "seq_ij_TV_minus_parallel": [
+                  -0.0694087808825188,
+                  -0.06233548940174463
+                ],
+                "seq_ji_TV_minus_parallel": [
+                  -0.06990450184376319,
+                  -0.06315844812079169
+                ]
+              }
+            }
+          },
+          "EarlySym": {
+            "decomposition": {
+              "2-8": {
+                "geometries": 64,
+                "P": 0.010991593989989126,
+                "C": 0.3318824768066406,
+                "net": -0.32089088281665146,
+                "abs_P": 0.03898155233536678,
+                "abs_C": 0.3318824768066406,
+                "compensation_direction": 0.703125,
+                "cancellation": 0.125165835801594,
+                "cancellation_given_expected_direction": 0.17801363314004479,
+                "order_TV": 0.04269622997852446,
+                "second_drift_ij": 0.0,
+                "second_drift_ji": 0.0,
+                "edge_abs_error_i": 0.028708193683996797,
+                "edge_abs_error_j": 0.026955839712172747
+              },
+              "9-16": {
+                "geometries": 64,
+                "P": 0.016424084555495752,
+                "C": 0.2532666325569153,
+                "net": -0.23684254800141952,
+                "abs_P": 0.03178963458443744,
+                "abs_C": 0.2532666325569153,
+                "compensation_direction": 0.765625,
+                "cancellation": 0.15768159547175767,
+                "cancellation_given_expected_direction": 0.20595147163658148,
+                "order_TV": 0.04542113153807401,
+                "second_drift_ij": 0.0,
+                "second_drift_ji": 0.0,
+                "edge_abs_error_i": 0.023586706025525928,
+                "edge_abs_error_j": 0.02300662617199123
+              },
+              "17-24": {
+                "geometries": 64,
+                "P": 0.021102738204527294,
+                "C": 0.2274456024169922,
+                "net": -0.2063428642124649,
+                "abs_P": 0.027893618626330635,
+                "abs_C": 0.2274456024169922,
+                "compensation_direction": 0.8125,
+                "cancellation": 0.17697297923889513,
+                "cancellation_given_expected_direction": 0.21781289752479396,
+                "order_TV": 0.04243030099677116,
+                "second_drift_ij": 0.0,
+                "second_drift_ji": 0.0,
+                "edge_abs_error_i": 0.02599868644028902,
+                "edge_abs_error_j": 0.02365984581410885
+              },
+              "25-32": {
+                "geometries": 64,
+                "P": 0.017331612892676318,
+                "C": 0.20222431421279907,
+                "net": -0.18489270132012275,
+                "abs_P": 0.026485374877812995,
+                "abs_C": 0.20222431421279907,
+                "compensation_direction": 0.765625,
+                "cancellation": 0.1746493549212222,
+                "cancellation_given_expected_direction": 0.2281134431624127,
+                "order_TV": 0.037648649236934464,
+                "second_drift_ij": 0.0,
+                "second_drift_ji": 0.0,
+                "edge_abs_error_i": 0.023320665350183845,
+                "edge_abs_error_j": 0.02437454671598971
+              },
+              "2-32": {
+                "geometries": 256,
+                "P": 0.016462507410672123,
+                "C": 0.2537047564983368,
+                "net": -0.23724224908766467,
+                "abs_P": 0.03128754510598696,
+                "abs_C": 0.2537047564983368,
+                "compensation_direction": 0.76171875,
+                "cancellation": 0.15861744135836725,
+                "cancellation_given_expected_direction": 0.20823623070636932,
+                "order_TV": 0.04204907793757602,
+                "second_drift_ij": 0.0,
+                "second_drift_ji": 0.0,
+                "edge_abs_error_i": 0.025403562874998897,
+                "edge_abs_error_j": 0.024499214603565633
+              }
+            },
+            "distributions": {
+              "parallel": {
+                "2-8": {
+                  "geometries": 64,
+                  "TV": 0.16044544140832573,
+                  "KL_true_model": 0.07900285872113053,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.32089088281665146,
+                  "covariance_residual": -0.3318824768066406,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "9-16": {
+                  "geometries": 64,
+                  "TV": 0.11887818150212606,
+                  "KL_true_model": 0.04510039356857657,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.23684254800141952,
+                  "covariance_residual": -0.2532666325569153,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "17-24": {
+                  "geometries": 64,
+                  "TV": 0.10317431749918136,
+                  "KL_true_model": 0.03707384938635483,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.2063428642124649,
+                  "covariance_residual": -0.2274456024169922,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "25-32": {
+                  "geometries": 64,
+                  "TV": 0.09378574837992941,
+                  "KL_true_model": 0.030837544069055613,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.18489270132012275,
+                  "covariance_residual": -0.20222431421279907,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "2-32": {
+                  "geometries": 256,
+                  "TV": 0.11907092219739063,
+                  "KL_true_model": 0.048003661436279384,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.23724224908766467,
+                  "covariance_residual": -0.2537047564983368,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                }
+              },
+              "sequential_ij": {
+                "2-8": {
+                  "geometries": 64,
+                  "TV": 0.06744239484737848,
+                  "KL_true_model": 0.0157940215912486,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.1125722232425612,
+                  "covariance_residual": -0.09718469303383158,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "9-16": {
+                  "geometries": 64,
+                  "TV": 0.04283733602946861,
+                  "KL_true_model": 0.006585317267272815,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.04554253689145765,
+                  "covariance_residual": -0.033976935662564337,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "17-24": {
+                  "geometries": 64,
+                  "TV": 0.037646586745429714,
+                  "KL_true_model": 0.005582653356208887,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.0174483627129914,
+                  "covariance_residual": -0.014654845480489271,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "25-32": {
+                  "geometries": 64,
+                  "TV": 0.03719033300329338,
+                  "KL_true_model": 0.005665712955745748,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.008882269375793402,
+                  "covariance_residual": -0.003456254749446216,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "2-32": {
+                  "geometries": 256,
+                  "TV": 0.04627916265639254,
+                  "KL_true_model": 0.008406926292619013,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.04611134805570092,
+                  "covariance_residual": -0.03731818223158285,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                }
+              },
+              "sequential_ji": {
+                "2-8": {
+                  "geometries": 64,
+                  "TV": 0.0665805213495321,
+                  "KL_true_model": 0.01463433118358617,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.11814251557273288,
+                  "covariance_residual": -0.10368246262004814,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "9-16": {
+                  "geometries": 64,
+                  "TV": 0.042978252326749386,
+                  "KL_true_model": 0.006829691531019068,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.05265988115745394,
+                  "covariance_residual": -0.04233681001796663,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "17-24": {
+                  "geometries": 64,
+                  "TV": 0.03606072456736589,
+                  "KL_true_model": 0.005202004040502897,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.01849281221330916,
+                  "covariance_residual": -0.01503814027891752,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "25-32": {
+                  "geometries": 64,
+                  "TV": 0.036624838698873785,
+                  "KL_true_model": 0.005607610996142872,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.012049576450790134,
+                  "covariance_residual": -0.007628870140108164,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "2-32": {
+                  "geometries": 256,
+                  "TV": 0.045561084235630295,
+                  "KL_true_model": 0.00806840943781275,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.05033619634857153,
+                  "covariance_residual": -0.04217157076426012,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                }
+              }
+            },
+            "mc_reference_ci": {
+              "2-8": {
+                "P": [
+                  0.0021527171134948734,
+                  0.01938216388225555
+                ],
+                "C": [
+                  0.32293541431427003,
+                  0.34006798565387725
+                ],
+                "net": [
+                  -0.3293145179748535,
+                  -0.31191720962524416
+                ],
+                "parallel_TV": [
+                  0.15618801490144246,
+                  0.16467645079842777
+                ],
+                "seq_ij_TV_minus_parallel": [
+                  -0.0930191272969536,
+                  -0.08748398373364616
+                ],
+                "seq_ji_TV_minus_parallel": [
+                  -0.0940396340593324,
+                  -0.08946461587198624
+                ]
+              },
+              "9-16": {
+                "P": [
+                  0.00718095749616623,
+                  0.024297110736370083
+                ],
+                "C": [
+                  0.24522850662469864,
+                  0.2607541173696518
+                ],
+                "net": [
+                  -0.24682331681251526,
+                  -0.22737904191017153
+                ],
+                "parallel_TV": [
+                  0.1148818899513199,
+                  0.12383063469397977
+                ],
+                "seq_ij_TV_minus_parallel": [
+                  -0.07570669580709875,
+                  -0.06747092657522007
+                ],
+                "seq_ji_TV_minus_parallel": [
+                  -0.07539604897227571,
+                  -0.06761318890193614
+                ]
+              },
+              "17-24": {
+                "P": [
+                  0.01131799966096878,
+                  0.02948651760816574
+                ],
+                "C": [
+                  0.21869432926177979,
+                  0.23520721048116683
+                ],
+                "net": [
+                  -0.2191930502653122,
+                  -0.1936155050992966
+                ],
+                "parallel_TV": [
+                  0.09811686683593257,
+                  0.10976327997469806
+                ],
+                "seq_ij_TV_minus_parallel": [
+                  -0.06715984247328194,
+                  -0.05458708952845048
+                ],
+                "seq_ji_TV_minus_parallel": [
+                  -0.06846264576283041,
+                  -0.056308586247179
+                ]
+              },
+              "25-32": {
+                "P": [
+                  0.008416157960891724,
+                  0.025883035361766813
+                ],
+                "C": [
+                  0.19314929693937302,
+                  0.21082234680652617
+                ],
+                "net": [
+                  -0.19765591323375703,
+                  -0.1716175526380539
+                ],
+                "parallel_TV": [
+                  0.08953548342736534,
+                  0.10023321886718696
+                ],
+                "seq_ij_TV_minus_parallel": [
+                  -0.058486567426841406,
+                  -0.0459677016628082
+                ],
+                "seq_ji_TV_minus_parallel": [
+                  -0.05819466229721083,
+                  -0.04650818452788055
+                ]
+              },
+              "2-32": {
+                "P": [
+                  0.00759870782494545,
+                  0.024300583824515342
+                ],
+                "C": [
+                  0.24790365062654018,
+                  0.25905393064022064
+                ],
+                "net": [
+                  -0.24628327451646329,
+                  -0.22846005596220495
+                ],
+                "parallel_TV": [
+                  0.11586189857892587,
+                  0.12364781541239922
+                ],
+                "seq_ij_TV_minus_parallel": [
+                  -0.07249661959220717,
+                  -0.06500140430121365
+                ],
+                "seq_ji_TV_minus_parallel": [
+                  -0.0730087402805408,
+                  -0.06599842264080671
+                ]
+              }
+            }
+          }
+        },
+        "updated_natural_t": {
+          "Raw": {
+            "decomposition": {
+              "2-8": {
+                "geometries": 64,
+                "P": 0.01105163166353093,
+                "C": 0.3318824768066406,
+                "net": -0.32083084514310967,
+                "abs_P": 0.03953160818572096,
+                "abs_C": 0.3318824768066406,
+                "compensation_direction": 0.6953125,
+                "cancellation": 0.12666624849162933,
+                "cancellation_given_expected_direction": 0.18217168322391633,
+                "order_TV": 0.04388472066154615,
+                "second_drift_ij": 0.013403359354077719,
+                "second_drift_ji": 0.012498641473664678,
+                "edge_abs_error_i": 0.02874951413832605,
+                "edge_abs_error_j": 0.02711390145123005
+              },
+              "9-16": {
+                "geometries": 64,
+                "P": 0.016488810263389858,
+                "C": 0.2532666325569153,
+                "net": -0.23677782229352543,
+                "abs_P": 0.03231839078771384,
+                "abs_C": 0.2532666325569153,
+                "compensation_direction": 0.765625,
+                "cancellation": 0.15966971738818783,
+                "cancellation_given_expected_direction": 0.20854820230293922,
+                "order_TV": 0.04664173964360836,
+                "second_drift_ij": 0.01312722917485316,
+                "second_drift_ji": 0.011483351211664439,
+                "edge_abs_error_i": 0.023784070508554578,
+                "edge_abs_error_j": 0.02327438280917704
+              },
+              "17-24": {
+                "geometries": 64,
+                "P": 0.02117049084829109,
+                "C": 0.2274456024169922,
+                "net": -0.2062751115687011,
+                "abs_P": 0.028112649356068276,
+                "abs_C": 0.2274456024169922,
+                "compensation_direction": 0.78125,
+                "cancellation": 0.17706279504970215,
+                "cancellation_given_expected_direction": 0.22664037766361872,
+                "order_TV": 0.043687524604457115,
+                "second_drift_ij": 0.01223923713587392,
+                "second_drift_ji": 0.01342863722837228,
+                "edge_abs_error_i": 0.02624389762058854,
+                "edge_abs_error_j": 0.0239176950417459
+              },
+              "25-32": {
+                "geometries": 64,
+                "P": 0.017380879303481422,
+                "C": 0.20222431421279907,
+                "net": -0.18484343490931765,
+                "abs_P": 0.02683031980285505,
+                "abs_C": 0.20222431421279907,
+                "compensation_direction": 0.7421875,
+                "cancellation": 0.17537165637594365,
+                "cancellation_given_expected_direction": 0.23629023174863992,
+                "order_TV": 0.039213273541804074,
+                "second_drift_ij": 0.012672342906327044,
+                "second_drift_ji": 0.011762668145319469,
+                "edge_abs_error_i": 0.02356587373651564,
+                "edge_abs_error_j": 0.02458499581553042
+              },
+              "2-32": {
+                "geometries": 256,
+                "P": 0.016522953019673325,
+                "C": 0.2537047564983368,
+                "net": -0.23718180347866347,
+                "abs_P": 0.03169824203308953,
+                "abs_C": 0.2537047564983368,
+                "compensation_direction": 0.74609375,
+                "cancellation": 0.15969260432636573,
+                "cancellation_given_expected_direction": 0.21403825501334886,
+                "order_TV": 0.04335681461285393,
+                "second_drift_ij": 0.012860542142782962,
+                "second_drift_ji": 0.012293324514755215,
+                "edge_abs_error_i": 0.025585839000996202,
+                "edge_abs_error_j": 0.024722743779420853
+              }
+            },
+            "distributions": {
+              "parallel": {
+                "2-8": {
+                  "geometries": 64,
+                  "TV": 0.16041542257155483,
+                  "KL_true_model": 0.0790786147275018,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.32083084514310967,
+                  "covariance_residual": -0.3318824768066406,
+                  "first_plus": 0.5031037137378007,
+                  "second_plus": 0.5030370419844985
+                },
+                "9-16": {
+                  "geometries": 64,
+                  "TV": 0.11887844248152592,
+                  "KL_true_model": 0.045199450332294756,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.23677782229352543,
+                  "covariance_residual": -0.2532666325569153,
+                  "first_plus": 0.5039082935545594,
+                  "second_plus": 0.5032715022098273
+                },
+                "17-24": {
+                  "geometries": 64,
+                  "TV": 0.10317443397801526,
+                  "KL_true_model": 0.03718996661830867,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.2062751115687011,
+                  "covariance_residual": -0.2274456024169922,
+                  "first_plus": 0.5038918307982385,
+                  "second_plus": 0.5030826977454126
+                },
+                "25-32": {
+                  "geometries": 64,
+                  "TV": 0.09389208602616965,
+                  "KL_true_model": 0.030936691100634142,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.18484343490931765,
+                  "covariance_residual": -0.20222431421279907,
+                  "first_plus": 0.5034673272166401,
+                  "second_plus": 0.5027268205303699
+                },
+                "2-32": {
+                  "geometries": 256,
+                  "TV": 0.11909009626431641,
+                  "KL_true_model": 0.048101180694684845,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.23718180347866347,
+                  "covariance_residual": -0.2537047564983368,
+                  "first_plus": 0.5035927913268097,
+                  "second_plus": 0.5030295156175271
+                }
+              },
+              "sequential_ij": {
+                "2-8": {
+                  "geometries": 64,
+                  "TV": 0.06944504411344947,
+                  "KL_true_model": 0.017073722688339864,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.11225723250960098,
+                  "covariance_residual": -0.09700331211450995,
+                  "first_plus": 0.5031037137378007,
+                  "second_plus": 0.5164404013385762
+                },
+                "9-16": {
+                  "geometries": 64,
+                  "TV": 0.04651458163163068,
+                  "KL_true_model": 0.007846838528457415,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.045203699117577566,
+                  "covariance_residual": -0.03378322676774356,
+                  "first_plus": 0.5039082935545594,
+                  "second_plus": 0.5163987313846805
+                },
+                "17-24": {
+                  "geometries": 64,
+                  "TV": 0.040754643442182534,
+                  "KL_true_model": 0.0068984208566693,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.01708780366070608,
+                  "covariance_residual": -0.014432207113851394,
+                  "first_plus": 0.5038918307982385,
+                  "second_plus": 0.5153219348812865
+                },
+                "25-32": {
+                  "geometries": 64,
+                  "TV": 0.041323430294314296,
+                  "KL_true_model": 0.007003402853409802,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.008568724653102044,
+                  "covariance_residual": -0.0032565158363545357,
+                  "first_plus": 0.5034673272166401,
+                  "second_plus": 0.515399163436697
+                },
+                "2-32": {
+                  "geometries": 256,
+                  "TV": 0.049509424870394246,
+                  "KL_true_model": 0.009705596231719096,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.04577936498524667,
+                  "covariance_residual": -0.03711881545811486,
+                  "first_plus": 0.5035927913268097,
+                  "second_plus": 0.51589005776031
+                }
+              },
+              "sequential_ji": {
+                "2-8": {
+                  "geometries": 64,
+                  "TV": 0.0677650224354722,
+                  "KL_true_model": 0.015811227023240733,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.11785171190563251,
+                  "covariance_residual": -0.10350959235566792,
+                  "first_plus": 0.5156023552114655,
+                  "second_plus": 0.5030370419844985
+                },
+                "9-16": {
+                  "geometries": 64,
+                  "TV": 0.04660565466377511,
+                  "KL_true_model": 0.008031339375639783,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.052377854000373036,
+                  "covariance_residual": -0.04217043701315454,
+                  "first_plus": 0.5153916447662238,
+                  "second_plus": 0.5032715022098273
+                },
+                "17-24": {
+                  "geometries": 64,
+                  "TV": 0.04074277721404622,
+                  "KL_true_model": 0.006779425070367885,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.018169325810514017,
+                  "covariance_residual": -0.014846039516276277,
+                  "first_plus": 0.5173204680266108,
+                  "second_plus": 0.5030826977454126
+                },
+                "25-32": {
+                  "geometries": 64,
+                  "TV": 0.04052970884681448,
+                  "KL_true_model": 0.006894339051570843,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.011806944567557404,
+                  "covariance_residual": -0.007476393806388641,
+                  "first_plus": 0.5152299953619597,
+                  "second_plus": 0.5027268205303699
+                },
+                "2-32": {
+                  "geometries": 256,
+                  "TV": 0.048910790790027,
+                  "KL_true_model": 0.00937908263020481,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.05005145907101924,
+                  "covariance_residual": -0.04200061567287185,
+                  "first_plus": 0.5158861158415649,
+                  "second_plus": 0.5030295156175271
+                }
+              }
+            }
+          },
+          "EarlySym": {
+            "decomposition": {
+              "2-8": {
+                "geometries": 64,
+                "P": 0.010991593989989126,
+                "C": 0.3318824768066406,
+                "net": -0.32089088281665146,
+                "abs_P": 0.03898155233536678,
+                "abs_C": 0.3318824768066406,
+                "compensation_direction": 0.703125,
+                "cancellation": 0.125165835801594,
+                "cancellation_given_expected_direction": 0.17801363314004479,
+                "order_TV": 0.04269622997852446,
+                "second_drift_ij": 0.0,
+                "second_drift_ji": 0.0,
+                "edge_abs_error_i": 0.028708193683996797,
+                "edge_abs_error_j": 0.026955839712172747
+              },
+              "9-16": {
+                "geometries": 64,
+                "P": 0.016424084555495752,
+                "C": 0.2532666325569153,
+                "net": -0.23684254800141952,
+                "abs_P": 0.03178963458443744,
+                "abs_C": 0.2532666325569153,
+                "compensation_direction": 0.765625,
+                "cancellation": 0.15768159547175767,
+                "cancellation_given_expected_direction": 0.20595147163658148,
+                "order_TV": 0.04542113153807401,
+                "second_drift_ij": 0.0,
+                "second_drift_ji": 0.0,
+                "edge_abs_error_i": 0.023586706025525928,
+                "edge_abs_error_j": 0.02300662617199123
+              },
+              "17-24": {
+                "geometries": 64,
+                "P": 0.021102738204527294,
+                "C": 0.2274456024169922,
+                "net": -0.2063428642124649,
+                "abs_P": 0.027893618626330635,
+                "abs_C": 0.2274456024169922,
+                "compensation_direction": 0.8125,
+                "cancellation": 0.17697297923889513,
+                "cancellation_given_expected_direction": 0.21781289752479396,
+                "order_TV": 0.04243030099677116,
+                "second_drift_ij": 0.0,
+                "second_drift_ji": 0.0,
+                "edge_abs_error_i": 0.02599868644028902,
+                "edge_abs_error_j": 0.02365984581410885
+              },
+              "25-32": {
+                "geometries": 64,
+                "P": 0.017331612892676318,
+                "C": 0.20222431421279907,
+                "net": -0.18489270132012275,
+                "abs_P": 0.026485374877812995,
+                "abs_C": 0.20222431421279907,
+                "compensation_direction": 0.765625,
+                "cancellation": 0.1746493549212222,
+                "cancellation_given_expected_direction": 0.2281134431624127,
+                "order_TV": 0.037648649236934464,
+                "second_drift_ij": 0.0,
+                "second_drift_ji": 0.0,
+                "edge_abs_error_i": 0.023320665350183845,
+                "edge_abs_error_j": 0.02437454671598971
+              },
+              "2-32": {
+                "geometries": 256,
+                "P": 0.016462507410672123,
+                "C": 0.2537047564983368,
+                "net": -0.23724224908766467,
+                "abs_P": 0.03128754510598696,
+                "abs_C": 0.2537047564983368,
+                "compensation_direction": 0.76171875,
+                "cancellation": 0.15861744135836725,
+                "cancellation_given_expected_direction": 0.20823623070636932,
+                "order_TV": 0.04204907793757602,
+                "second_drift_ij": 0.0,
+                "second_drift_ji": 0.0,
+                "edge_abs_error_i": 0.025403562874998897,
+                "edge_abs_error_j": 0.024499214603565633
+              }
+            },
+            "distributions": {
+              "parallel": {
+                "2-8": {
+                  "geometries": 64,
+                  "TV": 0.16044544140832573,
+                  "KL_true_model": 0.07900285872113053,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.32089088281665146,
+                  "covariance_residual": -0.3318824768066406,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "9-16": {
+                  "geometries": 64,
+                  "TV": 0.11887818150212606,
+                  "KL_true_model": 0.04510039356857657,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.23684254800141952,
+                  "covariance_residual": -0.2532666325569153,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "17-24": {
+                  "geometries": 64,
+                  "TV": 0.10317431749918136,
+                  "KL_true_model": 0.03707384938635483,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.2063428642124649,
+                  "covariance_residual": -0.2274456024169922,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "25-32": {
+                  "geometries": 64,
+                  "TV": 0.09378574837992941,
+                  "KL_true_model": 0.030837544069055613,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.18489270132012275,
+                  "covariance_residual": -0.20222431421279907,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "2-32": {
+                  "geometries": 256,
+                  "TV": 0.11907092219739063,
+                  "KL_true_model": 0.048003661436279384,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.23724224908766467,
+                  "covariance_residual": -0.2537047564983368,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                }
+              },
+              "sequential_ij": {
+                "2-8": {
+                  "geometries": 64,
+                  "TV": 0.06744239484737848,
+                  "KL_true_model": 0.0157940215912486,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.1125722232425612,
+                  "covariance_residual": -0.09718469303383158,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "9-16": {
+                  "geometries": 64,
+                  "TV": 0.04283733602946861,
+                  "KL_true_model": 0.006585317267272815,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.04554253689145765,
+                  "covariance_residual": -0.033976935662564337,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "17-24": {
+                  "geometries": 64,
+                  "TV": 0.037646586745429714,
+                  "KL_true_model": 0.005582653356208887,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.0174483627129914,
+                  "covariance_residual": -0.014654845480489271,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "25-32": {
+                  "geometries": 64,
+                  "TV": 0.03719033300329338,
+                  "KL_true_model": 0.005665712955745748,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.008882269375793402,
+                  "covariance_residual": -0.003456254749446216,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "2-32": {
+                  "geometries": 256,
+                  "TV": 0.04627916265639254,
+                  "KL_true_model": 0.008406926292619013,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.04611134805570092,
+                  "covariance_residual": -0.03731818223158285,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                }
+              },
+              "sequential_ji": {
+                "2-8": {
+                  "geometries": 64,
+                  "TV": 0.0665805213495321,
+                  "KL_true_model": 0.01463433118358617,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.11814251557273288,
+                  "covariance_residual": -0.10368246262004814,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "9-16": {
+                  "geometries": 64,
+                  "TV": 0.042978252326749386,
+                  "KL_true_model": 0.006829691531019068,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.05265988115745394,
+                  "covariance_residual": -0.04233681001796663,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "17-24": {
+                  "geometries": 64,
+                  "TV": 0.03606072456736589,
+                  "KL_true_model": 0.005202004040502897,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.01849281221330916,
+                  "covariance_residual": -0.01503814027891752,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "25-32": {
+                  "geometries": 64,
+                  "TV": 0.036624838698873785,
+                  "KL_true_model": 0.005607610996142872,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.012049576450790134,
+                  "covariance_residual": -0.007628870140108164,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                },
+                "2-32": {
+                  "geometries": 256,
+                  "TV": 0.045561084235630295,
+                  "KL_true_model": 0.00806840943781275,
+                  "kl_infinite": 0.0,
+                  "correlation_residual": -0.05033619634857153,
+                  "covariance_residual": -0.04217157076426012,
+                  "first_plus": 0.5,
+                  "second_plus": 0.5
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "joint_state_sign_order": [
+      -1,
+      1
+    ]
+  },
+  "prefix_bridge": {
+    "W64/j1": {
+      "eligible_events": 29,
+      "target_pairs": 46,
+      "event_coverage": 0.90625,
+      "mode": "EarlySym",
+      "methods": {
+        "parallel": {
+          "joint_nll": 1.2882680753561828,
+          "joint_brier": 0.6845865693662464,
+          "marginal_nll": [
+            0.6477070914424073,
+            0.6405609818586422
+          ],
+          "marginal_brier": [
+            0.2253773637972657,
+            0.22572093666037318
+          ],
+          "association_residual": -0.13038771763315488
+        },
+        "sequential_ij": {
+          "joint_nll": 1.2804263843280475,
+          "joint_brier": 0.6860006482542451,
+          "marginal_nll": [
+            0.647707088297727,
+            0.6363867688058348
+          ],
+          "marginal_brier": [
+            0.22537736293603053,
+            0.22400802110901935
+          ],
+          "association_residual": 0.10076681678665095
+        },
+        "sequential_ji": {
+          "joint_nll": 1.280563944374599,
+          "joint_brier": 0.6864217802495305,
+          "marginal_nll": [
+            0.637773236190069,
+            0.6405609827107068
+          ],
+          "marginal_brier": [
+            0.22134908678816928,
+            0.2257209372225768
+          ],
+          "association_residual": 0.09579521513961513
+        }
+      },
+      "delta_joint_nll": {
+        "sequential_ij": -0.007841691028135367,
+        "sequential_ji": -0.0077041309815837344
+      },
+      "donor_joint_nll": [
+        [
+          1.5968566771265875,
+          1.749867519283912,
+          1.9961445129243383
+        ],
+        [
+          1.23008243056735,
+          0.9680094397968976,
+          0.9474197646790941
+        ],
+        [
+          0.5145026908463614,
+          0.4530642688878909,
+          0.47873167920564624
+        ],
+        [
+          1.3862943611198906,
+          1.4990149175942817,
+          1.4899116161670871
+        ],
+        [
+          1.3862943611198906,
+          0.9931019579317479,
+          0.97586286273202
+        ],
+        [
+          1.8401266773995775,
+          1.5893580637967462,
+          1.7927385672483722
+        ],
+        [
+          0.5814568502014978,
+          0.5168725305684818,
+          0.5353885682270536
+        ],
+        [
+          1.7183098368273944,
+          1.3919816994535426,
+          1.4154602617427479
+        ],
+        [
+          1.3862943611198906,
+          1.0468875169695553,
+          1.0554673640522847
+        ],
+        [
+          2.760154381459069,
+          2.254974976500189,
+          2.1324712268834447
+        ],
+        [
+          1.131476487900116,
+          0.9365478007433559,
+          0.8848939611144594
+        ],
+        [
+          0.5548810473235377,
+          0.5204556582358071,
+          0.5249029916974429
+        ],
+        [
+          0.46279684758732553,
+          0.4380879321930356,
+          0.4428937957035955
+        ],
+        [
+          2.1799006819867466,
+          1.9680971004998602,
+          2.0500711294878764
+        ],
+        [
+          1.3380655918382893,
+          1.5109623279903006,
+          1.6665066147893908
+        ],
+        [
+          1.5264297142916732,
+          1.1427545210117112,
+          1.1055089444456978
+        ],
+        [
+          1.3862943611198906,
+          2.1676775791987524,
+          2.122733182413918
+        ],
+        [
+          0.4515774868861883,
+          0.4395973799197503,
+          0.43037727699510897
+        ],
+        [
+          1.7281681921523881,
+          2.369009772787376,
+          1.8942746961229289
+        ],
+        [
+          1.151961081820558,
+          1.2591903573697907,
+          1.4144683434149459
+        ],
+        [
+          1.2744907649014352,
+          1.321588942303333,
+          1.4021637811307555
+        ],
+        [
+          0.39858019180821747,
+          0.3870398564907003,
+          0.3832291018698548
+        ],
+        [
+          0.5791188070057413,
+          0.5489401463512433,
+          0.4817516355116782
+        ],
+        [
+          1.7265560409591827,
+          1.7970097642015035,
+          1.9068429806575422
+        ],
+        [
+          0.39823112222020784,
+          0.39050502912592167,
+          0.38582845905550467
+        ],
+        [
+          1.3862943611198906,
+          1.5142909367944135,
+          1.5370606592338873
+        ],
+        [
+          2.2879957517517613,
+          2.374812933960626,
+          2.333824735723667
+        ],
+        [
+          1.3862943611198906,
+          1.5196772593795778,
+          1.5264595920136705
+        ],
+        [
+          1.610288663748759,
+          2.062986956173078,
+          1.8229660816193576
+        ]
+      ],
+      "donor_ids": [
+        31,
+        74,
+        92,
+        94,
+        125,
+        225,
+        332,
+        343,
+        381,
+        413,
+        423,
+        479,
+        508,
+        511,
+        17,
+        61,
+        70,
+        84,
+        168,
+        172,
+        183,
+        200,
+        258,
+        278,
+        310,
+        335,
+        395,
+        488,
+        497
+      ],
+      "donor_chains": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "delta_joint_nll_donor_bootstrap_ci": [
+        [
+          -0.07902779624715243,
+          -0.08492981442517161
+        ],
+        [
+          0.06422236041698975,
+          0.06288493741302728
+        ]
+      ]
+    },
+    "W64/j4": {
+      "eligible_events": 32,
+      "target_pairs": 64,
+      "event_coverage": 1.0,
+      "mode": "EarlySym",
+      "methods": {
+        "parallel": {
+          "joint_nll": 0.8858417541676595,
+          "joint_brier": 0.4757635467295389,
+          "marginal_nll": [
+            0.5306752084034919,
+            0.35516654119453817
+          ],
+          "marginal_brier": [
+            0.17310557881270192,
+            0.10112312790973955
+          ],
+          "association_residual": -0.05741707234119531
+        },
+        "sequential_ij": {
+          "joint_nll": 0.8791787590424227,
+          "joint_brier": 0.4722520305831137,
+          "marginal_nll": [
+            0.5306752054241326,
+            0.3566099082316768
+          ],
+          "marginal_brier": [
+            0.17310557759037162,
+            0.10159350422372804
+          ],
+          "association_residual": -0.03333278505306225
+        },
+        "sequential_ji": {
+          "joint_nll": 0.8791227249307919,
+          "joint_brier": 0.4712087369488731,
+          "marginal_nll": [
+            0.5310947425837255,
+            0.3551665428610148
+          ],
+          "marginal_brier": [
+            0.1731299080180206,
+            0.10112312829850825
+          ],
+          "association_residual": -0.03322925516113173
+        }
+      },
+      "delta_joint_nll": {
+        "sequential_ij": -0.006662995125236826,
+        "sequential_ji": -0.006719029236867624
+      },
+      "donor_joint_nll": [
+        [
+          0.3563071645660704,
+          0.3516478486129329,
+          0.35135963639425494
+        ],
+        [
+          1.3784459770589024,
+          1.3733287630502866,
+          1.376087102186898
+        ],
+        [
+          0.7927897465607889,
+          0.7928005466445794,
+          0.8025104337369269
+        ],
+        [
+          2.0139389356224333,
+          1.9811043934268642,
+          1.9874306560394803
+        ],
+        [
+          0.8627395460832519,
+          0.8679826822549583,
+          0.8629738014888436
+        ],
+        [
+          2.0068300672235506,
+          2.0238206706365096,
+          2.027272973854258
+        ],
+        [
+          1.0617854102381659,
+          1.0223573326193103,
+          1.0356347790338192
+        ],
+        [
+          1.0899330426219427,
+          1.0950710796015313,
+          1.091387298734871
+        ],
+        [
+          1.0639698140277756,
+          1.0685040941027546,
+          1.065322321028009
+        ],
+        [
+          1.1161260062719887,
+          1.1206674806745094,
+          1.1311162146443146
+        ],
+        [
+          1.160656114015087,
+          1.1615695422739492,
+          1.1622535917410943
+        ],
+        [
+          0.5879922945392171,
+          0.5835566023208475,
+          0.5831481463538304
+        ],
+        [
+          0.49801977886846005,
+          0.49304333836135783,
+          0.4944381339862097
+        ],
+        [
+          1.2927100519213186,
+          1.2930580391103235,
+          1.2917115266393728
+        ],
+        [
+          0.8627403460312447,
+          0.8677137960383778,
+          0.8763510467490395
+        ],
+        [
+          0.3414712129740073,
+          0.34217683769736673,
+          0.34008720104278534
+        ],
+        [
+          0.5753406375225718,
+          0.5530875066269286,
+          0.5563042823277153
+        ],
+        [
+          0.5096067879011498,
+          0.47089924287151713,
+          0.4887191751487092
+        ],
+        [
+          0.2945757442454051,
+          0.294178428408405,
+          0.29423728107712244
+        ],
+        [
+          0.3342402851877137,
+          0.3324783151969139,
+          0.3315411082964343
+        ],
+        [
+          0.5103153352749731,
+          0.4457821401790621,
+          0.41320215229913737
+        ],
+        [
+          0.4725476110566418,
+          0.4613937723219332,
+          0.46730022322327697
+        ],
+        [
+          1.1954029739884955,
+          1.1998709010063433,
+          1.2002878594486424
+        ],
+        [
+          1.6957653745606542,
+          1.7128243876493072,
+          1.723343568250377
+        ],
+        [
+          0.43151629913477096,
+          0.4078495701897097,
+          0.41158830097348376
+        ],
+        [
+          1.7328533865887885,
+          1.691429851841799,
+          1.728817967626321
+        ],
+        [
+          0.5843176488058353,
+          0.5815620954900084,
+          0.5771864215004121
+        ],
+        [
+          0.7804483604807387,
+          0.8379143469664558,
+          0.7881478126309498
+        ],
+        [
+          0.28160016544224087,
+          0.28133353562654717,
+          0.2815075303900143
+        ],
+        [
+          1.09214804540324,
+          1.0490895663194681,
+          1.0181658815294066
+        ],
+        [
+          0.7922970142371375,
+          0.79778101085563,
+          0.7930504217333357
+        ],
+        [
+          0.5775049549105435,
+          0.5778425703810379,
+          0.5794423476759951
+        ]
+      ],
+      "donor_ids": [
+        31,
+        74,
+        92,
+        93,
+        94,
+        125,
+        225,
+        332,
+        343,
+        381,
+        413,
+        423,
+        468,
+        479,
+        508,
+        511,
+        17,
+        61,
+        70,
+        78,
+        84,
+        168,
+        172,
+        183,
+        200,
+        258,
+        278,
+        310,
+        335,
+        395,
+        488,
+        497
+      ],
+      "donor_chains": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "delta_joint_nll_donor_bootstrap_ci": [
+        [
+          -0.013642207095206629,
+          -0.01409168416579355
+        ],
+        [
+          0.0008966966341996479,
+          -6.069386864767723e-05
+        ]
+      ]
+    },
+    "W64/j8": {
+      "eligible_events": 32,
+      "target_pairs": 64,
+      "event_coverage": 1.0,
+      "mode": "EarlySym",
+      "methods": {
+        "parallel": {
+          "joint_nll": 1.0248123851034654,
+          "joint_brier": 0.5153734873527209,
+          "marginal_nll": [
+            0.5345820269206697,
+            0.49023035472575344
+          ],
+          "marginal_brier": [
+            0.1753018190716365,
+            0.15848509666752794
+          ],
+          "association_residual": -0.08438259990361985
+        },
+        "sequential_ij": {
+          "joint_nll": 1.0227527881679235,
+          "joint_brier": 0.5145905933511205,
+          "marginal_nll": [
+            0.5345820352481573,
+            0.4895803958762621
+          ],
+          "marginal_brier": [
+            0.17530182150276835,
+            0.15827586217054251
+          ],
+          "association_residual": -0.08148451750457752
+        },
+        "sequential_ji": {
+          "joint_nll": 1.0224290307414607,
+          "joint_brier": 0.514416647398321,
+          "marginal_nll": [
+            0.534336136510314,
+            0.4902303562970872
+          ],
+          "marginal_brier": [
+            0.17518409212652103,
+            0.15848509659280022
+          ],
+          "association_residual": -0.08114216399553698
+        }
+      },
+      "delta_joint_nll": {
+        "sequential_ij": -0.0020595969355419186,
+        "sequential_ji": -0.0023833543620046527
+      },
+      "donor_joint_nll": [
+        [
+          0.40309994449944453,
+          0.3992171041736008,
+          0.4048473174241933
+        ],
+        [
+          1.8600719451522776,
+          1.8564551277801984,
+          1.8533334075399535
+        ],
+        [
+          0.6217559745062415,
+          0.6178820837613969,
+          0.6215874243069355
+        ],
+        [
+          0.29126858847492954,
+          0.291667887031424,
+          0.2897871622232995
+        ],
+        [
+          0.9110393872377714,
+          0.9177633308004918,
+          0.9209550535636452
+        ],
+        [
+          0.28137077834592095,
+          0.2820136060300199,
+          0.2813274960214027
+        ],
+        [
+          1.0735218042603991,
+          1.0768264423806422,
+          1.0699238477550717
+        ],
+        [
+          0.740378221531622,
+          0.7364125130503734,
+          0.7203780287278687
+        ],
+        [
+          2.986665208788774,
+          2.981616847940594,
+          2.985729357250662
+        ],
+        [
+          0.9402764063271444,
+          0.9423124732975725,
+          0.940290506336728
+        ],
+        [
+          2.1883749408268596,
+          2.187944870621047,
+          2.1900797964392367
+        ],
+        [
+          0.9197804373170828,
+          0.9196754427352198,
+          0.9163551381680857
+        ],
+        [
+          2.056978636393872,
+          2.0279144406390635,
+          2.02347512179747
+        ],
+        [
+          1.3345112765223612,
+          1.335566469079626,
+          1.3330948932211657
+        ],
+        [
+          0.8753640368275541,
+          0.8744460948662816,
+          0.8827867503082656
+        ],
+        [
+          2.4627935871192457,
+          2.4580754478780693,
+          2.4627935871192457
+        ],
+        [
+          0.6079052490908976,
+          0.6073656622587398,
+          0.6075950717833926
+        ],
+        [
+          1.8367629935871377,
+          1.8291555959383823,
+          1.8361052506966935
+        ],
+        [
+          0.28387558399487434,
+          0.2838552945789783,
+          0.2837307783928674
+        ],
+        [
+          0.23576114071624493,
+          0.235625516482363,
+          0.2356260083504872
+        ],
+        [
+          0.3217245136432404,
+          0.32119365544210715,
+          0.32055821086201824
+        ],
+        [
+          0.983870273621499,
+          0.981459479786102,
+          0.9829341478638176
+        ],
+        [
+          2.1373000241187716,
+          2.1286336524176503,
+          2.134439861614001
+        ],
+        [
+          1.6508661927065056,
+          1.648586833929667,
+          1.6467141458952272
+        ],
+        [
+          0.32122355595195684,
+          0.321101479201099,
+          0.32035956600145754
+        ],
+        [
+          0.24914983553609937,
+          0.2497062275410633,
+          0.24926689412417685
+        ],
+        [
+          0.5128624551867655,
+          0.5131191467848055,
+          0.5096068950575618
+        ],
+        [
+          0.44994744861605473,
+          0.4501158904367497,
+          0.4492251509098907
+        ],
+        [
+          0.6573114164102685,
+          0.6568819346798299,
+          0.6487753884523779
+        ],
+        [
+          1.0086952019544597,
+          1.004976715964844,
+          1.0078047966122654
+        ],
+        [
+          1.206985231706485,
+          1.2079598499710082,
+          1.2071919510561895
+        ],
+        [
+          0.3825040323381295,
+          0.3825621038945445,
+          0.38104997785109074
+        ]
+      ],
+      "donor_ids": [
+        31,
+        74,
+        92,
+        93,
+        94,
+        125,
+        225,
+        332,
+        343,
+        381,
+        413,
+        423,
+        468,
+        479,
+        508,
+        511,
+        17,
+        61,
+        70,
+        78,
+        84,
+        168,
+        172,
+        183,
+        200,
+        258,
+        278,
+        310,
+        335,
+        395,
+        488,
+        497
+      ],
+      "donor_chains": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "delta_joint_nll_donor_bootstrap_ci": [
+        [
+          -0.004140381438999836,
+          -0.005161781612304664
+        ],
+        [
+          -0.00034288830432917494,
+          -8.520101298282665e-05
+        ]
+      ]
+    },
+    "W64/j12": {
+      "eligible_events": 32,
+      "target_pairs": 64,
+      "event_coverage": 1.0,
+      "mode": "EarlySym",
+      "methods": {
+        "parallel": {
+          "joint_nll": 0.8193402573567876,
+          "joint_brier": 0.447079145334614,
+          "marginal_nll": [
+            0.4916592447340623,
+            0.3276810173218202
+          ],
+          "marginal_brier": [
+            0.15966677277341582,
+            0.09170615265678839
+          ],
+          "association_residual": -0.00803085567895323
+        },
+        "sequential_ij": {
+          "joint_nll": 0.8195217004496522,
+          "joint_brier": 0.44705099871425835,
+          "marginal_nll": [
+            0.49165924258381644,
+            0.3274287436578899
+          ],
+          "marginal_brier": [
+            0.15966677232167245,
+            0.0915858140696813
+          ],
+          "association_residual": -0.007023515659966506
+        },
+        "sequential_ji": {
+          "joint_nll": 0.8198316445782707,
+          "joint_brier": 0.44739825856709536,
+          "marginal_nll": [
+            0.49197371963123177,
+            0.32768101198632793
+          ],
+          "marginal_brier": [
+            0.15973779185249268,
+            0.09170615114447257
+          ],
+          "association_residual": -0.00671731801412534
+        }
+      },
+      "delta_joint_nll": {
+        "sequential_ij": 0.00018144309286460825,
+        "sequential_ji": 0.0004913872214831194
+      },
+      "donor_joint_nll": [
+        [
+          1.910724282032628,
+          1.9131375990525563,
+          1.9125423989882075
+        ],
+        [
+          0.23075069382457283,
+          0.2311294766342381,
+          0.2306429423818448
+        ],
+        [
+          0.6109590616400039,
+          0.6141684999274045,
+          0.6113064313220048
+        ],
+        [
+          1.8569701891141808,
+          1.8534511676905439,
+          1.857424845146567
+        ],
+        [
+          1.20500823240145,
+          1.205323336889332,
+          1.2037273815352059
+        ],
+        [
+          0.23258211395544748,
+          0.23341161729858217,
+          0.23280469955484334
+        ],
+        [
+          0.7073900005366583,
+          0.708037685440878,
+          0.7130944752034442
+        ],
+        [
+          1.0444887444508941,
+          1.0444170068218783,
+          1.0403069386667925
+        ],
+        [
+          0.2979734496852655,
+          0.2979734496852655,
+          0.2965190874294731
+        ],
+        [
+          0.4348851321833682,
+          0.43557939805661877,
+          0.4350574927835682
+        ],
+        [
+          0.25659273223189427,
+          0.25629752508388814,
+          0.2568857946380433
+        ],
+        [
+          1.2581561220679036,
+          1.2568707888130233,
+          1.2562866295022137
+        ],
+        [
+          0.2995888971111016,
+          0.30206439218743486,
+          0.2999981049500723
+        ],
+        [
+          0.2924916355975328,
+          0.29157978818914587,
+          0.29196166956351177
+        ],
+        [
+          0.2825874188684192,
+          0.28534207831359837,
+          0.2834103446826779
+        ],
+        [
+          0.21295812007766685,
+          0.21281097578646294,
+          0.2130397457350143
+        ],
+        [
+          0.41703628146665606,
+          0.41544192955899145,
+          0.41559775652867537
+        ],
+        [
+          0.2639734348043505,
+          0.26509242869873356,
+          0.2635827382259022
+        ],
+        [
+          2.3548485078459827,
+          2.35549190300844,
+          2.3653198641095967
+        ],
+        [
+          1.2973716370490898,
+          1.2974062045813064,
+          1.2963848814124053
+        ],
+        [
+          0.20365195638366057,
+          0.2032102349973658,
+          0.20380014644698058
+        ],
+        [
+          0.5773497780051687,
+          0.5773304544259927,
+          0.5748830335162699
+        ],
+        [
+          0.33935812596141013,
+          0.33850386841656155,
+          0.34019790342392997
+        ],
+        [
+          0.43603421535775677,
+          0.42237070710915675,
+          0.43622164786685064
+        ],
+        [
+          1.1125903336602951,
+          1.1113334836594617,
+          1.1123208699571998
+        ],
+        [
+          0.2525112854561993,
+          0.25241680029224334,
+          0.25152336089281735
+        ],
+        [
+          1.659300361262797,
+          1.6579373057754627,
+          1.6583642784201988
+        ],
+        [
+          0.6662640708677552,
+          0.6665941157623237,
+          0.6656148045232044
+        ],
+        [
+          2.3083145258695468,
+          2.323107244638819,
+          2.301631882408797
+        ],
+        [
+          0.6073262934314494,
+          0.6071169130784277,
+          0.6133094696264798
+        ],
+        [
+          1.4528297572346123,
+          1.4537301841493662,
+          1.4691484264057968
+        ],
+        [
+          1.1360208449814875,
+          1.1360158503653692,
+          1.1317025806560737
+        ]
+      ],
+      "donor_ids": [
+        31,
+        74,
+        92,
+        93,
+        94,
+        125,
+        225,
+        332,
+        343,
+        381,
+        413,
+        423,
+        468,
+        479,
+        508,
+        511,
+        17,
+        61,
+        70,
+        78,
+        84,
+        168,
+        172,
+        183,
+        200,
+        258,
+        278,
+        310,
+        335,
+        395,
+        488,
+        497
+      ],
+      "donor_chains": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "delta_joint_nll_donor_bootstrap_ci": [
+        [
+          -0.0011210136880659026,
+          -0.0007243071153889757
+        ],
+        [
+          0.00147881792628422,
+          0.0020225119674821203
+        ]
+      ]
+    },
+    "W64/j13": {
+      "eligible_events": 32,
+      "target_pairs": 64,
+      "event_coverage": 1.0,
+      "mode": "Raw",
+      "methods": {
+        "parallel": {
+          "joint_nll": 0.8889819065180891,
+          "joint_brier": 0.4839690333709767,
+          "marginal_nll": [
+            0.42417735804839346,
+            0.4648045479105943
+          ],
+          "marginal_brier": [
+            0.13455793861454135,
+            0.14807970934345394
+          ],
+          "association_residual": 0.02670005488471361
+        },
+        "sequential_ij": {
+          "joint_nll": 0.8896972574878685,
+          "joint_brier": 0.48391426533812026,
+          "marginal_nll": [
+            0.4241773589883965,
+            0.46436986853330653
+          ],
+          "marginal_brier": [
+            0.13455793830538978,
+            0.1480122171600211
+          ],
+          "association_residual": 0.0269297197155538
+        },
+        "sequential_ji": {
+          "joint_nll": 0.8906327828943014,
+          "joint_brier": 0.4849885828550875,
+          "marginal_nll": [
+            0.42464901388363885,
+            0.4648045484987794
+          ],
+          "marginal_brier": [
+            0.13488107407412978,
+            0.1480797095049688
+          ],
+          "association_residual": 0.028361113341816235
+        }
+      },
+      "delta_joint_nll": {
+        "sequential_ij": 0.0007153509697794824,
+        "sequential_ji": 0.0016508763762123069
+      },
+      "donor_joint_nll": [
+        [
+          0.45911340551648366,
+          0.45769112113581745,
+          0.46073803099846633
+        ],
+        [
+          0.6395263938385806,
+          0.6388457791070115,
+          0.6380625569792834
+        ],
+        [
+          2.1855424357409983,
+          2.187251787254155,
+          2.1859931568811204
+        ],
+        [
+          0.22659352286978257,
+          0.22694422759026156,
+          0.2252532582457744
+        ],
+        [
+          1.936725188511371,
+          1.9278719939305078,
+          1.9350168152379323
+        ],
+        [
+          0.8113381982060213,
+          0.8132186502752442,
+          0.8026413327134531
+        ],
+        [
+          1.3295490508444798,
+          1.3265563265270508,
+          1.3365605932963298
+        ],
+        [
+          0.24493670868248943,
+          0.24100455090979203,
+          0.24584639597145025
+        ],
+        [
+          0.61300178111332,
+          0.613067620563249,
+          0.6152891275460106
+        ],
+        [
+          0.5494955220867785,
+          0.5529837573424862,
+          0.5663124591229064
+        ],
+        [
+          0.8296323917412204,
+          0.8309202845160439,
+          0.8265922176353294
+        ],
+        [
+          0.6707227300890843,
+          0.6726072544466644,
+          0.6710266706354602
+        ],
+        [
+          1.286895163988482,
+          1.2851698477271234,
+          1.2923726928511357
+        ],
+        [
+          1.1553239148191439,
+          1.1549312573383355,
+          1.153833365399522
+        ],
+        [
+          1.5661289624697843,
+          1.5632486932790068,
+          1.5646343645910423
+        ],
+        [
+          1.6193927816465783,
+          1.6185679240117596,
+          1.6186242540570217
+        ],
+        [
+          0.34595400220349254,
+          0.34595400220349254,
+          0.35411479873324353
+        ],
+        [
+          1.428648526377474,
+          1.4217307785253808,
+          1.4282579989851902
+        ],
+        [
+          0.24259573605784407,
+          0.24222961400009585,
+          0.2414937766083618
+        ],
+        [
+          1.1896940279756558,
+          1.1896940279756558,
+          1.1931101841278988
+        ],
+        [
+          0.7543210480017307,
+          0.7450298235052826,
+          0.7559025306139502
+        ],
+        [
+          0.26678019825305155,
+          0.26678019825305155,
+          0.2665876329369625
+        ],
+        [
+          0.3762776735334044,
+          0.3825529482747243,
+          0.3698736326554606
+        ],
+        [
+          1.5633708322629887,
+          1.583613298809832,
+          1.586171797936774
+        ],
+        [
+          2.202134246671461,
+          2.2072597148892332,
+          2.205370248596741
+        ],
+        [
+          0.20108325735583596,
+          0.20181774116477283,
+          0.20108325735583596
+        ],
+        [
+          0.3947971021974611,
+          0.39517355331201887,
+          0.4065421345296672
+        ],
+        [
+          0.279612913642929,
+          0.2793554817988973,
+          0.2789206040931274
+        ],
+        [
+          0.31957645335077045,
+          0.3208503302323398,
+          0.32160637390689994
+        ],
+        [
+          0.5304065611835072,
+          0.5313168192635601,
+          0.5324146825523053
+        ],
+        [
+          0.3739457572647962,
+          0.37464540431256443,
+          0.37172251806278195
+        ],
+        [
+          1.854304520081849,
+          1.8714274271363864,
+          1.8482795887602015
+        ]
+      ],
+      "donor_ids": [
+        31,
+        74,
+        92,
+        93,
+        94,
+        125,
+        225,
+        332,
+        343,
+        381,
+        413,
+        423,
+        468,
+        479,
+        508,
+        511,
+        17,
+        61,
+        70,
+        78,
+        84,
+        168,
+        172,
+        183,
+        200,
+        258,
+        278,
+        310,
+        335,
+        395,
+        488,
+        497
+      ],
+      "donor_chains": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "delta_joint_nll_donor_bootstrap_ci": [
+        [
+          -0.001258287452995701,
+          -0.00012656668097268576
+        ],
+        [
+          0.0028600727830906886,
+          0.0034869016586628206
+        ]
+      ]
+    },
+    "W128/j1": {
+      "eligible_events": 32,
+      "target_pairs": 64,
+      "event_coverage": 1.0,
+      "mode": "EarlySym",
+      "methods": {
+        "parallel": {
+          "joint_nll": 1.214488853969308,
+          "joint_brier": 0.6604756475586515,
+          "marginal_nll": [
+            0.5616067949737104,
+            0.6528820542764054
+          ],
+          "marginal_brier": [
+            0.18797078742304407,
+            0.22905374443050192
+          ],
+          "association_residual": -0.08635497849900275
+        },
+        "sequential_ij": {
+          "joint_nll": 1.1944883973112104,
+          "joint_brier": 0.6521557470463961,
+          "marginal_nll": [
+            0.5616067953851032,
+            0.6496807949460774
+          ],
+          "marginal_brier": [
+            0.18797078772686038,
+            0.22763466945863314
+          ],
+          "association_residual": -0.0020703169284388423
+        },
+        "sequential_ji": {
+          "joint_nll": 1.1989286981482206,
+          "joint_brier": 0.6518413370624567,
+          "marginal_nll": [
+            0.5591452915634084,
+            0.6528820567501292
+          ],
+          "marginal_brier": [
+            0.18667833390286623,
+            0.22905374564920045
+          ],
+          "association_residual": -0.003656401706393808
+        }
+      },
+      "delta_joint_nll": {
+        "sequential_ij": -0.020000456658097576,
+        "sequential_ji": -0.015560155821087385
+      },
+      "donor_joint_nll": [
+        [
+          1.11231486757347,
+          1.1476956084832572,
+          1.163293379692073
+        ],
+        [
+          0.8914683069210005,
+          0.7990640887169111,
+          0.8344007560116873
+        ],
+        [
+          0.5395580394126427,
+          0.5074801644453261,
+          0.5123693185044776
+        ],
+        [
+          1.5881472513578108,
+          1.71036931021489,
+          1.7661092866658508
+        ],
+        [
+          1.559296071647727,
+          1.5480182054216671,
+          1.4569497089241819
+        ],
+        [
+          0.7440029627146927,
+          0.70052385657835,
+          0.7210694664755178
+        ],
+        [
+          1.2400205877741097,
+          1.3695903298916308,
+          1.3237774039499666
+        ],
+        [
+          1.4011782636872516,
+          1.3823333179679644,
+          1.4374246278507539
+        ],
+        [
+          1.236789803487693,
+          1.2331239023433915,
+          1.2332754930963996
+        ],
+        [
+          0.8619275155398862,
+          0.8449792811343522,
+          0.8344994887994468
+        ],
+        [
+          1.4200259234970143,
+          1.461076852870379,
+          1.4889582735115
+        ],
+        [
+          1.1978769734920074,
+          1.1084587510479453,
+          1.1044080971572572
+        ],
+        [
+          1.433982827963254,
+          1.3964227469223656,
+          1.3143143563525381
+        ],
+        [
+          0.5285398322940191,
+          0.5188370479760138,
+          0.5221181461283783
+        ],
+        [
+          2.103280982242678,
+          1.8126876226779762,
+          1.8824016628126812
+        ],
+        [
+          1.3806049472339117,
+          1.306940847084844,
+          1.2825107790924175
+        ],
+        [
+          0.9025297044318692,
+          0.8655996828003373,
+          0.8591620340939243
+        ],
+        [
+          1.1055543780481487,
+          1.1455885990983081,
+          1.1518359657486716
+        ],
+        [
+          1.52912288663767,
+          1.582608993759027,
+          1.6036369251926181
+        ],
+        [
+          0.7292865334160908,
+          0.6844715825339217,
+          0.6579895156397182
+        ],
+        [
+          2.439488691146218,
+          2.343567198559898,
+          2.4307893294472676
+        ],
+        [
+          1.113102567759261,
+          1.1508976135678881,
+          1.1576610708988673
+        ],
+        [
+          0.7486666865704931,
+          0.7132888641409026,
+          0.7098734878010375
+        ],
+        [
+          0.9896101299905322,
+          0.8651728538778447,
+          0.8606921805978343
+        ],
+        [
+          0.4215386431888475,
+          0.4179186191029517,
+          0.41096309996994773
+        ],
+        [
+          0.47442238565045103,
+          0.47058691229586413,
+          0.4649106728866081
+        ],
+        [
+          1.1873628596838377,
+          1.224008588365177,
+          1.20819219260696
+        ],
+        [
+          1.7600509338625367,
+          1.7760497933707429,
+          1.8009833209441886
+        ],
+        [
+          1.349853821697158,
+          1.3036808755329472,
+          1.3748600280146086
+        ],
+        [
+          1.8241052680391685,
+          1.8099297703450767,
+          1.8555371019414655
+        ],
+        [
+          1.8523205538622918,
+          1.8096945049591058,
+          1.7359724005470913
+        ],
+        [
+          1.197612126194108,
+          1.2129623278714743,
+          1.2047787693871181
+        ]
+      ],
+      "donor_ids": [
+        31,
+        74,
+        92,
+        93,
+        94,
+        125,
+        225,
+        332,
+        343,
+        381,
+        413,
+        423,
+        468,
+        479,
+        508,
+        511,
+        17,
+        61,
+        70,
+        78,
+        84,
+        168,
+        172,
+        183,
+        200,
+        258,
+        278,
+        310,
+        335,
+        395,
+        488,
+        497
+      ],
+      "donor_chains": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "delta_joint_nll_donor_bootstrap_ci": [
+        [
+          -0.045635434984147814,
+          -0.041600052998955576
+        ],
+        [
+          0.003212697200818948,
+          0.008944886557980524
+        ]
+      ]
+    },
+    "W128/j4": {
+      "eligible_events": 32,
+      "target_pairs": 64,
+      "event_coverage": 1.0,
+      "mode": "EarlySym",
+      "methods": {
+        "parallel": {
+          "joint_nll": 0.958835112631903,
+          "joint_brier": 0.50598479940252,
+          "marginal_nll": [
+            0.5699605710344591,
+            0.38887454946495414
+          ],
+          "marginal_brier": [
+            0.1921532653151228,
+            0.11618068035479234
+          ],
+          "association_residual": 0.009752903511980549
+        },
+        "sequential_ij": {
+          "joint_nll": 0.9597090317314587,
+          "joint_brier": 0.5072750479447905,
+          "marginal_nll": [
+            0.5699605681924249,
+            0.3890095849623657
+          ],
+          "marginal_brier": [
+            0.19215326441180725,
+            0.116275228213747
+          ],
+          "association_residual": 0.014404504239792004
+        },
+        "sequential_ji": {
+          "joint_nll": 0.958668818692798,
+          "joint_brier": 0.5072266986092466,
+          "marginal_nll": [
+            0.5700827981094748,
+            0.388874545995449
+          ],
+          "marginal_brier": [
+            0.19224948941979603,
+            0.11618067958631928
+          ],
+          "association_residual": 0.013770170480711386
+        }
+      },
+      "delta_joint_nll": {
+        "sequential_ij": 0.0008739190995556978,
+        "sequential_ji": -0.00016629393910505552
+      },
+      "donor_joint_nll": [
+        [
+          0.8700764081422158,
+          0.8713041796314881,
+          0.8755918606154689
+        ],
+        [
+          0.46397824511065255,
+          0.46397824511065255,
+          0.4627726167616075
+        ],
+        [
+          0.8230524355719109,
+          0.8250169067389029,
+          0.8257109410255422
+        ],
+        [
+          0.6323147592671627,
+          0.6299084145606441,
+          0.6283911990175794
+        ],
+        [
+          1.3714597919890046,
+          1.3757907282564195,
+          1.3802702460284852
+        ],
+        [
+          1.2777584570008411,
+          1.275599952988316,
+          1.279859520260653
+        ],
+        [
+          1.250560007584248,
+          1.2824286282400492,
+          1.2654352230731505
+        ],
+        [
+          1.0309314089557569,
+          1.0296333087451428,
+          1.0317603803927222
+        ],
+        [
+          0.740705916415465,
+          0.7388721265532754,
+          0.7410987726725782
+        ],
+        [
+          2.5789884450938882,
+          2.562886460800487,
+          2.5713972960746085
+        ],
+        [
+          2.8844531022447377,
+          2.8818856667199335,
+          2.8745108591988418
+        ],
+        [
+          0.622505732822604,
+          0.6214749139097253,
+          0.6212194472180365
+        ],
+        [
+          1.4177639403710214,
+          1.4277841755659932,
+          1.4333647205471105
+        ],
+        [
+          0.34762071482582424,
+          0.3476336064691673,
+          0.34761240478674565
+        ],
+        [
+          0.9983033243881667,
+          0.9999328563035049,
+          1.0008513343922913
+        ],
+        [
+          0.4790012274548122,
+          0.47746950874089017,
+          0.4784090580446121
+        ],
+        [
+          0.37315761050804175,
+          0.3717668674563175,
+          0.3745423452232667
+        ],
+        [
+          1.0648529648956133,
+          1.0664674676997492,
+          1.0636157744816128
+        ],
+        [
+          0.8249842468994433,
+          0.8230127888458055,
+          0.8272279739847928
+        ],
+        [
+          0.33427954093584716,
+          0.3350394554979918,
+          0.33443348566709674
+        ],
+        [
+          0.3390353368572908,
+          0.3380214178414014,
+          0.3353423959078276
+        ],
+        [
+          0.3791444698001625,
+          0.3791940260310619,
+          0.3786314094487368
+        ],
+        [
+          0.3391953869931391,
+          0.33917148834036137,
+          0.3396417821937858
+        ],
+        [
+          1.5665850231191882,
+          1.5748963152010114,
+          1.5776357433655601
+        ],
+        [
+          0.2995118162378051,
+          0.29912427643190953,
+          0.29935498744356853
+        ],
+        [
+          0.29757820659951617,
+          0.29757820659951617,
+          0.2971583127366526
+        ],
+        [
+          1.1359133707192741,
+          1.156055233723916,
+          1.1529434817918003
+        ],
+        [
+          0.9145977722553701,
+          0.915324755861968,
+          0.9146099316974176
+        ],
+        [
+          1.3919573193054402,
+          1.3904478147642794,
+          1.3943393185105661
+        ],
+        [
+          0.901550164345694,
+          0.9062279824292186,
+          0.9114940869260361
+        ],
+        [
+          0.8408655058901532,
+          0.8454022694173973,
+          0.8419865603967925
+        ],
+        [
+          1.8900409516206045,
+          1.8613589699301825,
+          1.8161887282839877
+        ]
+      ],
+      "donor_ids": [
+        31,
+        74,
+        92,
+        93,
+        94,
+        125,
+        225,
+        332,
+        343,
+        381,
+        413,
+        423,
+        468,
+        479,
+        508,
+        511,
+        17,
+        61,
+        70,
+        78,
+        84,
+        168,
+        172,
+        183,
+        200,
+        258,
+        278,
+        310,
+        335,
+        395,
+        488,
+        497
+      ],
+      "donor_chains": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "delta_joint_nll_donor_bootstrap_ci": [
+        [
+          -0.0022324303169511906,
+          -0.005598471292702763
+        ],
+        [
+          0.003996349442658345,
+          0.0037127002199462424
+        ]
+      ]
+    },
+    "W128/j8": {
+      "eligible_events": 32,
+      "target_pairs": 64,
+      "event_coverage": 1.0,
+      "mode": "EarlySym",
+      "methods": {
+        "parallel": {
+          "joint_nll": 0.8441587661348938,
+          "joint_brier": 0.44714316899724016,
+          "marginal_nll": [
+            0.4183555144514549,
+            0.42580324804454667
+          ],
+          "marginal_brier": [
+            0.12833311976587372,
+            0.13171515940722836
+          ],
+          "association_residual": 0.04721523633634206
+        },
+        "sequential_ij": {
+          "joint_nll": 0.8441677167133194,
+          "joint_brier": 0.4471275851339576,
+          "marginal_nll": [
+            0.41835552149709476,
+            0.4260265747826187
+          ],
+          "marginal_brier": [
+            0.12833312163507316,
+            0.1317893102430271
+          ],
+          "association_residual": 0.04716136836213991
+        },
+        "sequential_ji": {
+          "joint_nll": 0.8439622016918518,
+          "joint_brier": 0.4470756683236571,
+          "marginal_nll": [
+            0.4181780401657209,
+            0.4258032483865284
+          ],
+          "marginal_brier": [
+            0.12827730063093534,
+            0.13171515980451476
+          ],
+          "association_residual": 0.04779725897242315
+        }
+      },
+      "delta_joint_nll": {
+        "sequential_ij": 8.950578425537259e-06,
+        "sequential_ji": -0.00019656444304205767
+      },
+      "donor_joint_nll": [
+        [
+          0.2046010094695923,
+          0.20470898780554836,
+          0.2046010094695923
+        ],
+        [
+          1.3220645069736479,
+          1.3214122906787449,
+          1.3191464965038588
+        ],
+        [
+          0.37116725807365236,
+          0.3709864682680651,
+          0.3715070251803727
+        ],
+        [
+          0.28068572760149196,
+          0.28032275905760073,
+          0.2813206364035241
+        ],
+        [
+          0.33998912534527925,
+          0.3398770724671768,
+          0.34098857761235
+        ],
+        [
+          0.2777796435603046,
+          0.27838296553767367,
+          0.27765294177413985
+        ],
+        [
+          1.4384858742968873,
+          1.4431455500468242,
+          1.4381464992503243
+        ],
+        [
+          1.26266218748218,
+          1.2558052618083573,
+          1.2636014511402407
+        ],
+        [
+          0.28593321045767695,
+          0.28593505511407113,
+          0.28608843527069244
+        ],
+        [
+          2.0526769416150543,
+          2.052047997834459,
+          2.050777032236443
+        ],
+        [
+          0.39961825187922184,
+          0.39858430029234493,
+          0.3996112983408303
+        ],
+        [
+          1.0695357710965843,
+          1.068594290510661,
+          1.0698187236648362
+        ],
+        [
+          1.6189740345760129,
+          1.6181522203532572,
+          1.600704475408092
+        ],
+        [
+          0.7283274275045162,
+          0.7281722041333849,
+          0.7296551619956452
+        ],
+        [
+          0.604737116139686,
+          0.6100329993404484,
+          0.609200092745422
+        ],
+        [
+          0.5596272634864826,
+          0.5583136389733406,
+          0.5601262894219481
+        ],
+        [
+          0.3307141419491364,
+          0.33093644103212794,
+          0.3307141419491364
+        ],
+        [
+          0.5234612175552102,
+          0.5224242564280974,
+          0.5240618276780641
+        ],
+        [
+          0.29500752856694745,
+          0.2968228359131381,
+          0.2955275894879389
+        ],
+        [
+          0.245071656993527,
+          0.245071656993527,
+          0.24493712089335862
+        ],
+        [
+          1.727103655030323,
+          1.7278778040733038,
+          1.7288344401082747
+        ],
+        [
+          1.2436795963604679,
+          1.2435369824922398,
+          1.243547327348708
+        ],
+        [
+          1.1985970182307717,
+          1.1985970182307717,
+          1.2028664292968467
+        ],
+        [
+          0.5172228760346353,
+          0.5177854733552338,
+          0.5173692984026255
+        ],
+        [
+          1.7601289010089671,
+          1.7614636370876373,
+          1.7601297548119907
+        ],
+        [
+          3.2154970843238457,
+          3.2147870150645765,
+          3.216347168436979
+        ],
+        [
+          0.5675864952243728,
+          0.5686228406315428,
+          0.5678175486081022
+        ],
+        [
+          0.23464435741696538,
+          0.23477043228066258,
+          0.23511675946676752
+        ],
+        [
+          0.389507958671127,
+          0.38801164408777483,
+          0.3896667664307729
+        ],
+        [
+          0.24728499075638616,
+          0.2484545001315728,
+          0.24728300511506418
+        ],
+        [
+          0.344577326971587,
+          0.344766629228911,
+          0.34530072590872585
+        ],
+        [
+          1.3561303616640612,
+          1.3549637055731467,
+          1.3543244037775866
+        ]
+      ],
+      "donor_ids": [
+        31,
+        74,
+        92,
+        93,
+        94,
+        125,
+        225,
+        332,
+        343,
+        381,
+        413,
+        423,
+        468,
+        479,
+        508,
+        511,
+        17,
+        61,
+        70,
+        78,
+        84,
+        168,
+        172,
+        183,
+        200,
+        258,
+        278,
+        310,
+        335,
+        395,
+        488,
+        497
+      ],
+      "donor_chains": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "delta_joint_nll_donor_bootstrap_ci": [
+        [
+          -0.0005027709336326082,
+          -0.0014737057976357477
+        ],
+        [
+          0.0005505098403468299,
+          0.000721000659107648
+        ]
+      ]
+    },
+    "W128/j12": {
+      "eligible_events": 32,
+      "target_pairs": 64,
+      "event_coverage": 1.0,
+      "mode": "EarlySym",
+      "methods": {
+        "parallel": {
+          "joint_nll": 0.7209391699643948,
+          "joint_brier": 0.38756151214726264,
+          "marginal_nll": [
+            0.3848604559583957,
+            0.3360787146463249
+          ],
+          "marginal_brier": [
+            0.1197034589432384,
+            0.09496187251621659
+          ],
+          "association_residual": 0.006235327709873673
+        },
+        "sequential_ij": {
+          "joint_nll": 0.7211540758577858,
+          "joint_brier": 0.3876322599625066,
+          "marginal_nll": [
+            0.3848604550370416,
+            0.3362150249792743
+          ],
+          "marginal_brier": [
+            0.1197034593107059,
+            0.09497689426024603
+          ],
+          "association_residual": 0.00589446156664053
+        },
+        "sequential_ji": {
+          "joint_nll": 0.7206734460707163,
+          "joint_brier": 0.3874780122152006,
+          "marginal_nll": [
+            0.3847691926536685,
+            0.3360787108216396
+          ],
+          "marginal_brier": [
+            0.1196958421812874,
+            0.09496187211702592
+          ],
+          "association_residual": 0.0060660711824311875
+        }
+      },
+      "delta_joint_nll": {
+        "sequential_ij": 0.0002149058933910153,
+        "sequential_ji": -0.00026572389367851557
+      },
+      "donor_joint_nll": [
+        [
+          1.226905146508791,
+          1.226987254691585,
+          1.228686878920885
+        ],
+        [
+          0.3291430706845313,
+          0.329699817031609,
+          0.3285893033808581
+        ],
+        [
+          0.21073722200192646,
+          0.21069452959284485,
+          0.2102822078666831
+        ],
+        [
+          0.2383329421362081,
+          0.2383329421362081,
+          0.23907279171398593
+        ],
+        [
+          1.6715881314645156,
+          1.6730290430754615,
+          1.669773447341031
+        ],
+        [
+          1.3119994698996187,
+          1.3116113811824488,
+          1.3117968745902286
+        ],
+        [
+          0.3860623987350519,
+          0.3894907721924321,
+          0.3854739021243095
+        ],
+        [
+          1.6391228805080433,
+          1.6400324066116347,
+          1.6406641660116297
+        ],
+        [
+          0.3169752774474529,
+          0.3169752774474529,
+          0.3137446850879627
+        ],
+        [
+          1.1108548783489418,
+          1.1126603791469067,
+          1.111653647201818
+        ],
+        [
+          1.0851877114371733,
+          1.0847097963401917,
+          1.083650442115674
+        ],
+        [
+          0.9705820544475816,
+          0.9716068809331173,
+          0.9701630378351628
+        ],
+        [
+          0.37575620620389905,
+          0.37575620620389905,
+          0.3760668061453534
+        ],
+        [
+          0.235348510088756,
+          0.235309932049048,
+          0.23498154220277892
+        ],
+        [
+          0.46940349802937004,
+          0.4690500202140352,
+          0.47288783100281184
+        ],
+        [
+          1.5538986642084223,
+          1.5565251719332818,
+          1.5525245965500536
+        ],
+        [
+          0.9191784080309295,
+          0.9194425228893381,
+          0.9190272159400921
+        ],
+        [
+          0.17007413593572585,
+          0.17016279717458677,
+          0.17028254852888816
+        ],
+        [
+          0.394103724876938,
+          0.3942610962431186,
+          0.39387231617624985
+        ],
+        [
+          0.3522099978932641,
+          0.3524722357353218,
+          0.3522327539479359
+        ],
+        [
+          0.332296302731659,
+          0.33371516768432596,
+          0.33255503522030894
+        ],
+        [
+          0.21749120963248236,
+          0.21786731800788944,
+          0.21777336678752224
+        ],
+        [
+          1.2349350781086057,
+          1.2350798556379137,
+          1.231651628524703
+        ],
+        [
+          0.5457296394607523,
+          0.5380852713863451,
+          0.5454559247220708
+        ],
+        [
+          1.3239862523917867,
+          1.3240856675588883,
+          1.324597976057064
+        ],
+        [
+          0.4167613501982115,
+          0.41726992719232403,
+          0.41491574925737623
+        ],
+        [
+          0.2257353778042888,
+          0.2257353778042888,
+          0.2255379609672145
+        ],
+        [
+          0.33187219830701215,
+          0.33187219830701215,
+          0.33189363401760713
+        ],
+        [
+          0.6091477863773398,
+          0.6094040874032246,
+          0.6078425709192042
+        ],
+        [
+          0.38092723817633817,
+          0.38139838243905866,
+          0.3805740034409482
+        ],
+        [
+          1.1184045800631808,
+          1.1183046144815212,
+          1.1181886603752302
+        ],
+        [
+          1.3653020967218332,
+          1.3653020967218332,
+          1.3651367692892802
+        ]
+      ],
+      "donor_ids": [
+        31,
+        74,
+        92,
+        93,
+        94,
+        125,
+        225,
+        332,
+        343,
+        381,
+        413,
+        423,
+        468,
+        479,
+        508,
+        511,
+        17,
+        61,
+        70,
+        78,
+        84,
+        168,
+        172,
+        183,
+        200,
+        258,
+        278,
+        310,
+        335,
+        395,
+        488,
+        497
+      ],
+      "donor_chains": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "delta_joint_nll_donor_bootstrap_ci": [
+        [
+          -0.0003172951156199415,
+          -0.0005919013757584375
+        ],
+        [
+          0.0006411127397432988,
+          6.804473762069936e-05
+        ]
+      ]
+    },
+    "W128/j13": {
+      "eligible_events": 32,
+      "target_pairs": 64,
+      "event_coverage": 1.0,
+      "mode": "Raw",
+      "methods": {
+        "parallel": {
+          "joint_nll": 0.763871878258844,
+          "joint_brier": 0.3825750279278627,
+          "marginal_nll": [
+            0.4064460946396504,
+            0.3574257754299399
+          ],
+          "marginal_brier": [
+            0.12280465400417016,
+            0.10710048123648509
+          ],
+          "association_residual": 0.08035392147576204
+        },
+        "sequential_ij": {
+          "joint_nll": 0.7640571370340681,
+          "joint_brier": 0.38266209476476787,
+          "marginal_nll": [
+            0.40644609325922837,
+            0.3578536166207561
+          ],
+          "marginal_brier": [
+            0.12280465369335744,
+            0.10722647919528723
+          ],
+          "association_residual": 0.08073945481010014
+        },
+        "sequential_ji": {
+          "joint_nll": 0.7638463056951427,
+          "joint_brier": 0.38258781519323914,
+          "marginal_nll": [
+            0.4063407048702485,
+            0.35742577937512565
+          ],
+          "marginal_brier": [
+            0.12274093358164254,
+            0.10710048128378999
+          ],
+          "association_residual": 0.08059429042623378
+        }
+      },
+      "delta_joint_nll": {
+        "sequential_ij": 0.0001852587752241286,
+        "sequential_ji": -2.557256370128158e-05
+      },
+      "donor_joint_nll": [
+        [
+          2.1736555652310887,
+          2.174965419596524,
+          2.173972219689368
+        ],
+        [
+          0.26715554597350283,
+          0.26715554597350283,
+          0.26642622131264954
+        ],
+        [
+          1.4215235465387757,
+          1.4274571312964714,
+          1.4147696663477431
+        ],
+        [
+          0.18276007744798556,
+          0.1820961444256424,
+          0.18309721946340918
+        ],
+        [
+          1.8955713288857785,
+          1.8873030689336754,
+          1.8981630621928964
+        ],
+        [
+          0.18261478619893795,
+          0.18228118011513667,
+          0.1838704479850421
+        ],
+        [
+          0.8779069522656648,
+          0.8764513339968953,
+          0.8810858129775936
+        ],
+        [
+          0.9637362610229487,
+          0.9663171435272706,
+          0.9668343092639006
+        ],
+        [
+          0.8120712541152131,
+          0.8120712541152131,
+          0.8120712541152131
+        ],
+        [
+          0.2141631987740038,
+          0.21443189228400583,
+          0.21368702345080282
+        ],
+        [
+          1.3698547934143348,
+          1.3704409516934994,
+          1.3719917314993222
+        ],
+        [
+          0.3440721253758525,
+          0.34422497428139126,
+          0.3447062002855851
+        ],
+        [
+          0.3728798280161765,
+          0.37255836543960097,
+          0.3733038788303753
+        ],
+        [
+          1.1034473768111137,
+          1.1050775666000736,
+          1.1023138782067696
+        ],
+        [
+          0.46804103652708606,
+          0.471011457514423,
+          0.4671998021423141
+        ],
+        [
+          2.117315304535803,
+          2.121220860000983,
+          2.1188341361965217
+        ],
+        [
+          0.22767911039576372,
+          0.22805557155212752,
+          0.22679568625150848
+        ],
+        [
+          0.953733557083311,
+          0.953392774562874,
+          0.9427401679040409
+        ],
+        [
+          1.2775822447287177,
+          1.2780004444532216,
+          1.2796769085844322
+        ],
+        [
+          1.73193567659757,
+          1.7314273805817153,
+          1.7355316398553353
+        ],
+        [
+          0.4414038649578461,
+          0.4392568060948823,
+          0.4414038649578461
+        ],
+        [
+          0.19593683700729286,
+          0.19558739451882234,
+          0.19537914748754187
+        ],
+        [
+          0.5612828880808056,
+          0.5605951566797315,
+          0.5617208652563022
+        ],
+        [
+          1.3359197305380237,
+          1.3359197305380237,
+          1.3368853483622523
+        ],
+        [
+          0.4813750319031681,
+          0.4805651088172669,
+          0.4796022420511766
+        ],
+        [
+          0.20524635708295938,
+          0.2055777816956085,
+          0.20581702512671593
+        ],
+        [
+          0.30223651696629616,
+          0.3019219391088772,
+          0.30223651696629616
+        ],
+        [
+          0.47470653470858537,
+          0.4766106942683714,
+          0.4739487621510317
+        ],
+        [
+          0.5782035473072776,
+          0.5798963833628376,
+          0.5784905582659874
+        ],
+        [
+          0.3089012213011568,
+          0.3082155242253928,
+          0.3084576106750736
+        ],
+        [
+          0.4011058679653874,
+          0.3998592683115406,
+          0.4017937537329497
+        ],
+        [
+          0.1998821365245775,
+          0.1998821365245775,
+          0.20027482065656654
+        ]
+      ],
+      "donor_ids": [
+        31,
+        74,
+        92,
+        93,
+        94,
+        125,
+        225,
+        332,
+        343,
+        381,
+        413,
+        423,
+        468,
+        479,
+        508,
+        511,
+        17,
+        61,
+        70,
+        78,
+        84,
+        168,
+        172,
+        183,
+        200,
+        258,
+        278,
+        310,
+        335,
+        395,
+        488,
+        497
+      ],
+      "donor_chains": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "delta_joint_nll_donor_bootstrap_ci": [
+        [
+          -0.0006588130295541254,
+          -0.0010013516812086393
+        ],
+        [
+          0.0009145859022678139,
+          0.0008132896290636572
+        ]
+      ]
+    }
+  },
+  "forward_cases": 13292,
+  "binding": {
+    "phase_bank_sha256": "d050d58bb48d912ba9c0c43e1519d68f976f2a80963d74c5889db60e5f886357",
+    "weights_sha256": "2574bf82b719220d95c294f74de1c3e727b39f16751e0f804a9d0322e23a6256",
+    "reveal_sha256": "5ea987ad3adf70f5a077c4fb506ece4b02396191f5b48d20a5f35d747ed988e8"
+  },
+  "arrays_sha256": "dffdbb6e393592991867524e0b4e7850c45d09d3d6efa8a5394ac6b24f6fa1b7"
+}

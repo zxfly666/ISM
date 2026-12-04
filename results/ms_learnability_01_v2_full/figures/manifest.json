@@ -1,0 +1,580 @@
+{
+  "figures": [
+    {
+      "files": {
+        "json": "2d92859f36f14cda5eff6dc745d9b5572e7e99c344100d0ba249b186ffcbd861",
+        "pdf": "274c8eb542c1cf1f526fdcf530dfc40702021068ca207395892f57f6feee1646",
+        "png": "72913b4149f7cf5c0983fa8aac0174f8dc0e9be584c4e48d65c9e085361a224e"
+      },
+      "name": "02_condition",
+      "sources": {
+        "diagnostics/stage_a/summary.json": "711677a1c8e2e7797b4a53877f0728fc99f8aa79af67e1b2f93c88517e6877bf"
+      }
+    },
+    {
+      "files": {
+        "json": "aa934df806293dbeb49b8acc05ad9386f248e7d5cc592d81deb50c545d9041e0",
+        "pdf": "7c658bed708ca45248755a69431b394474c1538daa06b3801ff04f01db6fef53",
+        "png": "59437744dce73425207039b52ee07dac0ff8f414e8661d51ed102959c507b6a1"
+      },
+      "name": "02_condition_loglog",
+      "sources": {
+        "diagnostics/stage_a/summary.json": "711677a1c8e2e7797b4a53877f0728fc99f8aa79af67e1b2f93c88517e6877bf"
+      }
+    },
+    {
+      "files": {
+        "json": "e849293d4343f734ad96234e1e1ac6dfabff8576f889049219a16417528c221f",
+        "pdf": "941b5895ed7b941b44b83d619ee5f74e08c4a593f91f3fa19038740e134b7f4f",
+        "png": "7842e18510120b8bdfc16fbd1098570683936b83a9b5670dce8d53641022fde8"
+      },
+      "name": "13_condition_repair",
+      "sources": {
+        "evaluation/stage_c/diagnostics/test/summary.json": "d7a7f9792e2ba4d6d4a41cdb3461593093389d5788a64145e1c4348e02365633"
+      }
+    },
+    {
+      "files": {
+        "json": "e6d4fc86ddf8b6ab21609a268e6ba9927e046570b52d6e2aa4d3e5d0e585246b",
+        "pdf": "ee82295680102bdf00768e4067a07e221344d3afcec2d64fffb0cab658bff307",
+        "png": "3cfede9d8e16c86f077ecea85c9ba4a8a3aa6e604a00adba3737ab290f6207e8"
+      },
+      "name": "13_condition_repair_loglog",
+      "sources": {
+        "evaluation/stage_c/diagnostics/test/summary.json": "d7a7f9792e2ba4d6d4a41cdb3461593093389d5788a64145e1c4348e02365633"
+      }
+    },
+    {
+      "files": {
+        "json": "177ae40ce64a1cabe6b642b4fcb48d9431c12c6ac9dea40fa91ad3ecec38f05a",
+        "pdf": "a1958a20c2e6ac7421e52943410e5caad381d6aaabc6ac120117ae6b02938bbb",
+        "png": "c119fe0e107ba515a07bfedfab8f28c2742556ed9d4082a1337d54d3557944f1"
+      },
+      "name": "08_frozen_factorial",
+      "sources": {
+        "mechanism/p3_factorial/summary.json": "c073c9215d81f41551e7dfdaf052027e543a1073ad5ba730a865023b63a28a72"
+      }
+    },
+    {
+      "files": {
+        "json": "7056fe32b2a35503bc44075a4fc88fdc7f69c35a3f65fa6bda38e6117b9f78fd",
+        "pdf": "530acc997ca5ad829d151b1bf74168d1649c4efed3dcc204751cc0f897316ec0",
+        "png": "e5d8f4b1211242b153b20348f3757668eae5672e22a588f9f6bba4e24a41fa84"
+      },
+      "name": "08_frozen_factorial_loglog",
+      "sources": {
+        "mechanism/p3_factorial/summary.json": "c073c9215d81f41551e7dfdaf052027e543a1073ad5ba730a865023b63a28a72"
+      }
+    },
+    {
+      "files": {
+        "json": "8f8b804c39e776925a799c9d3102b8979157948f2eff3b9b96779f05cb129831",
+        "pdf": "c2905976f696391bafb527d049e1f2b57829fe8184bf01feb605715f2030f379",
+        "png": "3f396726ad0813038b3735c1ade39fe94e942c56b7aff3eead213333b5e10de9"
+      },
+      "name": "11_width_paths",
+      "sources": {
+        "mechanism/p3_factorial/summary.json": "c073c9215d81f41551e7dfdaf052027e543a1073ad5ba730a865023b63a28a72"
+      }
+    },
+    {
+      "files": {
+        "json": "5eb44151236e17a312cadfc92fc0db2684912714a6fe0e2cfcb61d7f89fc7e8f",
+        "pdf": "0bc3e96dfccb22fa5f25eaff87ab598f92800eb7ea2390c8855dc573d7e62ba1",
+        "png": "1619b650b9ddfc8ce5c8caa34723c8517c151323c8e2892e2366e9356502cf6d"
+      },
+      "name": "11_width_paths_loglog",
+      "sources": {
+        "mechanism/p3_factorial/summary.json": "c073c9215d81f41551e7dfdaf052027e543a1073ad5ba730a865023b63a28a72"
+      }
+    },
+    {
+      "files": {
+        "json": "2aa772672a8869bc03781bdefd92eb67c9e1c5fd3ec558f9a3ac93001069a964",
+        "pdf": "9dd23d61f6a9fbe9bb22230cf3e8af6a2becd5af1a72b342c50f02584a5dade9",
+        "png": "40ab94dfa371abdb43cf26ccbc8d400eb9173d2f7b9ca95ea652a0921835a399"
+      },
+      "name": "09_trajectory",
+      "sources": {
+        "mechanism/p3_reveal_decomposition/271830_A.json": "dceedf2250737c6b2de2dac36597a856f40247265949c1bd4693533406f10ed1",
+        "mechanism/p3_reveal_decomposition/271830_B.json": "a6eda5c112e72c9f2b2b1fbc11645f1868132c4a7d7f2b62856e8cfe2b82a129",
+        "mechanism/p3_reveal_decomposition/271830_C.json": "958a8fab322eb362f4a52a6cb3e997e74283c50a8973806f915036f50e37ae39",
+        "mechanism/p3_reveal_decomposition/271830_D.json": "a7abcae3943f7a5a302ad8abfa64e89b2cd0eda67deb65d020729a631fa017ca",
+        "mechanism/p3_reveal_decomposition/271830_F.json": "89447e2fbd502d81b78fb324a9d0219a5897799062b7f511e003ad1dfcbbb8ae",
+        "mechanism/p3_reveal_decomposition/271830_F64.json": "bc29368c0b23786a3fdc9de4645e553b775c0db8c8ef7e39d0eaf8c169a2ff9f",
+        "mechanism/p3_reveal_decomposition/271830_J.json": "a21e26a2b360e8d1311b7734a5c76417b35ee216b49b960e3a13900f20a92010",
+        "mechanism/p3_reveal_decomposition/271830_N.json": "769adb4cde83d028e73daf3348f0adbf9f3b077ac8b108dc846eaf3aef63346f",
+        "mechanism/p3_reveal_decomposition/271830_N64.json": "119e596905e26226ef8fbc4c49a41bfa5a674685d8e0947d150b93191a0bdc0a",
+        "mechanism/p3_reveal_decomposition/271831_A.json": "33a843d3b698ec574ec401defad5ff5944d1fb123cce6bedc295e3c4a15ec58f",
+        "mechanism/p3_reveal_decomposition/271831_B.json": "717e9e9dc6da7eb6cb5d14125ccdd6a463cff197d2ff6ecc071ac50bde3fb849",
+        "mechanism/p3_reveal_decomposition/271831_C.json": "c04cfb47a442150ef37fc80e73a6414054ded34287ec655badd1443b69d554db",
+        "mechanism/p3_reveal_decomposition/271831_D.json": "5139df38bef34fd9057e683ca0d001bfa42c1ceee5fc5f289198df032f2c3b98",
+        "mechanism/p3_reveal_decomposition/271831_F.json": "f4f1cc53a047fe01518cc5fb11ba0033d208287ac7a1af5320f0c92e28a4fc1c",
+        "mechanism/p3_reveal_decomposition/271831_F64.json": "6d02d1e40499df4786b5fbeed30cc9c25d28cf25947c61068b97797535f28dbb",
+        "mechanism/p3_reveal_decomposition/271831_J.json": "d6ba6bd12911f007c4ab52090189b9cf6c21f3492231af7599e59977f35db610",
+        "mechanism/p3_reveal_decomposition/271831_N.json": "bf5aa830c625992e2c05d041b8aae4eb318a4ebabb60eeb8692653fc0927d39e",
+        "mechanism/p3_reveal_decomposition/271831_N64.json": "4462184994fcebf85f9267c83e633998b601d22a9db1e3d241e0441076f9cf8d"
+      }
+    },
+    {
+      "files": {
+        "json": "3b0cf609cd384a3fc31a7d0fff4e7acd32d9ce7f7566ce3f318f0557fdd47fbf",
+        "pdf": "b7d228558a470cbac71f9784847e04c308ec739ff391ca96522fe8d9c2e77ea9",
+        "png": "101afe2464a9392a8a27a5582311dcad5b6d904d76c21a9477bf2b6f3758c6bd"
+      },
+      "name": "10_reveal_decomposition",
+      "sources": {
+        "mechanism/p3_reveal_decomposition/271830_A.json": "dceedf2250737c6b2de2dac36597a856f40247265949c1bd4693533406f10ed1",
+        "mechanism/p3_reveal_decomposition/271830_B.json": "a6eda5c112e72c9f2b2b1fbc11645f1868132c4a7d7f2b62856e8cfe2b82a129",
+        "mechanism/p3_reveal_decomposition/271830_C.json": "958a8fab322eb362f4a52a6cb3e997e74283c50a8973806f915036f50e37ae39",
+        "mechanism/p3_reveal_decomposition/271830_D.json": "a7abcae3943f7a5a302ad8abfa64e89b2cd0eda67deb65d020729a631fa017ca",
+        "mechanism/p3_reveal_decomposition/271830_F.json": "89447e2fbd502d81b78fb324a9d0219a5897799062b7f511e003ad1dfcbbb8ae",
+        "mechanism/p3_reveal_decomposition/271830_F64.json": "bc29368c0b23786a3fdc9de4645e553b775c0db8c8ef7e39d0eaf8c169a2ff9f",
+        "mechanism/p3_reveal_decomposition/271830_J.json": "a21e26a2b360e8d1311b7734a5c76417b35ee216b49b960e3a13900f20a92010",
+        "mechanism/p3_reveal_decomposition/271830_N.json": "769adb4cde83d028e73daf3348f0adbf9f3b077ac8b108dc846eaf3aef63346f",
+        "mechanism/p3_reveal_decomposition/271830_N64.json": "119e596905e26226ef8fbc4c49a41bfa5a674685d8e0947d150b93191a0bdc0a",
+        "mechanism/p3_reveal_decomposition/271831_A.json": "33a843d3b698ec574ec401defad5ff5944d1fb123cce6bedc295e3c4a15ec58f",
+        "mechanism/p3_reveal_decomposition/271831_B.json": "717e9e9dc6da7eb6cb5d14125ccdd6a463cff197d2ff6ecc071ac50bde3fb849",
+        "mechanism/p3_reveal_decomposition/271831_C.json": "c04cfb47a442150ef37fc80e73a6414054ded34287ec655badd1443b69d554db",
+        "mechanism/p3_reveal_decomposition/271831_D.json": "5139df38bef34fd9057e683ca0d001bfa42c1ceee5fc5f289198df032f2c3b98",
+        "mechanism/p3_reveal_decomposition/271831_F.json": "f4f1cc53a047fe01518cc5fb11ba0033d208287ac7a1af5320f0c92e28a4fc1c",
+        "mechanism/p3_reveal_decomposition/271831_F64.json": "6d02d1e40499df4786b5fbeed30cc9c25d28cf25947c61068b97797535f28dbb",
+        "mechanism/p3_reveal_decomposition/271831_J.json": "d6ba6bd12911f007c4ab52090189b9cf6c21f3492231af7599e59977f35db610",
+        "mechanism/p3_reveal_decomposition/271831_N.json": "bf5aa830c625992e2c05d041b8aae4eb318a4ebabb60eeb8692653fc0927d39e",
+        "mechanism/p3_reveal_decomposition/271831_N64.json": "4462184994fcebf85f9267c83e633998b601d22a9db1e3d241e0441076f9cf8d"
+      }
+    },
+    {
+      "files": {
+        "json": "ec22e30e527eef1ffc6a3af1cdfb8b8282c787367a81b47e4aef320055487e10",
+        "pdf": "150cbecbe9fcf94c9e268407f344599fcc9da3f3b8a1735a0f2aaac1d72a06c9",
+        "png": "0b0fda09baa9682e3f71092e362781ef01b078b17ea734b7810439871235ee9e"
+      },
+      "name": "14_repaired_W64_G_raw",
+      "sources": {
+        "evaluation/stage_c/summary_271830.json": "0ee9c37a993510cd2847cfecb8628b672b647c6cb7601168ca48b41b3f2d7264",
+        "evaluation/stage_c/summary_271831.json": "54bdf029f254c2dc4b5aa8b63f1aa4887bcbd4cd78f2936fb1ae9e2d65f8706e"
+      }
+    },
+    {
+      "files": {
+        "json": "5b882c286f73486ec990681fbd6833f56e4e514b487ea53909f1a2b8c76fc933",
+        "pdf": "f3098de163dbb9f672d77c3e4b81380b33beccc125304327c0bea76e90a96dd9",
+        "png": "3e0470087912643d90f2a489a9424115f6760f3b0384fd4b0378ab4030ee6f66"
+      },
+      "name": "14_repaired_W64_G_raw_loglog",
+      "sources": {
+        "evaluation/stage_c/summary_271830.json": "0ee9c37a993510cd2847cfecb8628b672b647c6cb7601168ca48b41b3f2d7264",
+        "evaluation/stage_c/summary_271831.json": "54bdf029f254c2dc4b5aa8b63f1aa4887bcbd4cd78f2936fb1ae9e2d65f8706e"
+      }
+    },
+    {
+      "files": {
+        "json": "6438b2f1e8c1092b7117465c9bca8b5348e5c8a271772b38299cffdafec57b81",
+        "pdf": "ef1f73a131a15d5c80fa51d07903ce944ca9d6e6d40fb8d8de30136fbe9613bf",
+        "png": "2e66b0bdef169e047a32a9331fa22f6d9c314a628e1b36bbff737cb37bd86c8d"
+      },
+      "name": "14_repaired_W64_G_connected",
+      "sources": {
+        "evaluation/stage_c/summary_271830.json": "0ee9c37a993510cd2847cfecb8628b672b647c6cb7601168ca48b41b3f2d7264",
+        "evaluation/stage_c/summary_271831.json": "54bdf029f254c2dc4b5aa8b63f1aa4887bcbd4cd78f2936fb1ae9e2d65f8706e"
+      }
+    },
+    {
+      "files": {
+        "json": "eb07beb15c8da983f46ac976186fa9ffd1493be008ed3b9d943167aca50b66c8",
+        "pdf": "7a318114be65f4f1ea7530fbc8a622182508488d0246f47bcfe0e4faed2cf1f8",
+        "png": "225896318e7473e1bacc188f72f10b73fc1c0aafb19ff2a501a321eb72701942"
+      },
+      "name": "14_repaired_W64_G_connected_loglog",
+      "sources": {
+        "evaluation/stage_c/summary_271830.json": "0ee9c37a993510cd2847cfecb8628b672b647c6cb7601168ca48b41b3f2d7264",
+        "evaluation/stage_c/summary_271831.json": "54bdf029f254c2dc4b5aa8b63f1aa4887bcbd4cd78f2936fb1ae9e2d65f8706e"
+      }
+    },
+    {
+      "files": {
+        "json": "0f3a59dcaf2a0441a42fe778299b71b10726418fa50c42cf6a022a76478d68b0",
+        "pdf": "fb1fe7bbecec647a72d6f7a85eda11efc83cb9f3c3ed3f545db2d75214f74c6b",
+        "png": "a68eb5b1c454f4adfaf031811c5a9d401a7318c915a22d87f21058cc0cf4fddd"
+      },
+      "name": "14_repaired_W96_G_raw",
+      "sources": {
+        "evaluation/stage_c/summary_271830.json": "0ee9c37a993510cd2847cfecb8628b672b647c6cb7601168ca48b41b3f2d7264",
+        "evaluation/stage_c/summary_271831.json": "54bdf029f254c2dc4b5aa8b63f1aa4887bcbd4cd78f2936fb1ae9e2d65f8706e"
+      }
+    },
+    {
+      "files": {
+        "json": "ae962824fe8a04d86d3d871bd41c14ff4d12a4766434d17f81b29b8b46bb2a29",
+        "pdf": "e150f141445c727a877db35db2585905a6340fd18763c9458f75c77fc3cc51ae",
+        "png": "3fb0daa9d91ef1616b9b19905ed0e39033a94f2bb5ae623df9dd2ac745942d51"
+      },
+      "name": "14_repaired_W96_G_raw_loglog",
+      "sources": {
+        "evaluation/stage_c/summary_271830.json": "0ee9c37a993510cd2847cfecb8628b672b647c6cb7601168ca48b41b3f2d7264",
+        "evaluation/stage_c/summary_271831.json": "54bdf029f254c2dc4b5aa8b63f1aa4887bcbd4cd78f2936fb1ae9e2d65f8706e"
+      }
+    },
+    {
+      "files": {
+        "json": "799dbe1882bb29f6c543c5c5d044790b04b9614d59c918ac915ab97580e88c5b",
+        "pdf": "6c24f5729ed82aedea956708ddb5de431de078eeeef38dbb6a75df279cef79ae",
+        "png": "83fbd489e71a57a5342471a1b8480a88c4eb7cff4122d45dd65e0bf27d99f62b"
+      },
+      "name": "14_repaired_W96_G_connected",
+      "sources": {
+        "evaluation/stage_c/summary_271830.json": "0ee9c37a993510cd2847cfecb8628b672b647c6cb7601168ca48b41b3f2d7264",
+        "evaluation/stage_c/summary_271831.json": "54bdf029f254c2dc4b5aa8b63f1aa4887bcbd4cd78f2936fb1ae9e2d65f8706e"
+      }
+    },
+    {
+      "files": {
+        "json": "0fe4301beaae215667280cfe159e4fae514d354a61bbd3acf091e6ef3bb4d14d",
+        "pdf": "553429b69ee93206538572130eb40f1a840bb4c8903f6faa8dc8c1a1bdcac07b",
+        "png": "5abc83bcc03bb0280436cfff93fefe408c4b140cc784239c632268190348a9cf"
+      },
+      "name": "14_repaired_W96_G_connected_loglog",
+      "sources": {
+        "evaluation/stage_c/summary_271830.json": "0ee9c37a993510cd2847cfecb8628b672b647c6cb7601168ca48b41b3f2d7264",
+        "evaluation/stage_c/summary_271831.json": "54bdf029f254c2dc4b5aa8b63f1aa4887bcbd4cd78f2936fb1ae9e2d65f8706e"
+      }
+    },
+    {
+      "files": {
+        "json": "2682ab1974b26d7a9d4dd3a65e137d6fe8994b2fadc72ab9dde129d85465b6da",
+        "pdf": "977255c30d83eba45d161ccb4e3608d0b96b6238d0c2114644d66b58d949a462",
+        "png": "1d8181f3883c6ffe413ba224d31f0481549bd5430b2cdecd4953ecb291746ca3"
+      },
+      "name": "14_repaired_W128_G_raw",
+      "sources": {
+        "evaluation/stage_c/summary_271830.json": "0ee9c37a993510cd2847cfecb8628b672b647c6cb7601168ca48b41b3f2d7264",
+        "evaluation/stage_c/summary_271831.json": "54bdf029f254c2dc4b5aa8b63f1aa4887bcbd4cd78f2936fb1ae9e2d65f8706e"
+      }
+    },
+    {
+      "files": {
+        "json": "5579332c75d067239390b8c6478dea02c06e8e3f8a3dc35882e330e2de6eecbd",
+        "pdf": "9244d29201aa3c74b4438d3fb7f35bc0d0719b5b9199da29385b14743e4739b0",
+        "png": "8f13c6332b4dd09fb3267ae7a9534a17da6a1999514cd085f3c5cabac97829c4"
+      },
+      "name": "14_repaired_W128_G_raw_loglog",
+      "sources": {
+        "evaluation/stage_c/summary_271830.json": "0ee9c37a993510cd2847cfecb8628b672b647c6cb7601168ca48b41b3f2d7264",
+        "evaluation/stage_c/summary_271831.json": "54bdf029f254c2dc4b5aa8b63f1aa4887bcbd4cd78f2936fb1ae9e2d65f8706e"
+      }
+    },
+    {
+      "files": {
+        "json": "ff18fa928fb2ade0a78a23f30586489ffac266c12ed41a2b03ec2c5e3524d5fd",
+        "pdf": "c14eb22dbcee8d0fcd9309815ab254bb1e89c9cbdd7ef6a4eb611ea9445b9878",
+        "png": "1c8c840cabd527944db090e730b307fc8160520ce8c858a28ebd26c987d0a1d2"
+      },
+      "name": "14_repaired_W128_G_connected",
+      "sources": {
+        "evaluation/stage_c/summary_271830.json": "0ee9c37a993510cd2847cfecb8628b672b647c6cb7601168ca48b41b3f2d7264",
+        "evaluation/stage_c/summary_271831.json": "54bdf029f254c2dc4b5aa8b63f1aa4887bcbd4cd78f2936fb1ae9e2d65f8706e"
+      }
+    },
+    {
+      "files": {
+        "json": "d6ce5e1aa478fc0b2959a1c960655490fe72298a9ff13de09bfc6300ede1c54c",
+        "pdf": "510a01020671ab09595830f6507d29bfff2cef3699b7c788eaefde09437ae24d",
+        "png": "afd3ccf6853a9aaace5585a4bf87ee4259681ddc1976aed37623ae589f21554a"
+      },
+      "name": "14_repaired_W128_G_connected_loglog",
+      "sources": {
+        "evaluation/stage_c/summary_271830.json": "0ee9c37a993510cd2847cfecb8628b672b647c6cb7601168ca48b41b3f2d7264",
+        "evaluation/stage_c/summary_271831.json": "54bdf029f254c2dc4b5aa8b63f1aa4887bcbd4cd78f2936fb1ae9e2d65f8706e"
+      }
+    },
+    {
+      "files": {
+        "json": "dadf5401b8899ad903fb3b41cb2789d0a3ce16dc379df6fde3479fe6c6b8573e",
+        "pdf": "0904daa195c93c465bf808c5d65b21ce6d5ef03895ced9ac2bd380dcfbd336cd",
+        "png": "f3d43dae959071071de0e4a95daaeca9e36b06796f21921429c76248f4d17d26"
+      },
+      "name": "01_training_exposure",
+      "sources": {
+        "diagnostics/stage_a/exposure/271830_exposure_summary.json": "9e1992c776098be58be2ea40d54cb9fb7766781a36cdcd76ab03079f981b96b1",
+        "diagnostics/stage_a/exposure/271830_window_exposure.npz": "7efa727d8dc9c21f0ea7dcd109d0ac5e8b0707c94ef1ee3e04265f0ac8cb80af",
+        "diagnostics/stage_a/exposure/271831_exposure_summary.json": "ff24be9663aed1e433bf32fcc74f4d85cc54e327eeb2342c5e4d5d3f89cd3a8a",
+        "diagnostics/stage_a/exposure/271831_window_exposure.npz": "fbef7bea2f2ad994015bdee327d7bf5bb7bb931977923feebadd0123348ccf5b"
+      }
+    },
+    {
+      "files": {
+        "json": "2d2b81a176952558f75f88314aa39c70d0bee252ceb341cafcf97672235f00f0",
+        "pdf": "863658e61ff4ceb020845af7dc5cfc2e9d189e4268ef51636481856e0338e706",
+        "png": "935d429bfc4d586d2dddbf2e02c3a5e99917e882e8e741261d65b4a4cfa13f9f"
+      },
+      "name": "01_sparse_counts",
+      "sources": {
+        "diagnostics/stage_a/exposure/271830_exposure_summary.json": "9e1992c776098be58be2ea40d54cb9fb7766781a36cdcd76ab03079f981b96b1",
+        "diagnostics/stage_a/exposure/271831_exposure_summary.json": "ff24be9663aed1e433bf32fcc74f4d85cc54e327eeb2342c5e4d5d3f89cd3a8a"
+      }
+    },
+    {
+      "files": {
+        "json": "2e9c84c9685541f2924f17ef389e3ea069f689f7175f611bacad1dbe04000ec4",
+        "pdf": "c6b80cdab1133e2e96da2d295881d8722b9e8576d792be02b0d1743863063ad3",
+        "png": "4af2dbdfe55e5d421f98d4f4f69a89d2e17e1f1459bae6991c745236c9ad9690"
+      },
+      "name": "01_historical_nodes",
+      "sources": {
+        "diagnostics/stage_a/exposure/271830_exposure_summary.json": "9e1992c776098be58be2ea40d54cb9fb7766781a36cdcd76ab03079f981b96b1",
+        "diagnostics/stage_a/exposure/271831_exposure_summary.json": "ff24be9663aed1e433bf32fcc74f4d85cc54e327eeb2342c5e4d5d3f89cd3a8a"
+      }
+    },
+    {
+      "files": {
+        "json": "3c65d595ea11d9d2e50b8b9924a08f24b925e24f29ae1ba69117988eaf5e1eaf",
+        "pdf": "78e9ca896a21a856e264180a08080b08cd38a71538875c1c8e62fec2cde968d5",
+        "png": "56e1287dbcda1b689f752a88335123e106e8cd1e3afe3e0243b05858788741a3"
+      },
+      "name": "12_continuation_nelbo",
+      "sources": {
+        "training/medium_271830_C/validation/00000.json": "2c3fda9c0233b11fb658d4633452e5c4168338225c722106a0506708f87403c6",
+        "training/medium_271830_C/validation/02500.json": "44c16af706fa6f322e2988d8cf6c0d49096e453e43f60b118914e7c1e415c74b",
+        "training/medium_271830_C/validation/05000.json": "dad88cb3fa0cd76de57a10575c08b042debbb1a807d8438634b2e2459a35424a",
+        "training/medium_271830_C/validation/07500.json": "31ed0d3f7448431e67d6fc59d267e2b59405a86fd0accf9a806a910eb5f3dad7",
+        "training/medium_271830_C/validation/10000.json": "fffc191b42a0de641230154f0ed27719156b1c9c5fd200a7b94b8e0f74ecdee7",
+        "training/medium_271830_C/validation/12500.json": "a308e2f66b0e8742a4669a38165c23abfa865e625b10e091779157cba2adbfd4",
+        "training/medium_271830_C/validation/15000.json": "0c1a1295f12464ea4ac7b5acc7e963a765afc2ca11f2d3478d95fb425cf7fee7",
+        "training/medium_271830_H/validation/00000.json": "2c3fda9c0233b11fb658d4633452e5c4168338225c722106a0506708f87403c6",
+        "training/medium_271830_H/validation/02500.json": "3634b8bd3485ce01642b086e86991030802b1d132c3bbda89f59756b8903625d",
+        "training/medium_271830_H/validation/05000.json": "b9c5418be5fd06432f36802034306fd542e80ca859dce9e6420b4954b8facd4c",
+        "training/medium_271830_H/validation/07500.json": "1e197d57bb9ca8e8f88b680e7835cb7c471fe1d8e267dbfbcf1830940b55d9cf",
+        "training/medium_271830_H/validation/10000.json": "6db5913111bb2b60fdb0bbfa334e0c57dd06c1c6f919395bc09604441ea9d299",
+        "training/medium_271830_H/validation/12500.json": "e193b38d2b89ae345a8f5a2458670a685610d847e89e99421575e81af7efb554",
+        "training/medium_271830_H/validation/15000.json": "d5c999f78b0a0f77a9ff1a13d6f467858e850933351903b069cd171132805198",
+        "training/medium_271830_S/validation/00000.json": "2c3fda9c0233b11fb658d4633452e5c4168338225c722106a0506708f87403c6",
+        "training/medium_271830_S/validation/02500.json": "291b9f162839b934f1ca5607f8f768b96cd61f0fa21ea4e494a8bd152843f85f",
+        "training/medium_271830_S/validation/05000.json": "68531dee6073bb795fe25d3fdb66318ff605062aa8d8570770055d9ed2483896",
+        "training/medium_271830_S/validation/07500.json": "12f81eeb1c0cd5e394505091d86ac0563cfa2a459009af27396b83534e99b451",
+        "training/medium_271830_S/validation/10000.json": "947df571cf28b52b838a490fc7ded5f15d3ac42cfadbc7e85cb730fd897559fc",
+        "training/medium_271830_S/validation/12500.json": "b9c6eebc487a2dea516f3897f0bd504bc7856917c3d636a785c65a75e5446e85",
+        "training/medium_271830_S/validation/15000.json": "7b8f3c468cdec463369c0ba37b3c8ecf59452d1686f925320433b229d99205ba",
+        "training/medium_271831_C/validation/00000.json": "96d02550ea5a83057f85e357271c9f5c7ba06cd790b180a0d569b3d4f9512b09",
+        "training/medium_271831_C/validation/02500.json": "d33ed37b1dfda1918491567e46eab7cb4f299b5fac2929abe38dcb916faeb8fa",
+        "training/medium_271831_C/validation/05000.json": "56642860f3dc644ecaf476015c85cf16e4b67386cdf1cf4b1276775aa0b6c524",
+        "training/medium_271831_C/validation/07500.json": "21f9c32aa2be760ea5a524dc06a6b9f1985a43dc9d3fc3d97db523d86ff7fc07",
+        "training/medium_271831_C/validation/10000.json": "939e2040d18d36d4f7d8ac2bec6ed80366e7f16d4fc3574c01364b026310c4f7",
+        "training/medium_271831_C/validation/12500.json": "de5a73d61a63bd05672e8fce47c9120b824f885cbd685162c2b559f98b66a44a",
+        "training/medium_271831_C/validation/15000.json": "080297aaf444b450cb4ef152889d66f0dd30ed8fb12944e3f7880ac5b9cb2466",
+        "training/medium_271831_H/validation/00000.json": "96d02550ea5a83057f85e357271c9f5c7ba06cd790b180a0d569b3d4f9512b09",
+        "training/medium_271831_H/validation/02500.json": "129b10ac2585e3c58d97f00cb5f1ff3f08b1768e50a49940d937e9182b9dfd44",
+        "training/medium_271831_H/validation/05000.json": "53123053ea8559054efb3b9d2dfb17a7febec0b5438a693156bd20d4afa25350",
+        "training/medium_271831_H/validation/07500.json": "18a365fba66de09871a35126094f67b899906acc0626345e412299ff8cf8f0d4",
+        "training/medium_271831_H/validation/10000.json": "50c1a80e13fa692228cd750d09eca99c83edb4dbcf8a89538b95a9cf4ee34aa0",
+        "training/medium_271831_H/validation/12500.json": "e75d740b4383b3655cf3bfb0812797da2864ea19b59a9b972e6fa0adea7e4d45",
+        "training/medium_271831_H/validation/15000.json": "595ea90422bdba2876556616092399a500173871f51cd10f33df2611259a4dae",
+        "training/medium_271831_S/validation/00000.json": "96d02550ea5a83057f85e357271c9f5c7ba06cd790b180a0d569b3d4f9512b09",
+        "training/medium_271831_S/validation/02500.json": "b4b93a6a6389bbf91c413e69d495b7f6e23033b949e55b58df9c83bbb03cfdfd",
+        "training/medium_271831_S/validation/05000.json": "5e8f3b8c1b3617d385125cfaf4348b301d08273d910d594ad469ce5e0f5f899c",
+        "training/medium_271831_S/validation/07500.json": "0cfce137099b0512401a3b6cd0ae099360b9a72fc0555726c4d766ad564753cd",
+        "training/medium_271831_S/validation/10000.json": "2352523f168bfd1310c4f2f375e0635c4568d21e65811f1f5a0dbf42baeee88a",
+        "training/medium_271831_S/validation/12500.json": "dcf19dcd6dce611035d7ebb1cf87c56fd4d89c2185f27c2e72d2a4c0c54bc2d6",
+        "training/medium_271831_S/validation/15000.json": "58f63123236439126e6192c6fd63802f99b3d0fd8b8809a464c0bdeb585eb66b"
+      }
+    },
+    {
+      "files": {
+        "json": "3c65d595ea11d9d2e50b8b9924a08f24b925e24f29ae1ba69117988eaf5e1eaf",
+        "pdf": "4b6309b035b9b7fa9c2c0112d2a3db6af1d7b795e7aad7bd06f8b61898faa390",
+        "png": "e85457dbafaaddc4320f30a82e0022d2948ac1f648059c52613859362500865b"
+      },
+      "name": "12_continuation_sparse",
+      "sources": {
+        "training/medium_271830_C/validation/00000.json": "2c3fda9c0233b11fb658d4633452e5c4168338225c722106a0506708f87403c6",
+        "training/medium_271830_C/validation/02500.json": "44c16af706fa6f322e2988d8cf6c0d49096e453e43f60b118914e7c1e415c74b",
+        "training/medium_271830_C/validation/05000.json": "dad88cb3fa0cd76de57a10575c08b042debbb1a807d8438634b2e2459a35424a",
+        "training/medium_271830_C/validation/07500.json": "31ed0d3f7448431e67d6fc59d267e2b59405a86fd0accf9a806a910eb5f3dad7",
+        "training/medium_271830_C/validation/10000.json": "fffc191b42a0de641230154f0ed27719156b1c9c5fd200a7b94b8e0f74ecdee7",
+        "training/medium_271830_C/validation/12500.json": "a308e2f66b0e8742a4669a38165c23abfa865e625b10e091779157cba2adbfd4",
+        "training/medium_271830_C/validation/15000.json": "0c1a1295f12464ea4ac7b5acc7e963a765afc2ca11f2d3478d95fb425cf7fee7",
+        "training/medium_271830_H/validation/00000.json": "2c3fda9c0233b11fb658d4633452e5c4168338225c722106a0506708f87403c6",
+        "training/medium_271830_H/validation/02500.json": "3634b8bd3485ce01642b086e86991030802b1d132c3bbda89f59756b8903625d",
+        "training/medium_271830_H/validation/05000.json": "b9c5418be5fd06432f36802034306fd542e80ca859dce9e6420b4954b8facd4c",
+        "training/medium_271830_H/validation/07500.json": "1e197d57bb9ca8e8f88b680e7835cb7c471fe1d8e267dbfbcf1830940b55d9cf",
+        "training/medium_271830_H/validation/10000.json": "6db5913111bb2b60fdb0bbfa334e0c57dd06c1c6f919395bc09604441ea9d299",
+        "training/medium_271830_H/validation/12500.json": "e193b38d2b89ae345a8f5a2458670a685610d847e89e99421575e81af7efb554",
+        "training/medium_271830_H/validation/15000.json": "d5c999f78b0a0f77a9ff1a13d6f467858e850933351903b069cd171132805198",
+        "training/medium_271830_S/validation/00000.json": "2c3fda9c0233b11fb658d4633452e5c4168338225c722106a0506708f87403c6",
+        "training/medium_271830_S/validation/02500.json": "291b9f162839b934f1ca5607f8f768b96cd61f0fa21ea4e494a8bd152843f85f",
+        "training/medium_271830_S/validation/05000.json": "68531dee6073bb795fe25d3fdb66318ff605062aa8d8570770055d9ed2483896",
+        "training/medium_271830_S/validation/07500.json": "12f81eeb1c0cd5e394505091d86ac0563cfa2a459009af27396b83534e99b451",
+        "training/medium_271830_S/validation/10000.json": "947df571cf28b52b838a490fc7ded5f15d3ac42cfadbc7e85cb730fd897559fc",
+        "training/medium_271830_S/validation/12500.json": "b9c6eebc487a2dea516f3897f0bd504bc7856917c3d636a785c65a75e5446e85",
+        "training/medium_271830_S/validation/15000.json": "7b8f3c468cdec463369c0ba37b3c8ecf59452d1686f925320433b229d99205ba",
+        "training/medium_271831_C/validation/00000.json": "96d02550ea5a83057f85e357271c9f5c7ba06cd790b180a0d569b3d4f9512b09",
+        "training/medium_271831_C/validation/02500.json": "d33ed37b1dfda1918491567e46eab7cb4f299b5fac2929abe38dcb916faeb8fa",
+        "training/medium_271831_C/validation/05000.json": "56642860f3dc644ecaf476015c85cf16e4b67386cdf1cf4b1276775aa0b6c524",
+        "training/medium_271831_C/validation/07500.json": "21f9c32aa2be760ea5a524dc06a6b9f1985a43dc9d3fc3d97db523d86ff7fc07",
+        "training/medium_271831_C/validation/10000.json": "939e2040d18d36d4f7d8ac2bec6ed80366e7f16d4fc3574c01364b026310c4f7",
+        "training/medium_271831_C/validation/12500.json": "de5a73d61a63bd05672e8fce47c9120b824f885cbd685162c2b559f98b66a44a",
+        "training/medium_271831_C/validation/15000.json": "080297aaf444b450cb4ef152889d66f0dd30ed8fb12944e3f7880ac5b9cb2466",
+        "training/medium_271831_H/validation/00000.json": "96d02550ea5a83057f85e357271c9f5c7ba06cd790b180a0d569b3d4f9512b09",
+        "training/medium_271831_H/validation/02500.json": "129b10ac2585e3c58d97f00cb5f1ff3f08b1768e50a49940d937e9182b9dfd44",
+        "training/medium_271831_H/validation/05000.json": "53123053ea8559054efb3b9d2dfb17a7febec0b5438a693156bd20d4afa25350",
+        "training/medium_271831_H/validation/07500.json": "18a365fba66de09871a35126094f67b899906acc0626345e412299ff8cf8f0d4",
+        "training/medium_271831_H/validation/10000.json": "50c1a80e13fa692228cd750d09eca99c83edb4dbcf8a89538b95a9cf4ee34aa0",
+        "training/medium_271831_H/validation/12500.json": "e75d740b4383b3655cf3bfb0812797da2864ea19b59a9b972e6fa0adea7e4d45",
+        "training/medium_271831_H/validation/15000.json": "595ea90422bdba2876556616092399a500173871f51cd10f33df2611259a4dae",
+        "training/medium_271831_S/validation/00000.json": "96d02550ea5a83057f85e357271c9f5c7ba06cd790b180a0d569b3d4f9512b09",
+        "training/medium_271831_S/validation/02500.json": "b4b93a6a6389bbf91c413e69d495b7f6e23033b949e55b58df9c83bbb03cfdfd",
+        "training/medium_271831_S/validation/05000.json": "5e8f3b8c1b3617d385125cfaf4348b301d08273d910d594ad469ce5e0f5f899c",
+        "training/medium_271831_S/validation/07500.json": "0cfce137099b0512401a3b6cd0ae099360b9a72fc0555726c4d766ad564753cd",
+        "training/medium_271831_S/validation/10000.json": "2352523f168bfd1310c4f2f375e0635c4568d21e65811f1f5a0dbf42baeee88a",
+        "training/medium_271831_S/validation/12500.json": "dcf19dcd6dce611035d7ebb1cf87c56fd4d89c2185f27c2e72d2a4c0c54bc2d6",
+        "training/medium_271831_S/validation/15000.json": "58f63123236439126e6192c6fd63802f99b3d0fd8b8809a464c0bdeb585eb66b"
+      }
+    },
+    {
+      "files": {
+        "json": "3c65d595ea11d9d2e50b8b9924a08f24b925e24f29ae1ba69117988eaf5e1eaf",
+        "pdf": "ab48783f44b6777353d335045e764e8f3879bfede006f6f840f4b565864c2054",
+        "png": "a01c2bb7a819c838ab60cbf610ced3719456a7a445c80fe5f42d9440cd427acb"
+      },
+      "name": "12_sparse_scores_by_K",
+      "sources": {
+        "training/medium_271830_C/validation/00000.json": "2c3fda9c0233b11fb658d4633452e5c4168338225c722106a0506708f87403c6",
+        "training/medium_271830_C/validation/02500.json": "44c16af706fa6f322e2988d8cf6c0d49096e453e43f60b118914e7c1e415c74b",
+        "training/medium_271830_C/validation/05000.json": "dad88cb3fa0cd76de57a10575c08b042debbb1a807d8438634b2e2459a35424a",
+        "training/medium_271830_C/validation/07500.json": "31ed0d3f7448431e67d6fc59d267e2b59405a86fd0accf9a806a910eb5f3dad7",
+        "training/medium_271830_C/validation/10000.json": "fffc191b42a0de641230154f0ed27719156b1c9c5fd200a7b94b8e0f74ecdee7",
+        "training/medium_271830_C/validation/12500.json": "a308e2f66b0e8742a4669a38165c23abfa865e625b10e091779157cba2adbfd4",
+        "training/medium_271830_C/validation/15000.json": "0c1a1295f12464ea4ac7b5acc7e963a765afc2ca11f2d3478d95fb425cf7fee7",
+        "training/medium_271830_H/validation/00000.json": "2c3fda9c0233b11fb658d4633452e5c4168338225c722106a0506708f87403c6",
+        "training/medium_271830_H/validation/02500.json": "3634b8bd3485ce01642b086e86991030802b1d132c3bbda89f59756b8903625d",
+        "training/medium_271830_H/validation/05000.json": "b9c5418be5fd06432f36802034306fd542e80ca859dce9e6420b4954b8facd4c",
+        "training/medium_271830_H/validation/07500.json": "1e197d57bb9ca8e8f88b680e7835cb7c471fe1d8e267dbfbcf1830940b55d9cf",
+        "training/medium_271830_H/validation/10000.json": "6db5913111bb2b60fdb0bbfa334e0c57dd06c1c6f919395bc09604441ea9d299",
+        "training/medium_271830_H/validation/12500.json": "e193b38d2b89ae345a8f5a2458670a685610d847e89e99421575e81af7efb554",
+        "training/medium_271830_H/validation/15000.json": "d5c999f78b0a0f77a9ff1a13d6f467858e850933351903b069cd171132805198",
+        "training/medium_271830_S/validation/00000.json": "2c3fda9c0233b11fb658d4633452e5c4168338225c722106a0506708f87403c6",
+        "training/medium_271830_S/validation/02500.json": "291b9f162839b934f1ca5607f8f768b96cd61f0fa21ea4e494a8bd152843f85f",
+        "training/medium_271830_S/validation/05000.json": "68531dee6073bb795fe25d3fdb66318ff605062aa8d8570770055d9ed2483896",
+        "training/medium_271830_S/validation/07500.json": "12f81eeb1c0cd5e394505091d86ac0563cfa2a459009af27396b83534e99b451",
+        "training/medium_271830_S/validation/10000.json": "947df571cf28b52b838a490fc7ded5f15d3ac42cfadbc7e85cb730fd897559fc",
+        "training/medium_271830_S/validation/12500.json": "b9c6eebc487a2dea516f3897f0bd504bc7856917c3d636a785c65a75e5446e85",
+        "training/medium_271830_S/validation/15000.json": "7b8f3c468cdec463369c0ba37b3c8ecf59452d1686f925320433b229d99205ba",
+        "training/medium_271831_C/validation/00000.json": "96d02550ea5a83057f85e357271c9f5c7ba06cd790b180a0d569b3d4f9512b09",
+        "training/medium_271831_C/validation/02500.json": "d33ed37b1dfda1918491567e46eab7cb4f299b5fac2929abe38dcb916faeb8fa",
+        "training/medium_271831_C/validation/05000.json": "56642860f3dc644ecaf476015c85cf16e4b67386cdf1cf4b1276775aa0b6c524",
+        "training/medium_271831_C/validation/07500.json": "21f9c32aa2be760ea5a524dc06a6b9f1985a43dc9d3fc3d97db523d86ff7fc07",
+        "training/medium_271831_C/validation/10000.json": "939e2040d18d36d4f7d8ac2bec6ed80366e7f16d4fc3574c01364b026310c4f7",
+        "training/medium_271831_C/validation/12500.json": "de5a73d61a63bd05672e8fce47c9120b824f885cbd685162c2b559f98b66a44a",
+        "training/medium_271831_C/validation/15000.json": "080297aaf444b450cb4ef152889d66f0dd30ed8fb12944e3f7880ac5b9cb2466",
+        "training/medium_271831_H/validation/00000.json": "96d02550ea5a83057f85e357271c9f5c7ba06cd790b180a0d569b3d4f9512b09",
+        "training/medium_271831_H/validation/02500.json": "129b10ac2585e3c58d97f00cb5f1ff3f08b1768e50a49940d937e9182b9dfd44",
+        "training/medium_271831_H/validation/05000.json": "53123053ea8559054efb3b9d2dfb17a7febec0b5438a693156bd20d4afa25350",
+        "training/medium_271831_H/validation/07500.json": "18a365fba66de09871a35126094f67b899906acc0626345e412299ff8cf8f0d4",
+        "training/medium_271831_H/validation/10000.json": "50c1a80e13fa692228cd750d09eca99c83edb4dbcf8a89538b95a9cf4ee34aa0",
+        "training/medium_271831_H/validation/12500.json": "e75d740b4383b3655cf3bfb0812797da2864ea19b59a9b972e6fa0adea7e4d45",
+        "training/medium_271831_H/validation/15000.json": "595ea90422bdba2876556616092399a500173871f51cd10f33df2611259a4dae",
+        "training/medium_271831_S/validation/00000.json": "96d02550ea5a83057f85e357271c9f5c7ba06cd790b180a0d569b3d4f9512b09",
+        "training/medium_271831_S/validation/02500.json": "b4b93a6a6389bbf91c413e69d495b7f6e23033b949e55b58df9c83bbb03cfdfd",
+        "training/medium_271831_S/validation/05000.json": "5e8f3b8c1b3617d385125cfaf4348b301d08273d910d594ad469ce5e0f5f899c",
+        "training/medium_271831_S/validation/07500.json": "0cfce137099b0512401a3b6cd0ae099360b9a72fc0555726c4d766ad564753cd",
+        "training/medium_271831_S/validation/10000.json": "2352523f168bfd1310c4f2f375e0635c4568d21e65811f1f5a0dbf42baeee88a",
+        "training/medium_271831_S/validation/12500.json": "dcf19dcd6dce611035d7ebb1cf87c56fd4d89c2185f27c2e72d2a4c0c54bc2d6",
+        "training/medium_271831_S/validation/15000.json": "58f63123236439126e6192c6fd63802f99b3d0fd8b8809a464c0bdeb585eb66b"
+      }
+    },
+    {
+      "files": {
+        "json": "3df7bb8dc37f70172ecf89b474b502896918c60ffa359e5796d4211e27e97eb0",
+        "pdf": "f6127c0829ee76911b589af76c61a1da2b4910a832eda42263555c42962113f0",
+        "png": "7902e1c22742d85772b0111e7eb4e9fbaeb89f382961593f914271ae098530ea"
+      },
+      "name": "03_multi_observed",
+      "sources": {
+        "diagnostics/stage_a/summary.json": "711677a1c8e2e7797b4a53877f0728fc99f8aa79af67e1b2f93c88517e6877bf"
+      }
+    },
+    {
+      "files": {
+        "json": "8bf8d1f0adf12e1189f0edf5325fa5d889305299b0cefebc37d03b9598cd3435",
+        "pdf": "2575389d8447af2f151d92764823a312d6d94e82d823d57e403bd74c1071ba7c",
+        "png": "664e3eac1bbf28ca2301ae6f7961ab83a06ed810af15094d1d6181b066df0b7c"
+      },
+      "name": "04_attention",
+      "sources": {
+        "diagnostics/stage_a/summary.json": "711677a1c8e2e7797b4a53877f0728fc99f8aa79af67e1b2f93c88517e6877bf"
+      }
+    },
+    {
+      "files": {
+        "json": "cb97e7b6ae4c70e5041b935bea32ae53264ee31c55e60f8e6fe5a438e919f8ac",
+        "pdf": "267e95fa3e0b31b5a5f3f92e43ef28d9294b2544fbe57ad2da4c0745d821a305",
+        "png": "6565f04c181317cce933d2361476c3f01cc17494286ab4ede404cac768e56243"
+      },
+      "name": "05_response_matrix_medium_271830",
+      "sources": {
+        "diagnostics/stage_a/medium_271830.npz": "808c688c1f0f4174dd206194ce8a43bb3766a007342cc642914c698c544bd026",
+        "diagnostics/stage_a/summary.json": "711677a1c8e2e7797b4a53877f0728fc99f8aa79af67e1b2f93c88517e6877bf"
+      }
+    },
+    {
+      "files": {
+        "json": "c82c9988e9e7ddf08aaa0d54c655c3e0eea1bc774d67feb1295382e31c5e16a5",
+        "pdf": "b2c4e94fbb61cbcfe94ca329510f48d92129e4663f6bd7cfaa86924684a44204",
+        "png": "4ff2439e92d856667466f109677d39f0a8a6c3cc572269af987f3827d3ddfb3b"
+      },
+      "name": "05_response_matrix_medium_271831",
+      "sources": {
+        "diagnostics/stage_a/medium_271831.npz": "816c2eaf4033b9c66e4d782a0b74a50eaa2b0c8a5dce7cf12c7f3ce2af3f2e90",
+        "diagnostics/stage_a/summary.json": "711677a1c8e2e7797b4a53877f0728fc99f8aa79af67e1b2f93c88517e6877bf"
+      }
+    },
+    {
+      "files": {
+        "json": "e7093f9027578fce238f395c370cde8461895786b2a6fd4ec3fd1b95add1b260",
+        "pdf": "7257454979771f5141d1f11d27b02799a0f124550c74d16b6ee145c3c3bb8615",
+        "png": "a6a096180164a8e1fdf92b2a0d76664c569c1928ccec625a3054db0e4f6e555b"
+      },
+      "name": "05_response_matrix_small_271830",
+      "sources": {
+        "diagnostics/stage_a/small_271830.npz": "d670b8aaa4da1a5727528aa5dac42168f31f398de6f5a688620d6a9cb8583e19",
+        "diagnostics/stage_a/summary.json": "711677a1c8e2e7797b4a53877f0728fc99f8aa79af67e1b2f93c88517e6877bf"
+      }
+    },
+    {
+      "files": {
+        "json": "f29d184689202b4557f683ef48a341b67524aafaa9dfaa4c73c59235f824299b",
+        "pdf": "7ae2eac89cda8c1700b5f3eee955449fddd21950b4a47d0bdae9d205dd0c9cc8",
+        "png": "adb8995008ea0302b50f997e187001b66be14b51637221863178ada11b2e853a"
+      },
+      "name": "05_response_matrix_small_271831",
+      "sources": {
+        "diagnostics/stage_a/small_271831.npz": "19cffe23353c8ca503a76c7296044a6361da64eabceba3d61b356273ea93e84d",
+        "diagnostics/stage_a/summary.json": "711677a1c8e2e7797b4a53877f0728fc99f8aa79af67e1b2f93c88517e6877bf"
+      }
+    },
+    {
+      "files": {
+        "json": "32885d0b1454a7695e7f3d4512ebf18a69ab385c7604048e80832d9f1e02e935",
+        "pdf": "48c084e0253aa622a66165b60193ebdd1ce913dc03c162c1e973f8bb67334071",
+        "png": "89f095598a01f0cfb9e30709198a1a18c5b6ed5d9d76204f175d3cd5bb529dd9"
+      },
+      "name": "06_local_joint",
+      "sources": {
+        "diagnostics/p2/summary.json": "65dbc90eabf157540f18ba914ad805208eb847f389755232449135ed7d8ca16a"
+      }
+    },
+    {
+      "files": {
+        "json": "058a16cc050697e190c724829f2901a36dca9071338b92a5fdffeb7a9d76f511",
+        "pdf": "5c6307fb707a492b14fc401068b617337fda517dbb983534bfda656a6b3506c8",
+        "png": "85b0c58ab9b1b753cf33af09eaaf7e361eaa7c52f202abd6d26868aaa2474c67"
+      },
+      "name": "07_mc_prefix",
+      "sources": {
+        "diagnostics/p2/medium_271830.npz": "dffdbb6e393592991867524e0b4e7850c45d09d3d6efa8a5394ac6b24f6fa1b7",
+        "diagnostics/p2/medium_271831.npz": "8a67a7e5d0c4e87465bcaa3c59701cafe7d1e8b55d71d2725cf5ffa96625d04d",
+        "diagnostics/p2/summary.json": "65dbc90eabf157540f18ba914ad805208eb847f389755232449135ed7d8ca16a"
+      }
+    }
+  ]
+}

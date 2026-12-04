@@ -1,0 +1,34 @@
+{
+  "independent_chain_ids": [
+    2,
+    3
+  ],
+  "independent_fields": 1024,
+  "independent_spins_sha256": "64c5b41c65a9b5cecb43154e9cb87da5f1c5dd845bd0b8f44916c01a4fe0103a",
+  "label": "DEV",
+  "mc_vs_mc": {
+    "G_axis_main_relative_error": 0.017461765914670725,
+    "G_connected_main_relative_error": 0.0194539840096286,
+    "G_diagonal_main_relative_error": 0.03077739312625174,
+    "G_raw_far_relative_error": 0.05408442582993011,
+    "G_raw_main_relative_error": 0.01967561250192511,
+    "G_raw_shared_far_relative_error": 0.05408442582993011,
+    "G_raw_shared_far_signed_error": 0.017267432371427006,
+    "W1_M": 0.023825645446777344,
+    "W1_abs_M": 0.023736953735351562,
+    "W1_energy": 0.0015331449962797587,
+    "abs_delta_Binder": 0.019696632092203015,
+    "energy_mean": -1.4173380533854165,
+    "mean_M2": 0.3321020668372512,
+    "mean_M4": 0.13845230734350777
+  },
+  "primary_chain_ids": [
+    0,
+    1
+  ],
+  "primary_spins_sha256": "ce238e12b17eebe24dd30a85b2811310cbfbb2dc848b8088e43a06c4470404d4",
+  "repeats": 0,
+  "rows": [],
+  "tile_size": 16,
+  "width": 64
+}

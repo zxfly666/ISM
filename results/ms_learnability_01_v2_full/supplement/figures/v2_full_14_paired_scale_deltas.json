@@ -1,0 +1,103 @@
+{
+  "caption": "直接读取既有C7配对Δ64、Δ128crop和Δg及2000次bootstrap区间，使用原记录的共同构型子集。没有用全量W64点估计减去较小W128样本来伪造配对。Δg下降可能由W64改善或W128退化造成，须同时阅读前两项。",
+  "group": 14,
+  "nonpositive_log_policy": "Omit nonpositive/nonfinite values with gaps; no absolute value, shift or clipping",
+  "source_sha256": {
+    "evaluation/stage_c/summary_271830.json": "0ee9c37a993510cd2847cfecb8628b672b647c6cb7601168ca48b41b3f2d7264",
+    "evaluation/stage_c/summary_271831.json": "54bdf029f254c2dc4b5aa8b63f1aa4887bcbd4cd78f2936fb1ae9e2d65f8706e"
+  },
+  "values": {
+    "271830": {
+      "delta128core": {
+        "coefficients": {
+          "C128core": -1,
+          "H128core": 1
+        },
+        "interval": {
+          "estimate": -0.0567737379956645,
+          "finite_repeats": 2000,
+          "high": -0.019786185127439567,
+          "low": -0.09294066592312607,
+          "total_repeats": 2000
+        },
+        "matched_fields": 256
+      },
+      "delta64": {
+        "coefficients": {
+          "C64": -1,
+          "H64": 1
+        },
+        "interval": {
+          "estimate": 0.008942838810090427,
+          "finite_repeats": 2000,
+          "high": 0.029484563563538298,
+          "low": -0.017460897309036535,
+          "total_repeats": 2000
+        },
+        "matched_fields": 256
+      },
+      "gap_H_minus_C": {
+        "coefficients": {
+          "C128core": 1,
+          "C64": -1,
+          "H128core": -1,
+          "H64": 1
+        },
+        "interval": {
+          "estimate": 0.06571657680575493,
+          "finite_repeats": 2000,
+          "high": 0.10527090315286575,
+          "low": 0.01790836007614446,
+          "total_repeats": 2000
+        },
+        "matched_fields": 256
+      }
+    },
+    "271831": {
+      "delta128core": {
+        "coefficients": {
+          "C128core": -1,
+          "H128core": 1
+        },
+        "interval": {
+          "estimate": -0.1276726377986513,
+          "finite_repeats": 2000,
+          "high": 0.024580697760631258,
+          "low": -0.1812400563127866,
+          "total_repeats": 2000
+        },
+        "matched_fields": 256
+      },
+      "delta64": {
+        "coefficients": {
+          "C64": -1,
+          "H64": 1
+        },
+        "interval": {
+          "estimate": 0.08099799901072668,
+          "finite_repeats": 2000,
+          "high": 0.1075639626843395,
+          "low": 0.04917449343965681,
+          "total_repeats": 2000
+        },
+        "matched_fields": 256
+      },
+      "gap_H_minus_C": {
+        "coefficients": {
+          "C128core": 1,
+          "C64": -1,
+          "H128core": -1,
+          "H64": 1
+        },
+        "interval": {
+          "estimate": 0.20867063680937797,
+          "finite_repeats": 2000,
+          "high": 0.2692806356816335,
+          "low": 0.050763448478320435,
+          "total_repeats": 2000
+        },
+        "matched_fields": 256
+      }
+    }
+  }
+}

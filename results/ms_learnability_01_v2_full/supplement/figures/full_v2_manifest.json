@@ -1,0 +1,664 @@
+{
+  "complete": true,
+  "display_derivations": [
+    "Positive log masks",
+    "Signed curve arithmetic",
+    "Exact common-subset mean curves for path identity",
+    "ECDF of saved per-field statistics"
+  ],
+  "error": null,
+  "figures": [
+    {
+      "caption": "全部四个冻结模型、W64/80/96/112/128有效容器及P128排除控制，共享核心物理几何、固定主时间和匹配MC真值。P128不是另一个宽度的物理观测。双对数图不修改原数值；确定性预测不制造格点独立区间。",
+      "files": {
+        "json": {
+          "path": "v2_full_02_all_containers_linear.json",
+          "sha256": "01efc6d1b0d39e4d05d674964d255b7274cfa494daa37d43abf80cd7ad411afa"
+        },
+        "pdf": {
+          "path": "v2_full_02_all_containers_linear.pdf",
+          "sha256": "2ddc6997e460c4fc3d3d8d661bc7de0cba41220db16470422a8b615056c154f0"
+        },
+        "png": {
+          "path": "v2_full_02_all_containers_linear.png",
+          "sha256": "79c515fe4b875d4f19f0cf95f409bdb54ee75d77d47726c404bffb1f972ade13"
+        }
+      },
+      "name": "v2_full_02_all_containers_linear",
+      "sources": {
+        "diagnostics/stage_a/summary.json": "711677a1c8e2e7797b4a53877f0728fc99f8aa79af67e1b2f93c88517e6877bf"
+      },
+      "specification_group": 2
+    },
+    {
+      "caption": "全部四个冻结模型、W64/80/96/112/128有效容器及P128排除控制，共享核心物理几何、固定主时间和匹配MC真值。P128不是另一个宽度的物理观测。双对数图不修改原数值；确定性预测不制造格点独立区间。",
+      "files": {
+        "json": {
+          "path": "v2_full_02_all_containers_loglog.json",
+          "sha256": "01efc6d1b0d39e4d05d674964d255b7274cfa494daa37d43abf80cd7ad411afa"
+        },
+        "pdf": {
+          "path": "v2_full_02_all_containers_loglog.pdf",
+          "sha256": "85e26e201024b9d75fc39f9fb0021db802b1dc34f051c1954e93f8b8eddb5b68"
+        },
+        "png": {
+          "path": "v2_full_02_all_containers_loglog.png",
+          "sha256": "ff3c8262beca62650fc069d71c02dcbb9ee7b67e7605559284beea9226190d95"
+        }
+      },
+      "name": "v2_full_02_all_containers_loglog",
+      "sources": {
+        "diagnostics/stage_a/summary.json": "711677a1c8e2e7797b4a53877f0728fc99f8aa79af67e1b2f93c88517e6877bf"
+      },
+      "specification_group": 2
+    },
+    {
+      "caption": "同一匹配几何真值下的有符号条件响应残差。正负均保留，不能用绝对值后作双对数展示。",
+      "files": {
+        "json": {
+          "path": "v2_full_02_signed_truth_residuals.json",
+          "sha256": "1261ca0de7172ecc389dc532f63fb32d3112ee22f5c3f31a618ac8dafbb960ec"
+        },
+        "pdf": {
+          "path": "v2_full_02_signed_truth_residuals.pdf",
+          "sha256": "2dc24f93a2926ea54dfc2c860846de97ee32dec31d153f59b4467021c9a329f5"
+        },
+        "png": {
+          "path": "v2_full_02_signed_truth_residuals.png",
+          "sha256": "21b35e10096622811029478106a4e4e75250f6edf32646b761e13bc1015ffee4"
+        }
+      },
+      "name": "v2_full_02_signed_truth_residuals",
+      "sources": {
+        "diagnostics/stage_a/summary.json": "711677a1c8e2e7797b4a53877f0728fc99f8aa79af67e1b2f93c88517e6877bf"
+      },
+      "specification_group": 2
+    },
+    {
+      "caption": "冻结A/B/C/D四臂的原始与连通G。Gc扣除整体平均磁化的平方，非E[M²]。使用现有统计点估计，未另算bootstrap或改变判据；两训练谱系分开。",
+      "files": {
+        "json": {
+          "path": "v2_full_08_frozen_raw_connected_linear.json",
+          "sha256": "e0fecb2ee94582597b3e9943a9596fb89f54e1b6ee951861ce14f04b179d8337"
+        },
+        "pdf": {
+          "path": "v2_full_08_frozen_raw_connected_linear.pdf",
+          "sha256": "181f74f3c6cf8cf6ccfa525331aa38cd678a3ad113e87461a8f0d538fb668660"
+        },
+        "png": {
+          "path": "v2_full_08_frozen_raw_connected_linear.png",
+          "sha256": "fbf00590129df968a4106ebe08808bcab65b282ede9e8814d54bbe88e2c9d985"
+        }
+      },
+      "name": "v2_full_08_frozen_raw_connected_linear",
+      "sources": {
+        "mechanism/p3_factorial/summary.json": "c073c9215d81f41551e7dfdaf052027e543a1073ad5ba730a865023b63a28a72"
+      },
+      "specification_group": 8
+    },
+    {
+      "caption": "冻结A/B/C/D四臂的原始与连通G。Gc扣除整体平均磁化的平方，非E[M²]。使用现有统计点估计，未另算bootstrap或改变判据；两训练谱系分开。",
+      "files": {
+        "json": {
+          "path": "v2_full_08_frozen_raw_connected_loglog.json",
+          "sha256": "53f7d4ffc7368de32b23c54bce42d72ca5d5571584cb3a419f6e481f8de53d8e"
+        },
+        "pdf": {
+          "path": "v2_full_08_frozen_raw_connected_loglog.pdf",
+          "sha256": "cff26be3bc2a3ceacfdc6a36aef4127563770eb03210c924f4b69a2ba15bb86a"
+        },
+        "png": {
+          "path": "v2_full_08_frozen_raw_connected_loglog.png",
+          "sha256": "11b224cc42fc2730b5cbab50998cf8a2c4e4e19525d09b6551399d10f5c9051d"
+        }
+      },
+      "name": "v2_full_08_frozen_raw_connected_loglog",
+      "sources": {
+        "mechanism/p3_factorial/summary.json": "c073c9215d81f41551e7dfdaf052027e543a1073ad5ba730a865023b63a28a72"
+      },
+      "specification_group": 8
+    },
+    {
+      "caption": "原始G的有符号因子差值直接使用存档配对曲线及逐点95%区间；Gc差值由存档同臂点估计线性组合，只显示点估计。原流程没有保存Gc对比区间，因此没有借用raw区间冒充Gc区间。",
+      "files": {
+        "json": {
+          "path": "v2_full_08_frozen_curve_contrasts.json",
+          "sha256": "296fa3ea296e7917aa33d07fc92f53bfc55dfc3952b682b62788b6d49870300b"
+        },
+        "pdf": {
+          "path": "v2_full_08_frozen_curve_contrasts.pdf",
+          "sha256": "3425832d19fbd51588117f7597772f14c7c80c414514889f76d3d9a14629e54b"
+        },
+        "png": {
+          "path": "v2_full_08_frozen_curve_contrasts.png",
+          "sha256": "79b89562c07e3004ad961d84ab1809d0ccebaac77f832ee66b71a8a5185cf119"
+        }
+      },
+      "name": "v2_full_08_frozen_curve_contrasts",
+      "sources": {
+        "mechanism/p3_factorial/summary.json": "c073c9215d81f41551e7dfdaf052027e543a1073ad5ba730a865023b63a28a72"
+      },
+      "specification_group": 8
+    },
+    {
+      "caption": "四臂磁化方向与幅度、Binder、绝对磁化W1、能量及真正最近邻点估计。旧能量口径e=−(水平键平均+垂直键平均)=−2G_axis(1)，不混同于开放总能量除以W²。",
+      "files": {
+        "json": {
+          "path": "v2_full_08_frozen_physics.json",
+          "sha256": "8e7396c3d6cd783e5b8f1471bcffa6cbce9617423f8146eb2cb22e4c5965ae08"
+        },
+        "pdf": {
+          "path": "v2_full_08_frozen_physics.pdf",
+          "sha256": "b4e4b6c8b189f2645d174d67040874455d3816e2f5bc8fdfa46d1876c0b62f22"
+        },
+        "png": {
+          "path": "v2_full_08_frozen_physics.png",
+          "sha256": "8e24666275f09d08a4ba4835ab3fa3777a5d82419934a9a407daf999f5141d16"
+        }
+      },
+      "name": "v2_full_08_frozen_physics",
+      "sources": {
+        "mechanism/p3_factorial/summary.json": "c073c9215d81f41551e7dfdaf052027e543a1073ad5ba730a865023b63a28a72"
+      },
+      "specification_group": 8
+    },
+    {
+      "caption": "271830实际保存的9个轨迹时刻，不插补缺失节点。横轴symlog仅为看清早期1/2/4/8/13步；空前缀磁化保持未定义。空间残差对比同可见几何MC；磁化面板只画已保存的生成轨迹，未捏造匹配MC磁化轨迹。最终条形为存档点估计，配对区间见原对比。",
+      "files": {
+        "json": {
+          "path": "v2_full_09_trajectories_271830.json",
+          "sha256": "c486b11abdc32d51c85bbba564e3ab6765a69e0dca96411aed05add4b1e1f39b"
+        },
+        "pdf": {
+          "path": "v2_full_09_trajectories_271830.pdf",
+          "sha256": "dcb7dd2a0eaee3af4865260d17717978006cc690396dc086016e4e256a2cfc91"
+        },
+        "png": {
+          "path": "v2_full_09_trajectories_271830.png",
+          "sha256": "c042f7894fe96fadd36fcc911dfdf1bb9cddee2e964bcb2054173e9be613d1a0"
+        }
+      },
+      "name": "v2_full_09_trajectories_271830",
+      "sources": {
+        "mechanism/p3_factorial/summary.json": "c073c9215d81f41551e7dfdaf052027e543a1073ad5ba730a865023b63a28a72",
+        "mechanism/p3_reveal_decomposition/271830_A.json": "dceedf2250737c6b2de2dac36597a856f40247265949c1bd4693533406f10ed1",
+        "mechanism/p3_reveal_decomposition/271830_B.json": "a6eda5c112e72c9f2b2b1fbc11645f1868132c4a7d7f2b62856e8cfe2b82a129",
+        "mechanism/p3_reveal_decomposition/271830_C.json": "958a8fab322eb362f4a52a6cb3e997e74283c50a8973806f915036f50e37ae39",
+        "mechanism/p3_reveal_decomposition/271830_D.json": "a7abcae3943f7a5a302ad8abfa64e89b2cd0eda67deb65d020729a631fa017ca",
+        "mechanism/p3_reveal_decomposition/271830_J.json": "a21e26a2b360e8d1311b7734a5c76417b35ee216b49b960e3a13900f20a92010",
+        "mechanism/p3_reveal_decomposition/271830_N64.json": "119e596905e26226ef8fbc4c49a41bfa5a674685d8e0947d150b93191a0bdc0a"
+      },
+      "specification_group": 9
+    },
+    {
+      "caption": "271831实际保存的9个轨迹时刻，不插补缺失节点。横轴symlog仅为看清早期1/2/4/8/13步；空前缀磁化保持未定义。空间残差对比同可见几何MC；磁化面板只画已保存的生成轨迹，未捏造匹配MC磁化轨迹。最终条形为存档点估计，配对区间见原对比。",
+      "files": {
+        "json": {
+          "path": "v2_full_09_trajectories_271831.json",
+          "sha256": "2d62cbec27ddea7af22ef11ed7613244e8f392c348b73345d3135624579a2b9a"
+        },
+        "pdf": {
+          "path": "v2_full_09_trajectories_271831.pdf",
+          "sha256": "66ab72c6f3fc291573859638ae5b1d2fd5e62f1e5d3d15efd7867d2678f1c9e8"
+        },
+        "png": {
+          "path": "v2_full_09_trajectories_271831.png",
+          "sha256": "e8222e5b2a84ed4d02ad20364ea1a57f5685d02a4ca3ded541b7838bf2b459a5"
+        }
+      },
+      "name": "v2_full_09_trajectories_271831",
+      "sources": {
+        "mechanism/p3_factorial/summary.json": "c073c9215d81f41551e7dfdaf052027e543a1073ad5ba730a865023b63a28a72",
+        "mechanism/p3_reveal_decomposition/271831_A.json": "33a843d3b698ec574ec401defad5ff5944d1fb123cce6bedc295e3c4a15ec58f",
+        "mechanism/p3_reveal_decomposition/271831_B.json": "717e9e9dc6da7eb6cb5d14125ccdd6a463cff197d2ff6ecc071ac50bde3fb849",
+        "mechanism/p3_reveal_decomposition/271831_C.json": "c04cfb47a442150ef37fc80e73a6414054ded34287ec655badd1443b69d554db",
+        "mechanism/p3_reveal_decomposition/271831_D.json": "5139df38bef34fd9057e683ca0d001bfa42c1ceee5fc5f289198df032f2c3b98",
+        "mechanism/p3_reveal_decomposition/271831_J.json": "d6ba6bd12911f007c4ab52090189b9cf6c21f3492231af7599e59977f35db610",
+        "mechanism/p3_reveal_decomposition/271831_N64.json": "4462184994fcebf85f9267c83e633998b601d22a9db1e3d241e0441076f9cf8d"
+      },
+      "specification_group": 9
+    },
+    {
+      "caption": "四个互斥揭示点对类别全部保留。上排为每臂类别G及其匹配MC（同色虚线）；下排为原统计保存的权重×有符号残差，始终用线性纵轴。上排同时提供线性与双对数版本；不将Late单项冒充全部分解。",
+      "files": {
+        "json": {
+          "path": "v2_full_10_reveal_all_categories_271830_linear.json",
+          "sha256": "bedd4820fe1c54fd8578083437c3ff344d8035152688c6b6a7d1126ca75892d7"
+        },
+        "pdf": {
+          "path": "v2_full_10_reveal_all_categories_271830_linear.pdf",
+          "sha256": "f78b6d172a511215059cb187127b7cf5dd10d598c7e584dfd0aea18a8ccbbc31"
+        },
+        "png": {
+          "path": "v2_full_10_reveal_all_categories_271830_linear.png",
+          "sha256": "faf4eb7a1ab0ffca0937bc494a2ec3555fd50bff4ba13e942dac22956663c766"
+        }
+      },
+      "name": "v2_full_10_reveal_all_categories_271830_linear",
+      "sources": {
+        "mechanism/p3_reveal_decomposition/271830_A.json": "dceedf2250737c6b2de2dac36597a856f40247265949c1bd4693533406f10ed1",
+        "mechanism/p3_reveal_decomposition/271830_B.json": "a6eda5c112e72c9f2b2b1fbc11645f1868132c4a7d7f2b62856e8cfe2b82a129",
+        "mechanism/p3_reveal_decomposition/271830_C.json": "958a8fab322eb362f4a52a6cb3e997e74283c50a8973806f915036f50e37ae39",
+        "mechanism/p3_reveal_decomposition/271830_D.json": "a7abcae3943f7a5a302ad8abfa64e89b2cd0eda67deb65d020729a631fa017ca"
+      },
+      "specification_group": 10
+    },
+    {
+      "caption": "四个互斥揭示点对类别全部保留。上排为每臂类别G及其匹配MC（同色虚线）；下排为原统计保存的权重×有符号残差，始终用线性纵轴。上排同时提供线性与双对数版本；不将Late单项冒充全部分解。",
+      "files": {
+        "json": {
+          "path": "v2_full_10_reveal_all_categories_271830_loglog.json",
+          "sha256": "425d747987aff62e79c5b565f503cdba7e3551825c910194edb92422cf55d159"
+        },
+        "pdf": {
+          "path": "v2_full_10_reveal_all_categories_271830_loglog.pdf",
+          "sha256": "33df76221e1a20e0ea4ad6547a04f9dcee08a012f7617288047783902a87a7d6"
+        },
+        "png": {
+          "path": "v2_full_10_reveal_all_categories_271830_loglog.png",
+          "sha256": "eeb9d89c735966b72623f19569ea81c10d68b7714ce5ac046149969534677e7e"
+        }
+      },
+      "name": "v2_full_10_reveal_all_categories_271830_loglog",
+      "sources": {
+        "mechanism/p3_reveal_decomposition/271830_A.json": "dceedf2250737c6b2de2dac36597a856f40247265949c1bd4693533406f10ed1",
+        "mechanism/p3_reveal_decomposition/271830_B.json": "a6eda5c112e72c9f2b2b1fbc11645f1868132c4a7d7f2b62856e8cfe2b82a129",
+        "mechanism/p3_reveal_decomposition/271830_C.json": "958a8fab322eb362f4a52a6cb3e997e74283c50a8973806f915036f50e37ae39",
+        "mechanism/p3_reveal_decomposition/271830_D.json": "a7abcae3943f7a5a302ad8abfa64e89b2cd0eda67deb65d020729a631fa017ca"
+      },
+      "specification_group": 10
+    },
+    {
+      "caption": "四个互斥揭示点对类别全部保留。上排为每臂类别G及其匹配MC（同色虚线）；下排为原统计保存的权重×有符号残差，始终用线性纵轴。上排同时提供线性与双对数版本；不将Late单项冒充全部分解。",
+      "files": {
+        "json": {
+          "path": "v2_full_10_reveal_all_categories_271831_linear.json",
+          "sha256": "ddd85ec55d018cbe27ba3048e42736c431f042d2c14f1e04fcd038c70355fa38"
+        },
+        "pdf": {
+          "path": "v2_full_10_reveal_all_categories_271831_linear.pdf",
+          "sha256": "3e10fac3923f062b00711fba23719b1f979d10c6ab347486f29e3e98abf3dc4d"
+        },
+        "png": {
+          "path": "v2_full_10_reveal_all_categories_271831_linear.png",
+          "sha256": "1fd89a5160d902ab639a07e9aef4332fb46870a39f367bdd9e25227067aa30fc"
+        }
+      },
+      "name": "v2_full_10_reveal_all_categories_271831_linear",
+      "sources": {
+        "mechanism/p3_reveal_decomposition/271831_A.json": "33a843d3b698ec574ec401defad5ff5944d1fb123cce6bedc295e3c4a15ec58f",
+        "mechanism/p3_reveal_decomposition/271831_B.json": "717e9e9dc6da7eb6cb5d14125ccdd6a463cff197d2ff6ecc071ac50bde3fb849",
+        "mechanism/p3_reveal_decomposition/271831_C.json": "c04cfb47a442150ef37fc80e73a6414054ded34287ec655badd1443b69d554db",
+        "mechanism/p3_reveal_decomposition/271831_D.json": "5139df38bef34fd9057e683ca0d001bfa42c1ceee5fc5f289198df032f2c3b98"
+      },
+      "specification_group": 10
+    },
+    {
+      "caption": "四个互斥揭示点对类别全部保留。上排为每臂类别G及其匹配MC（同色虚线）；下排为原统计保存的权重×有符号残差，始终用线性纵轴。上排同时提供线性与双对数版本；不将Late单项冒充全部分解。",
+      "files": {
+        "json": {
+          "path": "v2_full_10_reveal_all_categories_271831_loglog.json",
+          "sha256": "935133013e1121c387c86aa8824dbd2b75637e133e5045b9f9004eecda71eb1d"
+        },
+        "pdf": {
+          "path": "v2_full_10_reveal_all_categories_271831_loglog.pdf",
+          "sha256": "5db9055a8cc08f420792f523f78ae4e29bb2dc4b5786ece58061ce4bc3295efe"
+        },
+        "png": {
+          "path": "v2_full_10_reveal_all_categories_271831_loglog.png",
+          "sha256": "aff80bb41e32e90926e43e5117f27a6334d1c2637a20d8b2697bf5d82e0249ca"
+        }
+      },
+      "name": "v2_full_10_reveal_all_categories_271831_loglog",
+      "sources": {
+        "mechanism/p3_reveal_decomposition/271831_A.json": "33a843d3b698ec574ec401defad5ff5944d1fb123cce6bedc295e3c4a15ec58f",
+        "mechanism/p3_reveal_decomposition/271831_B.json": "717e9e9dc6da7eb6cb5d14125ccdd6a463cff197d2ff6ecc071ac50bde3fb849",
+        "mechanism/p3_reveal_decomposition/271831_C.json": "c04cfb47a442150ef37fc80e73a6414054ded34287ec655badd1443b69d554db",
+        "mechanism/p3_reveal_decomposition/271831_D.json": "5139df38bef34fd9057e683ca0d001bfa42c1ceee5fc5f289198df032f2c3b98"
+      },
+      "specification_group": 10
+    },
+    {
+      "caption": "271830在A/B/J/N64真正共有的256个构型身份上求已保存逐场G的均值，核验(B−A)+(J−B)+(N64−J)=N64−A。右图保留符号和线性坐标。只重新组织显示用均值，不重算判据或bootstrap；不借用可能样本量不同的原B−A区间。本分解仅限预定义路径，不是唯一因果中介分解。",
+      "files": {
+        "json": {
+          "path": "v2_full_11_signed_paths_271830_linear.json",
+          "sha256": "f8005de6a0fd53030a9216e0c63295863ec1ea115d6fd0b30a6d3f17e19771e7"
+        },
+        "pdf": {
+          "path": "v2_full_11_signed_paths_271830_linear.pdf",
+          "sha256": "eb1b1e63f6e20e54ed02652c15eef33234c6c973a5fc25340c6c43f6b849f0c4"
+        },
+        "png": {
+          "path": "v2_full_11_signed_paths_271830_linear.png",
+          "sha256": "91d356c7829b935368af4ed6ed8d971b2617c1874465bf2390fdd170ab84b475"
+        }
+      },
+      "name": "v2_full_11_signed_paths_271830_linear",
+      "sources": {
+        "mechanism/p3_factorial/statistics_271830/statistics_A.npz": "f909f91bf337fa35ab43cc61f7a44ca79336bf26f89ab8fafe78d0a4a9760490",
+        "mechanism/p3_factorial/statistics_271830/statistics_B.npz": "d42654972f78a34b2a5f0b2db47ddc5a17ecfd814c99b5ddeb2404a2e68b0360",
+        "mechanism/p3_factorial/statistics_271830/statistics_J.npz": "c08956dcd92ed97fcf7fa8375e9f33e19831222c08aeec18d6fd1510ddf0d67f",
+        "mechanism/p3_factorial/statistics_271830/statistics_N64.npz": "273a1b1d1049e22344c3eebc6089dcad837121b4c76ffa7af7e2d98cf2089777",
+        "mechanism/p3_factorial/summary.json": "c073c9215d81f41551e7dfdaf052027e543a1073ad5ba730a865023b63a28a72"
+      },
+      "specification_group": 11
+    },
+    {
+      "caption": "271830在A/B/J/N64真正共有的256个构型身份上求已保存逐场G的均值，核验(B−A)+(J−B)+(N64−J)=N64−A。右图保留符号和线性坐标。只重新组织显示用均值，不重算判据或bootstrap；不借用可能样本量不同的原B−A区间。本分解仅限预定义路径，不是唯一因果中介分解。",
+      "files": {
+        "json": {
+          "path": "v2_full_11_signed_paths_271830_loglog.json",
+          "sha256": "f8005de6a0fd53030a9216e0c63295863ec1ea115d6fd0b30a6d3f17e19771e7"
+        },
+        "pdf": {
+          "path": "v2_full_11_signed_paths_271830_loglog.pdf",
+          "sha256": "f915740ee9b4139166b67108f37bc81ceb6879595a3061c7335dfcbc4d5f609b"
+        },
+        "png": {
+          "path": "v2_full_11_signed_paths_271830_loglog.png",
+          "sha256": "34294da181dc9cb4ec0e877ca1481a490204e293bb9740106b2da2d0ecbd2af1"
+        }
+      },
+      "name": "v2_full_11_signed_paths_271830_loglog",
+      "sources": {
+        "mechanism/p3_factorial/statistics_271830/statistics_A.npz": "f909f91bf337fa35ab43cc61f7a44ca79336bf26f89ab8fafe78d0a4a9760490",
+        "mechanism/p3_factorial/statistics_271830/statistics_B.npz": "d42654972f78a34b2a5f0b2db47ddc5a17ecfd814c99b5ddeb2404a2e68b0360",
+        "mechanism/p3_factorial/statistics_271830/statistics_J.npz": "c08956dcd92ed97fcf7fa8375e9f33e19831222c08aeec18d6fd1510ddf0d67f",
+        "mechanism/p3_factorial/statistics_271830/statistics_N64.npz": "273a1b1d1049e22344c3eebc6089dcad837121b4c76ffa7af7e2d98cf2089777",
+        "mechanism/p3_factorial/summary.json": "c073c9215d81f41551e7dfdaf052027e543a1073ad5ba730a865023b63a28a72"
+      },
+      "specification_group": 11
+    },
+    {
+      "caption": "271831在A/B/J/N64真正共有的256个构型身份上求已保存逐场G的均值，核验(B−A)+(J−B)+(N64−J)=N64−A。右图保留符号和线性坐标。只重新组织显示用均值，不重算判据或bootstrap；不借用可能样本量不同的原B−A区间。本分解仅限预定义路径，不是唯一因果中介分解。",
+      "files": {
+        "json": {
+          "path": "v2_full_11_signed_paths_271831_linear.json",
+          "sha256": "8a4d55c40dcd2a10c860397bee698fa448b1279cec94d7a34e182374a24b0851"
+        },
+        "pdf": {
+          "path": "v2_full_11_signed_paths_271831_linear.pdf",
+          "sha256": "823f490211eabfc30bcd532fb3c29b5f74cc0745b1251e46751d7b13f6f6ff23"
+        },
+        "png": {
+          "path": "v2_full_11_signed_paths_271831_linear.png",
+          "sha256": "12c55a61815e8c3d6ffa636b5e77b9c1858e959b15eceeecec704c7d9adc572c"
+        }
+      },
+      "name": "v2_full_11_signed_paths_271831_linear",
+      "sources": {
+        "mechanism/p3_factorial/statistics_271831/statistics_A.npz": "4201eda4a3bf05879d48432d405903a72b7262c0ab050aca97faa72dd881915f",
+        "mechanism/p3_factorial/statistics_271831/statistics_B.npz": "3b1ff06260a4554c17d53b9335e8ba5dd6d570180da6e22133665bc6fec29f52",
+        "mechanism/p3_factorial/statistics_271831/statistics_J.npz": "59a0c9dadc51a2e8270d816c5a1aeac23ddf2375f87faf6e7bac513928831d8f",
+        "mechanism/p3_factorial/statistics_271831/statistics_N64.npz": "4daa24331761ac39f40c7cdfb359815ad1f53dc5f672d2da2ba31a4bbfb4369b",
+        "mechanism/p3_factorial/summary.json": "c073c9215d81f41551e7dfdaf052027e543a1073ad5ba730a865023b63a28a72"
+      },
+      "specification_group": 11
+    },
+    {
+      "caption": "271831在A/B/J/N64真正共有的256个构型身份上求已保存逐场G的均值，核验(B−A)+(J−B)+(N64−J)=N64−A。右图保留符号和线性坐标。只重新组织显示用均值，不重算判据或bootstrap；不借用可能样本量不同的原B−A区间。本分解仅限预定义路径，不是唯一因果中介分解。",
+      "files": {
+        "json": {
+          "path": "v2_full_11_signed_paths_271831_loglog.json",
+          "sha256": "8a4d55c40dcd2a10c860397bee698fa448b1279cec94d7a34e182374a24b0851"
+        },
+        "pdf": {
+          "path": "v2_full_11_signed_paths_271831_loglog.pdf",
+          "sha256": "d3ac86aa614ea9e435396180e77903856d591290b4acb661e82684130b5832e9"
+        },
+        "png": {
+          "path": "v2_full_11_signed_paths_271831_loglog.png",
+          "sha256": "745c85a009ae2f80b4f6ec4c7571fb24e940cb8e8731f76d4cd1ba38a452967c"
+        }
+      },
+      "name": "v2_full_11_signed_paths_271831_loglog",
+      "sources": {
+        "mechanism/p3_factorial/statistics_271831/statistics_A.npz": "4201eda4a3bf05879d48432d405903a72b7262c0ab050aca97faa72dd881915f",
+        "mechanism/p3_factorial/statistics_271831/statistics_B.npz": "3b1ff06260a4554c17d53b9335e8ba5dd6d570180da6e22133665bc6fec29f52",
+        "mechanism/p3_factorial/statistics_271831/statistics_J.npz": "59a0c9dadc51a2e8270d816c5a1aeac23ddf2375f87faf6e7bac513928831d8f",
+        "mechanism/p3_factorial/statistics_271831/statistics_N64.npz": "4daa24331761ac39f40c7cdfb359815ad1f53dc5f672d2da2ba31a4bbfb4369b",
+        "mechanism/p3_factorial/summary.json": "c073c9215d81f41551e7dfdaf052027e543a1073ad5ba730a865023b63a28a72"
+      },
+      "specification_group": 11
+    },
+    {
+      "caption": "修复后的纯容器Context漂移：delta_mask为有符号径向尾部变化，I_context为逐锚点/查询绝对变化均值，两者不互换。固定权重的确定性探针不以格点数构造独立置信区间。",
+      "files": {
+        "json": {
+          "path": "v2_full_13_repaired_context_drift.json",
+          "sha256": "572c35e5805ef473ea3a2ab8eeff46f101ae9604792a47a83b2fd79ecae10c90"
+        },
+        "pdf": {
+          "path": "v2_full_13_repaired_context_drift.pdf",
+          "sha256": "09c1943bc75a0b218b6f4d055ff8fa744d692eb19c7cf2d101fd547f0b514558"
+        },
+        "png": {
+          "path": "v2_full_13_repaired_context_drift.png",
+          "sha256": "d37bf8c3543b3e4772f058c9062a193a3713120cdc2f031d559c6f615af003f8"
+        }
+      },
+      "name": "v2_full_13_repaired_context_drift",
+      "sources": {
+        "evaluation/stage_c/diagnostics/test/summary.json": "d7a7f9792e2ba4d6d4a41cdb3461593093389d5788a64145e1c4348e02365633"
+      },
+      "specification_group": 13
+    },
+    {
+      "caption": "同一实际时间same_t下，C/H/S的Parallel、两种Sequential顺序及Oracle-parallel局部联合TV。四个不重叠距离桶分别展示；2–32汇总不当作第五个独立桶。绝对Sequential TV无存档区间，故本图全部只画点估计，不借用Sequential−Parallel差值区间。自然clock属于次要扩展，此图不与主时间混合。",
+      "files": {
+        "json": {
+          "path": "v2_full_13_repaired_joint_TV_271830.json",
+          "sha256": "d821723d38b48ead61805189eec3c475026984936b665c716ce2309fa8a5f797"
+        },
+        "pdf": {
+          "path": "v2_full_13_repaired_joint_TV_271830.pdf",
+          "sha256": "1c4513265f9fce6a8c79cbf8b580a2c1cac3d5b2efea90c12195315f57b1895b"
+        },
+        "png": {
+          "path": "v2_full_13_repaired_joint_TV_271830.png",
+          "sha256": "c1acf66b6c61b210082f72d9876e7d64b7e8343792e4c696666c889f08be175a"
+        }
+      },
+      "name": "v2_full_13_repaired_joint_TV_271830",
+      "sources": {
+        "evaluation/stage_c/diagnostics/test/summary.json": "d7a7f9792e2ba4d6d4a41cdb3461593093389d5788a64145e1c4348e02365633"
+      },
+      "specification_group": 13
+    },
+    {
+      "caption": "同一实际时间same_t下，C/H/S的Parallel、两种Sequential顺序及Oracle-parallel局部联合TV。四个不重叠距离桶分别展示；2–32汇总不当作第五个独立桶。绝对Sequential TV无存档区间，故本图全部只画点估计，不借用Sequential−Parallel差值区间。自然clock属于次要扩展，此图不与主时间混合。",
+      "files": {
+        "json": {
+          "path": "v2_full_13_repaired_joint_TV_271831.json",
+          "sha256": "01e0f57f459eed71eed3a9648f49b8f9991345d87c22af23f142c8a6cffe8bcf"
+        },
+        "pdf": {
+          "path": "v2_full_13_repaired_joint_TV_271831.pdf",
+          "sha256": "0e56a03cf69edba21b528843f278fefa9ac40f21c4d355a9da7d68dcf30df121"
+        },
+        "png": {
+          "path": "v2_full_13_repaired_joint_TV_271831.png",
+          "sha256": "aaf5a1f0f889c2c323c16a96ec9fa4d4a46b282d7c596ee30e529aad7144c5fd"
+        }
+      },
+      "name": "v2_full_13_repaired_joint_TV_271831",
+      "sources": {
+        "evaluation/stage_c/diagnostics/test/summary.json": "d7a7f9792e2ba4d6d4a41cdb3461593093389d5788a64145e1c4348e02365633"
+      },
+      "specification_group": 13
+    },
+    {
+      "caption": "直接读取既有C7配对Δ64、Δ128crop和Δg及2000次bootstrap区间，使用原记录的共同构型子集。没有用全量W64点估计减去较小W128样本来伪造配对。Δg下降可能由W64改善或W128退化造成，须同时阅读前两项。",
+      "files": {
+        "json": {
+          "path": "v2_full_14_paired_scale_deltas.json",
+          "sha256": "fb56e52b257510cb16ebf226109abbf2d1d1298241c37c16e802cdd645ac6f56"
+        },
+        "pdf": {
+          "path": "v2_full_14_paired_scale_deltas.pdf",
+          "sha256": "a1ca67e052d7655e43792fa80d77fe7bd9b10d890e78885f1429d30a9f9e36f8"
+        },
+        "png": {
+          "path": "v2_full_14_paired_scale_deltas.png",
+          "sha256": "a7d36f2bf1c521ccc211daa472dfbc2021b1e476be12eef49ec19c02e45b18d2"
+        }
+      },
+      "name": "v2_full_14_paired_scale_deltas",
+      "sources": {
+        "evaluation/stage_c/summary_271830.json": "0ee9c37a993510cd2847cfecb8628b672b647c6cb7601168ca48b41b3f2d7264",
+        "evaluation/stage_c/summary_271831.json": "54bdf029f254c2dc4b5aa8b63f1aa4887bcbd4cd78f2936fb1ae9e2d65f8706e"
+      },
+      "specification_group": 14
+    },
+    {
+      "caption": "W64 C/H/S磁化、绝对磁化及能量的完整经验分布，标明每臂真实样本量，使用已保存逐场充分统计。分布图是描述性全样本图，不冒充跨宽度完全配对比较。归档未含逐场MC缓存，不从MC均值伪造参考分布。",
+      "files": {
+        "json": {
+          "path": "v2_full_14_empirical_distributions_W64.json",
+          "sha256": "fd03f4dfab5d885c5e6578f24b199ba856e599b37ea3b578c9a8c5387b93e6a8"
+        },
+        "pdf": {
+          "path": "v2_full_14_empirical_distributions_W64.pdf",
+          "sha256": "434b777633524e51101ad1f35df510b833bf4fbc8de533e2b844dc595ddfe1dd"
+        },
+        "png": {
+          "path": "v2_full_14_empirical_distributions_W64.png",
+          "sha256": "2e5e5f4de3e974b1fa9217fef489d4e7c0348f0b59071f9f4372961780d02f31"
+        }
+      },
+      "name": "v2_full_14_empirical_distributions_W64",
+      "sources": {
+        "evaluation/stage_c/statistics_271830_W64_E64/statistics_C.npz": "063583d2b251e37b6d70999ccad9a52c4f724bfb87d68625187418b2334604f2",
+        "evaluation/stage_c/statistics_271830_W64_E64/statistics_H.npz": "6afb83fd75218ac9fca821d2ad4fa1622c03b07718c00850e10391fd8b2d8824",
+        "evaluation/stage_c/statistics_271830_W64_E64/statistics_S.npz": "0ff1996a6f418b0408ea0604c8eb5f09d4957f95578bd2bbc620944c037a3b99",
+        "evaluation/stage_c/statistics_271831_W64_E64/statistics_C.npz": "15de8d281c609124d1e3571ace83d4e1b89193d421631926e4a555bb0db57309",
+        "evaluation/stage_c/statistics_271831_W64_E64/statistics_H.npz": "33bb9286feb95ecc0e6fd2b7c38fd642fa859e901abb2dcdb5eb375fef3b619d",
+        "evaluation/stage_c/statistics_271831_W64_E64/statistics_S.npz": "1b9f5dbe6d94fb0530a69b92e9acd5e3703a5408abf2f1292429ce9009d0ffa1"
+      },
+      "specification_group": 14
+    },
+    {
+      "caption": "W96 C/H/S磁化、绝对磁化及能量的完整经验分布，标明每臂真实样本量，使用已保存逐场充分统计。分布图是描述性全样本图，不冒充跨宽度完全配对比较。归档未含逐场MC缓存，不从MC均值伪造参考分布。",
+      "files": {
+        "json": {
+          "path": "v2_full_14_empirical_distributions_W96.json",
+          "sha256": "63b95fd36ee5a64846b86ff45a472da198bc5b2d4edc5ad47dce723364d75b1a"
+        },
+        "pdf": {
+          "path": "v2_full_14_empirical_distributions_W96.pdf",
+          "sha256": "f627a780c77c4e1ada602100866d7cb161f4c090e81cbebcfa2ab336d791c271"
+        },
+        "png": {
+          "path": "v2_full_14_empirical_distributions_W96.png",
+          "sha256": "965c78376cbe3cefcb124e5fd375372bbcddd6d145a1b94c98b29c2ad080bdf1"
+        }
+      },
+      "name": "v2_full_14_empirical_distributions_W96",
+      "sources": {
+        "evaluation/stage_c/statistics_271830_W96_E64/statistics_C.npz": "99caad115abf538e5278ad3d0636c9d04ef2a8f4f77e55df035b157cfb1bc709",
+        "evaluation/stage_c/statistics_271830_W96_E64/statistics_H.npz": "2fcfc63c64481bbbfed8f06b0c88111fdaa13396523d79f503634cecd6d22144",
+        "evaluation/stage_c/statistics_271830_W96_E64/statistics_S.npz": "254571a031d63012468b2df4be3c2b4ad121ef515f954c1e5081d5e4f7a49115",
+        "evaluation/stage_c/statistics_271831_W96_E64/statistics_C.npz": "dd3e17323c2787967fb75c13c2c9e2a73a3f2ac8560af509ece87fab2018bbc9",
+        "evaluation/stage_c/statistics_271831_W96_E64/statistics_H.npz": "5b4d7efc04cf7150cc4c20d41b6b2dd71407dc3ab687c3ae711a9a37a0a853ad",
+        "evaluation/stage_c/statistics_271831_W96_E64/statistics_S.npz": "990e53e710ff639dc005fdd9b34eec3205f7451654ab65f25ef0ef914f1668c3"
+      },
+      "specification_group": 14
+    },
+    {
+      "caption": "W128 C/H/S磁化、绝对磁化及能量的完整经验分布，标明每臂真实样本量，使用已保存逐场充分统计。分布图是描述性全样本图，不冒充跨宽度完全配对比较。归档未含逐场MC缓存，不从MC均值伪造参考分布。",
+      "files": {
+        "json": {
+          "path": "v2_full_14_empirical_distributions_W128.json",
+          "sha256": "d16ec265e765fd8faeee21664e5cdcef816a47e0c72cb493cc6de08bf1a95ecc"
+        },
+        "pdf": {
+          "path": "v2_full_14_empirical_distributions_W128.pdf",
+          "sha256": "34f9bbd72181a646a4fcd0ad9a834d49778311686c9dd701b74b027da3c46bed"
+        },
+        "png": {
+          "path": "v2_full_14_empirical_distributions_W128.png",
+          "sha256": "5b0a924983d78658814ac184a3cfebd4f89c14f21f67716f7fcfe2b51ab8737d"
+        }
+      },
+      "name": "v2_full_14_empirical_distributions_W128",
+      "sources": {
+        "evaluation/stage_c/statistics_271830_W128_E64/statistics_C.npz": "d33be7b22105120eee191ab6bbf60d57dab36390bc2f88f531f57f68e46be4f1",
+        "evaluation/stage_c/statistics_271830_W128_E64/statistics_H.npz": "36ded07299e9b01354590066c0d18d8c5be69a27a32a96729e22e1c78bd3db52",
+        "evaluation/stage_c/statistics_271830_W128_E64/statistics_S.npz": "64d4ba233237370408896b5f6cd67738204fed4bcf3e53c0a36c975e2a5d4b4d",
+        "evaluation/stage_c/statistics_271831_W128_E64/statistics_C.npz": "4c9ac6b1942033ad7d1c85383a273954a18733f9790fd7bf4d35227c3c81c086",
+        "evaluation/stage_c/statistics_271831_W128_E64/statistics_H.npz": "693d0f4911d0c2bd24f8d88f34cd8e7dd4e5400610b63b502f99ff6de8a26ab5",
+        "evaluation/stage_c/statistics_271831_W128_E64/statistics_S.npz": "7a018abb7c131de0f1039e2fa65e9e74390e2f744608aeb876a22f591279270d"
+      },
+      "specification_group": 14
+    }
+  ],
+  "formal_statistics_or_decision_gates_modified": false,
+  "input_root": "/root/q0_medium_20261202/results/ms_learnability_01_v2_full",
+  "limitations": [
+    "Group8 connected-G contrast curves have point estimates only: original analysis stores paired raw-G curve intervals, not connected-G contrast intervals.",
+    "Group9 matched-MC visible spatial curves are stored; matched-MC visible M/M² trajectories are not saved, so no invented reference magnetization trajectories are drawn.",
+    "Group11 displays an exactly shared A/B/J/N64 field subset and pointwise signed arithmetic decomposition. No new confidence intervals are calculated; original B-A may use a larger sample set.",
+    "Group13 primary local TV uses same_t and disjoint bands. No absolute sequential-TV intervals were stored; natural_time sensitivity remains in the original full diagnostics.",
+    "Group14 ECDFs show model fields only: this archive has MC ensembles but no authenticated per-field MC M/energy cache. Existing original figures already retain W64/W96/W128 raw/connected correlation curves."
+  ],
+  "model_forwards": 0,
+  "requested_groups": [
+    2,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14
+  ],
+  "schema": "mslearnability01_full_figure_supplement_v1",
+  "scientific_source_read_only": true,
+  "script_sha256": "c04c4d09591389a066c0ef9084093ca4d578311d0247aec67c4c723dbdf2bc2e",
+  "source_sha256": {
+    "diagnostics/stage_a/summary.json": "711677a1c8e2e7797b4a53877f0728fc99f8aa79af67e1b2f93c88517e6877bf",
+    "evaluation/stage_c/diagnostics/test/summary.json": "d7a7f9792e2ba4d6d4a41cdb3461593093389d5788a64145e1c4348e02365633",
+    "evaluation/stage_c/statistics_271830_W128_E64/statistics_C.npz": "d33be7b22105120eee191ab6bbf60d57dab36390bc2f88f531f57f68e46be4f1",
+    "evaluation/stage_c/statistics_271830_W128_E64/statistics_H.npz": "36ded07299e9b01354590066c0d18d8c5be69a27a32a96729e22e1c78bd3db52",
+    "evaluation/stage_c/statistics_271830_W128_E64/statistics_S.npz": "64d4ba233237370408896b5f6cd67738204fed4bcf3e53c0a36c975e2a5d4b4d",
+    "evaluation/stage_c/statistics_271830_W64_E64/statistics_C.npz": "063583d2b251e37b6d70999ccad9a52c4f724bfb87d68625187418b2334604f2",
+    "evaluation/stage_c/statistics_271830_W64_E64/statistics_H.npz": "6afb83fd75218ac9fca821d2ad4fa1622c03b07718c00850e10391fd8b2d8824",
+    "evaluation/stage_c/statistics_271830_W64_E64/statistics_S.npz": "0ff1996a6f418b0408ea0604c8eb5f09d4957f95578bd2bbc620944c037a3b99",
+    "evaluation/stage_c/statistics_271830_W96_E64/statistics_C.npz": "99caad115abf538e5278ad3d0636c9d04ef2a8f4f77e55df035b157cfb1bc709",
+    "evaluation/stage_c/statistics_271830_W96_E64/statistics_H.npz": "2fcfc63c64481bbbfed8f06b0c88111fdaa13396523d79f503634cecd6d22144",
+    "evaluation/stage_c/statistics_271830_W96_E64/statistics_S.npz": "254571a031d63012468b2df4be3c2b4ad121ef515f954c1e5081d5e4f7a49115",
+    "evaluation/stage_c/statistics_271831_W128_E64/statistics_C.npz": "4c9ac6b1942033ad7d1c85383a273954a18733f9790fd7bf4d35227c3c81c086",
+    "evaluation/stage_c/statistics_271831_W128_E64/statistics_H.npz": "693d0f4911d0c2bd24f8d88f34cd8e7dd4e5400610b63b502f99ff6de8a26ab5",
+    "evaluation/stage_c/statistics_271831_W128_E64/statistics_S.npz": "7a018abb7c131de0f1039e2fa65e9e74390e2f744608aeb876a22f591279270d",
+    "evaluation/stage_c/statistics_271831_W64_E64/statistics_C.npz": "15de8d281c609124d1e3571ace83d4e1b89193d421631926e4a555bb0db57309",
+    "evaluation/stage_c/statistics_271831_W64_E64/statistics_H.npz": "33bb9286feb95ecc0e6fd2b7c38fd642fa859e901abb2dcdb5eb375fef3b619d",
+    "evaluation/stage_c/statistics_271831_W64_E64/statistics_S.npz": "1b9f5dbe6d94fb0530a69b92e9acd5e3703a5408abf2f1292429ce9009d0ffa1",
+    "evaluation/stage_c/statistics_271831_W96_E64/statistics_C.npz": "dd3e17323c2787967fb75c13c2c9e2a73a3f2ac8560af509ece87fab2018bbc9",
+    "evaluation/stage_c/statistics_271831_W96_E64/statistics_H.npz": "5b4d7efc04cf7150cc4c20d41b6b2dd71407dc3ab687c3ae711a9a37a0a853ad",
+    "evaluation/stage_c/statistics_271831_W96_E64/statistics_S.npz": "990e53e710ff639dc005fdd9b34eec3205f7451654ab65f25ef0ef914f1668c3",
+    "evaluation/stage_c/summary_271830.json": "0ee9c37a993510cd2847cfecb8628b672b647c6cb7601168ca48b41b3f2d7264",
+    "evaluation/stage_c/summary_271831.json": "54bdf029f254c2dc4b5aa8b63f1aa4887bcbd4cd78f2936fb1ae9e2d65f8706e",
+    "mechanism/p3_factorial/statistics_271830/statistics_A.npz": "f909f91bf337fa35ab43cc61f7a44ca79336bf26f89ab8fafe78d0a4a9760490",
+    "mechanism/p3_factorial/statistics_271830/statistics_B.npz": "d42654972f78a34b2a5f0b2db47ddc5a17ecfd814c99b5ddeb2404a2e68b0360",
+    "mechanism/p3_factorial/statistics_271830/statistics_J.npz": "c08956dcd92ed97fcf7fa8375e9f33e19831222c08aeec18d6fd1510ddf0d67f",
+    "mechanism/p3_factorial/statistics_271830/statistics_N64.npz": "273a1b1d1049e22344c3eebc6089dcad837121b4c76ffa7af7e2d98cf2089777",
+    "mechanism/p3_factorial/statistics_271831/statistics_A.npz": "4201eda4a3bf05879d48432d405903a72b7262c0ab050aca97faa72dd881915f",
+    "mechanism/p3_factorial/statistics_271831/statistics_B.npz": "3b1ff06260a4554c17d53b9335e8ba5dd6d570180da6e22133665bc6fec29f52",
+    "mechanism/p3_factorial/statistics_271831/statistics_J.npz": "59a0c9dadc51a2e8270d816c5a1aeac23ddf2375f87faf6e7bac513928831d8f",
+    "mechanism/p3_factorial/statistics_271831/statistics_N64.npz": "4daa24331761ac39f40c7cdfb359815ad1f53dc5f672d2da2ba31a4bbfb4369b",
+    "mechanism/p3_factorial/summary.json": "c073c9215d81f41551e7dfdaf052027e543a1073ad5ba730a865023b63a28a72",
+    "mechanism/p3_reveal_decomposition/271830_A.json": "dceedf2250737c6b2de2dac36597a856f40247265949c1bd4693533406f10ed1",
+    "mechanism/p3_reveal_decomposition/271830_B.json": "a6eda5c112e72c9f2b2b1fbc11645f1868132c4a7d7f2b62856e8cfe2b82a129",
+    "mechanism/p3_reveal_decomposition/271830_C.json": "958a8fab322eb362f4a52a6cb3e997e74283c50a8973806f915036f50e37ae39",
+    "mechanism/p3_reveal_decomposition/271830_D.json": "a7abcae3943f7a5a302ad8abfa64e89b2cd0eda67deb65d020729a631fa017ca",
+    "mechanism/p3_reveal_decomposition/271830_J.json": "a21e26a2b360e8d1311b7734a5c76417b35ee216b49b960e3a13900f20a92010",
+    "mechanism/p3_reveal_decomposition/271830_N64.json": "119e596905e26226ef8fbc4c49a41bfa5a674685d8e0947d150b93191a0bdc0a",
+    "mechanism/p3_reveal_decomposition/271831_A.json": "33a843d3b698ec574ec401defad5ff5944d1fb123cce6bedc295e3c4a15ec58f",
+    "mechanism/p3_reveal_decomposition/271831_B.json": "717e9e9dc6da7eb6cb5d14125ccdd6a463cff197d2ff6ecc071ac50bde3fb849",
+    "mechanism/p3_reveal_decomposition/271831_C.json": "c04cfb47a442150ef37fc80e73a6414054ded34287ec655badd1443b69d554db",
+    "mechanism/p3_reveal_decomposition/271831_D.json": "5139df38bef34fd9057e683ca0d001bfa42c1ceee5fc5f289198df032f2c3b98",
+    "mechanism/p3_reveal_decomposition/271831_J.json": "d6ba6bd12911f007c4ab52090189b9cf6c21f3492231af7599e59977f35db610",
+    "mechanism/p3_reveal_decomposition/271831_N64.json": "4462184994fcebf85f9267c83e633998b601d22a9db1e3d241e0441076f9cf8d"
+  },
+  "training_updates": 0
+}
