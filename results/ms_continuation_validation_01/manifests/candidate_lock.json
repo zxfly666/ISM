@@ -1,0 +1,74 @@
+{
+  "271830": {
+    "C0": {
+      "55000": {
+        "path": "/root/q0_medium_20261202/results/ms_continuation_validation_01/training/medium_271830_C0/checkpoint_05000.pt",
+        "sha256": "466846255aa631dd1bf5ebe79700c2dcebd70807adea31074909666f8906b4e8"
+      },
+      "60000": {
+        "path": "/root/q0_medium_20261202/results/ms_continuation_validation_01/training/medium_271830_C0/checkpoint_10000.pt",
+        "sha256": "9b68274a7ed29039477d967aef9e14e170058eb796b3ce3d283ce06e33474e87"
+      },
+      "65000": {
+        "path": "/root/q0_medium_20261202/results/ms_continuation_validation_01/training/medium_271830_C0/checkpoint_final.pt",
+        "sha256": "c9eec7ebd223b5fcf5d519705a82233bd7408fd1e44e7c04ab123aca4f910ebb"
+      }
+    },
+    "C25": {
+      "55000": {
+        "path": "/root/q0_medium_20261202/results/ms_learnability_01_v2_full/training/medium_271830_C/checkpoint_05000.pt",
+        "sha256": "d16d8252170c0e59dadab386eec796c9cbe70f40f95a0f143833557497470a86"
+      },
+      "60000": {
+        "path": "/root/q0_medium_20261202/results/ms_learnability_01_v2_full/training/medium_271830_C/checkpoint_10000.pt",
+        "sha256": "431fc829f00661c398deee8c2f22d94c8c77e0ea1656df5d45157645456d2663"
+      },
+      "65000": {
+        "path": "/root/q0_medium_20261202/results/ms_learnability_01_v2_full/training/medium_271830_C/checkpoint_final.pt",
+        "sha256": "18e75e19659513db160715d14776df4d57f270bd61d2c3349cd85893dbd1b6ce"
+      }
+    },
+    "F50": {
+      "50000": {
+        "path": "/root/q0_medium_20261202/mscapacity01/releases/ms_capacity_01/training/medium/271830/checkpoint_final.pt",
+        "sha256": "36ba6e812651df8c85e92fc7cb9eb3f18cad70f17f3ee3657f72ca17dcb22d1e"
+      }
+    }
+  },
+  "271831": {
+    "C0": {
+      "55000": {
+        "path": "/root/q0_medium_20261202/results/ms_continuation_validation_01/training/medium_271831_C0/checkpoint_05000.pt",
+        "sha256": "5499eba92a122b63ce24e0bc106121534056a1e44ca49e1aff97042fa6fc2ca2"
+      },
+      "60000": {
+        "path": "/root/q0_medium_20261202/results/ms_continuation_validation_01/training/medium_271831_C0/checkpoint_10000.pt",
+        "sha256": "ca90821f75e0e55ac8ba8bd9ef1a7cd5c536b35324c27208ff261cd4d2a25184"
+      },
+      "65000": {
+        "path": "/root/q0_medium_20261202/results/ms_continuation_validation_01/training/medium_271831_C0/checkpoint_final.pt",
+        "sha256": "74d4c3d239493a4e1f3d286632b0a28349ef6cdb2836f530356fad6786c9fc03"
+      }
+    },
+    "C25": {
+      "55000": {
+        "path": "/root/q0_medium_20261202/results/ms_learnability_01_v2_full/training/medium_271831_C/checkpoint_05000.pt",
+        "sha256": "da2cd6035cc39785f342dc00b6abeebc8731dfa053feafcc8bc8e8f72f1df8b1"
+      },
+      "60000": {
+        "path": "/root/q0_medium_20261202/results/ms_learnability_01_v2_full/training/medium_271831_C/checkpoint_10000.pt",
+        "sha256": "5429ddf0c58bf2de7f39f72e95662507324676067ef6d4ea483930e23cb51dd3"
+      },
+      "65000": {
+        "path": "/root/q0_medium_20261202/results/ms_learnability_01_v2_full/training/medium_271831_C/checkpoint_final.pt",
+        "sha256": "a2185510f84e279dc2155cab9f16d357c25e03d01cc7adda3aae9fe280b2d805"
+      }
+    },
+    "F50": {
+      "50000": {
+        "path": "/root/q0_medium_20261202/mscapacity01/releases/ms_capacity_01/training/medium/271831/checkpoint_final.pt",
+        "sha256": "bceb4fc39daaf2469c0df923252f4c9317e630fd28b7101fcb08fd8aa56596a9"
+      }
+    }
+  }
+}

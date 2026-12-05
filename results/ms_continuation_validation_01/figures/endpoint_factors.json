@@ -1,0 +1,180 @@
+{
+  "271830": {
+    "W128_natural_far": {
+      "continuation": {
+        "available": true,
+        "estimate": 0.13076902364679593,
+        "finite_repeats": 2000,
+        "high": 0.1452280374290966,
+        "low": 0.11554422625699756,
+        "total_repeats": 2000,
+        "upper95": 0.14279764168705653
+      },
+      "exposure": {
+        "available": true,
+        "estimate": -0.010091952016500705,
+        "finite_repeats": 2000,
+        "high": -0.0002622203581046832,
+        "low": -0.020090274524215333,
+        "total_repeats": 2000,
+        "upper95": -0.0014204305133166948
+      },
+      "total": {
+        "available": true,
+        "estimate": 0.12067707163029523,
+        "finite_repeats": 2000,
+        "high": 0.1359058372733079,
+        "low": 0.10467388353992793,
+        "total_repeats": 2000,
+        "upper95": 0.13350529334753955
+      }
+    },
+    "W128_shared": {
+      "continuation": {
+        "available": true,
+        "estimate": 0.11739758771327138,
+        "finite_repeats": 2000,
+        "high": 0.1278636775030331,
+        "low": 0.09123898976019704,
+        "total_repeats": 2000,
+        "upper95": 0.12572479955880905
+      },
+      "exposure": {
+        "available": true,
+        "estimate": -0.0018691118696228803,
+        "finite_repeats": 2000,
+        "high": 0.005230884093222742,
+        "low": -0.009298594879423742,
+        "total_repeats": 2000,
+        "upper95": 0.004288714566973562
+      },
+      "total": {
+        "available": true,
+        "estimate": 0.1155284758436485,
+        "finite_repeats": 2000,
+        "high": 0.12610224708802767,
+        "low": 0.08929059760344431,
+        "total_repeats": 2000,
+        "upper95": 0.12414210485930277
+      }
+    },
+    "W64_shared": {
+      "continuation": {
+        "available": true,
+        "estimate": -0.09379436158836982,
+        "finite_repeats": 2000,
+        "high": -0.07259303462665796,
+        "low": -0.1087160496858766,
+        "total_repeats": 2000,
+        "upper95": -0.07799913606999788
+      },
+      "exposure": {
+        "available": true,
+        "estimate": -0.01040237453130776,
+        "finite_repeats": 2000,
+        "high": 0.00928439829980712,
+        "low": -0.017935805597221025,
+        "total_repeats": 2000,
+        "upper95": 0.004783849908834596
+      },
+      "total": {
+        "available": true,
+        "estimate": -0.10419673611967757,
+        "finite_repeats": 2000,
+        "high": -0.06828235528362435,
+        "low": -0.12030117905419903,
+        "total_repeats": 2000,
+        "upper95": -0.0810393453678961
+      }
+    }
+  },
+  "271831": {
+    "W128_natural_far": {
+      "continuation": {
+        "available": true,
+        "estimate": 0.14122297827924116,
+        "finite_repeats": 2000,
+        "high": 0.21470757368830362,
+        "low": 0.03495429983070656,
+        "total_repeats": 2000,
+        "upper95": 0.20770781810032865
+      },
+      "exposure": {
+        "available": true,
+        "estimate": 0.00702392093683285,
+        "finite_repeats": 2000,
+        "high": 0.01519609869992241,
+        "low": -0.0008532497368121096,
+        "total_repeats": 2000,
+        "upper95": 0.013706864385370977
+      },
+      "total": {
+        "available": true,
+        "estimate": 0.148246899216074,
+        "finite_repeats": 2000,
+        "high": 0.22054343462940987,
+        "low": 0.04444586390501093,
+        "total_repeats": 2000,
+        "upper95": 0.2147891578486967
+      }
+    },
+    "W128_shared": {
+      "continuation": {
+        "available": true,
+        "estimate": 0.08708491129669971,
+        "finite_repeats": 2000,
+        "high": 0.1586549393842601,
+        "low": 0.01413869811683541,
+        "total_repeats": 2000,
+        "upper95": 0.14827991707261887
+      },
+      "exposure": {
+        "available": true,
+        "estimate": 0.016880220876464735,
+        "finite_repeats": 2000,
+        "high": 0.022591907237332304,
+        "low": 0.011339067299464203,
+        "total_repeats": 2000,
+        "upper95": 0.021647588999158997
+      },
+      "total": {
+        "available": true,
+        "estimate": 0.10396513217316444,
+        "finite_repeats": 2000,
+        "high": 0.1751415722384041,
+        "low": 0.030756544003435398,
+        "total_repeats": 2000,
+        "upper95": 0.1646673506927387
+      }
+    },
+    "W64_shared": {
+      "continuation": {
+        "available": true,
+        "estimate": -0.09305329082982926,
+        "finite_repeats": 2000,
+        "high": -0.06083885093642689,
+        "low": -0.11182201436353781,
+        "total_repeats": 2000,
+        "upper95": -0.06852671133215904
+      },
+      "exposure": {
+        "available": true,
+        "estimate": -0.021413541435222967,
+        "finite_repeats": 2000,
+        "high": 0.02266874163145141,
+        "low": -0.03211576634295173,
+        "total_repeats": 2000,
+        "upper95": 0.019102269597217784
+      },
+      "total": {
+        "available": true,
+        "estimate": -0.11446683226505222,
+        "finite_repeats": 2000,
+        "high": -0.03748923235918377,
+        "low": -0.13190100583099898,
+        "total_repeats": 2000,
+        "upper95": -0.053618552081582435
+      }
+    }
+  }
+}

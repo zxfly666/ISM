@@ -1,0 +1,158 @@
+{
+  "candidates": {
+    "271830": {
+      "C0-55k": {
+        "checkpoint_sha256": "466846255aa631dd1bf5ebe79700c2dcebd70807adea31074909666f8906b4e8",
+        "gate_failures": [],
+        "gate_pass": true,
+        "path": "/root/q0_medium_20261202/results/ms_continuation_validation_01/training/medium_271830_C0/checkpoint_05000.pt"
+      },
+      "C0-60k": {
+        "checkpoint_sha256": "9b68274a7ed29039477d967aef9e14e170058eb796b3ce3d283ce06e33474e87",
+        "gate_failures": [],
+        "gate_pass": true,
+        "path": "/root/q0_medium_20261202/results/ms_continuation_validation_01/training/medium_271830_C0/checkpoint_10000.pt"
+      },
+      "C0-65k": {
+        "checkpoint_sha256": "c9eec7ebd223b5fcf5d519705a82233bd7408fd1e44e7c04ab123aca4f910ebb",
+        "gate_failures": [],
+        "gate_pass": true,
+        "path": "/root/q0_medium_20261202/results/ms_continuation_validation_01/training/medium_271830_C0/checkpoint_final.pt"
+      },
+      "C25-55k": {
+        "checkpoint_sha256": "d16d8252170c0e59dadab386eec796c9cbe70f40f95a0f143833557497470a86",
+        "gate_failures": [],
+        "gate_pass": true,
+        "path": "/root/q0_medium_20261202/results/ms_learnability_01_v2_full/training/medium_271830_C/checkpoint_05000.pt"
+      },
+      "C25-60k": {
+        "checkpoint_sha256": "431fc829f00661c398deee8c2f22d94c8c77e0ea1656df5d45157645456d2663",
+        "gate_failures": [],
+        "gate_pass": true,
+        "path": "/root/q0_medium_20261202/results/ms_learnability_01_v2_full/training/medium_271830_C/checkpoint_10000.pt"
+      },
+      "C25-65k": {
+        "checkpoint_sha256": "18e75e19659513db160715d14776df4d57f270bd61d2c3349cd85893dbd1b6ce",
+        "gate_failures": [],
+        "gate_pass": true,
+        "path": "/root/q0_medium_20261202/results/ms_learnability_01_v2_full/training/medium_271830_C/checkpoint_final.pt"
+      },
+      "F50": {
+        "checkpoint_sha256": "36ba6e812651df8c85e92fc7cb9eb3f18cad70f17f3ee3657f72ca17dcb22d1e",
+        "gate_failures": [],
+        "gate_pass": true,
+        "path": "/root/q0_medium_20261202/mscapacity01/releases/ms_capacity_01/training/medium/271830/checkpoint_final.pt"
+      }
+    },
+    "271831": {
+      "C0-55k": {
+        "checkpoint_sha256": "5499eba92a122b63ce24e0bc106121534056a1e44ca49e1aff97042fa6fc2ca2",
+        "gate_failures": [
+          "G_raw_main_relative_error"
+        ],
+        "gate_pass": false,
+        "path": "/root/q0_medium_20261202/results/ms_continuation_validation_01/training/medium_271831_C0/checkpoint_05000.pt"
+      },
+      "C0-60k": {
+        "checkpoint_sha256": "ca90821f75e0e55ac8ba8bd9ef1a7cd5c536b35324c27208ff261cd4d2a25184",
+        "gate_failures": [
+          "G_raw_main_relative_error"
+        ],
+        "gate_pass": false,
+        "path": "/root/q0_medium_20261202/results/ms_continuation_validation_01/training/medium_271831_C0/checkpoint_10000.pt"
+      },
+      "C0-65k": {
+        "checkpoint_sha256": "74d4c3d239493a4e1f3d286632b0a28349ef6cdb2836f530356fad6786c9fc03",
+        "gate_failures": [],
+        "gate_pass": true,
+        "path": "/root/q0_medium_20261202/results/ms_continuation_validation_01/training/medium_271831_C0/checkpoint_final.pt"
+      },
+      "C25-55k": {
+        "checkpoint_sha256": "da2cd6035cc39785f342dc00b6abeebc8731dfa053feafcc8bc8e8f72f1df8b1",
+        "gate_failures": [
+          "G_raw_main_relative_error"
+        ],
+        "gate_pass": false,
+        "path": "/root/q0_medium_20261202/results/ms_learnability_01_v2_full/training/medium_271831_C/checkpoint_05000.pt"
+      },
+      "C25-60k": {
+        "checkpoint_sha256": "5429ddf0c58bf2de7f39f72e95662507324676067ef6d4ea483930e23cb51dd3",
+        "gate_failures": [],
+        "gate_pass": true,
+        "path": "/root/q0_medium_20261202/results/ms_learnability_01_v2_full/training/medium_271831_C/checkpoint_10000.pt"
+      },
+      "C25-65k": {
+        "checkpoint_sha256": "a2185510f84e279dc2155cab9f16d357c25e03d01cc7adda3aae9fe280b2d805",
+        "gate_failures": [],
+        "gate_pass": true,
+        "path": "/root/q0_medium_20261202/results/ms_learnability_01_v2_full/training/medium_271831_C/checkpoint_final.pt"
+      },
+      "F50": {
+        "checkpoint_sha256": "bceb4fc39daaf2469c0df923252f4c9317e630fd28b7101fcb08fd8aa56596a9",
+        "gate_failures": [
+          "G_raw_main_relative_error"
+        ],
+        "gate_pass": false,
+        "path": "/root/q0_medium_20261202/mscapacity01/releases/ms_capacity_01/training/medium/271831/checkpoint_final.pt"
+      }
+    }
+  },
+  "guards": {
+    "G_connected_main_relative_error": 0.12,
+    "G_raw_main_relative_error": 0.1,
+    "W1_M": 0.1,
+    "W1_abs_M": 0.1,
+    "W1_energy": 0.1,
+    "abs_delta_Binder": 0.08
+  },
+  "n_val": 256,
+  "scope": "VALIDATION only",
+  "scores_sha256": "34c57725ac7c10882c098c79b4a878d7900dc6a55097354feb3fed11176d2f0f",
+  "selections": {
+    "271830": {
+      "C0": {
+        "V0": "C0-65k",
+        "V0-Gated": "C0-65k",
+        "V1": "C0-65k",
+        "V2": "C0-65k",
+        "V3": "C0-60k",
+        "V4": "C0-60k",
+        "V5": "C0-65k",
+        "V5-Gated": "C0-65k"
+      },
+      "C25": {
+        "V0": "C25-65k",
+        "V0-Gated": "C25-65k",
+        "V1": "C25-65k",
+        "V2": "C25-65k",
+        "V3": "C25-60k",
+        "V4": "C25-60k",
+        "V5": "C25-60k",
+        "V5-Gated": "C25-60k"
+      }
+    },
+    "271831": {
+      "C0": {
+        "V0": "C0-55k",
+        "V0-Gated": "C0-65k",
+        "V1": "C0-65k",
+        "V2": "C0-65k",
+        "V3": "C0-65k",
+        "V4": "C0-65k",
+        "V5": "C0-65k",
+        "V5-Gated": "C0-65k"
+      },
+      "C25": {
+        "V0": "C25-55k",
+        "V0-Gated": "C25-65k",
+        "V1": "C25-55k",
+        "V2": "C25-55k",
+        "V3": "C25-65k",
+        "V4": "C25-65k",
+        "V5": "C25-65k",
+        "V5-Gated": "C25-65k"
+      }
+    }
+  },
+  "ties": "earliest fixed checkpoint"
+}

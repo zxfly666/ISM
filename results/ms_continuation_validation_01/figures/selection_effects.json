@@ -1,0 +1,206 @@
+{
+  "271830": {
+    "C0": {
+      "comparisons": {
+        "W128_natural_far": {
+          "available": true,
+          "estimate": 0.12743361478449156,
+          "finite_repeats": 2000,
+          "high": 0.14723431529233058,
+          "low": 0.0928901072581589,
+          "total_repeats": 2000,
+          "upper95": 0.14385024678753264
+        },
+        "W128_shared": {
+          "available": true,
+          "estimate": 0.11540908952503424,
+          "finite_repeats": 2000,
+          "high": 0.12928858478669308,
+          "low": 0.03489571439264395,
+          "total_repeats": 2000,
+          "upper95": 0.1270248531267267
+        },
+        "W64_select": {
+          "available": true,
+          "estimate": 0.0,
+          "finite_repeats": 2000,
+          "high": 0.0,
+          "low": 0.0,
+          "total_repeats": 2000,
+          "upper95": 0.0
+        },
+        "W64_shared": {
+          "available": true,
+          "estimate": -0.09917274943913156,
+          "finite_repeats": 2000,
+          "high": -0.07010632960434732,
+          "low": -0.12097960668471089,
+          "total_repeats": 2000,
+          "upper95": -0.07585630562595337
+        }
+      },
+      "selection": {
+        "V0": "C0-65k",
+        "V0-Gated": "C0-65k",
+        "V1": "C0-65k",
+        "V2": "C0-65k",
+        "V3": "C0-60k",
+        "V4": "C0-60k",
+        "V5": "C0-65k",
+        "V5-Gated": "C0-65k"
+      }
+    },
+    "C25": {
+      "comparisons": {
+        "W128_natural_far": {
+          "available": true,
+          "estimate": 0.10746736241938966,
+          "finite_repeats": 2000,
+          "high": 0.1345377056096586,
+          "low": 0.06897084830698298,
+          "total_repeats": 2000,
+          "upper95": 0.12935669537968264
+        },
+        "W128_shared": {
+          "available": true,
+          "estimate": 0.08732747261395082,
+          "finite_repeats": 2000,
+          "high": 0.10418459734093535,
+          "low": 0.009370392791977938,
+          "total_repeats": 2000,
+          "upper95": 0.10107078995841973
+        },
+        "W64_select": {
+          "available": true,
+          "estimate": 0.02975264010983074,
+          "finite_repeats": 2000,
+          "high": 0.05819207024764626,
+          "low": -0.00694202234739187,
+          "total_repeats": 2000,
+          "upper95": 0.05317149261804287
+        },
+        "W64_shared": {
+          "available": true,
+          "estimate": -0.07535120402101217,
+          "finite_repeats": 2000,
+          "high": -0.04793943907154699,
+          "low": -0.10412299827877491,
+          "total_repeats": 2000,
+          "upper95": -0.05331704389907012
+        }
+      },
+      "selection": {
+        "V0": "C25-65k",
+        "V0-Gated": "C25-65k",
+        "V1": "C25-65k",
+        "V2": "C25-65k",
+        "V3": "C25-60k",
+        "V4": "C25-60k",
+        "V5": "C25-60k",
+        "V5-Gated": "C25-60k"
+      }
+    }
+  },
+  "271831": {
+    "C0": {
+      "comparisons": {
+        "W128_natural_far": {
+          "available": true,
+          "estimate": 0.17684855621597953,
+          "finite_repeats": 2000,
+          "high": 0.2188759897164848,
+          "low": 0.028507752091550497,
+          "total_repeats": 2000,
+          "upper95": 0.21344455953667046
+        },
+        "W128_shared": {
+          "available": true,
+          "estimate": 0.09914684829817741,
+          "finite_repeats": 2000,
+          "high": 0.1823363773291791,
+          "low": -0.00531191520388256,
+          "total_repeats": 2000,
+          "upper95": 0.17319426724327
+        },
+        "W64_select": {
+          "available": true,
+          "estimate": -0.12254568942143494,
+          "finite_repeats": 2000,
+          "high": 0.019350342534111453,
+          "low": -0.15722199789070096,
+          "total_repeats": 2000,
+          "upper95": -0.006424887827992152
+        },
+        "W64_shared": {
+          "available": true,
+          "estimate": -0.08170680511799532,
+          "finite_repeats": 2000,
+          "high": 0.06222445761454844,
+          "low": -0.11408954966375473,
+          "total_repeats": 2000,
+          "upper95": 0.03680367856416138
+        }
+      },
+      "selection": {
+        "V0": "C0-55k",
+        "V0-Gated": "C0-65k",
+        "V1": "C0-65k",
+        "V2": "C0-65k",
+        "V3": "C0-65k",
+        "V4": "C0-65k",
+        "V5": "C0-65k",
+        "V5-Gated": "C0-65k"
+      }
+    },
+    "C25": {
+      "comparisons": {
+        "W128_natural_far": {
+          "available": true,
+          "estimate": 0.1881425101906776,
+          "finite_repeats": 2000,
+          "high": 0.22870807854696862,
+          "low": 0.042017260069220956,
+          "total_repeats": 2000,
+          "upper95": 0.22414097367415106
+        },
+        "W128_shared": {
+          "available": true,
+          "estimate": 0.12103509117508682,
+          "finite_repeats": 2000,
+          "high": 0.20489444380086008,
+          "low": 0.018001426166369027,
+          "total_repeats": 2000,
+          "upper95": 0.19480712227222508
+        },
+        "W64_select": {
+          "available": true,
+          "estimate": -0.08829696741072886,
+          "finite_repeats": 2000,
+          "high": 0.06649899968065259,
+          "low": -0.15609374015364283,
+          "total_repeats": 2000,
+          "upper95": 0.03405214171203573
+        },
+        "W64_shared": {
+          "available": true,
+          "estimate": -0.06301369084917736,
+          "finite_repeats": 2000,
+          "high": 0.08719438333076403,
+          "low": -0.1326825789240528,
+          "total_repeats": 2000,
+          "upper95": 0.060381054928718925
+        }
+      },
+      "selection": {
+        "V0": "C25-55k",
+        "V0-Gated": "C25-65k",
+        "V1": "C25-55k",
+        "V2": "C25-55k",
+        "V3": "C25-65k",
+        "V4": "C25-65k",
+        "V5": "C25-65k",
+        "V5-Gated": "C25-65k"
+      }
+    }
+  }
+}

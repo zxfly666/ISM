@@ -1,0 +1,18 @@
+{
+  "banks": {
+    "control": {
+      "ESS": 576.0683902039759,
+      "fields": 2048,
+      "path": "reference/control_W128.npz",
+      "sha256": "572a309cdc9c56adff06890ada2173e6dcb4766882b1c4e36ad7328fd84b152d"
+    },
+    "main": {
+      "ESS": 657.8293641501288,
+      "fields": 2048,
+      "path": "reference/main_W128.npz",
+      "sha256": "6dbc4855573e18e73f2c945593fd0acd8dec7cc83faa577c9243f2272cd25aea"
+    }
+  },
+  "complete": true,
+  "seconds": 109.79392018541694
+}

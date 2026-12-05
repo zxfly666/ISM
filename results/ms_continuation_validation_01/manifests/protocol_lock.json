@@ -1,0 +1,203 @@
+{
+  "components": {
+    "P1": 6525.366458296776,
+    "P2_path": 153.1738612651825,
+    "P3_and_VAL_generation": 6477.219854011537,
+    "statistics_diagnostics_io": 900.0
+  },
+  "deadline": 1796497091.9426227,
+  "device": "cuda",
+  "draws": 2000,
+  "eval_bootstrap_seeds": {
+    "271830": 5621898167670580648,
+    "271831": 18172398391267325538
+  },
+  "eval_generation_seeds": {
+    "271830": 9945517939985908183,
+    "271831": 8034325642876701567
+  },
+  "eval_mc_control_bootstrap_seed": 16448345026482451463,
+  "eval_mc_main_bootstrap_seed": 11642420042385252969,
+  "ghost": true,
+  "local_joint": false,
+  "n_val": 256,
+  "nominal_seconds": 15518.416949742319,
+  "optional_seconds": {
+    "ghost": 646.5287761688232,
+    "local_joint": 150.0,
+    "phase_swap": 816.128,
+    "r64": 379.48022747039795,
+    "refined": 1054.72,
+    "total_swap": 816.128
+  },
+  "phase_swap": true,
+  "r64": false,
+  "refined": false,
+  "remaining_with_reserve": 20422.100339690784,
+  "resource_tier": "core",
+  "reuse_c25": {
+    "271830": true,
+    "271831": true
+  },
+  "sampler_preflight": {
+    "context": {
+      "bf16": {
+        "errors": {
+          "all_mask": 0.0,
+          "excluded": 0.0,
+          "gamma_one": 0.0,
+          "gamma_zero": 0.0
+        },
+        "excluded_core_backend": "native packed core at unchanged physical RoPE displacement",
+        "passed": true,
+        "tolerance": 0.002
+      },
+      "fp32": {
+        "errors": {
+          "all_mask": 2.086162567138672e-07,
+          "excluded": 5.960464477539062e-07,
+          "gamma_one": 0.0,
+          "gamma_zero": 0.0
+        },
+        "excluded_core_backend": "explicit full query with core-only K/V",
+        "passed": true,
+        "tolerance": 1e-05
+      }
+    },
+    "native_gpu": "NVIDIA GeForce RTX 4090",
+    "sampler": {
+      "ghost_coupled_reveals": true,
+      "paired_central_rng": true,
+      "parameter_sha256_after": "b57d808f4663ffd7140f575c253218061b233d80eff4d015b693611c99cd92d9",
+      "parameter_sha256_before": "b57d808f4663ffd7140f575c253218061b233d80eff4d015b693611c99cd92d9",
+      "prefix_crop_identity": true,
+      "stale_probability": true
+    },
+    "timing": {
+      "W128_F": {
+        "forward_calls": [
+          103
+        ],
+        "peak_allocated_bytes": 97833984,
+        "seconds_per_field": 1.015754159539938
+      },
+      "W128_N": {
+        "forward_calls": [
+          79
+        ],
+        "peak_allocated_bytes": 97817600,
+        "seconds_per_field": 0.772246427834034
+      },
+      "W32_E64": {
+        "forward_calls": [
+          79,
+          0
+        ],
+        "peak_allocated_bytes": 45853184,
+        "seconds_per_field": 0.2740432992577553
+      },
+      "W48_E64": {
+        "forward_calls": [
+          79,
+          0
+        ],
+        "peak_allocated_bytes": 55392768,
+        "seconds_per_field": 0.2757078539580107
+      },
+      "W64_A": {
+        "forward_calls": [
+          79,
+          0
+        ],
+        "peak_allocated_bytes": 68119040,
+        "seconds_per_field": 0.2753423545509577
+      },
+      "W64_B": {
+        "forward_calls": [
+          79,
+          0
+        ],
+        "peak_allocated_bytes": 157048320,
+        "seconds_per_field": 0.42091717198491096
+      },
+      "W64_C": {
+        "forward_calls": [
+          105,
+          0
+        ],
+        "peak_allocated_bytes": 68127232,
+        "seconds_per_field": 0.3686774056404829
+      },
+      "W64_D": {
+        "forward_calls": [
+          105,
+          0
+        ],
+        "peak_allocated_bytes": 157056512,
+        "seconds_per_field": 0.649955652654171
+      },
+      "W64_J": {
+        "forward_calls": [
+          54
+        ],
+        "peak_allocated_bytes": 97817600,
+        "seconds_per_field": 0.38673970103263855
+      },
+      "W64_R64": {
+        "forward_calls": [
+          71,
+          0
+        ],
+        "peak_allocated_bytes": 68144128,
+        "seconds_per_field": 0.24705743975937366
+      },
+      "W96_E64": {
+        "forward_calls": [
+          79
+        ],
+        "peak_allocated_bytes": 71830016,
+        "seconds_per_field": 0.5498367883265018
+      }
+    },
+    "weights_unchanged": true
+  },
+  "seconds_left_at_lock": 20740.491683483124,
+  "seeds": {
+    "VAL-GEN": {
+      "271830": 18199417464081966799,
+      "271831": 17476034991729892986
+    },
+    "VAL-PATH-donor": {
+      "271830": 4439213455983967526,
+      "271831": 636452640310479516
+    },
+    "VAL-PATH-reveal": {
+      "271830": 13750747496195393525,
+      "271831": 1203700956044337329
+    },
+    "VAL-bootstrap": {
+      "271830": 9090064385556213610,
+      "271831": 9794313849934712473
+    }
+  },
+  "sources": {
+    "REPRODUCE.md": "66752ee23a3a36dcbb8b960e3c8956f042ef22bc01cea773f72d112a4fc9860b",
+    "SPEC_ZH.md": "08548118ad0022460201b6406e3ef36c7cba80a896a0608e1ee50fe196bc9d01",
+    "mscont/__init__.py": "4c8a1b22d603a6cd133698d0fcbf40505b85e238b1a682bb19b730189d7e5381",
+    "mscont/evaluation.py": "3895cb4ac2a62eeba743bcd300bb82c4756ce4f4be04c261b83765899930291b",
+    "mscont/launch.py": "2fedd01eee0834dfdeab89edf8c9d9aebd7cae98b577aefa048cc2068aeee0aa",
+    "mscont/mechanism.py": "561aefdc47ccd677bed2a81bd0f2cca3d7b092f9d74ec4c3d0e08bb61121d3f1",
+    "mscont/reference.py": "d6186bccb7f8daaef11b95708c1c7ac07556e46551afc8ac664516b6069ef4dd",
+    "mscont/report.py": "b044a8d875e061879a9b27d7362bb03c4fa50a09da753888567841f56a9fda41",
+    "mscont/training.py": "aa5cfe53921061cd5543112a4acc26e3ae2ba271d63f2035f4593f7ae81c2f75",
+    "mscont/validation.py": "7d9e8729a439eec2c7aa893f26bf55bc91235266848ec67958ce509e013cf59d"
+  },
+  "start": 1796475491.9426227,
+  "total_swap": false,
+  "val_path_batch_size": 8,
+  "validation_benchmark": {
+    "elapsed_seconds": 0.6838118806481361,
+    "fields": 8,
+    "seconds_per_field_full_teacher_forced": 0.08547648508101702
+  }
+}

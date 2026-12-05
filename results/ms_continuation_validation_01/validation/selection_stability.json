@@ -1,0 +1,590 @@
+{
+  "271830": {
+    "C0": {
+      "V0": {
+        "abstention_frequency": 0.0,
+        "available": true,
+        "best_second_gap_finite_draws": 2000,
+        "best_second_gap_p05_p50_p95": [
+          0.00015642251646722226,
+          0.000219913018062734,
+          0.0002773706639642326
+        ],
+        "frequencies": {
+          "C0-55k": 0.0,
+          "C0-60k": 0.0,
+          "C0-65k": 1.0,
+          "F50": 0.0
+        },
+        "locked_gap": 0.00022609207579599166,
+        "locked_selection_frequency": 1.0
+      },
+      "V0-Gated": {
+        "abstention_frequency": 0.027,
+        "available": true,
+        "best_second_gap_finite_draws": 1927,
+        "best_second_gap_p05_p50_p95": [
+          0.0001523131957125834,
+          0.00021977168919062873,
+          0.0002782293995049034
+        ],
+        "frequencies": {
+          "C0-55k": 0.005,
+          "C0-60k": 0.014,
+          "C0-65k": 0.9535,
+          "F50": 0.0005
+        },
+        "locked_gap": 0.00022609207579599166,
+        "locked_selection_frequency": 0.9535
+      },
+      "V1": {
+        "abstention_frequency": 0.0,
+        "available": true,
+        "best_second_gap_finite_draws": 2000,
+        "best_second_gap_p05_p50_p95": [
+          0.00027879513997383366,
+          0.0003696682467169421,
+          0.0004480138800161098
+        ],
+        "frequencies": {
+          "C0-55k": 0.0,
+          "C0-60k": 0.0,
+          "C0-65k": 1.0,
+          "F50": 0.0
+        },
+        "locked_gap": 0.000379466509912163,
+        "locked_selection_frequency": 1.0
+      },
+      "V2": {
+        "abstention_frequency": 0.0,
+        "available": true,
+        "best_second_gap_finite_draws": 2000,
+        "best_second_gap_p05_p50_p95": [
+          0.00016329624361642592,
+          0.00025532098536437675,
+          0.000345988329664168
+        ],
+        "frequencies": {
+          "C0-55k": 0.0,
+          "C0-60k": 0.0,
+          "C0-65k": 1.0,
+          "F50": 0.0
+        },
+        "locked_gap": 0.00025597901492346864,
+        "locked_selection_frequency": 1.0
+      },
+      "V3": {
+        "abstention_frequency": 0.0,
+        "available": true,
+        "best_second_gap_finite_draws": 2000,
+        "best_second_gap_p05_p50_p95": [
+          0.00013989984864697382,
+          0.0007205866397219096,
+          0.001303322715134625
+        ],
+        "frequencies": {
+          "C0-55k": 0.003,
+          "C0-60k": 0.972,
+          "C0-65k": 0.025,
+          "F50": 0.0
+        },
+        "locked_gap": 0.0007243472188517286,
+        "locked_selection_frequency": 0.972
+      },
+      "V4": {
+        "abstention_frequency": 0.0,
+        "available": true,
+        "best_second_gap_finite_draws": 2000,
+        "best_second_gap_p05_p50_p95": [
+          0.1389866933976323,
+          0.14264221770875218,
+          0.14624797921068983
+        ],
+        "frequencies": {
+          "C0-55k": 0.0,
+          "C0-60k": 1.0,
+          "C0-65k": 0.0,
+          "F50": 0.0
+        },
+        "locked_gap": 0.14257335588273629,
+        "locked_selection_frequency": 1.0
+      },
+      "V5": {
+        "abstention_frequency": 0.0,
+        "available": true,
+        "best_second_gap_finite_draws": 2000,
+        "best_second_gap_p05_p50_p95": [
+          0.001762640113929899,
+          0.017625543821044413,
+          0.04604038647649677
+        ],
+        "frequencies": {
+          "C0-55k": 0.1165,
+          "C0-60k": 0.2405,
+          "C0-65k": 0.6155,
+          "F50": 0.0275
+        },
+        "locked_gap": 0.01793384101802705,
+        "locked_selection_frequency": 0.6155
+      },
+      "V5-Gated": {
+        "abstention_frequency": 0.027,
+        "available": true,
+        "best_second_gap_finite_draws": 1927,
+        "best_second_gap_p05_p50_p95": [
+          0.001798971177374796,
+          0.01773717233635043,
+          0.046461252109231826
+        ],
+        "frequencies": {
+          "C0-55k": 0.1145,
+          "C0-60k": 0.2475,
+          "C0-65k": 0.5835,
+          "F50": 0.0275
+        },
+        "locked_gap": 0.01793384101802705,
+        "locked_selection_frequency": 0.5835
+      }
+    },
+    "C25": {
+      "V0": {
+        "abstention_frequency": 0.0,
+        "available": true,
+        "best_second_gap_finite_draws": 2000,
+        "best_second_gap_p05_p50_p95": [
+          0.00012571505165516196,
+          0.0001905706514300498,
+          0.0002487187893519982
+        ],
+        "frequencies": {
+          "C25-55k": 0.0,
+          "C25-60k": 0.0,
+          "C25-65k": 1.0,
+          "F50": 0.0
+        },
+        "locked_gap": 0.00019604042505044772,
+        "locked_selection_frequency": 1.0
+      },
+      "V0-Gated": {
+        "abstention_frequency": 0.0325,
+        "available": true,
+        "best_second_gap_finite_draws": 1924,
+        "best_second_gap_p05_p50_p95": [
+          0.0001257962176526295,
+          0.00019141118816429215,
+          0.0002530952385185581
+        ],
+        "frequencies": {
+          "C25-55k": 0.002,
+          "C25-60k": 0.0045,
+          "C25-65k": 0.9595,
+          "F50": 0.0015
+        },
+        "locked_gap": 0.00019604042505044772,
+        "locked_selection_frequency": 0.9595
+      },
+      "V1": {
+        "abstention_frequency": 0.0,
+        "available": true,
+        "best_second_gap_finite_draws": 2000,
+        "best_second_gap_p05_p50_p95": [
+          0.0001873093193931308,
+          0.00028172612941193553,
+          0.0003681278974877855
+        ],
+        "frequencies": {
+          "C25-55k": 0.0,
+          "C25-60k": 0.0,
+          "C25-65k": 1.0,
+          "F50": 0.0
+        },
+        "locked_gap": 0.00028303757426328957,
+        "locked_selection_frequency": 1.0
+      },
+      "V2": {
+        "abstention_frequency": 0.0,
+        "available": true,
+        "best_second_gap_finite_draws": 2000,
+        "best_second_gap_p05_p50_p95": [
+          6.456702147933924e-05,
+          0.00016214537955713815,
+          0.00026024570536149484
+        ],
+        "frequencies": {
+          "C25-55k": 0.0,
+          "C25-60k": 0.001,
+          "C25-65k": 0.999,
+          "F50": 0.0
+        },
+        "locked_gap": 0.00016276745964205475,
+        "locked_selection_frequency": 0.999
+      },
+      "V3": {
+        "abstention_frequency": 0.0,
+        "available": true,
+        "best_second_gap_finite_draws": 2000,
+        "best_second_gap_p05_p50_p95": [
+          0.0001359668207458642,
+          0.0008089209033056988,
+          0.0014896175696554935
+        ],
+        "frequencies": {
+          "C25-55k": 0.001,
+          "C25-60k": 0.963,
+          "C25-65k": 0.036,
+          "F50": 0.0
+        },
+        "locked_gap": 0.0008458934436503807,
+        "locked_selection_frequency": 0.963
+      },
+      "V4": {
+        "abstention_frequency": 0.0,
+        "available": true,
+        "best_second_gap_finite_draws": 2000,
+        "best_second_gap_p05_p50_p95": [
+          0.14936463010831857,
+          0.15329192247427537,
+          0.15717099932688086
+        ],
+        "frequencies": {
+          "C25-55k": 0.0,
+          "C25-60k": 1.0,
+          "C25-65k": 0.0,
+          "F50": 0.0
+        },
+        "locked_gap": 0.15321880516589337,
+        "locked_selection_frequency": 1.0
+      },
+      "V5": {
+        "abstention_frequency": 0.0,
+        "available": true,
+        "best_second_gap_finite_draws": 2000,
+        "best_second_gap_p05_p50_p95": [
+          0.00202581615574633,
+          0.01659511273695339,
+          0.03995454113459926
+        ],
+        "frequencies": {
+          "C25-55k": 0.145,
+          "C25-60k": 0.4755,
+          "C25-65k": 0.357,
+          "F50": 0.0225
+        },
+        "locked_gap": 0.022763545354715232,
+        "locked_selection_frequency": 0.4755
+      },
+      "V5-Gated": {
+        "abstention_frequency": 0.0325,
+        "available": true,
+        "best_second_gap_finite_draws": 1924,
+        "best_second_gap_p05_p50_p95": [
+          0.0020606867133512153,
+          0.017015018983162544,
+          0.04153229592456317
+        ],
+        "frequencies": {
+          "C25-55k": 0.146,
+          "C25-60k": 0.4535,
+          "C25-65k": 0.344,
+          "F50": 0.024
+        },
+        "locked_gap": 0.022763545354715232,
+        "locked_selection_frequency": 0.4535
+      }
+    }
+  },
+  "271831": {
+    "C0": {
+      "V0": {
+        "abstention_frequency": 0.0,
+        "available": true,
+        "best_second_gap_finite_draws": 2000,
+        "best_second_gap_p05_p50_p95": [
+          4.075584834445368e-06,
+          3.7233061203900686e-05,
+          0.00011026368776838047
+        ],
+        "frequencies": {
+          "C0-55k": 0.6905,
+          "C0-60k": 0.0,
+          "C0-65k": 0.307,
+          "F50": 0.0025
+        },
+        "locked_gap": 2.51465743141277e-05,
+        "locked_selection_frequency": 0.6905
+      },
+      "V0-Gated": {
+        "abstention_frequency": 0.0175,
+        "available": true,
+        "best_second_gap_finite_draws": 857,
+        "best_second_gap_p05_p50_p95": [
+          1.175769827533868e-05,
+          0.00027122748746410963,
+          0.00041098365333966933
+        ],
+        "frequencies": {
+          "C0-55k": 0.0895,
+          "C0-60k": 0.004,
+          "C0-65k": 0.8855,
+          "F50": 0.0035
+        },
+        "locked_gap": null,
+        "locked_selection_frequency": 0.8855
+      },
+      "V1": {
+        "abstention_frequency": 0.0,
+        "available": true,
+        "best_second_gap_finite_draws": 2000,
+        "best_second_gap_p05_p50_p95": [
+          5.191224260805982e-06,
+          5.292835898243475e-05,
+          0.00015502347021054404
+        ],
+        "frequencies": {
+          "C0-55k": 0.371,
+          "C0-60k": 0.0,
+          "C0-65k": 0.629,
+          "F50": 0.0
+        },
+        "locked_gap": 2.5173823814839125e-05,
+        "locked_selection_frequency": 0.629
+      },
+      "V2": {
+        "abstention_frequency": 0.0,
+        "available": true,
+        "best_second_gap_finite_draws": 2000,
+        "best_second_gap_p05_p50_p95": [
+          5.079308082833745e-06,
+          5.071956572366698e-05,
+          0.00014514911554845133
+        ],
+        "frequencies": {
+          "C0-55k": 0.3425,
+          "C0-60k": 0.0,
+          "C0-65k": 0.657,
+          "F50": 0.0005
+        },
+        "locked_gap": 2.871276745963769e-05,
+        "locked_selection_frequency": 0.657
+      },
+      "V3": {
+        "abstention_frequency": 0.0,
+        "available": true,
+        "best_second_gap_finite_draws": 2000,
+        "best_second_gap_p05_p50_p95": [
+          1.3994801532496437e-05,
+          0.00014896050116547377,
+          0.00041428466282587557
+        ],
+        "frequencies": {
+          "C0-55k": 0.0005,
+          "C0-60k": 0.1985,
+          "C0-65k": 0.794,
+          "F50": 0.007
+        },
+        "locked_gap": 0.00014560115121520223,
+        "locked_selection_frequency": 0.794
+      },
+      "V4": {
+        "abstention_frequency": 0.0,
+        "available": true,
+        "best_second_gap_finite_draws": 2000,
+        "best_second_gap_p05_p50_p95": [
+          0.03697207188883481,
+          0.03793796271031663,
+          0.03896809098617981
+        ],
+        "frequencies": {
+          "C0-55k": 0.0,
+          "C0-60k": 0.0,
+          "C0-65k": 1.0,
+          "F50": 0.0
+        },
+        "locked_gap": 0.0379673731707284,
+        "locked_selection_frequency": 1.0
+      },
+      "V5": {
+        "abstention_frequency": 0.0,
+        "available": true,
+        "best_second_gap_finite_draws": 2000,
+        "best_second_gap_p05_p50_p95": [
+          0.018261869098406054,
+          0.04111282567012022,
+          0.06172682270389474
+        ],
+        "frequencies": {
+          "C0-55k": 0.0,
+          "C0-60k": 0.002,
+          "C0-65k": 0.998,
+          "F50": 0.0
+        },
+        "locked_gap": 0.040630454326026216,
+        "locked_selection_frequency": 0.998
+      },
+      "V5-Gated": {
+        "abstention_frequency": 0.0175,
+        "available": true,
+        "best_second_gap_finite_draws": 857,
+        "best_second_gap_p05_p50_p95": [
+          0.013421998539352229,
+          0.03694624970475471,
+          0.05782817005861431
+        ],
+        "frequencies": {
+          "C0-55k": 0.0,
+          "C0-60k": 0.006,
+          "C0-65k": 0.9765,
+          "F50": 0.0
+        },
+        "locked_gap": null,
+        "locked_selection_frequency": 0.9765
+      }
+    },
+    "C25": {
+      "V0": {
+        "abstention_frequency": 0.0,
+        "available": true,
+        "best_second_gap_finite_draws": 2000,
+        "best_second_gap_p05_p50_p95": [
+          4.75181847580386e-06,
+          4.92354339627632e-05,
+          0.00012707434328958767
+        ],
+        "frequencies": {
+          "C25-55k": 0.8115,
+          "C25-60k": 0.0,
+          "C25-65k": 0.1885,
+          "F50": 0.0
+        },
+        "locked_gap": 4.596853562233161e-05,
+        "locked_selection_frequency": 0.8115
+      },
+      "V0-Gated": {
+        "abstention_frequency": 0.0175,
+        "available": true,
+        "best_second_gap_finite_draws": 1810,
+        "best_second_gap_p05_p50_p95": [
+          1.9237530920174217e-05,
+          0.00017931754378677778,
+          0.0002597170348962979
+        ],
+        "frequencies": {
+          "C25-55k": 0.2395,
+          "C25-60k": 0.0005,
+          "C25-65k": 0.7425,
+          "F50": 0.0
+        },
+        "locked_gap": 0.0002029517199844122,
+        "locked_selection_frequency": 0.7425
+      },
+      "V1": {
+        "abstention_frequency": 0.0,
+        "available": true,
+        "best_second_gap_finite_draws": 2000,
+        "best_second_gap_p05_p50_p95": [
+          5.196112544433862e-06,
+          5.650863735745526e-05,
+          0.00016103332128197256
+        ],
+        "frequencies": {
+          "C25-55k": 0.7165,
+          "C25-60k": 0.0,
+          "C25-65k": 0.2835,
+          "F50": 0.0
+        },
+        "locked_gap": 4.1390652768313885e-05,
+        "locked_selection_frequency": 0.7165
+      },
+      "V2": {
+        "abstention_frequency": 0.0,
+        "available": true,
+        "best_second_gap_finite_draws": 2000,
+        "best_second_gap_p05_p50_p95": [
+          2.914029836173504e-06,
+          3.846885347558171e-05,
+          0.00012161192705573696
+        ],
+        "frequencies": {
+          "C25-55k": 0.68,
+          "C25-60k": 0.1615,
+          "C25-65k": 0.1585,
+          "F50": 0.0
+        },
+        "locked_gap": 4.5864459366384835e-05,
+        "locked_selection_frequency": 0.68
+      },
+      "V3": {
+        "abstention_frequency": 0.0,
+        "available": true,
+        "best_second_gap_finite_draws": 2000,
+        "best_second_gap_p05_p50_p95": [
+          1.059088267529318e-05,
+          0.00010248229981962842,
+          0.0003023513145534673
+        ],
+        "frequencies": {
+          "C25-55k": 0.0015,
+          "C25-60k": 0.4635,
+          "C25-65k": 0.534,
+          "F50": 0.001
+        },
+        "locked_gap": 1.826031561891206e-05,
+        "locked_selection_frequency": 0.534
+      },
+      "V4": {
+        "abstention_frequency": 0.0,
+        "available": true,
+        "best_second_gap_finite_draws": 2000,
+        "best_second_gap_p05_p50_p95": [
+          0.0302194765611977,
+          0.03100832178899382,
+          0.03184960868429978
+        ],
+        "frequencies": {
+          "C25-55k": 0.0,
+          "C25-60k": 0.0,
+          "C25-65k": 1.0,
+          "F50": 0.0
+        },
+        "locked_gap": 0.03103234950614564,
+        "locked_selection_frequency": 1.0
+      },
+      "V5": {
+        "abstention_frequency": 0.0,
+        "available": true,
+        "best_second_gap_finite_draws": 2000,
+        "best_second_gap_p05_p50_p95": [
+          0.009541724751517149,
+          0.0282705075139668,
+          0.046242169759525935
+        ],
+        "frequencies": {
+          "C25-55k": 0.0,
+          "C25-60k": 0.0085,
+          "C25-65k": 0.9915,
+          "F50": 0.0
+        },
+        "locked_gap": 0.027950901387261126,
+        "locked_selection_frequency": 0.9915
+      },
+      "V5-Gated": {
+        "abstention_frequency": 0.0175,
+        "available": true,
+        "best_second_gap_finite_draws": 1810,
+        "best_second_gap_p05_p50_p95": [
+          0.009192531833416076,
+          0.02792696259871781,
+          0.04608664040570226
+        ],
+        "frequencies": {
+          "C25-55k": 0.0005,
+          "C25-60k": 0.009,
+          "C25-65k": 0.9725,
+          "F50": 0.0005
+        },
+        "locked_gap": 0.027950901387261126,
+        "locked_selection_frequency": 0.9725
+      }
+    }
+  }
+}
